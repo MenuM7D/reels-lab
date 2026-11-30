@@ -96,3 +96,8 @@ GitHub trending، Reddit (subreddits التقنية والـAI)، Hacker News، 
 - `docs/video-ratings.md` — التقييمات اللي بتوجّه اختيار الأفكار.
 - `docs/video-queue-system.md` — فين بيتحط الفيديو بعد الاعتماد.
 - `trends/YYYY-MM-DD.md` — سجل المسح.
+
+---
+
+## ملحق: مسار سكيلز الـAI وMCP (30 نوفمبر 2026)
+مسار إضافي بطلب صاحب الحساب. التفاصيل في `docs/ai-skills-mcp-lane.md`. يدخل المسح القادم، فكرة واحدة في المرة ولما نُطلب.
