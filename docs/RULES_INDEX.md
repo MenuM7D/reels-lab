@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-1176 rows: gate 2, quiz 5, triage 1169; prose_allow 40
+1177 rows: gate 3, quiz 5, triage 1169; prose_allow 40
 
 
 ## OWNERSHIP.md
@@ -1326,5 +1326,11 @@
 
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
-| R-ed0ed9ced3 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | / 2ب / إعلان المهمة: `python3 tools/rules_task.py --task <brief/package/post_publish/scan/ | gate:TASK-DECL |
+| R-e62b490a9b | 0. قبل أي شغل (كل وحدة، كل مرحلة) | / 2ب / إعلان المهمة: `python3 tools/rules_task.py --task <brief/package/post_publish/scan/ | gate:TASK-DECL |
 | R-2ec6073edf | 0. قبل أي شغل (كل وحدة، كل مرحلة) | **البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `RULES-READ`، `COMPREHENSION`، `TASK-DECL`، `UN | gate:TASK-DECL |
+
+## README.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-0b8623754d | الخطوة الأولى قبل أي شغل | شغّل الأول `python3 tools/rules_task.py --task <brief/package/post_publish/scan/stats/docs | gate:TASK-DECL |

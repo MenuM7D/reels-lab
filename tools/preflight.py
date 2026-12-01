@@ -21,7 +21,7 @@ import argparse, hashlib, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PASS, FAIL, NA = 'PASS', 'FAIL', 'N/A'
+PASS, FAIL, NA, WARN = 'PASS', 'FAIL', 'N/A', 'WARN'
 STATUSES = ['جاهز', 'مجدول', 'منشور', 'متأجل']
 RULE_FILES = ['OWNERSHIP.md', 'README.md'] + ['docs/' + p.name for p in sorted((ROOT / 'docs').glob('*.md'))]
 
@@ -137,7 +137,7 @@ ENFORCE_TASK_RULES = False
 
 def _soft(res):
     if res[0] == FAIL and not ENFORCE_TASK_RULES:
-        return PASS, 'REPORT-MODE (مش بيوقّف لسه)، كان هيبقى FAIL: ' + str(res[1])
+        return WARN, 'REPORT-MODE (مش بيوقّف لسه)، كان هيبقى FAIL: ' + str(res[1])
     return res
 
 
@@ -464,6 +464,7 @@ def main():
     c = Ctx(a.unit, a.stage)
     print(f'unit: {c.rel}  type={c.type}  stage={a.stage}')
     fails = 0
+    warns = 0
     for g in GATES:
         if c.type not in g['types']:
             res, why = NA, f'البوابة مش على نوع الوحدة ({c.type})'
@@ -472,9 +473,12 @@ def main():
         else:
             res, why = g['fn'](c)
         fails += res == FAIL
+        warns += res == WARN
         print(f'  [{res:4}] {g["id"]:20} {g["title"][:52]}')
         print(f'         ← {why}')
-    print(f'\n{len(GATES)} بوابة: {fails} FAIL — ' + ('عدّى' if not fails else 'مش هيمشي كده'))
+    print(f'\n{len(GATES)} بوابة: {fails} FAIL، {warns} WARN — ' + ('عدّى' if not fails else 'مش هيمشي كده'))
+    if warns:
+        print('WARN = وضع التقرير: مابيوقّفش لسه، بس كان هيبقى FAIL لو ENFORCE_TASK_RULES = True')
     sys.exit(1 if fails else 0)
 
 

@@ -18434,12 +18434,12 @@
    "measurable": null
   },
   {
-   "id": "R-ed0ed9ced3",
+   "id": "R-e62b490a9b",
    "kind": "rule",
    "file": "docs/RUNBOOK.md",
    "heading": "0. قبل أي شغل (كل وحدة، كل مرحلة)",
    "anchor": "| 2ب | إعلان المهمة: `python3 tools/rules_task.py --task <brief|package|post_publish|scan|",
-   "hash": "e99c52d89c",
+   "hash": "b973b7c7e3",
    "coverage": {
     "kind": "gate",
     "id": "TASK-DECL",
@@ -18454,6 +18454,20 @@
    "heading": "0. قبل أي شغل (كل وحدة، كل مرحلة)",
    "anchor": "**البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `RULES-READ`، `COMPREHENSION`، `TASK-DECL`، `UN",
    "hash": "e752c1247b",
+   "coverage": {
+    "kind": "gate",
+    "id": "TASK-DECL",
+    "basis": "runbook line documents this gate"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0b8623754d",
+   "kind": "rule",
+   "file": "README.md",
+   "heading": "الخطوة الأولى قبل أي شغل",
+   "anchor": "شغّل الأول `python3 tools/rules_task.py --task <brief|package|post_publish|scan|stats|docs",
+   "hash": "309e7b721e",
    "coverage": {
     "kind": "gate",
     "id": "TASK-DECL",
