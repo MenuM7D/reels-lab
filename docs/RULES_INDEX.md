@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-1186 rows: gate 3, quiz 5, triage 1178; prose_allow 40
+1236 rows: gate 3, quiz 5, triage 1228; prose_allow 99
 
 
 ## OWNERSHIP.md
@@ -1353,3 +1353,53 @@
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
 | R-4ca1cb8930 | سير عمل أفكار مسح الترندات (قرار صاحب الحساب 1 ديسمبر 2026،  | - مسح الترندات (كل 6 ساعات، `docs/ROUTINES.md` قسم 2) بيضيف أفكار جديدة تحت «قيد المراجعة» | triage () |
+| R-aecae7f5cb | قيد المراجعة (Pending) | فاضية دلوقتي — كل الأفكار الـ22 اتمراجعت 1 ديسمبر 17:55-17:58 (20 مقبول، 2 مرفوض). | triage () |
+| R-e1bad40ab8 | قيد المراجعة (Pending) | Crowding note from feeds (Dec 1): Arabic tech Shorts/Reels are saturated with "Claude Code | triage () |
+| R-384be12ee5 | قيد المراجعة (Pending) | Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad top Egypt t | triage () |
+| R-27ea2d5457 | مقبول (Accepted) | 1. [2026-12-01] "جوجل Flow هتقفل Veo 3.1 يوم 5 ديسمبر، تعمل إيه قبل ما يتقفل؟" | triage () |
+| R-43ee828735 | مقبول (Accepted) | 2. [2026-12-01] "فيديوهات AI بقت 15 ثانية في Flow، يعني إيه وإزاي تستفيد؟" | triage () |
+| R-db88a4bd8e | مقبول (Accepted) | Fit: demo-style, free-tier-friendly angle for ordinary users. | triage () |
+| R-c103c97424 | مقبول (Accepted) | Evidence: Omni 1.2 brings 15 s clips and scene extension to Flow. https://www.digitaltrend | triage () |
+| R-2c7ebe86d6 | مقبول (Accepted) | 3. [2026-12-01] "CapCut جوّه ChatGPT: تعمل فيديو وتعدله بالكلام" | triage () |
+| R-b51cbeb5ea | مقبول (Accepted) | 4. [2026-12-01] "سؤال الكل بيسأله: Sora اتقفل؟ إيه البديل المجاني دلوقتي؟" | triage () |
+| R-10712eae3a | مقبول (Accepted) | Concept: comparison of what is left (Omni/Veo, Kling, others) and what is free vs paid. Mu | triage () |
+| R-87c6dfa9f5 | مقبول (Accepted) | 5. [2026-12-01] "Meshy: جملة واحدة تطلع مجسم 3D جاهز للطباعة" | triage () |
+| R-5caebc53b4 | مقبول (Accepted) | Concept: demo of Meshy Agent desktop app (one sentence to printable 3D model). Needs a tes | triage () |
+| R-e00b63476b | مقبول (Accepted) | 6. [2026-12-01] "AI مبيقراش بياناتك: 3 أدوات خصوصية (Kagi Mail, Maple AI)" | triage () |
+| R-d210f6598c | مقبول (Accepted) | 8. [2026-12-01 run2] "Gemini Notebook (NotebookLM سابقا): ذاكر من ملفاتك ببلاش" | triage () |
+| R-deeba5a93a | مقبول (Accepted) | Concept: how a student uploads lecture PDFs and gets summary/quiz/audio from only their ow | triage () |
+| R-088b5007c6 | مقبول (Accepted) | Fit: practical for Egyptian students, demo format, free. | triage () |
+| R-ceb5c77e0c | مقبول (Accepted) | Evidence: NotebookLM renamed Gemini Notebook; free plan 100 notebooks, 50 sources each (ch | triage () |
+| R-c32f8b7ea4 | مقبول (Accepted) | 9. [2026-12-01 run2] "ChatGPT Live Dictation: اتكلم وهو يكتب، ببلاش وبدون حد 10 دقايق" | triage () |
+| R-87b2efdce7 | مقبول (Accepted) | Concept: small, concrete tip: dictate emails/notes/study summaries by voice, free plan inc | triage () |
+| R-71d4d7bcb4 | مقبول (Accepted) | Evidence: rolled out globally to all plans, free included, from Nov 18 2026. https://thera | triage () |
+| R-8c39056ceb | مقبول (Accepted) | 11. [2026-12-01 run2] "Gemini Canvas: 4 حاجات مش بتعرفها (تعمل تطبيق وموقع من جملة)" | triage () |
+| R-4bb0183546 | مقبول (Accepted) | Concept: show the 4 underused Canvas features with one live result each. Fits his own buil | triage () |
+| R-db05581d83 | مقبول (Accepted) | 12. [2026-12-01 run2] "Claude بقى يحلل مصاريفك: الـ AI يعرف فلوسك راحت فين؟" | triage () |
+| R-293806cbbd | مقبول (Accepted) | 13. [2026-12-01 run2] "ChatGPT Health على أندرويد: بيقرأ نومك وخطواتك، تأمن؟" | triage () |
+| R-5da2cae81e | مقبول (Accepted) | 14. [2026-12-01 run3, from YouTube home feed + web] "ChatGPT بيكدب عليك وهو متأكد: إزاي تك | triage () |
+| R-5da7da6f03 | مقبول (Accepted) | Evidence: an Arabic video titled on exactly this sat in his YouTube recommended feed on De | triage () |
+| R-c0a51d0f01 | مقبول (Accepted) | 15. [2026-12-01 run3, from Instagram Reels feed] "يعني إيه MCP؟ بالبلدي في 30 ثانية" | triage () |
+| R-ae615d4f51 | مقبول (Accepted) | Concept: plain-language explainer of MCP (how AI apps plug into tools) with a one-image an | triage () |
+| R-44e561f11a | مقبول (Accepted) | 16. [2026-12-01 run3, from YouTube home feed] "بدائل مجانية لبرامج مدفوعة: جرّبتها فعلا" ( | triage () |
+| R-31b72e3f03 | مقبول (Accepted) | Concept: pick 2-3 free open-source alternatives, show same task in paid vs free tool side  | triage () |
+| R-f5fa212db6 | مقبول (Accepted) | 17. [2026-12-01 run4] "واتساب بقى يبعت رسايل مجدولة: إزاي تستخدمها (وتفكّر نفسك بكل حاجة)" | triage () |
+| R-8efcec1d30 | مقبول (Accepted) | Evidence: WhatsApp announced scheduled messages Nov 25 2026. https://blog.whatsapp.com/say | triage () |
+| R-af5a9eda47 | مقبول (Accepted) | 19. [2026-12-01 run4] "سؤال تافه لـ Gemini 15 مرة: ليه KFC اسمها KFC؟ (AI فقد أعصابه)" | triage () |
+| R-9c6ba18859 | مقبول (Accepted) | Concept: "AI fails" format: repeat the same question to several chatbots and compare the r | triage () |
+| R-68c578d5b5 | مقبول (Accepted) | 20. [2026-12-01 run4] "الـ AI بيتخبّى في الـ CV: ليه 1 من كل 100 سيرة ذاتية فيها كلام مخفي | triage () |
+| R-2b13b7710b | مقبول (Accepted) | 21. [2026-12-01 run4] "جالاكسي: تتحكم في شكل موبايلك بالكلام (One UI 9.5)" | triage () |
+| R-76ff72a35a | مقبول (Accepted) | Concept: Samsung phone AI customization coming in One UI 9.5 (he and many Egyptian viewers | triage () |
+| R-6e9211a9ab | مقبول (Accepted) | 22. [2026-12-01 run4] "فيديو ChatGPT شغّال بـ GPT-6.2: 5 حاجات جرّبها دلوقتي" (only as a t | triage () |
+| R-12c9e4a0cb | مقبول (Accepted) | 10. [2026-12-01 run2] "ترند الـ AI على Reels/TikTok: تحوّل قطتك/كلبك لفقمة (Seal filter)" | triage () |
+| R-ef973e8646 | مقبول (Accepted) | Concept: show how the trend is made from one photo and with which free tool; or "ليه الترن | triage () |
+| R-7afdf730d6 | مرفوض (Rejected — ميتكررش تاني) | 18. [2026-12-01 run4] "Ask Maps في Google Maps: اسأل الخريطة بالكلام وتعملك خطة يوم" | triage () |
+| R-79e99f4544 | مرفوض (Rejected — ميتكررش تاني) | Status: REJECTED by user 2026-12-01 17:55 ("not necessary"). Do not repeat. | triage () |
+| R-a737355728 | مرفوض (Rejected — ميتكررش تاني) | 7. [2026-12-01] "Amazon Quick Docs/Sheets/Slides: بديل Office بالـ AI؟" | triage () |
+| R-bbd441a2b0 | مرفوض (Rejected — ميتكررش تاني) | Status: REJECTED by user 2026-12-01 17:58. Do not repeat. | triage () |
+| R-ab424f9ff7 | سجل المسحات (Run log) | - Run 1 (2026-12-01 14:12): public web only (AI launch roundups, Google Trends Egypt sourc | triage () |
+| R-f6907bed9c | سجل المسحات (Run log) | - Run 2 (2026-12-01 15:12): public web only (ChatGPT/Gemini/Claude release news, AI video  | triage () |
+| R-5a2431c44a | سجل المسحات (Run log) | - Run 3 (2026-12-01 16:12): signed-in read-only feeds: YouTube home (one page) and Instagr | triage () |
+| R-fb2082603e | سجل المسحات (Run log) | - Run 4 (2026-12-01 17:12): public web only (HN/AI briefings, Samsung/WhatsApp/Maps news,  | triage () |
+| R-f5f0a7fb07 | سجل المسحات (Run log) | - 2026-12-01 17:55: user review applied: 19 accepted, 1 rejected (18), 2 pending (7, 10). | triage () |
+| R-ba4aed67bd | سجل المسحات (Run log) | - 2026-12-01 17:58: idea 7 rejected, idea 10 accepted. Pending list is now empty. | triage () |

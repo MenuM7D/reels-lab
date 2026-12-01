@@ -18600,6 +18600,706 @@
     "basis": "added with trend-idea routine (Dec 1 13:28)"
    },
    "measurable": null
+  },
+  {
+   "id": "R-aecae7f5cb",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "قيد المراجعة (Pending)",
+   "anchor": "فاضية دلوقتي — كل الأفكار الـ22 اتمراجعت 1 ديسمبر 17:55-17:58 (20 مقبول، 2 مرفوض).",
+   "hash": "12981a516a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e1bad40ab8",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "قيد المراجعة (Pending)",
+   "anchor": "Crowding note from feeds (Dec 1): Arabic tech Shorts/Reels are saturated with \"Claude Code",
+   "hash": "6fc0d8b955",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-384be12ee5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "قيد المراجعة (Pending)",
+   "anchor": "Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad top Egypt t",
+   "hash": "e2d98bf0e4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-27ea2d5457",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "1. [2026-12-01] \"جوجل Flow هتقفل Veo 3.1 يوم 5 ديسمبر، تعمل إيه قبل ما يتقفل؟\"",
+   "hash": "41dbddf40e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-43ee828735",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "2. [2026-12-01] \"فيديوهات AI بقت 15 ثانية في Flow، يعني إيه وإزاي تستفيد؟\"",
+   "hash": "a391950196",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-db88a4bd8e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Fit: demo-style, free-tier-friendly angle for ordinary users.",
+   "hash": "c4f08c6b90",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c103c97424",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Evidence: Omni 1.2 brings 15 s clips and scene extension to Flow. https://www.digitaltrend",
+   "hash": "2d4ab0226a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2c7ebe86d6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "3. [2026-12-01] \"CapCut جوّه ChatGPT: تعمل فيديو وتعدله بالكلام\"",
+   "hash": "308b995147",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b51cbeb5ea",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "4. [2026-12-01] \"سؤال الكل بيسأله: Sora اتقفل؟ إيه البديل المجاني دلوقتي؟\"",
+   "hash": "a1e19ec6bc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-10712eae3a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Concept: comparison of what is left (Omni/Veo, Kling, others) and what is free vs paid. Mu",
+   "hash": "b0aa14d5b5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-87c6dfa9f5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "5. [2026-12-01] \"Meshy: جملة واحدة تطلع مجسم 3D جاهز للطباعة\"",
+   "hash": "1e8afebcab",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5caebc53b4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Concept: demo of Meshy Agent desktop app (one sentence to printable 3D model). Needs a tes",
+   "hash": "4acfa24f53",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e00b63476b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "6. [2026-12-01] \"AI مبيقراش بياناتك: 3 أدوات خصوصية (Kagi Mail, Maple AI)\"",
+   "hash": "a2bfbea8b5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d210f6598c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "8. [2026-12-01 run2] \"Gemini Notebook (NotebookLM سابقا): ذاكر من ملفاتك ببلاش\"",
+   "hash": "9719e196a5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-deeba5a93a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Concept: how a student uploads lecture PDFs and gets summary/quiz/audio from only their ow",
+   "hash": "abf3ae9e93",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-088b5007c6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Fit: practical for Egyptian students, demo format, free.",
+   "hash": "dfa08afe15",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ceb5c77e0c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Evidence: NotebookLM renamed Gemini Notebook; free plan 100 notebooks, 50 sources each (ch",
+   "hash": "0f94154386",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c32f8b7ea4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "9. [2026-12-01 run2] \"ChatGPT Live Dictation: اتكلم وهو يكتب، ببلاش وبدون حد 10 دقايق\"",
+   "hash": "f711f82be6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-87b2efdce7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Concept: small, concrete tip: dictate emails/notes/study summaries by voice, free plan inc",
+   "hash": "59e3b5400a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-71d4d7bcb4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Evidence: rolled out globally to all plans, free included, from Nov 18 2026. https://thera",
+   "hash": "e631ff5683",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8c39056ceb",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "11. [2026-12-01 run2] \"Gemini Canvas: 4 حاجات مش بتعرفها (تعمل تطبيق وموقع من جملة)\"",
+   "hash": "340fbfc854",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4bb0183546",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Concept: show the 4 underused Canvas features with one live result each. Fits his own buil",
+   "hash": "64c8f05456",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-db05581d83",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "12. [2026-12-01 run2] \"Claude بقى يحلل مصاريفك: الـ AI يعرف فلوسك راحت فين؟\"",
+   "hash": "1ba471d44c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-293806cbbd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "13. [2026-12-01 run2] \"ChatGPT Health على أندرويد: بيقرأ نومك وخطواتك، تأمن؟\"",
+   "hash": "69fd9b3971",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5da2cae81e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "14. [2026-12-01 run3, from YouTube home feed + web] \"ChatGPT بيكدب عليك وهو متأكد: إزاي تك",
+   "hash": "27c6a10ef7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5da7da6f03",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Evidence: an Arabic video titled on exactly this sat in his YouTube recommended feed on De",
+   "hash": "2aeefd6098",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c0a51d0f01",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "15. [2026-12-01 run3, from Instagram Reels feed] \"يعني إيه MCP؟ بالبلدي في 30 ثانية\"",
+   "hash": "638156d9cf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ae615d4f51",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Concept: plain-language explainer of MCP (how AI apps plug into tools) with a one-image an",
+   "hash": "e607159ebc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-44e561f11a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "16. [2026-12-01 run3, from YouTube home feed] \"بدائل مجانية لبرامج مدفوعة: جرّبتها فعلا\" (",
+   "hash": "df44ebb0f7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-31b72e3f03",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Concept: pick 2-3 free open-source alternatives, show same task in paid vs free tool side ",
+   "hash": "fe75ffb694",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f5fa212db6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "17. [2026-12-01 run4] \"واتساب بقى يبعت رسايل مجدولة: إزاي تستخدمها (وتفكّر نفسك بكل حاجة)\"",
+   "hash": "b9d1496644",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8efcec1d30",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Evidence: WhatsApp announced scheduled messages Nov 25 2026. https://blog.whatsapp.com/say",
+   "hash": "dfcd1a13b7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-af5a9eda47",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "19. [2026-12-01 run4] \"سؤال تافه لـ Gemini 15 مرة: ليه KFC اسمها KFC؟ (AI فقد أعصابه)\"",
+   "hash": "f867b037e1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9c6ba18859",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Concept: \"AI fails\" format: repeat the same question to several chatbots and compare the r",
+   "hash": "8e1ab08e86",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-68c578d5b5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "20. [2026-12-01 run4] \"الـ AI بيتخبّى في الـ CV: ليه 1 من كل 100 سيرة ذاتية فيها كلام مخفي",
+   "hash": "bf845f3660",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2b13b7710b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "21. [2026-12-01 run4] \"جالاكسي: تتحكم في شكل موبايلك بالكلام (One UI 9.5)\"",
+   "hash": "b2009ab762",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-76ff72a35a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Concept: Samsung phone AI customization coming in One UI 9.5 (he and many Egyptian viewers",
+   "hash": "308cbeff4d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6e9211a9ab",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "22. [2026-12-01 run4] \"فيديو ChatGPT شغّال بـ GPT-6.2: 5 حاجات جرّبها دلوقتي\" (only as a t",
+   "hash": "2670df281f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-12c9e4a0cb",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "10. [2026-12-01 run2] \"ترند الـ AI على Reels/TikTok: تحوّل قطتك/كلبك لفقمة (Seal filter)\"",
+   "hash": "abd56b67e1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ef973e8646",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Concept: show how the trend is made from one photo and with which free tool; or \"ليه الترن",
+   "hash": "cdb7836206",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7afdf730d6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مرفوض (Rejected — ميتكررش تاني)",
+   "anchor": "18. [2026-12-01 run4] \"Ask Maps في Google Maps: اسأل الخريطة بالكلام وتعملك خطة يوم\"",
+   "hash": "8de20a0f78",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-79e99f4544",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مرفوض (Rejected — ميتكررش تاني)",
+   "anchor": "Status: REJECTED by user 2026-12-01 17:55 (\"not necessary\"). Do not repeat.",
+   "hash": "c67687ab8a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a737355728",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مرفوض (Rejected — ميتكررش تاني)",
+   "anchor": "7. [2026-12-01] \"Amazon Quick Docs/Sheets/Slides: بديل Office بالـ AI؟\"",
+   "hash": "3247b1c587",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bbd441a2b0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مرفوض (Rejected — ميتكررش تاني)",
+   "anchor": "Status: REJECTED by user 2026-12-01 17:58. Do not repeat.",
+   "hash": "565a7cf926",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ab424f9ff7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 1 (2026-12-01 14:12): public web only (AI launch roundups, Google Trends Egypt sourc",
+   "hash": "4b3a287f87",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f6907bed9c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 2 (2026-12-01 15:12): public web only (ChatGPT/Gemini/Claude release news, AI video ",
+   "hash": "f3b427bae1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5a2431c44a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 3 (2026-12-01 16:12): signed-in read-only feeds: YouTube home (one page) and Instagr",
+   "hash": "e11b5de4a6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fb2082603e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 4 (2026-12-01 17:12): public web only (HN/AI briefings, Samsung/WhatsApp/Maps news, ",
+   "hash": "752f90fd49",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f5f0a7fb07",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- 2026-12-01 17:55: user review applied: 19 accepted, 1 rejected (18), 2 pending (7, 10).",
+   "hash": "1a12362d13",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ba4aed67bd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- 2026-12-01 17:58: idea 7 rejected, idea 10 accepted. Pending list is now empty.",
+   "hash": "04bb9ef4dd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "idea bank entry (owner-reviewed list, Dec 1)"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
@@ -18842,6 +19542,360 @@
    "hash": "6ea64c80bb",
    "text": "الجديد: reels-lab بيطلّع `docs/video-brief-template.md`، و`m7d-charact",
    "reason": "seed: no rule marker on the line"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "c45259ecdc",
+   "text": "ملاحظات من المسح (1 ديسمبر):",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "d8393701d6",
+   "text": "Concept: quick explainer of what is leaving Flow, what replaces it (Om",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "17b9e0bfef",
+   "text": "Fit: time-sensitive deadline (4 days), practical for people making AI ",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "dce424966c",
+   "text": "Evidence: Veo 3.1 Fast/Quality and Omni Flash 1.1 leave Google Flow on",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1893a4df9d",
+   "text": "Concept: show what 15-second clips + scene extension change (a full mo",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "9f197341f7",
+   "text": "Concept: explain the new CapCut plug-in in ChatGPT (conversational vid",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "a5c05b56b1",
+   "text": "Fit: new app plus what it does, matches channel content line; widely u",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "c432b069fb",
+   "text": "Evidence: SCMP, Dec 1 2026. https://www.scmp.com/tech/article/3376451/",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "6e3507c941",
+   "text": "Fit: comparison format, high search interest (the \"Sora vs Veo\" query ",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "fdcb74d2bb",
+   "text": "Evidence: OpenAI discontinued Sora app Apr 26 2026, API Sep 24 2026 (p",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "6c337359a0",
+   "text": "Fit: wow demo, new-tool format.",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "120c4e8bb8",
+   "text": "Evidence: Meshy Agent Desktop App public beta, Dec 1 2026. https://3dp",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "2de5ef1f96",
+   "text": "Concept: privacy-focused AI tools for ordinary users; a \"is my data sa",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1e42f4c9ae",
+   "text": "Fit: viewer-benefit tip, less crowded than top-5 lists if framed as a ",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "3ee0a32188",
+   "text": "Evidence: https://www.thetoolnerd.com/p/new-ai-tools-this-week-dec-1-2",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "a20c772f6f",
+   "text": "Fit: tip for ordinary users, fast to show on screen.",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "08ca275641",
+   "text": "Evidence: Google guide covered Dec 1 2026. https://gcn.com/google-gemi",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1743d9cf68",
+   "text": "Concept: explainer on AI personal-finance features (Claude's new one) ",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "9b6472363b",
+   "text": "Evidence: Anthropic launched Personal Finance in Claude, Dec 1 2026. h",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "d689e74234",
+   "text": "Concept: what it reads, how to check/limit permissions, honest pros an",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "cb70c5b32f",
+   "text": "Fit: relevant, safety-minded, differs from list Shorts. Availability b",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "8e9cff3a1e",
+   "text": "Evidence: https://www.netnerds.com/post/chatgpt-health-comes-to-androi",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "921f9d5ad2",
+   "text": "Concept: live test where an AI answers confidently and wrong, then 3 q",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "8747c303f0",
+   "text": "Evidence: Arabic reel by @mostafahamadadev with that title appeared in",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "9d95b6a6f2",
+   "text": "Evidence: Arabic \"٩ أدوات مجانية على GitHub بدل برامج مدفوعة\" seen in ",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "f8a7248045",
+   "text": "Concept: show scheduled messages in WhatsApp with 2-3 real uses (exam ",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "d55858165f",
+   "text": "Fit: humour angle that scaled in trend scan; original test avoids reus",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "45f39a673b",
+   "text": "Evidence: viral X post covered by Moneycontrol Nov 25 2026 https://www",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "e169763679",
+   "text": "Concept: how hidden text targets AI screening bots, and whether it is ",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "58df0f4c0d",
+   "text": "Evidence: https://myweirdprompts.com/episode/viral-ai-blunders-explain",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "91f72544b1",
+   "text": "Evidence: https://www.digitaltrends.com/phones/thanks-to-ai-youll-be-a",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "935d3dfdb5",
+   "text": "Concept: pick the single most impressive of the new GPT-6.2 abilities,",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "e9c346ff28",
+   "text": "Evidence: https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-majo",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "1ce64fefe1",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "95fa2a4625",
+   "text": "Fit: trend-riding, visual wow. Risk: crowded, so give a tool/how-to an",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "d1c77494c4",
+   "text": "Evidence: https://www.atlascloud.ai/blog/tips/seal-filter , trend list",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "dafe9a0259",
+   "text": "Status: ACCEPTED by user 2026-12-01 17:58 (not yet scheduled/built).",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "7e2f3a70d3",
+   "text": "Concept: demo of Gemini-powered Ask Maps: ask a plain question, get pl",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "9db770f65a",
+   "text": "Evidence: itinerary feature covered Nov 25-30 2026: https://www.androi",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "6f69a862ee",
+   "text": "Concept: what AWS's AI office apps are and whether they matter to a no",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "5375808741",
+   "text": "Evidence: The Neuron, Dec 1 2026. https://www.theneuron.ai/digest/ever",
+   "reason": "trend-idea bank entries (owner review, Dec 1 17:55-17:58)"
   }
  ]
 }
