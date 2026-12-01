@@ -1654,9 +1654,9 @@
    "id": "R-0eb8594a1c",
    "kind": "rule",
    "file": "docs/ROUTINES.md",
-   "heading": "2. ذاكرة الترندات مرتين يوميًا",
-   "anchor": "- مسح الترندات المتصدرة في كل تطبيق **مرتين يوميًا: 12:00 و00:00 بتوقيت القاهرة** (قرار صا",
-   "hash": "b9c1ca009f",
+   "heading": "2. مسح الترندات كل 6 ساعات (أفكار بس، مفيش سكريبتات)",
+   "anchor": "- **الجدول العادي: كل 6 ساعات (4 مرات يوميًا)** — بحث ودراسة كويسة في شتى الإنترنت: إنستجر",
+   "hash": "7fc8d5f522",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -1708,9 +1708,9 @@
    "id": "R-1cde28658e",
    "kind": "rule",
    "file": "docs/ROUTINES.md",
-   "heading": "2. ذاكرة الترندات مرتين يوميًا",
-   "anchor": "- التنفيذ بيعدي على الـtrend-scan agent (اتحوّل لمرتين يوميًا 12:00 و00:00 القاهرة من 1 دي",
-   "hash": "5fbbb6ffba",
+   "heading": "2. مسح الترندات كل 6 ساعات (أفكار بس، مفيش سكريبتات)",
+   "anchor": "- التنفيذ بيعدي على الـtrend-scan agent (اتحوّل لكل 6 ساعات + كل ساعة الليلة، من 1 ديسمبر ",
+   "hash": "060fb18901",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -18472,6 +18472,132 @@
     "kind": "gate",
     "id": "TASK-DECL",
     "basis": "runbook line documents this gate"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e97f2e7f90",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "2. مسح الترندات كل 6 ساعات (أفكار بس، مفيش سكريبتات)",
+   "anchor": "**المصدر:** تعليمات صاحب الحساب (واتساب 1 ديسمبر 2026، 13:16 و13:26 و13:28)، نص القرار:",
+   "hash": "1db3e52ddd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added with trend-idea routine (Dec 1 13:28)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-27c9d6c9cf",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "2. مسح الترندات كل 6 ساعات (أفكار بس، مفيش سكريبتات)",
+   "anchor": "> «حط دي كمهمه يوميا بس ف العادي كل 6 ساعات يبحث ويدرس كويس جدا ف شتى ارجاء الانترنت وانست",
+   "hash": "42073e2350",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added with trend-idea routine (Dec 1 13:28)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-afd77a8e8b",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "2. مسح الترندات كل 6 ساعات (أفكار بس، مفيش سكريبتات)",
+   "anchor": "- **الليلة دي بس (1-2 ديسمبر): كل ساعة طول ما هو نايم** — «دلوقتي بس كل ساعه عشان نايم»، و",
+   "hash": "64ecc6009a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added with trend-idea routine (Dec 1 13:28)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a186a45bb3",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "2. مسح الترندات كل 6 ساعات (أفكار بس، مفيش سكريبتات)",
+   "anchor": "- **المسح يشمل حساباته المتسجلة (13:16):** دراسة الترندات من فيديوهات إنستجرام ويوتيوب بحس",
+   "hash": "f31ab3dda3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added with trend-idea routine (Dec 1 13:28)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d890746f26",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "2. مسح الترندات كل 6 ساعات (أفكار بس، مفيش سكريبتات)",
+   "anchor": "- **الناتج أفكار بس، مفيش سكريبتات (13:28):** كل مسح يضيف أفكار فيديوهات جديدة في ملف الأف",
+   "hash": "3057a9cad6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added with trend-idea routine (Dec 1 13:28)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f34b8a2e9f",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "2. مسح الترندات كل 6 ساعات (أفكار بس، مفيش سكريبتات)",
+   "anchor": "- **سير المراجعة:** هو يراجع الأفكار لما يتفرغ — **مقبول يتجدول، مرفوض ميتكررش ولا يتقترح ",
+   "hash": "5bdb79689a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added with trend-idea routine (Dec 1 13:28)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3d87536842",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "2. مسح الترندات كل 6 ساعات (أفكار بس، مفيش سكريبتات)",
+   "anchor": "- **PMTLand مستثنى من كل الخطط بالكامل (13:19 و13:20):** ملناش دعوة بيه نهائيًا؛ لو فكرة ح",
+   "hash": "adddf435a9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added with trend-idea routine (Dec 1 13:28)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c401fb1b69",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "6. حرية التعلم الذاتي والاقتراح (قرار 1 ديسمبر 2026، 01:44 و",
+   "anchor": "- **اتأكّدت واتوسّعت أكتر (واتساب 13:19 و13:22):** «م بس ف مسح الترندات ف كل حاجه حرفيا عن",
+   "hash": "8816c0c115",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added with trend-idea routine (Dec 1 13:28)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4ca1cb8930",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سير عمل أفكار مسح الترندات (قرار صاحب الحساب 1 ديسمبر 2026، ",
+   "anchor": "- مسح الترندات (كل 6 ساعات، `docs/ROUTINES.md` قسم 2) بيضيف أفكار جديدة تحت «قيد المراجعة»",
+   "hash": "046f3334ec",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added with trend-idea routine (Dec 1 13:28)"
    },
    "measurable": null
   }
