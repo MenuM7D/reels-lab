@@ -31,7 +31,7 @@
 ## فيسبوك Reels
 - نفس عيلة ميتا: النظام بيجمع المرشحين، بيطبق إشارات (طول الريل، التشابه، الاهتمامات)، بيتوقع التفاعل، ويرتب بالنقاط.
 - بيوصي بمحتوى من إنستجرام كمان (cross-app)، فالفيديو الواحد بيشتغل على الاتنين.
-- المقاسات: 1080×1920، MP4، 24–60fps. الـ API بيحدد 3–90 ثانية؛ الرفع من التطبيق مفيش حد أقصى معلن.
+- المقاسات: 1080×1920، MP4 أو MOV، 23–60fps، بت ريت لحد 25 Mbps، أقصى حجم 300 ميجا. الـ API بيحدد 3 ثواني لحد 15 دقيقة (توثيق Meta للنشر، متحقق منه 1 ديسمبر 2026 عبر speedrunsocial.com وswat.io — تصحيح للسطر القديم «3–90 ثانية»)؛ الرفع من التطبيق لحد 20 دقيقة بس فوق 3 دقايق مش بيترشّح لجمهور جديد. التفاصيل في `docs/publishing-quality-per-platform.md`.
 - الريلز بتتنشر على **صفحة (Page)**، مش بروفايل شخصي، لو عايزين جدولة من Business Suite.
 - المصادر: <https://transparency.meta.com/features/explaining-ranking/fb-reels/> — <https://developers.facebook.com/docs/video-api/guides/reels-publishing/> — <https://automatepage.com/guides/facebook-video-sizes>
 
