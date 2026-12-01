@@ -24,3 +24,17 @@ Limits: numbers come from third-party trackers (sample-based), not platform data
 
 ## 2026-12-01 [reels-lab] Hashtags
 - IG cap 5 tags/post since Dec 18, 2025 (Verge, Indian Express). YouTube: 3 shown above title, over 60 all ignored (YouTube Help 6390658). Full proposal in hashtag-system-proposal.md. Daily scan now includes tag-page study.
+
+## 2026-12-01 12:00 run [reels-lab] skills/MCP lane (official first)
+- OFFICIAL: Anthropic, Nov 24: "Skills over MCP" public beta in Claude and Claude Code (MCP servers ship skills with tools; on by default Pro/Max/Ultra; Tasks and Elicitation GA; File Uploads soon). https://claude.com/resources/articles/skills-over-mcp-tasks-and-more . Why: central to the skills+MCP lane; easy explainer: "السيرفر بيجيب معاه التعليمات".
+- OFFICIAL: MCP blog, "Two Years of MCP Builders" and more predictable release cycle (Nov 24): https://blog.modelcontextprotocol.io/ . Stateless revision 2026-07-28 removed the init handshake; adoption uneven (modelmarket.dev, 59% PyPI / 28% remotes / 6% npm, third party).
+- FREE/OPEN skills trending (third-party trackers, verify repos before any video): 100x verification skill (Claude Code/Cursor/Codex, 444 stars, Reveneau Nov 27); UX Pilot interview-guide skill (Apache 2.0); Vercel "Find Skills" (free, Claude finds and installs skills, Nov 27); Sabrina Ramonov free video-content skills (script/edit/post; relevant to our pipeline, Nov 24); GitHub trending Dec 1: obsidian-skills, plannotator, stitch-skills; mattpocock/skills reported 332K stars (Hamidun, single secondary source, unverified).
+- News: Anthropic Claude Security scans on GitHub PRs (Dec 1); next model delayed to January (Business Standard, Dec 1); Projects on Team/Enterprise (Dec 1).
+- Hashtags: tag pages not opened this run (no signed-in session). Arabic-language evidence: not yet collected this run.
+- Self-check: sources lean third-party; next run open official Anthropic docs/GitHub repos directly and IG/YouTube Arabic skills results.
+
+## 2026-12-01 13:12 browser pass [reels-lab] YouTube tag pages (read-only, 5 pages, signed-in session)
+- Tag sizes on YouTube (page header counts, Dec 1): #claude 607K videos / 152K channels; #claudecode 279K / 52K; #الذكاء_الاصطناعي 441K / 100K. Source: youtube.com/hashtag/<tag>/shorts.
+- #claude Shorts feed is mixed: off-topic funny-fails/GTA clips ride it; on-topic Shorts are mostly Spanish/English AI-tool clips, 20K-80K views, one humour clip "Los humanos usando la IA" 518K. Lesson: topic tag alone does not keep the feed on-topic; the humour/relatable format wins views.
+- Arabic Shorts for "مهارات كلود Claude Skills" exist and are on-topic: "أهم 5 Skills لـ Claude Code من آلاف الـ Skills", "ما هي مهارات كلود", "إزاي تثبت أي Skill على Claude من GitHub (خطوة بخطوة)", "5 سكيلز لـ Claude Code هتغير طريقة شغلك", plus a 20-min long video "6 مهارات في كلود بستخدمهم كل يوم". Patterns: number-led titles ("5"), fire emoji, install-step tutorials. View counts not shown in this read.
+- Instagram hashtag page (#claude) rendered blank after waiting; no IG tag evidence. Next run: try a different config or post-level pages.
