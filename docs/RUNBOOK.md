@@ -11,9 +11,10 @@
 |---|---|---|
 | 1 | اقرا ملفات القواعد الحالية: `OWNERSHIP.md`، `README.md`، وكل `docs/*.md` اللي تخص الشغلانة. بعدها `python3 tools/preflight.py --stamp-read` بيسجّل الهاشات. | قاعدة الشغل الثابتة، و`docs/ROUTINES.md` |
 | 2 | كويز القواعد: `python3 tools/rules_quiz.py --take` → تجاوب في ملف → `--grade answers.json`. أي غلطة بتوقف الشغل لحد ما تقرا القاعدة اللي غلطت فيها تاني. | `docs/COMPREHENSION.md` |
+| 2ب | إعلان المهمة: `python3 tools/rules_task.py --task <brief|package|post_publish|scan|stats>` بيعرض القواعد اللي تخص المهمة، وبيجمّع اللي مالهاش علاقة مع سبب لكل مجموعة (والقائمة الكاملة بتتكتب في `out/task_excluded_<المهمة>_all.txt`). صفوف القلب (قرارات صاحب الحساب، لازم/ممنوع/مفيش، الأمان والمصادر، الملفات المشتركة) بتظهر دايمًا وعمرها ما بتتشال. بعدها `--confirm "جملة واحدة"`، وبعدها `--declare-unit <الوحدة>` بيسجّل نوع الوحدة (اتقاس من الملف). البوابتين `TASK-DECL` و`UNIT-RULES-USED` في وضع التقرير: بتطبع «كان هيبقى FAIL» ومابتوقّفش لحد ما `ENFORCE_TASK_RULES` في `tools/preflight.py` يتحط `True`. | `tools/rules_task.py` |
 | 3 | `docs/RUNBOOK.md` ده لازم يكون فيه كل معرّفات البوابات اللي في الأداة. | — |
 
-**البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `RULES-READ`، `COMPREHENSION`.
+**البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `RULES-READ`، `COMPREHENSION`، `TASK-DECL`، `UNIT-RULES-USED`.
 
 **إزاي بتشتغل الأداة:** الوحدة هي ملف بيانات واحد في مكانه الحقيقي:
 

@@ -2193,22 +2193,6 @@
    "measurable": null
   },
   {
-   "id": "R-8177a5488b",
-   "kind": "rule",
-   "file": "docs/RUNBOOK.md",
-   "heading": "0. قبل أي شغل (كل وحدة، كل مرحلة)",
-   "anchor": "**البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `RULES-READ`، `COMPREHENSION`.",
-   "hash": "ee0bbf8b63",
-   "coverage": {
-    "kind": "triage",
-    "candidates": [
-     "RUNBOOK-SYNC"
-    ],
-    "basis": "seeded, not assigned"
-   },
-   "measurable": null
-  },
-  {
    "id": "R-52b15f3703",
    "kind": "rule",
    "file": "docs/RUNBOOK.md",
@@ -18446,6 +18430,34 @@
     "kind": "triage",
     "candidates": [],
     "basis": "seeded, not assigned"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ed0ed9ced3",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "0. قبل أي شغل (كل وحدة، كل مرحلة)",
+   "anchor": "| 2ب | إعلان المهمة: `python3 tools/rules_task.py --task <brief|package|post_publish|scan|",
+   "hash": "e99c52d89c",
+   "coverage": {
+    "kind": "gate",
+    "id": "TASK-DECL",
+    "basis": "runbook line documents this gate"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2ec6073edf",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "0. قبل أي شغل (كل وحدة، كل مرحلة)",
+   "anchor": "**البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `RULES-READ`، `COMPREHENSION`، `TASK-DECL`، `UN",
+   "hash": "e752c1247b",
+   "coverage": {
+    "kind": "gate",
+    "id": "TASK-DECL",
+    "basis": "runbook line documents this gate"
    },
    "measurable": null
   }

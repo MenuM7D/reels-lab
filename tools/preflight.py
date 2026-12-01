@@ -131,6 +131,39 @@ def g_quiz(c):
     return (PASS if p.returncode == 0 else FAIL), f'rc={p.returncode} {tail}'
 
 
+# ---- 0ب: إعلان المهمة (rules_task.py): وضع التقرير أولًا. غيّر ENFORCE_TASK_RULES لـTrue عشان البوابتين يوقّفوا -------------------
+ENFORCE_TASK_RULES = False
+
+
+def _soft(res):
+    if res[0] == FAIL and not ENFORCE_TASK_RULES:
+        return PASS, 'REPORT-MODE (مش بيوقّف لسه)، كان هيبقى FAIL: ' + str(res[1])
+    return res
+
+
+def _rt():
+    sys.path.insert(0, str(ROOT / 'tools'))
+    import rules_task
+    return rules_task
+
+
+@gate('TASK-DECL', 0, 'إعلان المهمة اتعمل على فهرس القواعد الحالي، وصفوف القلب (core) عمرها ما اتشالت', 'tools/rules_task.py، docs/RULES_INDEX.md', 'auto', 'both',
+      ('package', 'brief', 'scan', 'stats'))
+def g_taskdecl(c):
+    rt = _rt()
+    task = rt.unit_task(c.rel, c.stage)
+    P = rt.verify(task, None, None)
+    return _soft((FAIL, ' | '.join(P)[:400]) if P else (PASS, f'إعلان مهمة «{task}» مطابق للفهرس الحالي؛ القائمة الكاملة المستبعدة في out/task_excluded_{task}_all.txt'))
+
+
+@gate('UNIT-RULES-USED', 0, 'إعلان الوحدة (نوعها اتقاس من مكان الملف ومحتواه) متطابق مع الملف والفهرس الحالي', 'tools/rules_task.py --declare-unit', 'auto', 'both',
+      ('package', 'brief', 'scan', 'stats'))
+def g_unitused(c):
+    rt = _rt()
+    P = rt.verify_unit(c.rel, c.stage)
+    return _soft((FAIL, ' | '.join(P)[:400]) if P else (PASS, f'نوع الوحدة {c.type} مقاس من الملف نفسه، وكل المجموعات المستبعدة معروفة بسببها'))
+
+
 # ---- 1: حزمة النشر قبل النشر ------------------------------------------------
 @gate('STATUS-FIELD', 1, 'الحالة واحدة من الأربعة: جاهز / مجدول / منشور / متأجل', 'docs/video-queue-system.md §2', 'auto', 'pre_publish',
       ('package',))

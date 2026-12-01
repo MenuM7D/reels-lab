@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-1175 rows: quiz 5, triage 1170; prose_allow 40
+1176 rows: gate 2, quiz 5, triage 1169; prose_allow 40
 
 
 ## OWNERSHIP.md
@@ -158,7 +158,6 @@
 | R-ee1daf974a | 0. قبل أي شغل (كل وحدة، كل مرحلة) | / 1 / اقرا ملفات القواعد الحالية: `OWNERSHIP.md`، `README.md`، وكل `docs/*.md` اللي تخص ال | triage (RUNBOOK-SYNC) |
 | R-413e79dce0 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | / 2 / كويز القواعد: `python3 tools/rules_quiz.py --take` → تجاوب في ملف → `--grade answers | triage (RUNBOOK-SYNC) |
 | R-e0b49491b9 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | / 3 / `docs/RUNBOOK.md` ده لازم يكون فيه كل معرّفات البوابات اللي في الأداة. / — / | triage (RUNBOOK-SYNC) |
-| R-8177a5488b | 0. قبل أي شغل (كل وحدة، كل مرحلة) | **البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `RULES-READ`، `COMPREHENSION`. | triage (RUNBOOK-SYNC) |
 | R-52b15f3703 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | **إزاي بتشتغل الأداة:** الوحدة هي ملف بيانات واحد في مكانه الحقيقي: | triage (RUNBOOK-SYNC) |
 | R-44cd8fd24f | 0. قبل أي شغل (كل وحدة، كل مرحلة) | python3 tools/preflight.py queue/ai-day1.md --stage pre_publish # حزمة قبل النشر | triage (RUNBOOK-SYNC) |
 | R-63999d2d58 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | python3 tools/preflight.py published/ai-four-4-lines.md --stage post_publish # حزمة بعد ال | triage (RUNBOOK-SYNC) |
@@ -1322,3 +1321,10 @@
 |---|---|---|---|
 | R-779d91d1c2 | scripts/ (أرشيف) | **قرار اليوزر 1 ديسمبر 2026 (01:24): الأرشيف ده رسمي. مفيش حاجة بتتمسح، والسكريبتات الجديد | triage () |
 | R-91ec96dfd7 | scripts/ (أرشيف) | **1 ديسمبر 2026 (قرار صاحب الحساب عبر Main):** كتابة السكريبت وتحويله لصوت ومشاهد بقى شغلة | triage () |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-ed0ed9ced3 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | / 2ب / إعلان المهمة: `python3 tools/rules_task.py --task <brief/package/post_publish/scan/ | gate:TASK-DECL |
+| R-2ec6073edf | 0. قبل أي شغل (كل وحدة، كل مرحلة) | **البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `RULES-READ`، `COMPREHENSION`، `TASK-DECL`، `UN | gate:TASK-DECL |

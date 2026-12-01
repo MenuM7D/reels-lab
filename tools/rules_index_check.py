@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import rules_index as ri
 
 
-def check():
+def findings():
     d = json.loads(ri.INDEX.read_text(encoding='utf-8')); units = ri.scan()
     have = {(u['file'], u['hash']) for u in units}
     reg = {(r['file'], r['hash']) for r in d['rows']} | {(p['file'], p['hash']) for p in d['prose_allow']}
@@ -30,6 +30,11 @@ def check():
         if cv['kind'] == 'quiz' and cv['id'] not in quiz: F.append(('DANGLING', f"{r['id']} quiz {cv['id']} not in docs/RULES_QUIZ.json"))
     for p in d['prose_allow']:
         if (p['file'], p['hash']) not in have: F.append(('STALE', f"prose_allow {p['file']}: {p['text']}"))
+    return F
+
+
+def check():
+    d = json.loads(ri.INDEX.read_text(encoding='utf-8')); units = ri.scan(); F = findings()
     cov = Counter(r['coverage']['kind'] for r in d['rows'])
     n_un = sum(1 for k, _ in F if k == 'UNREGISTERED'); n_st = sum(1 for k, _ in F if k == 'STALE'); n_dg = sum(1 for k, _ in F if k == 'DANGLING')
     for k, m in F[:60]: print(f'{k:13} {m}')
