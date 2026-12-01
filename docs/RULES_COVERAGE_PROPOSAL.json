@@ -1,0 +1,6643 @@
+{
+ "note": "TOPIC MATCH ONLY: gate/review means the gate cites this file and its subject appears in the line. It does not mean the gate measures this exact line (most gates check one part of a topic). One reviewer pass per row before it is written into RULES_INDEX.json.",
+ "counts": {
+  "review": 64,
+  "owner_view": 953,
+  "gate": 153
+ },
+ "by_gate": {
+  "RULES-READ": 1,
+  "COMPREHENSION": 10,
+  "SCAN-DATE": 2,
+  "SCAN-ANGLES": 3,
+  "SCAN-SOURCES": 2,
+  "POST-PUBLISH-CHECKS": 5,
+  "HASHTAGS": 53,
+  "PUBLISH-STEPS": 8,
+  "COVER-TWO": 8,
+  "FIRST-FRAME": 1,
+  "YT-TITLE": 1,
+  "YT-DESC": 1,
+  "IG-CAPTION": 1,
+  "PINNED": 1,
+  "PACKAGE-STATE": 5,
+  "STATS-READS": 9,
+  "STATS-SECTION": 2,
+  "BRIEF-HEAD": 2,
+  "BRIEF-SECTIONS": 1,
+  "MOVED-TO-PUBLISHED": 9,
+  "PUBLISH-LOG": 2,
+  "STATUS-FIELD": 10,
+  "FILE-FACTS": 2,
+  "RATING": 18,
+  "MEASURE-HYPOTHESIS": 1,
+  "PUBLISHED-STATE": 1
+ },
+ "rows": {
+  "R-6dcf425147": {
+   "proposal": "review",
+   "id": "RULES-READ",
+   "also": [],
+   "basis": "gate RULES-READ source cites OWNERSHIP.md and its subject keyword is in the line"
+  },
+  "R-d3e350bdc3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7a4c385afc": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-3de31a997d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-cb214766a6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1f9ddbeba3": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "RATING"
+   ]
+  },
+  "R-c56ccde3d2": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "HASHTAGS"
+   ]
+  },
+  "R-b4850539f6": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-932e7dd605": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "MOVED-TO-PUBLISHED"
+   ]
+  },
+  "R-8732de919a": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-2241c2d4a0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f0a662afbb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2ded764184": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-da07de5401": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "BRIEF-SOURCES",
+    "BRIEF-HOOK",
+    "SCAN-ANGLES"
+   ]
+  },
+  "R-d6ee538ac6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b5fed09fd5": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "HASHTAGS"
+   ]
+  },
+  "R-fd2f1d9ca6": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-6435c0f546": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d1657fbd1b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-69d67db883": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ca93c551a9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-57d45ce28f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-874a50423c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4fbefb4fd0": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "COVER-TWO"
+   ]
+  },
+  "R-9773c77ff6": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "COVER-TWO"
+   ]
+  },
+  "R-254e193dec": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ef7ae25418": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-06e31edefc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dc78822c14": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-cd4e4ab0fc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-79edb2997a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a3c973ce08": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-b58aa40a6c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b0f8e8b30d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-02c8432e24": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a6cbfc87ed": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ed28cd8e5e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-83596c483c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ff29a6811b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-28ccbef3b9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-00bf8d5915": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "HASHTAGS"
+   ]
+  },
+  "R-495cd8c518": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-DATE"
+   ]
+  },
+  "R-1b385a8f01": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f9d15142dd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b1b1b02b37": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3f58655165": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bbeff29edc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5ce70af6e3": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-6ba366e7b1": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-94446368a4": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-DATE"
+   ]
+  },
+  "R-8f9732a373": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-adf8165fdc": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISHED-STATE",
+    "STATS-READS"
+   ]
+  },
+  "R-61504b1f3b": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISHED-STATE",
+    "STATS-SECTION"
+   ]
+  },
+  "R-87bb500ccf": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-83ce3f5d4d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5d345afa00": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b1db87c069": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "PUBLISH-LOG",
+    "POST-PUBLISH-CHECKS",
+    "STATS-SECTION"
+   ]
+  },
+  "R-5a7aaf289e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-81a471a345": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "RATING",
+    "COVER-TWO",
+    "STATS-READS"
+   ]
+  },
+  "R-d303c3f0e0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b743f1bb52": {
+   "proposal": "gate",
+   "id": "COMPREHENSION",
+   "also": [],
+   "basis": "gate COMPREHENSION source cites COMPREHENSION.md and its subject keyword is in the line"
+  },
+  "R-ac75003ff7": {
+   "proposal": "gate",
+   "id": "COMPREHENSION",
+   "also": [],
+   "basis": "gate COMPREHENSION source cites COMPREHENSION.md and its subject keyword is in the line"
+  },
+  "R-0fcf85b21c": {
+   "proposal": "gate",
+   "id": "COMPREHENSION",
+   "also": [],
+   "basis": "gate COMPREHENSION source cites COMPREHENSION.md and its subject keyword is in the line"
+  },
+  "R-6c6dd3dfce": {
+   "proposal": "gate",
+   "id": "COMPREHENSION",
+   "also": [],
+   "basis": "gate COMPREHENSION source cites COMPREHENSION.md and its subject keyword is in the line"
+  },
+  "R-63ae013180": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7eb2ec6566": {
+   "proposal": "gate",
+   "id": "COMPREHENSION",
+   "also": [],
+   "basis": "gate COMPREHENSION source cites COMPREHENSION.md and its subject keyword is in the line"
+  },
+  "R-394e6a7868": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-43ef6cc8d6": {
+   "proposal": "gate",
+   "id": "COMPREHENSION",
+   "also": [],
+   "basis": "gate COMPREHENSION source cites COMPREHENSION.md and its subject keyword is in the line"
+  },
+  "R-8b651431a5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-cc3a063840": {
+   "proposal": "gate",
+   "id": "COMPREHENSION",
+   "also": [],
+   "basis": "gate COMPREHENSION source cites COMPREHENSION.md and its subject keyword is in the line"
+  },
+  "R-17caa3899f": {
+   "proposal": "gate",
+   "id": "COMPREHENSION",
+   "also": [],
+   "basis": "gate COMPREHENSION source cites COMPREHENSION.md and its subject keyword is in the line"
+  },
+  "R-3d01c46ed9": {
+   "proposal": "gate",
+   "id": "COMPREHENSION",
+   "also": [],
+   "basis": "gate COMPREHENSION source cites COMPREHENSION.md and its subject keyword is in the line"
+  },
+  "R-021dab22cd": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-READS"
+   ]
+  },
+  "R-9d8297622a": {
+   "proposal": "gate",
+   "id": "COMPREHENSION",
+   "also": [],
+   "basis": "gate COMPREHENSION source cites COMPREHENSION.md and its subject keyword is in the line"
+  },
+  "R-d8ee4c81cb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1b61a17add": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-94d592cef2": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-8cc0453fd3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-19cc5b65b1": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-d4c6157bb6": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-3111229b36": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b12327c9f2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b2c1745c19": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISH-LOG",
+    "STATS-SECTION"
+   ]
+  },
+  "R-ee4a6a3a93": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-READS"
+   ]
+  },
+  "R-d3393a49f6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8261c925fc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-649d527808": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-200ead512a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f5b850f5d1": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISH-LOG",
+    "STATS-SECTION"
+   ]
+  },
+  "R-15729f6ae2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d9d9eb7c39": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7a4414ee47": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9b4e4db844": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e90cc60c48": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ded3a70db1": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-db80fc4dbb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e7ab77ade6": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-24b5345bc4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5412545ea5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-10076bbe06": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0eb8594a1c": {
+   "proposal": "gate",
+   "id": "SCAN-DATE",
+   "also": [],
+   "basis": "gate SCAN-DATE source cites ROUTINES.md and its subject keyword is in the line"
+  },
+  "R-188c664aec": {
+   "proposal": "gate",
+   "id": "SCAN-ANGLES",
+   "also": [],
+   "basis": "gate SCAN-ANGLES source cites ROUTINES.md and its subject keyword is in the line"
+  },
+  "R-7129431437": {
+   "proposal": "gate",
+   "id": "SCAN-DATE",
+   "also": [],
+   "basis": "gate SCAN-DATE source cites ROUTINES.md and its subject keyword is in the line"
+  },
+  "R-1cde28658e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1adf660deb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-201fe0a3e1": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PINNED",
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-a447bde2c6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-988bd840c6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-83c000ac83": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6ce62a9d6f": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-67cae90fdf": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bb316fc4ba": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8335b614e6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0836b5361d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-40cd92fa09": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e71dfaf0fc": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-3eb98be893": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-34a8e260e9": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-e748e83542": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-1cdcb0c8c7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-074965cb28": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-369e79f006": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-389dc10bd0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5def1c7375": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-940cfa1e11": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f426272ad8": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "RULES-READ"
+   ]
+  },
+  "R-9c85163f8d": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-ee1daf974a": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "RULES-READ"
+   ]
+  },
+  "R-413e79dce0": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "COMPREHENSION"
+   ]
+  },
+  "R-e0b49491b9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8177a5488b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-52b15f3703": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-44cd8fd24f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-63999d2d58": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "MOVED-TO-PUBLISHED",
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-bdc83847cd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-45ae685b32": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-DATE"
+   ]
+  },
+  "R-5191117cb8": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-SECTION"
+   ]
+  },
+  "R-264f7d5e8f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-fba0a4f967": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-45e8cb8631": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-5a526d313d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bc5de6d0c9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f04defa60b": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "BRIEF-HEAD"
+   ]
+  },
+  "R-2dd283c3f6": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "BRIEF-SECTIONS"
+   ]
+  },
+  "R-0ca2eca6c1": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "BRIEF-SOURCES"
+   ]
+  },
+  "R-5ffdde3351": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "BRIEF-HOOK"
+   ]
+  },
+  "R-e0c32af0de": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "WORD-MEANING"
+   ]
+  },
+  "R-44b2aab542": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9e18cd116a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b8cde8e77a": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PACKAGE-STATE"
+   ]
+  },
+  "R-f44422311b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7bfdead36a": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD",
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-0e2571be15": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS"
+   ]
+  },
+  "R-796377d0be": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "RATING"
+   ]
+  },
+  "R-19855b5880": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "COVER-TWO"
+   ]
+  },
+  "R-58b68a5fa6": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FIRST-FRAME"
+   ]
+  },
+  "R-dc74bb5582": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "YT-TITLE"
+   ]
+  },
+  "R-0eb6227fb4": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "YT-DESC"
+   ]
+  },
+  "R-a1ed2a2dff": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "IG-CAPTION"
+   ]
+  },
+  "R-e38c300e22": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "HASHTAGS"
+   ]
+  },
+  "R-4d7cfd5dbc": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PINNED"
+   ]
+  },
+  "R-d42538a6bd": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "WORD-MEANING",
+    "COVER-TWO",
+    "HASHTAGS"
+   ]
+  },
+  "R-86656dcf3c": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "MEASURE-HYPOTHESIS"
+   ]
+  },
+  "R-4be3907102": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PACKAGE-STATE"
+   ]
+  },
+  "R-cf7712ea3a": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-a81dbdd355": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a494bd2d81": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISH-STEPS"
+   ]
+  },
+  "R-4a70e7b366": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISH-STEPS"
+   ]
+  },
+  "R-a01c65ff95": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "COVER-TWO"
+   ]
+  },
+  "R-03ee1c4fad": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISH-STEPS"
+   ]
+  },
+  "R-0de6005d99": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-e8fa242e28": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD",
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-4ae1a52f6b": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "MOVED-TO-PUBLISHED"
+   ]
+  },
+  "R-209c8fb6a9": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISH-STEPS",
+    "PUBLISH-LOG"
+   ]
+  },
+  "R-9dba126a6a": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "COVER-TWO",
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-52e974f214": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-SECTION"
+   ]
+  },
+  "R-b017fa597f": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-3753f6c1bc": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-DATE"
+   ]
+  },
+  "R-119a4be603": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISHED-STATE",
+    "STATS-SECTION"
+   ]
+  },
+  "R-4cb4f3a104": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c700dab5ba": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-65223a8399": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-3cdb437eca": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-7fc78a2882": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e75046b28e": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-DATE"
+   ]
+  },
+  "R-79c5fcd7ba": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-SECTION"
+   ]
+  },
+  "R-caaf426909": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-028d2393f3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7e9bc48d66": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-23599039d1": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5fa1b34c0b": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-f9aadb71ac": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD",
+    "SCAN-DATE"
+   ]
+  },
+  "R-3f978e265f": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-9ba27433b6": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-091e300613": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-242a521828": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-eb8bc1c9cc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e749f574cd": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-6881537b4f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d449173df5": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-412eca4768": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-a3d2f74f95": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-496469aed8": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4592d7d7e6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2da851434c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a0989bdd4c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6f6aa36edd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-417fef2e05": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-da2d70d68e": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-ANGLES"
+   ]
+  },
+  "R-77f6b0812b": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "RATING"
+   ]
+  },
+  "R-bf90b1558b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-509660ec53": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d302c1940e": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-READS",
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-861c16f9b7": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "STATS-READS"
+   ]
+  },
+  "R-1c7717ccac": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5b82e417fd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2b49b6ee7c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5063e94819": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-758c56eaad": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6b08baac4a": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-6f0564f102": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0d9b7faec5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-96f5f73482": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4ccd97f751": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0b5aae6ae3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1be53bf90f": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-82edf85123": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-806febb0a3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c8679d28cd": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-ANGLES"
+   ]
+  },
+  "R-27af18185d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-fc60d56784": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-7bc3212200": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-15f285c02b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-826d504e0e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a670af80f5": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "HASHTAGS",
+    "STATS-READS"
+   ]
+  },
+  "R-77abae74a9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8719b921cd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7da84349de": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-71d8d4b36d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-903a20f4bc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9956955d3f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c5c33a024b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-02c6d62917": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3f6882516c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b4bd8f85c1": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-df1f9cb4a2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bd46529746": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ddcde5cdf2": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "HASHTAGS"
+   ]
+  },
+  "R-fa87da3225": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-229a55777c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9eebbd9412": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-511543094b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-848263d335": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6d1989fcad": {
+   "proposal": "gate",
+   "id": "SCAN-SOURCES",
+   "also": [],
+   "basis": "gate SCAN-SOURCES source cites content-rule.md and its subject keyword is in the line"
+  },
+  "R-0abac2989a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0d2badfecd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f4d4e6eb6b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8b0b86a971": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-00d8dbdd77": {
+   "proposal": "gate",
+   "id": "SCAN-SOURCES",
+   "also": [],
+   "basis": "gate SCAN-SOURCES source cites content-rule.md and its subject keyword is in the line"
+  },
+  "R-e3fa3dc5bd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2cc1010e7b": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-ANGLES"
+   ]
+  },
+  "R-d11efc69ad": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-08dd901b40": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2e8b8468d5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8a60f275d7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bd043ed4df": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-964fd8b1ab": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-19a2163694": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-59a7f95ff3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-21056e2c0b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2ed1365eb2": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-da35df8828": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-2ca1a818ec": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bbe4123521": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4d55f82c25": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4c2b9eb817": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2c35da7002": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-772c65bf81": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-406c719c7d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-52ea7c14bc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a89fbbd792": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9fe7e80171": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-db142afb77": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f86bb58082": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-fb702e9a8c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-29a889aa13": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-52114b7931": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d798fc720e": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-a24369605f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bfa53ebbe1": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-06e65d4522": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-128a93ffbd": {
+   "proposal": "review",
+   "id": "POST-PUBLISH-CHECKS",
+   "also": [],
+   "basis": "gate POST-PUBLISH-CHECKS source cites export-and-post-publish-checks.md and its subject keyword is in the line"
+  },
+  "R-ac39a5d472": {
+   "proposal": "review",
+   "id": "POST-PUBLISH-CHECKS",
+   "also": [],
+   "basis": "gate POST-PUBLISH-CHECKS source cites export-and-post-publish-checks.md and its subject keyword is in the line"
+  },
+  "R-ab9a4b3a45": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-68d8edc390": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-65130e3e75": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-a84346fcce": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "HASHTAGS"
+   ]
+  },
+  "R-46234d25bd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-477c760fb6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8393c65865": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b3e6cb9169": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS"
+   ]
+  },
+  "R-9e002979eb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-74c04f74f2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0a98627a67": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "IG-CAPTION",
+    "HASHTAGS"
+   ]
+  },
+  "R-da25812b50": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5be32dd73f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-66565e284b": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-98ac739c9f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6b8bb7a745": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-ca7ab2d28e": {
+   "proposal": "review",
+   "id": "POST-PUBLISH-CHECKS",
+   "also": [],
+   "basis": "gate POST-PUBLISH-CHECKS source cites export-and-post-publish-checks.md and its subject keyword is in the line"
+  },
+  "R-e212118447": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-fa953896df": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-599745ceb9": {
+   "proposal": "review",
+   "id": "POST-PUBLISH-CHECKS",
+   "also": [],
+   "basis": "gate POST-PUBLISH-CHECKS source cites export-and-post-publish-checks.md and its subject keyword is in the line"
+  },
+  "R-51ff5e8ce2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9dd0a6e7b6": {
+   "proposal": "review",
+   "id": "POST-PUBLISH-CHECKS",
+   "also": [],
+   "basis": "gate POST-PUBLISH-CHECKS source cites export-and-post-publish-checks.md and its subject keyword is in the line"
+  },
+  "R-b1273a5247": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-2bf96aad91": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-4921fb8a0f": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-a06c8403df": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-7457e777e4": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-9a24b28cca": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-89f6f2d8e1": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-35d2caa3c3": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-a74ba97e93": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-89725f3605": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-cae517ec91": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-244ba7273b": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-99d602238d": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-c92cb7219d": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-cdfe5fb035": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-3834581edf": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-03547a2dd4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-754eb433f9": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-71ab197865": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-b4005f3046": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-0450f6d1f9": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-3c7f39716f": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-5867bbb425": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-5b36d341fc": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-5aac964c56": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-4bc79c8647": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1518cf3733": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8cbb817820": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-4eab35c1ee": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-82280b882b": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-84e1d001aa": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7df1d58e1d": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-7149fdabf4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ed88f1f5e9": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-00bb1f2eed": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-d382786b92": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-96f7d2aea6": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-8d37ba8049": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d6e8ff0cf7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dbec543c44": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-f56ae44094": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e11b39828a": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-13e3ff9df2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8202fc8ba4": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-e67ad0c5d3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-413e3e0750": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bb56656e4e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-315243d37b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d45c62b9e5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f0a66577d2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b47bbf3041": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-aa5ee50f28": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6652bd9412": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3169821df7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d45a35efe6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4904619cff": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-347802de76": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-483073bff4": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-a0f2429fb8": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-ffd0ca448c": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-9bbc58cac7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e38dc04f9b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9778015c38": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-baefc0df1c": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-9991b75a00": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5bdb270081": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-48ad426141": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-041830e75d": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-f0c88b3cf7": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-15388a70fd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-108f3f3484": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-49a8353028": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-24a89e4abb": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-f30c8d521e": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-a46fbaad65": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-511e1c4195": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-02051801d4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d8c7b015dd": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-ee3aae7e19": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-7e0cee663e": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-13ebba3200": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-ea5b7c0619": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-0ec28b5fab": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-423370f3db": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-63436955cc": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites hashtag-method.md and its subject keyword is in the line"
+  },
+  "R-a145f3a753": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-29c6b02d6c": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-f90526c00b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f0629dcf8a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-fe78bda9f4": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FIRST-FRAME"
+   ]
+  },
+  "R-c604e7d2b3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d1e90896d2": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-fda51451f7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-be1aa931a9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-946758058b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b5464c98a7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5e72d3540d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f1b961c9fc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2b31b93fa0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-853b270076": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6b3798036e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bf356a222e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9472d68105": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-bf138573f3": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "HASHTAGS"
+   ]
+  },
+  "R-bcddb11e0b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-654824de8e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dd64fe3be4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-95e393886e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d835a2f583": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-01b4e8b160": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FIRST-FRAME"
+   ]
+  },
+  "R-7c8fbc0926": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ddffdf1b26": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b04e26fc67": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dbcf22ed1e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-743653280d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dc648c81d7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c800163a12": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7bcd452a96": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ce28ad6b1d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2b2da74f3d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9297982aff": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-a79385fa30": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-472c96977d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b4fd8d0acb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d147bf284b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7962dc7cb7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-71c4a5c9f2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8e3181436a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e6f62c711e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-67159fc224": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3a823eb719": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FIRST-FRAME"
+   ]
+  },
+  "R-7e2085992e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d72fae8f6e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a07b590dff": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0f7a0afd95": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4dc9a99533": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4ab3cbfb08": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-39bc0eedf5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3cb1f1dfd8": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FIRST-FRAME"
+   ]
+  },
+  "R-5f88826e96": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-708a4035f6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-471182a9d7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0bb88ffe06": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8f7c99603f": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-bd6cb92b89": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-fe8777bfa6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0d62a10408": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FIRST-FRAME"
+   ]
+  },
+  "R-4d6f176e97": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ec9d35a3cd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3a117b4d7a": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-4573304333": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-43ce6f0270": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a3f7eec2cd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6c546e7d52": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-81560480e5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1f491a33fd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8104f0985e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d1c42fbfe3": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-1d4049d23c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-788f1811b3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d9fae0ad63": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-616305c514": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-454d556fe0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c497f571ad": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6aefb500aa": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9251708bcd": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-b537d78b83": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-80c59e4296": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2aaed5919b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f917858e59": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b510b8e500": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-645ad44eaf": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ca8e4c6399": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9b6c8f8821": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e7249a2df1": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "YT-TITLE"
+   ]
+  },
+  "R-37a20082f6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0cec1f9b74": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7fe2322341": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-93636a9fbb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-aeb625c5bf": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1fe91d361c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3806d79b8d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2a02011587": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5ac4b4e6e1": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2fe6762fef": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2deab9c6e4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-72d9bf131a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2be9b56023": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-56686e6a14": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-c5c0637f79": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e0f6a7d998": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3883a10899": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-74bdafeb58": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9ef227ac61": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-2d0d28b0e6": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-b1f84f2dea": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-384579dafc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dc3df6c659": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ed9d654e32": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c64c9863fb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f4eb979cef": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c42f32d584": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-ANGLES"
+   ]
+  },
+  "R-074ad2cdfd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-67257d5a8c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-968802cb5e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a0f30512c0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-df1efad978": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-5d396dc15a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a48bbacc5a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-138ba1e0e3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f09966f703": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9843499712": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-45f3a204d0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6da3e42581": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-85570b519b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f2eddbf3fd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b33a1e9f95": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-518a0f15be": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-65ea5d3fbf": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-04d4ed32eb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6427561d61": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9504d782e9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8309b2702c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-52c362b801": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bb0c52aa98": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5c2e5bede6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-07f9a1509b": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-6acd087fa6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c4d2f5d7ed": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-cf3cbe7b9a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8aca86ee64": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-abd3317120": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-12c21d6201": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e8f31e05af": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-441db5bfbd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-285222ce5b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-667d7c0fb4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0dba5d5e8c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f9950a35ab": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-DATE"
+   ]
+  },
+  "R-15db8150ac": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b8e6ce2a83": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-8380cbb685": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-7c2f24e1fe": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-eb265cbedb": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-56dd6dc4ee": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5e29d43775": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-13ea6e888b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e2308789ef": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-63a529ddbc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-de26be0b44": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-890c5ec9dd": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-20b6bb3ef0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-cd420ebbca": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1faef5671f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ac85263235": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6dea9b6900": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-474071cd42": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d52e0444f5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2d43b1801c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bb06ce40b2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b5a0318a8d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1c23001da6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6dfe8a7c8a": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-2aec1840d0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-127e5798d4": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FIRST-FRAME"
+   ]
+  },
+  "R-c6206e4882": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f7d1fef334": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bfb98fe344": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FIRST-FRAME"
+   ]
+  },
+  "R-1925f7af7e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-826c6c82c1": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7b718f9a94": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bf6fe38517": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1f742f9303": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-be5327c905": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2ed50262c9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f80e8cefd7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3b7a3a442c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4347cb50ef": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-be4be1e11d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e544d859af": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c747672ef4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-61c4b59ff1": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-5790ac5af4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-61bbaa03aa": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-109f7c819e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-712002a9b5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a355847607": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6ec3081436": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4e2cdea7a9": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-READS"
+   ]
+  },
+  "R-ec6b40308b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ab89dd230a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8fde3dd010": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0ab4914d7b": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-4e775e92a4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-84ad2c70c0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4fc7ca481d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b74ec27db1": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-286be7c1fa": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9443b1aee6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1c4ecd408e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-048c7af874": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-773202eb2b": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-3adcb00b2f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-101ce310ee": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a65f96a3cc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3d03dd9610": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-52b729473a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9c25dfbce4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4ddc2ee0ad": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4fbd324293": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-aa1a505247": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-54234cc6cd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8e4fae3bb7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c497af7174": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1e5c92f36c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f30ad471f2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bdd1ecfab8": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-150f42303c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8622120e3a": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-6c7ceb3136": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6861c60e72": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-aeeb4ab743": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f3417d1675": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8537817648": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5f24fc81e8": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-86d6897c0e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-57b3afe7dd": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5e0cff373c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f271234759": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f25167940f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-76a8b8d7b2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bf6b5450ab": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-08c21f5e3c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-80ffad6859": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-6c9b0683a8": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f5032f3f55": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-04d72e0927": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c68506c4b1": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-03f6848f03": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-deceb772d9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7afa27fbbb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-88938f4907": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-73db846f96": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-cf19056ee7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9d49a7b0f6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b197caecfa": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-33e1855c16": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-405b126a68": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b1c4eb4e12": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-59013c2247": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9c8d34e7fa": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-38b8ae43f9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6eb647a098": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-cc17f5f183": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0bc4daa58b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-008338df8c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a1fe57c8c9": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-85f5f88a16": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "COVER-TWO"
+   ]
+  },
+  "R-8092ebc3e1": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-856df11d67": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-20fc51f2eb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6559e6eadf": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "HASHTAGS"
+   ]
+  },
+  "R-bfc10eddae": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bc278ea9d5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-56c2570c88": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a40749db5e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2ed5723309": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7ea6ece7e4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c45c82ce5e": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-5453202b6d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c44b8fed63": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8a1e8c665e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4be1a9cb5a": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-cffaf5d5b5": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "HASHTAGS"
+   ]
+  },
+  "R-e7c6a7e87d": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "COVER-TWO",
+    "HASHTAGS"
+   ]
+  },
+  "R-1a8e8ebd7b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b99ed309b0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ab74792224": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-528cc6255e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5363c658f2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f8cea0ecc3": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "COVER-TWO"
+   ]
+  },
+  "R-a54d1c8787": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "COVER-TWO"
+   ]
+  },
+  "R-7cf60e3157": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-cf98561221": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-389a242dec": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1862428ec5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ca9f17a0b7": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-9d686294c5": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "HASHTAGS"
+   ]
+  },
+  "R-6b1a1ad41f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0c6da54dc2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f8e5dbde65": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9a3ef05607": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS"
+   ]
+  },
+  "R-333de3dbee": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-8b53f54d33": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9077905ff0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5e32ba5518": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-693702f1bd": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-dc438a089b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dd6ed78b1d": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-06404b8b6a": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-07a03746ab": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c713194f83": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0f104291f3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1a0e5d1344": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-66060c444d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d1bbc033f5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7c8df320a4": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-c1da39f649": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2f39b257b4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-734f61276c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-88862f2b60": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-da6fd264c7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ba86ba8d0b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d940053d59": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-12fe0aea9e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-85ab560108": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-3b0ed92745": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f19a7bf9b9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-298ff282b3": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "HASHTAGS"
+   ]
+  },
+  "R-7caa200c85": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a50c9f9d7d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-32a0d30f5e": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "IG-CAPTION",
+    "HASHTAGS"
+   ]
+  },
+  "R-98d95e6dc6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-be6786fb20": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bd992f470d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9f93e456d1": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f148864042": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-403ea1e7c2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-437b061859": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f98543da6c": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-8830ee796c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3202042167": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-70a18f589a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2ae03ee9fb": {
+   "proposal": "gate",
+   "id": "PUBLISH-STEPS",
+   "also": [],
+   "basis": "gate PUBLISH-STEPS source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-b3269fc8b1": {
+   "proposal": "gate",
+   "id": "COVER-TWO",
+   "also": [],
+   "basis": "gate COVER-TWO source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-e75c7b9110": {
+   "proposal": "gate",
+   "id": "PUBLISH-STEPS",
+   "also": [],
+   "basis": "gate PUBLISH-STEPS source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-ee264b5b00": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5254ce546a": {
+   "proposal": "gate",
+   "id": "COVER-TWO",
+   "also": [],
+   "basis": "gate COVER-TWO source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-f2cb47af47": {
+   "proposal": "gate",
+   "id": "COVER-TWO",
+   "also": [],
+   "basis": "gate COVER-TWO source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-57de38398a": {
+   "proposal": "gate",
+   "id": "FIRST-FRAME",
+   "also": [],
+   "basis": "gate FIRST-FRAME source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-8c512ba725": {
+   "proposal": "gate",
+   "id": "YT-TITLE",
+   "also": [],
+   "basis": "gate YT-TITLE source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-2cee425d48": {
+   "proposal": "gate",
+   "id": "YT-DESC",
+   "also": [],
+   "basis": "gate YT-DESC source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-c60d08ec61": {
+   "proposal": "gate",
+   "id": "IG-CAPTION",
+   "also": [],
+   "basis": "gate IG-CAPTION source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-24abef7f07": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-0aa2ebaa51": {
+   "proposal": "gate",
+   "id": "PINNED",
+   "also": [],
+   "basis": "gate PINNED source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-9f7d3f5658": {
+   "proposal": "gate",
+   "id": "COVER-TWO",
+   "also": [],
+   "basis": "gate COVER-TWO source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-82cf29443f": {
+   "proposal": "gate",
+   "id": "PACKAGE-STATE",
+   "also": [
+    "PUBLISH-STEPS"
+   ],
+   "basis": "gate PACKAGE-STATE source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-7dc8af1384": {
+   "proposal": "gate",
+   "id": "HASHTAGS",
+   "also": [],
+   "basis": "gate HASHTAGS source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-6d510ad1d4": {
+   "proposal": "gate",
+   "id": "COVER-TWO",
+   "also": [
+    "HASHTAGS"
+   ],
+   "basis": "gate COVER-TWO source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-5a660752e3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-893d7d1454": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6dd6fb442c": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-5b7f723d44": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-aae0621706": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d1d81fc016": {
+   "proposal": "gate",
+   "id": "COVER-TWO",
+   "also": [],
+   "basis": "gate COVER-TWO source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-98d1e12195": {
+   "proposal": "gate",
+   "id": "COVER-TWO",
+   "also": [],
+   "basis": "gate COVER-TWO source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-7df84070b9": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-90e1d182e7": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-6a36d11a98": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1da434411b": {
+   "proposal": "gate",
+   "id": "PUBLISH-STEPS",
+   "also": [],
+   "basis": "gate PUBLISH-STEPS source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-e02405a4d4": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-3529bbd749": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-cf7b293e49": {
+   "proposal": "gate",
+   "id": "PUBLISH-STEPS",
+   "also": [],
+   "basis": "gate PUBLISH-STEPS source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-772bf33484": {
+   "proposal": "gate",
+   "id": "COVER-TWO",
+   "also": [],
+   "basis": "gate COVER-TWO source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-11f59f166e": {
+   "proposal": "gate",
+   "id": "PACKAGE-STATE",
+   "also": [],
+   "basis": "gate PACKAGE-STATE source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-b63303edab": {
+   "proposal": "gate",
+   "id": "PACKAGE-STATE",
+   "also": [],
+   "basis": "gate PACKAGE-STATE source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-855012e6e1": {
+   "proposal": "gate",
+   "id": "PUBLISH-STEPS",
+   "also": [],
+   "basis": "gate PUBLISH-STEPS source cites publishing-rule.md and its subject keyword is in the line"
+  },
+  "R-a6d6f011c3": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-d4890ab868": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4c81228cc8": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-5a8940da25": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4bb7827ab4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7eb05a7ec9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-624f4b641a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b1490dba8e": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-DATE"
+   ]
+  },
+  "R-131e627dde": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "HASHTAGS",
+    "PACKAGE-STATE"
+   ]
+  },
+  "R-da5c7323f9": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "FILE-FACTS",
+    "HASHTAGS",
+    "PACKAGE-STATE"
+   ]
+  },
+  "R-cc960d07ce": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "RATING",
+    "MOVED-TO-PUBLISHED"
+   ]
+  },
+  "R-6cdf1bb961": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "RATING"
+   ]
+  },
+  "R-1be6680862": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-60e94d3384": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-48a502cb68": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9643961f17": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a10f19ed99": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a427af637b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0a9d26a499": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-fa8b83e909": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-42b1f86b66": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3990426e9a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d47873dffb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-af80fefd5f": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-5466118567": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7e692ab50d": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "RATING",
+    "HASHTAGS",
+    "PACKAGE-STATE"
+   ]
+  },
+  "R-70e8f66705": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-08b300fa53": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-978a51410d": {
+   "proposal": "gate",
+   "id": "STATS-READS",
+   "also": [],
+   "basis": "gate STATS-READS source cites stats-tracking.md and its subject keyword is in the line"
+  },
+  "R-8cc1befc57": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-4c3441f6ac": {
+   "proposal": "gate",
+   "id": "STATS-READS",
+   "also": [],
+   "basis": "gate STATS-READS source cites stats-tracking.md and its subject keyword is in the line"
+  },
+  "R-fa264e560a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f8560c1c9b": {
+   "proposal": "gate",
+   "id": "STATS-READS",
+   "also": [],
+   "basis": "gate STATS-READS source cites stats-tracking.md and its subject keyword is in the line"
+  },
+  "R-8967ff2e8d": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-98048296f3": {
+   "proposal": "gate",
+   "id": "STATS-READS",
+   "also": [],
+   "basis": "gate STATS-READS source cites stats-tracking.md and its subject keyword is in the line"
+  },
+  "R-68c467bf2e": {
+   "proposal": "gate",
+   "id": "STATS-READS",
+   "also": [],
+   "basis": "gate STATS-READS source cites stats-tracking.md and its subject keyword is in the line"
+  },
+  "R-af80bb5e94": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1e3dced499": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-15d3d50d1a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-58fc4d939d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7eab53bafa": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-032fde9adb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-acdd228cd6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-611c2fd416": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9d4efcabac": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dae5e904c6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1aeb1e3a07": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-50a7e0de1e": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-7020c29d3a": {
+   "proposal": "gate",
+   "id": "STATS-SECTION",
+   "also": [
+    "STATS-READS"
+   ],
+   "basis": "gate STATS-SECTION source cites stats-tracking.md and its subject keyword is in the line"
+  },
+  "R-ba91021d60": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "RATING"
+   ]
+  },
+  "R-b93cc3ab06": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e47078469d": {
+   "proposal": "gate",
+   "id": "STATS-SECTION",
+   "also": [],
+   "basis": "gate STATS-SECTION source cites stats-tracking.md and its subject keyword is in the line"
+  },
+  "R-8ed598eb5c": {
+   "proposal": "gate",
+   "id": "STATS-READS",
+   "also": [],
+   "basis": "gate STATS-READS source cites stats-tracking.md and its subject keyword is in the line"
+  },
+  "R-c31974ac1d": {
+   "proposal": "gate",
+   "id": "STATS-READS",
+   "also": [],
+   "basis": "gate STATS-READS source cites stats-tracking.md and its subject keyword is in the line"
+  },
+  "R-3851f2918b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-29c5301efc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e35b9f8660": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a73d416fd0": {
+   "proposal": "gate",
+   "id": "STATS-READS",
+   "also": [],
+   "basis": "gate STATS-READS source cites stats-tracking.md and its subject keyword is in the line"
+  },
+  "R-95b2256d86": {
+   "proposal": "gate",
+   "id": "STATS-READS",
+   "also": [],
+   "basis": "gate STATS-READS source cites stats-tracking.md and its subject keyword is in the line"
+  },
+  "R-1f5b480fd9": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-3f0aed17bb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d1776e52a3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-df0ec7ff3c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a07c02d11d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-037719afa8": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-775d2a64c7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f4f27999ad": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-857e68123d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-df9c97c175": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-34141435e3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-16c7881f3a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9fd77af218": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a2464c1ae6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-606f2709a0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a21d0af213": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9bc383c981": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-878dcc20d6": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "RATING",
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-31d32117da": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0291be703b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8abaad0e6e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4c4e47b7d2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f854890178": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c195a5253c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-aa7675a1fc": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-38328f6163": {
+   "proposal": "gate",
+   "id": "SCAN-ANGLES",
+   "also": [],
+   "basis": "gate SCAN-ANGLES source cites trend-scan-method.md and its subject keyword is in the line"
+  },
+  "R-d52ab0f8ef": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "RATING"
+   ]
+  },
+  "R-6e9a457a4e": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD",
+    "RATING"
+   ]
+  },
+  "R-529e6185f1": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-DATE"
+   ]
+  },
+  "R-8a0a6f8417": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dd4809447c": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-3d168cc599": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-53ea402945": {
+   "proposal": "gate",
+   "id": "SCAN-ANGLES",
+   "also": [],
+   "basis": "gate SCAN-ANGLES source cites trend-scan-method.md and its subject keyword is in the line"
+  },
+  "R-f685d4deb7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e00f812497": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-fd5ca5b600": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-fa1e115bc9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dcb34bd2fb": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-DATE"
+   ]
+  },
+  "R-e42db567a9": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS",
+    "HASHTAGS",
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-fe36f0db72": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8920665f80": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-860d65b562": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c8c42b5392": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-b268831c6a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-512fb24a7e": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "RATING"
+   ]
+  },
+  "R-d56ff4e185": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8155bdd838": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-DATE"
+   ]
+  },
+  "R-d35c45b2fd": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-b1d383ec63": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8a01528ebe": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-00bdaf401b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3356b51c5d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-336d14a8b6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2d73abc635": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dc3b2982d2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-cbaa922881": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1db3e2826c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-426cb7ad65": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-2e35fe0174": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f49612534d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-118e1c4c52": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a137d7d67a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-79e417c22d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-13a5d3e08b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-50283190f9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5e28b2893b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dc848bffb0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ba7454b014": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-09b47ad5e1": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-99dd2edeb3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1c93ab29f5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0f40b0cb5a": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-991c750912": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-97aabb3c20": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7e574ba325": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-f7d2a97f8a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c543a2fa5c": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "YT-TITLE"
+   ]
+  },
+  "R-38e7ecd34e": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-5481cb1037": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-82530b4a13": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-02aaade34f": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-000fd97796": {
+   "proposal": "gate",
+   "id": "BRIEF-HEAD",
+   "also": [],
+   "basis": "gate BRIEF-HEAD source cites video-brief-template.md and its subject keyword is in the line"
+  },
+  "R-de472ce0ae": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-147230d1b2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0bd1093bad": {
+   "proposal": "gate",
+   "id": "BRIEF-HEAD",
+   "also": [],
+   "basis": "gate BRIEF-HEAD source cites video-brief-template.md and its subject keyword is in the line"
+  },
+  "R-241d6a9d79": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d18fda377d": {
+   "proposal": "gate",
+   "id": "BRIEF-SECTIONS",
+   "also": [],
+   "basis": "gate BRIEF-SECTIONS source cites video-brief-template.md and its subject keyword is in the line"
+  },
+  "R-bfb548c29d": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-ANGLES"
+   ]
+  },
+  "R-7d731451c7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1d0b26418d": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-READS",
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-352ed5aba2": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-96ae58a76f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d513ba5d3a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-57e73172f3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c1edc02296": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7410d708a2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1c5895c79c": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-2391281b02": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-adf87d7bdb": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-92dfba2892": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3eb9538736": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-16fef64c7e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3f1a576ffa": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FILE-FACTS"
+   ]
+  },
+  "R-737c80c59d": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PACKAGE-STATE"
+   ]
+  },
+  "R-7cea86e82f": {
+   "proposal": "gate",
+   "id": "MOVED-TO-PUBLISHED",
+   "also": [],
+   "basis": "gate MOVED-TO-PUBLISHED source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-f4d741baa4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-550f3b4615": {
+   "proposal": "gate",
+   "id": "MOVED-TO-PUBLISHED",
+   "also": [],
+   "basis": "gate MOVED-TO-PUBLISHED source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-7c364fbdb0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c25d5784cf": {
+   "proposal": "gate",
+   "id": "PUBLISH-LOG",
+   "also": [],
+   "basis": "gate PUBLISH-LOG source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-bea2dfb082": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-133062644a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e08d48c7b8": {
+   "proposal": "gate",
+   "id": "MOVED-TO-PUBLISHED",
+   "also": [
+    "PUBLISH-LOG"
+   ],
+   "basis": "gate MOVED-TO-PUBLISHED source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-4400fd5523": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-35bb1e8b69": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-20a0009784": {
+   "proposal": "gate",
+   "id": "MOVED-TO-PUBLISHED",
+   "also": [],
+   "basis": "gate MOVED-TO-PUBLISHED source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-b8d7f3ceb8": {
+   "proposal": "gate",
+   "id": "MOVED-TO-PUBLISHED",
+   "also": [],
+   "basis": "gate MOVED-TO-PUBLISHED source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-6a507554ac": {
+   "proposal": "gate",
+   "id": "MOVED-TO-PUBLISHED",
+   "also": [],
+   "basis": "gate MOVED-TO-PUBLISHED source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-50ce0abe4e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c30304d4a4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-cf1cabd1d9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-87f393d7ff": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-198348f44a": {
+   "proposal": "gate",
+   "id": "STATUS-FIELD",
+   "also": [
+    "PUBLISHED-STATE"
+   ],
+   "basis": "gate STATUS-FIELD source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-95c9a00fb4": {
+   "proposal": "gate",
+   "id": "FILE-FACTS",
+   "also": [],
+   "basis": "gate FILE-FACTS source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-f6a53a6b38": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ec208b243a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-71e91edc52": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f00c8f85f8": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-e4c4057fec": {
+   "proposal": "gate",
+   "id": "PACKAGE-STATE",
+   "also": [],
+   "basis": "gate PACKAGE-STATE source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-cccb043e5d": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "COVER-TWO"
+   ]
+  },
+  "R-bae868a9a0": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "COVER-TWO"
+   ]
+  },
+  "R-9cfaa4c91a": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "FIRST-FRAME"
+   ]
+  },
+  "R-35fe9dcead": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PINNED"
+   ]
+  },
+  "R-8a06612c44": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "YT-TITLE"
+   ]
+  },
+  "R-329db6287e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-af4e955d12": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "COVER-TWO",
+    "FIRST-FRAME"
+   ]
+  },
+  "R-8f5781e9ef": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8eb4448574": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "IG-CAPTION"
+   ]
+  },
+  "R-cbc3f9e826": {
+   "proposal": "gate",
+   "id": "STATUS-FIELD",
+   "also": [],
+   "basis": "gate STATUS-FIELD source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-8ba22507df": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f6099b7645": {
+   "proposal": "gate",
+   "id": "STATUS-FIELD",
+   "also": [],
+   "basis": "gate STATUS-FIELD source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-377068f5df": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "HASHTAGS"
+   ]
+  },
+  "R-2c79b97fdf": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-caedbe33d6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5a56706fc3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-654cbc3f2a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-11b8fb6589": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "HASHTAGS",
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-215625b77b": {
+   "proposal": "gate",
+   "id": "MEASURE-HYPOTHESIS",
+   "also": [],
+   "basis": "gate MEASURE-HYPOTHESIS source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-b7fca88c76": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-dd2911afb2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1c6569aecb": {
+   "proposal": "gate",
+   "id": "PUBLISH-STEPS",
+   "also": [],
+   "basis": "gate PUBLISH-STEPS source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-8b1b6e8f00": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-51b1917041": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6138c8ffd9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-93336230ff": {
+   "proposal": "gate",
+   "id": "STATUS-FIELD",
+   "also": [
+    "PUBLISHED-STATE"
+   ],
+   "basis": "gate STATUS-FIELD source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-5a01f86c24": {
+   "proposal": "gate",
+   "id": "FILE-FACTS",
+   "also": [],
+   "basis": "gate FILE-FACTS source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-28bd3ac5b6": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-5acf3f4f0b": {
+   "proposal": "gate",
+   "id": "STATUS-FIELD",
+   "also": [],
+   "basis": "gate STATUS-FIELD source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-6dcf988706": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-c328f870d5": {
+   "proposal": "gate",
+   "id": "PACKAGE-STATE",
+   "also": [],
+   "basis": "gate PACKAGE-STATE source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-b0ed6f7b53": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "COVER-TWO"
+   ]
+  },
+  "R-d8ea8a418a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ee14ed3521": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d8278e0dde": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b0737e9b24": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6dccdabbb3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2f89b7c45f": {
+   "proposal": "gate",
+   "id": "STATUS-FIELD",
+   "also": [],
+   "basis": "gate STATUS-FIELD source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-3e135371f2": {
+   "proposal": "gate",
+   "id": "PUBLISH-STEPS",
+   "also": [],
+   "basis": "gate PUBLISH-STEPS source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-a99a26f616": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": [
+    "COVER-TWO"
+   ]
+  },
+  "R-c7291efa0b": {
+   "proposal": "gate",
+   "id": "STATUS-FIELD",
+   "also": [
+    "PUBLISHED-STATE",
+    "MOVED-TO-PUBLISHED"
+   ],
+   "basis": "gate STATUS-FIELD source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-66770df6d7": {
+   "proposal": "gate",
+   "id": "PUBLISH-STEPS",
+   "also": [
+    "PUBLISH-LOG"
+   ],
+   "basis": "gate PUBLISH-STEPS source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-037895626e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3a7e8e71b3": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-1adf5a0330": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-78b5c6156e": {
+   "proposal": "gate",
+   "id": "PUBLISH-LOG",
+   "also": [],
+   "basis": "gate PUBLISH-LOG source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-7b1c761049": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-82f7d8bc00": {
+   "proposal": "gate",
+   "id": "STATUS-FIELD",
+   "also": [
+    "RATING"
+   ],
+   "basis": "gate STATUS-FIELD source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-aed40f123d": {
+   "proposal": "gate",
+   "id": "STATUS-FIELD",
+   "also": [
+    "PUBLISHED-STATE"
+   ],
+   "basis": "gate STATUS-FIELD source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-0fd748a367": {
+   "proposal": "gate",
+   "id": "STATUS-FIELD",
+   "also": [],
+   "basis": "gate STATUS-FIELD source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-7aa1f9b078": {
+   "proposal": "gate",
+   "id": "PUBLISHED-STATE",
+   "also": [
+    "MOVED-TO-PUBLISHED"
+   ],
+   "basis": "gate PUBLISHED-STATE source cites video-queue-system.md and its subject keyword is in the line"
+  },
+  "R-a3fd2efe0e": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-0da48495fb": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISH-LOG"
+   ]
+  },
+  "R-f0846ab893": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "MOVED-TO-PUBLISHED"
+   ]
+  },
+  "R-1a8ba07d43": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-e660114392": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-b2202bdc07": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-e5b4cc6042": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-68bbc3e0c5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-370052c267": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4055ec8676": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-00bcb63b2b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a1fbc45a92": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-61a47ea58b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7d7b3cbbab": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-076db04aae": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7183ae26ad": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7f4ecf8ffe": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-213cb48574": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-919e17f797": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a0a73ce7ed": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-ef45727f7b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4f69edb7b3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7f29395977": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2218d79374": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-af324fd671": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b42e616d12": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-93b23977b6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1fd7e06ed4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e2086ea15d": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD",
+    "PUBLISHED-STATE",
+    "MOVED-TO-PUBLISHED"
+   ]
+  },
+  "R-ecb7b78bbf": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-762e11f847": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-5c1bfea119": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5981d277a5": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4a41655a7f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ed86c99906": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-268878d4e1": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-5b47fafc4d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-11d65112e9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-74d21e092e": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "BRIEF-SOURCES"
+   ]
+  },
+  "R-89e3d77c1b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-270deb247b": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-7f2dcdfaf0": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-d58ee62f7e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d164b528ab": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4df713f695": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-5641ac2d92": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-69e60d0ba0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-354c8c5bba": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8d0e78d9f2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5514ce55c2": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-64a82d784a": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-e6314bc086": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD",
+    "MOVED-TO-PUBLISHED"
+   ]
+  },
+  "R-6a2fe12cb1": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-e9f017f739": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-4cde27bafd": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "MOVED-TO-PUBLISHED"
+   ]
+  },
+  "R-6bf3521d6b": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISH-STEPS"
+   ]
+  },
+  "R-151c60440e": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-DATE"
+   ]
+  },
+  "R-4d4e3464c3": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-b11a452d3d": {
+   "proposal": "gate",
+   "id": "RATING",
+   "also": [],
+   "basis": "gate RATING source cites video-ratings.md and its subject keyword is in the line"
+  },
+  "R-222ca4a5a0": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-READS",
+    "SCAN-SOURCES"
+   ]
+  },
+  "R-1fa83a048c": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-f7270447c0": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-2de9bb5ef6": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-READS"
+   ]
+  },
+  "R-000e3ab7b4": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-READS"
+   ]
+  },
+  "R-42e3901f97": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-189fa1b509": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-READS"
+   ]
+  },
+  "R-f5c9484224": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-READS"
+   ]
+  },
+  "R-ebf4ae1dba": {
+   "proposal": "review",
+   "id": null,
+   "basis": "the line names a human decision/look/listen step; no existing gate fits",
+   "maybe": []
+  },
+  "R-998cbcac2a": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-READS"
+   ]
+  },
+  "R-668a7442de": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATS-READS"
+   ]
+  },
+  "R-47f4d949a0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f3a37e74a4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1fb8775e8a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2d566a02a1": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b65bba16b3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-130f2dd03d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-41a5b0c8fa": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d8b424e7e3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b39c7d2961": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-319380e304": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-48e50b1693": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3ab4069ded": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f22e0d501b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4cdc46302d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0d08891758": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0b1b056556": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-465d967306": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7b6156647d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-73e761b6e2": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "HASHTAGS"
+   ]
+  },
+  "R-3607b4529e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-fc58dad25e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-cc7ebb3ce6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-078408eb53": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-22393a6375": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f51eee8779": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9e2e4567a0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5d01e50501": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-67ae77bf36": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-bf28ed69f2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-69b1149a0d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ee694ab635": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-da70e86165": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-c7ad3e0ff9": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5340791b7e": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b4ad4eb8e4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-20cb3d1512": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e5ef88de7b": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-b1b65b1641": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-44e87882af": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-60837d7066": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-a652ddb3fa": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e86f94d878": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-4760204dae": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-e98f7cb9e9": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD",
+    "SCAN-DATE"
+   ]
+  },
+  "R-79fb2139d7": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD",
+    "PUBLISHED-STATE"
+   ]
+  },
+  "R-bb2b687603": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-d35d56c97a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7cd2688ba0": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-f8d27ef54a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d388390ea6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-3f911e1580": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-aa1aa94cf6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-da1efe6d01": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-31b3e285d4": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-ff29eec42c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-6b5662efab": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-5a34cf30ee": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-2a61d903e3": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-057d164a9d": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-77db5bc7ff": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-71d7e3b7b6": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8311fe378f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-8746463018": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9458f84e1c": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-76662e936f": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-90ab7ac1fe": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-1b53ddf1ef": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7e3f686d26": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-7695bd38b2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-95d14dffc8": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-9949e2cae5": {
+   "proposal": "gate",
+   "id": "MOVED-TO-PUBLISHED",
+   "also": [],
+   "basis": "gate MOVED-TO-PUBLISHED source cites README.md and its subject keyword is in the line"
+  },
+  "R-1a079b70de": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-609380f83b": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "STATUS-FIELD"
+   ]
+  },
+  "R-be0390768a": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-0cc6c00d50": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-d2ae97e300": {
+   "proposal": "owner_view",
+   "basis": "no gate cites this file for this subject",
+   "maybe": [
+    "POST-PUBLISH-CHECKS"
+   ]
+  },
+  "R-cd30c1b962": {
+   "proposal": "gate",
+   "id": "MOVED-TO-PUBLISHED",
+   "also": [],
+   "basis": "gate MOVED-TO-PUBLISHED source cites README.md and its subject keyword is in the line"
+  },
+  "R-8df47c2470": {
+   "proposal": "gate",
+   "id": "MOVED-TO-PUBLISHED",
+   "also": [],
+   "basis": "gate MOVED-TO-PUBLISHED source cites README.md and its subject keyword is in the line"
+  },
+  "R-779d91d1c2": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  },
+  "R-91ec96dfd7": {
+   "proposal": "owner_view",
+   "basis": "no gate, quiz or human step visible in the text",
+   "maybe": []
+  }
+ }
+}
