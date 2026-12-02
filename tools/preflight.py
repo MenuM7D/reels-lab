@@ -110,6 +110,21 @@ def g_sync(c):
     return (FAIL, f'مش موجودة في RUNBOOK.md: {miss}') if miss else (PASS, f'{len(GATES)} بوابة موثّقة')
 
 
+@gate('SKILLS-OK', 0, 'كل سكيل في skills/ فيه SKILL.md + LICENSE وموثّق في THIRD_PARTY.md (أمر صاحب الحساب 2 ديسمبر)', 'skills/THIRD_PARTY.md، docs/SKILLS.md', 'auto', 'both',
+      ('package', 'brief', 'scan', 'stats'))
+def g_skills_ok(c):
+    sk = ROOT / 'skills'
+    bad = []
+    dirs = [d for d in sorted(sk.iterdir()) if d.is_dir() and not d.name.startswith('.')]
+    for d in dirs:
+        if not (d / 'SKILL.md').exists(): bad.append(f'{d.name}: SKILL.md مش موجود')
+        if not any((d / n).exists() for n in ('LICENSE', 'LICENSE.txt', 'LICENSE.md')): bad.append(f'{d.name}: LICENSE مش موجود')
+    tp = (sk / 'THIRD_PARTY.md').read_text(encoding='utf-8') if (sk / 'THIRD_PARTY.md').exists() else ''
+    for d in dirs:
+        if d.name not in tp: bad.append(f'{d.name}: مش في THIRD_PARTY.md')
+    return (FAIL, '؛ '.join(bad)) if bad else (PASS, f'{len(dirs)} سكيل كاملين وموثّقين')
+
+
 @gate('RULES-READ', 0, 'ملفات القواعد الحالية اتقرت قبل الشغل (إقرار، مش إثبات)', 'docs/ROUTINES.md (قاعدة الشغل)، OWNERSHIP.md', 'review', 'both',
       ('package', 'brief', 'scan', 'stats'))
 def g_read(c):

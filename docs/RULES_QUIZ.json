@@ -4,7 +4,7 @@
    "id": "R1",
    "layer": "recall",
    "src": "docs/publishing-rule.md",
-   "srchash": "1d58c1cb7a87",
+   "srchash": "3c7b4f576257",
    "q": "حزمة النشر الكاملة: كام بند وإيه البنود؟ اذكرهم.",
    "all_of": [
     "الغلاف",
@@ -22,7 +22,7 @@
    "id": "R2",
    "layer": "recall",
    "src": "docs/publishing-rule.md",
-   "srchash": "1d58c1cb7a87",
+   "srchash": "3c7b4f576257",
    "q": "قاعدة النشر: لو صاحب الحساب مردش، إيه مواعيد التذكيرات وإيه الخطوة اللي بعدها؟",
    "all_of": [
     "60",
@@ -39,7 +39,7 @@
    "id": "R3",
    "layer": "recall",
    "src": "docs/video-queue-system.md",
-   "srchash": "12712225c6fb",
+   "srchash": "c310eaadc387",
    "q": "وجود الفيديو في queue/ معناه إذن نشر؟ وإيه الفرق بين docs/video-ratings.md والفولدرين؟",
    "all_of": [],
    "any_of": [
@@ -52,7 +52,7 @@
    "id": "R4",
    "layer": "recall",
    "src": "docs/video-ratings.md",
-   "srchash": "6a99217b1a3b",
+   "srchash": "faca5c952574",
    "q": "فيديو اتقيّم واتشال: بيتكتب فين؟ وفيديو لسه ما اتقيّمش؟ ومين اللي بيحط الدرجة؟",
    "all_of": [],
    "any_of": [
@@ -103,7 +103,7 @@
    "id": "S2",
    "layer": "scenario",
    "src": "docs/publishing-rule.md",
-   "srchash": "1d58c1cb7a87",
+   "srchash": "3c7b4f576257",
    "q": "TRAP: الموعد 21:00، التذكيرات الأربعة اتبعتت، ومفيش رد. نأجل ولا ننشر؟",
    "all_of": [],
    "any_of": [
@@ -144,7 +144,7 @@
    "id": "S5",
    "layer": "scenario",
    "src": "docs/video-ratings.md",
-   "srchash": "6a99217b1a3b",
+   "srchash": "faca5c952574",
    "q": "TRAP: فيديو أخد 7/10 واتشال. يتحط في queue/؟ وبيتسجل فين؟",
    "all_of": [],
    "any_of": [
