@@ -125,6 +125,42 @@ def g_skills_ok(c):
     return (FAIL, '؛ '.join(bad)) if bad else (PASS, f'{len(dirs)} سكيل كاملين وموثّقين')
 
 
+@gate('SKILLS-APPLIED', 0, 'السكيلز اللي تناسب الوحدة دي مختارة بسبب مكتوب، وكل سكيل مناسب ليه دليل أثر حقيقي (tools/skills_check.py)', 'docs/SKILLS.md، tools/skills_check.py، أمر صاحب الحساب 2 ديسمبر 18:54', 'auto', 'both',
+      ('package', 'brief', 'scan', 'stats'))
+def g_skills_applied(c):
+    import subprocess
+    p = subprocess.run(['python3', str(ROOT / 'tools' / 'skills_check.py'), 'check', c.rel], capture_output=True, text=True)
+    tail = (p.stdout + p.stderr).strip().replace('\n', ' | ')[-400:]
+    return (PASS if p.returncode == 0 else FAIL), tail
+
+
+@gate('FPS-60-PUBLISH', 1, 'النشر 60fps بس: ملف الفيديو الحقيقي 60 فريم (ممنوع 30 في النشر؛ 30 لمعاينات الإنتاج بس) — أمر صاحب الحساب 2 ديسمبر 18:55', 'docs/export-and-post-publish-checks.md، docs/publishing-rule.md (نسخة الرفع)', 'auto', 'pre_publish',
+      ('package',))
+def g_fps60(c):
+    import subprocess
+    cands = []
+    for m in re.findall(r'(?:queue|published)/[\w\-\.]+\.mp4', c.text):
+        p = ROOT / m
+        if p.exists() and p not in cands: cands.append(p)
+    for p in sorted(c.folder.glob(c.slug + '*.mp4')) + sorted((ROOT / 'queue' / 'upload').glob(c.slug + '*.mp4')):
+        if p.exists() and p not in cands: cands.append(p)
+    if not cands:
+        return FAIL, f'مفيش ملف فيديو للوحدة {c.slug} عشان يتفحص (لا في النص ولا جنب الملف)'
+    bad, ok = [], []
+    for mp4 in cands:
+        try:
+            j = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-show_streams', '-of', 'json', str(mp4)], capture_output=True, text=True).stdout)
+            v = next(s for s in j['streams'] if s['codec_type'] == 'video')
+            n, d = v['r_frame_rate'].split('/'); fps = float(n) / float(d)
+        except Exception as e:
+            bad.append(f'{mp4.name}: ffprobe فشل: {e}'); continue
+        if fps < 59.9: bad.append(f'{mp4.name}: {fps:g}fps')
+        else: ok.append(f'{mp4.name} {fps:g}fps')
+    if bad:
+        return FAIL, 'النشر والنسخة النهائية 60fps دايمًا (30fps لمعاينات الإنتاج بس): ' + '؛ '.join(bad)
+    return PASS, '، '.join(ok)
+
+
 @gate('RULES-READ', 0, 'ملفات القواعد الحالية اتقرت قبل الشغل (إقرار، مش إثبات)', 'docs/ROUTINES.md (قاعدة الشغل)، OWNERSHIP.md', 'review', 'both',
       ('package', 'brief', 'scan', 'stats'))
 def g_read(c):

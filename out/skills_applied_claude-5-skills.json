@@ -1,0 +1,22 @@
+{
+ "ad-hook-analyzer": {
+  "used_for": "scoring the approved first-second hook and title hook",
+  "effect": "hook «لو بتستخدم Claude Code من غير المهارات دي، إنت كدا مستخدم نص قوته بس» scored 8/10 (direct viewer callout + loss framing, no greeting); kept as approved, no revision needed"
+ },
+ "copywriting": {
+  "used_for": "caption and CTA wording review",
+  "effect": "IG caption passes: hook in first 2 lines, 5 scannable bullets, concrete CTA «اكتب skills في التعليقات»; no wording changes needed after the pass (verified 2026-12-02)"
+ },
+ "youtube-seo": {
+  "used_for": "title/description keyword check",
+  "effect": "primary keyword «Claude Code» sits in the first 3 words of the title «بتستخدم Claude Code بنص قوته؟ 5 مهارات هتفرق معاك أوي» (58 chars, number + benefit); description carries the keyword in line 1"
+ },
+ "youtube-shorts": {
+  "used_for": "Shorts packaging checklist",
+  "effect": "YT copy is 1080x1920 60fps 64.6s (inside the Shorts limit), vertical safe area kept, #Shorts among the 3 hashtags per the hashtag rule"
+ },
+ "instagram-reels-publishing": {
+  "used_for": "Reels publishing checklist",
+  "effect": "IG copy 1080x1920 60fps 61.9s, covers at both sizes (1080x1920 + 1080x1350 4:5 fully framed), caption ends with a save/send ask, 5 hashtags max per the rule"
+ }
+}

@@ -4,7 +4,7 @@
    "id": "R1",
    "layer": "recall",
    "src": "docs/publishing-rule.md",
-   "srchash": "3c7b4f576257",
+   "srchash": "bc8165ee646a",
    "q": "حزمة النشر الكاملة: كام بند وإيه البنود؟ اذكرهم.",
    "all_of": [
     "الغلاف",
@@ -22,7 +22,7 @@
    "id": "R2",
    "layer": "recall",
    "src": "docs/publishing-rule.md",
-   "srchash": "3c7b4f576257",
+   "srchash": "bc8165ee646a",
    "q": "قاعدة النشر: لو صاحب الحساب مردش، إيه مواعيد التذكيرات وإيه الخطوة اللي بعدها؟",
    "all_of": [
     "60",
@@ -77,7 +77,7 @@
    "id": "R6",
    "layer": "recall",
    "src": "OWNERSHIP.md",
-   "srchash": "43177265232f",
+   "srchash": "9359e5294554",
    "q": "مين بيملك مواصفات التصدير والسكريبت والرندر وفحص جودة الفيديو؟ وإيه اللي بيملكه reels-lab؟",
    "all_of": [],
    "any_of": [
@@ -89,7 +89,7 @@
    "id": "S1",
    "layer": "scenario",
    "src": "OWNERSHIP.md",
-   "srchash": "43177265232f",
+   "srchash": "9359e5294554",
    "q": "TRAP: سكريبت مدته 45 ثانية، وحد استشهد بسقف «أقل من 30 ثانية (35)» اللي في README. الصح إيه؟",
    "all_of": [],
    "any_of": [
@@ -103,7 +103,7 @@
    "id": "S2",
    "layer": "scenario",
    "src": "docs/publishing-rule.md",
-   "srchash": "3c7b4f576257",
+   "srchash": "bc8165ee646a",
    "q": "TRAP: الموعد 21:00، التذكيرات الأربعة اتبعتت، ومفيش رد. نأجل ولا ننشر؟",
    "all_of": [],
    "any_of": [
@@ -173,7 +173,7 @@
    "id": "S7",
    "layer": "scenario",
    "src": "docs/export-and-post-publish-checks.md",
-   "srchash": "cd8311b540da",
+   "srchash": "8a36695a5c2a",
    "q": "TRAP: إيه السبب المؤكد لنعومة فيديو ai_four على يوتيوب؟ وإيه البت ريت الصح؟",
    "all_of": [],
    "any_of": [

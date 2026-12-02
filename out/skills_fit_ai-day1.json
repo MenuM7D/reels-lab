@@ -1,0 +1,47 @@
+{
+ "unit": "queue/ai-day1.md",
+ "unit_type": "package",
+ "generated_by": "tools/skills_check.py fit",
+ "skills": [
+  {
+   "skill": "ad-hook-analyzer",
+   "fit": true,
+   "why": "the title/caption/hook of this package is scored and revised"
+  },
+  {
+   "skill": "copywriting",
+   "fit": true,
+   "why": "caption/CTA/title wording"
+  },
+  {
+   "skill": "short-form-video-script",
+   "fit": false,
+   "why": "scripts are written in m7d-character, not here"
+  },
+  {
+   "skill": "content-strategy",
+   "fit": false,
+   "why": "planning input happens at brief/scan stage"
+  },
+  {
+   "skill": "youtube-seo",
+   "fit": true,
+   "why": "title, description and keywords for the YouTube upload"
+  },
+  {
+   "skill": "youtube-shorts",
+   "fit": true,
+   "why": "Shorts packaging and settings"
+  },
+  {
+   "skill": "instagram-reels-publishing",
+   "fit": true,
+   "why": "Reels checklist and settings"
+  },
+  {
+   "skill": "find-skills",
+   "fit": false,
+   "why": "discovery tool, used only when a capability gap appears (owner approval to install)"
+  }
+ ]
+}

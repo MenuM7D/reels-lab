@@ -14,8 +14,9 @@
 | 2ب | إعلان المهمة: `python3 tools/rules_task.py --task <brief|package|post_publish|scan|stats>` بيعرض القواعد اللي تخص المهمة، وبيجمّع اللي مالهاش علاقة مع سبب لكل مجموعة (والقائمة الكاملة بتتكتب في `out/task_excluded_<المهمة>_all.txt`). صفوف القلب (قرارات صاحب الحساب، لازم/ممنوع/مفيش، الأمان والمصادر، الملفات المشتركة) بتظهر دايمًا وعمرها ما بتتشال. بعدها `--confirm "جملة واحدة"`، وبعدها `--declare-unit <الوحدة>` بيسجّل نوع الوحدة (اتقاس من الملف). البوابتين `TASK-DECL` و`UNIT-RULES-USED` في وضع التقرير: بتظهر WARN (مش PASS) ومعاها «كان هيبقى FAIL» ومابتوقّفش لحد ما `ENFORCE_TASK_RULES` في `tools/preflight.py` يتحط `True`. | `tools/rules_task.py` |
 | 3 | `docs/RUNBOOK.md` ده لازم يكون فيه كل معرّفات البوابات اللي في الأداة. | — |
 | 4 | السكيلز المثبتة كاملة: كل مجلد في `skills/` فيه SKILL.md + LICENSE ومتسجل في `skills/THIRD_PARTY.md` (فحص واحد: `skills/setup.sh`). خريطة «أنهي سكيل لأنهي مرحلة» في `docs/SKILLS.md`. | `skills/THIRD_PARTY.md`، أمر صاحب الحساب 2 ديسمبر |
+| 5 | السكيلز بتتستعمل فعلًا مش بتتذكر بس: `python3 tools/skills_check.py fit <الوحدة>` بيختار السكيلز اللي تناسب الوحدة دي بسبب مكتوب، و`out/skills_applied_<slug>.json` فيه لكل سكيل مناسب «استخدمته في إيه» و«الأثر الحقيقي» (درجة هوك، عنوان اتعدّل، تاريخ، مسار ملف). البوابة `SKILLS-APPLIED` بتتحقق من الأثر، مش من مجرد الذكر. | `docs/SKILLS.md`، `tools/skills_check.py`، أمر صاحب الحساب 2 ديسمبر 18:54 |
 
-**البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `SKILLS-OK`، `RULES-READ`، `COMPREHENSION`، `TASK-DECL`، `UNIT-RULES-USED`.
+**البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `SKILLS-OK`، `SKILLS-APPLIED`، `RULES-READ`، `COMPREHENSION`، `TASK-DECL`، `UNIT-RULES-USED`.
 
 **إزاي بتشتغل الأداة:** الوحدة هي ملف بيانات واحد في مكانه الحقيقي:
 
@@ -59,6 +60,7 @@ python3 tools/preflight.py --list                                   # جدول �
 |---|---|---|
 | 1 | الفيديو المعتمد بيتحط في `queue/` باسم `<slug>.mp4` + `<slug>.md`، والحالة `جاهز` / `مجدول` / `منشور` / `متأجل`. | `STATUS-FIELD` |
 | 2 | الأبعاد والمدة والحجم والهاش من الملف نفسه (`ffprobe` / `sha256`)، مش من الذاكرة. | `FILE-FACTS` |
+| 2ب | **النشر 60fps بس:** ملف الفيديو الحقيقي بيتفحص بـ`ffprobe` — أقل من 59.9 فريم = ممنوع نشر. 30fps مسموح بس لمعاينات الإنتاج والمراجعة والتقييم، والنسخة النهائية ونسخة النشر دايمًا 60fps (أمر صاحب الحساب 2 ديسمبر 18:55). | `FPS-60-PUBLISH` |
 | 3 | درجة صاحب الحساب في الملف وفي [`docs/video-ratings.md`](video-ratings.md)، أو «لسه». **مفيش درجة من عندنا.** | `RATING` |
 | 4 | غلافين: `queue/<slug>-cover-1080x1920.png` و`-cover-1080x1350.png`. | `COVER-TWO` |
 | 5 | نص الفريم الأول (اللي بيظهر في أول 0.15 ثانية). | `FIRST-FRAME` |

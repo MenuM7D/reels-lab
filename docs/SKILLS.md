@@ -1,6 +1,16 @@
 # Skills
 
-Installed third-party skills (sources, commits and licenses: skills/THIRD_PARTY.md). Setup check: `skills/setup.sh`. Picked as the highest install-count vetted skill per category via `npx skills find` (owner order, WhatsApp Dec 2 18:37-18:41).
+Installed third-party skills (sources, commits and licenses: skills/THIRD_PARTY.md). Setup check: `skills/setup.sh`. Picked as the highest install-count vetted skill per category via `npx skills find` (owner order, WhatsApp Dec 2 18:37-18:41). Smart wiring per unit: owner order Dec 2 18:54.
+
+## Smart wiring (how skills are used per unit)
+
+Not a fixed checklist: `python3 tools/skills_check.py fit <unit.md>` derives from the unit type (package / brief / scan / stats) which skills fit THIS unit and writes `out/skills_fit_<slug>.json` with a written reason per skill (fit or skip). For every fit skill, record real use in `out/skills_applied_<slug>.json`:
+
+```json
+{"<skill>": {"used_for": "what the skill offers that you used", "effect": "the concrete change, with a score (7/10), date, number or path"}}
+```
+
+The SKILLS-APPLIED gate (`tools/skills_check.py check`) verifies the fit list is current, every fit skill has evidence, each effect names a concrete artifact, and cross-checks pass: the ad-hook-analyzer effect carries the hook score (e.g. 5/10 revised to 8/10) and the youtube-seo effect references the actual title/description/keywords work. A skill listed but not really used fails the gate.
 
 ## Stage map: which skill, when
 
