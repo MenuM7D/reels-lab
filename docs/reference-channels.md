@@ -9,10 +9,15 @@ The owner gives us channels whose reels we watch and study one by one. The point
 ## Rules
 - Public viewing only. No sign-in, no account, no cookies, no downloads of private content. If a page needs a login, note that and move on.
 - Study one reel at a time and write one note per reel (format below). Do not skim ten and write one paragraph.
-- Daily scans (the scheduled idea runs) read this list first, pick the least recently studied channel, study its newest reels, and turn what they learn into a concrete idea for our channel in our own style.
+- Daily scans (the scheduled idea runs) read this list first. Which run does what is in "Daily schedule" below. What they learn becomes a concrete idea for our channel in our own style.
 - Every new video's `out/review.json` carries a `REFERENCE-INSPIRATION` entry: the reference (channel @handle, `ref-NN` or link) and how our version differs, or `none:` plus a reason. Gate: REFERENCE-INSPIRATION (report mode first).
 - Media stays local and gitignored (`reference/*.mp4`). Only notes are committed, and notes hold our own words, not transcripts.
 - The owner keeps adding channels. Add each one to the list below the day he sends it, with the date.
+
+## Daily schedule (owner, Dec 3 01:44, Cairo time)
+- 14:10 run: the dedicated deep pass over ALL reference channels. Study each video one by one (a note per video), take our own ideas, never copies.
+- 02:10, 08:10 and 20:10 runs: only check each channel for new videos (list them in the channel note as "new, not studied yet"); no deep study.
+- The deep pass studies new videos first, then the least recently studied ones.
 
 ## Channel list
 | handle | platform | added | by | status |
