@@ -67,3 +67,11 @@
 2. بعد النشر: نفحص على موبايل حقيقي (النسبة، الوضوح، الكابشن).
 3. على يوتيوب: نستنى معالجة الـHD قبل ما نحكم على الجودة.
 4. على إنستجرام ويب: القص 9:16 أو Original، والمعاينة كاملة الطول قبل Share، وبعد النشر نتأكد إن المخزّن رأسي.
+
+## Dec 2 21:40 owner rules mirrored from m7d-character (commit 4fbf22b)
+- Each video gets a bespoke physical place fitted to its own idea, a new metaphor every time. ai_day1 and ai_four are quality baselines to beat, never templates to reuse.
+- Dark + neon glow only when the idea needs it and the brief says why; never on consecutive videos (gate NEON-DEFAULT).
+- Every on-screen element has a one-line purpose; no progress bars, timelines, scrubbers, playheads or LED/decor strips (gate PURPOSE-ONLY).
+- A video deleted from the platforms and rebuilt later keeps its row in the structure log, flagged superseded (history and numbers stay).
+- Publishing stays strictly 60fps. The character has no glow.
+Before queueing a video here, confirm those gates passed in m7d-character preflight.
