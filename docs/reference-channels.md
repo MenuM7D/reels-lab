@@ -1,0 +1,38 @@
+---
+id: reference-channels
+type: procedure
+---
+# Reference channels (owner standing order, Dec 3 2026)
+
+The owner gives us channels whose reels we watch and study one by one. The point is ideas for the daily scans and for new videos: hook, structure, format, pacing, why it works. Ideas are ours. We never copy footage, script, wording or layout.
+
+## Rules
+- Public viewing only. No sign-in, no account, no cookies, no downloads of private content. If a page needs a login, note that and move on.
+- Study one reel at a time and write one note per reel (format below). Do not skim ten and write one paragraph.
+- Daily scans (the scheduled idea runs) read this list first, pick the least recently studied channel, study its newest reels, and turn what they learn into a concrete idea for our channel in our own style.
+- Every new video's `out/review.json` carries a `REFERENCE-INSPIRATION` entry: the reference (channel @handle, `ref-NN` or link) and how our version differs, or `none:` plus a reason. Gate: REFERENCE-INSPIRATION (report mode first).
+- Media stays local and gitignored (`reference/*.mp4`). Only notes are committed, and notes hold our own words, not transcripts.
+- The owner keeps adding channels. Add each one to the list below the day he sends it, with the date.
+
+## Channel list
+| handle | platform | added | by | status |
+|---|---|---|---|---|
+| @abdallah.khraisat | TikTok, https://www.tiktok.com/@abdallah.khraisat | 2026-12-03 | owner (WhatsApp 00:38) | to study (owner: "very good channel") |
+
+## Study note format
+Notes live in `reference/channels/<handle>.md`, one section per reel, newest first.
+
+```
+### <date studied> <reel link or id> (<duration>)
+- Hook (first 2 s): what is on screen and said, why it stops the scroll
+- Structure: beats in order with rough times, where the payoff sits
+- Format: layout, type, colour, motion, real visuals used, captions
+- Why it works: one or two sentences
+- Idea for us: a concrete idea in our style (character, bespoke environment, Egyptian Arabic)
+- How ours would differ: what we change so it is not a copy
+```
+
+## Where this connects
+- `reference/NOTES.md`: notes on the videos the owner sends directly.
+- `docs/hooks-and-algorithm-2026-11-30.md and the daily scan notes`: trends from the daily scans. Cite the reference note a trend idea came from.
+- the m7d-character repo carries the REFERENCE-INSPIRATION gate (tools/preflight.py).

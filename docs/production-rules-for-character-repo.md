@@ -75,3 +75,10 @@
 - A video deleted from the platforms and rebuilt later keeps its row in the structure log, flagged superseded (history and numbers stay).
 - Publishing stays strictly 60fps. The character has no glow.
 Before queueing a video here, confirm those gates passed in m7d-character preflight.
+
+## Dec 3 owner rules mirrored from m7d-character (commit b297035)
+- Reference channels: the owner gives channels to learn from (first: @abdallah.khraisat on TikTok). Watch their reels one by one, public viewing only, no sign-in, one study note per reel (hook, structure, format, why it works, an idea for us, how ours differs), ideas are ours and never copies. List and note format: docs/reference-channels.md. Daily scans read this list first.
+- Published-video lessons: captions stay at y 260 or lower (safe area); status stamps (OFF) never cover labels; the content area is never empty (first element within 1.0 s, no gap over 1.5 s); a caption change means re-render, re-encode and a new sha256 in the package text.
+- motion_check fix: edge frames and masked slide samples no longer leak into the pulse measure; real pulses still fail.
+- Large upload files go to the publisher as split parts (`split -b 12700000`, `.part1.bin` / `.part2.bin`) with the full-file sha256 and the reassembly command `cat part1 part2 > file.mp4`.
+- New preflight gates in m7d-character: REFERENCE-INSPIRATION and CONTENT-COVERAGE (report mode first).
