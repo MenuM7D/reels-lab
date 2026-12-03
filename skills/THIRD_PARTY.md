@@ -48,3 +48,11 @@ Every skill under skills/ is third-party, vetted before install (license allows 
 - Source: https://github.com/vercel-labs/skills (folder `skills/find-skills`), commit 281623211e5a315d8c60dc08bf5cd911c1d8fd46, pulled 2026-11-30 (see skills/find-skills/SOURCE.md)
 - License: MIT (skills/find-skills/LICENSE)
 - Why it is here: discover new vetted skills with `npx skills find` (owner order Dec 2). Never install or run an outside skill without the owner's approval.
+
+## youtube-agent-skill (yt-*, Claude Code copies)
+- Source: https://github.com/Jakeschincariol/youtube-agent-skill
+- Pinned commit: a2feb2104981a375ffd4f87ee04f4f5344ac43c6
+- License: MIT (LICENSE kept as `.claude/skills/yt-agent-skill-LICENSE.txt`)
+- Installed 2026-12-03 into `.claude/skills/` (not `skills/`): eleven skills, stdlib-only python, no network calls, no subprocess, no eval, no keys. Vetting note and use rules: `docs/youtube-agent-skill.md`.
+- Why it is here: retention diagnosis, Shorts packaging, edit passes and chapters from a real YouTube Studio export.
+

@@ -27,3 +27,8 @@ The SKILLS-APPLIED gate (`tools/skills_check.py check`) verifies the fit list is
 - The video brief handed to the character repo names the hook score and the skills used, so the build agent can cite them in its SKILLS-APPLIED evidence.
 - Packaging text (titles, descriptions, hashtags) must match what the owner approved; these skills inform the draft, they do not approve it.
 - find-skills: vet before install (free license, read every file, no network calls or obfuscated scripts), record source+commit+license in skills/THIRD_PARTY.md.
+
+## Claude Code skills (`.claude/skills/`)
+
+A second, separate set that Claude Code loads directly: the eleven `yt-*` skills from `youtube-agent-skill` (MIT, pinned; source and vetting in `.claude/skills/THIRD_PARTY.md`). Use rules in `docs/youtube-agent-skill.md`: `/yt-retention`, `/yt-shorts`, `/yt-edit`, `/yt-chapters` first, hook and title scores ignored on Arabic until tested, drafts only, nothing publishes.
+

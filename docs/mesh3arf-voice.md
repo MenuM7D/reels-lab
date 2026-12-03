@@ -1,0 +1,21 @@
+# mesh3arf voice (short)
+
+The brand is **mesh3arf official**. This file is the voice for anything written or spoken for it, including what a third-party skill drafts.
+
+## Fixed, never rewritten
+- **Intro line:** «مش عارف؟ تعالى نعرّفك في ثواني.» It is a separate recorded clip, and per the production rules it never enters the voice-over text (`docs/production-rules-for-character-repo.md`, item on the fixed sentence). Never drop it, never re-record it, never paraphrase it, and never start a video without it.
+- **Outro line:** «كده بقيت عارف، تابعنا عشان تفضل عارف.» with the constant sting and the logo, as `m7d-character/docs/CONFIG_REFERENCE.md` fixes it. Same rule: constant, never rewritten.
+- The intro and the outro run at the video's own voice tempo, never at raw speed.
+
+## How it talks
+- Egyptian colloquial Arabic. Tech words stay in Latin letters, the way people actually say them.
+- The hook comes right after the fixed intro: first second, no welcome, no "النهارده هنشرح".
+- One idea per sentence, short sentences, spoken not written. Captions are burned in and carry the same words.
+- Talk to one person. Direct, warm, no lecture tone, no corporate phrasing.
+- Explain the "why" with something concrete: a comparison, a before/after, a thing that happened.
+
+## Never
+- **Never invent a number.** No statistic, percentage, price, date, count or "studies say" that we cannot point at a source for. If a line needs a number we do not have, say the claim without it or cut the line. This holds for drafts from any skill, including third-party ones.
+- Never claim a demo, test or personal experience the character did not have.
+- Never promise results (money, followers, virality).
+- Never label the content as anything other than AI-made: the AI disclosure stays on every platform.
