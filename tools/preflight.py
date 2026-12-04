@@ -226,6 +226,46 @@ def g_status(c):
     return (PASS, f'الحالة = {ok[0]}') if ok else (FAIL, f'الحالة «{v[:40]}» مش من الأربعة')
 
 
+@gate('QUEUE-CONSISTENCY', 1, 'الحزمة في الطابور مطابقة للملفات الفعلية: كل مسار موجود، كل sha256 صح، ومفيش ملف يتيم أو نسخة قديمة', 'docs/video-queue-system.md (Dec 4: قواعد عدم تقادم الطابور)', 'auto', 'pre_publish',
+      ('package',))
+def g_queue(c):
+    """الحزمة اللي في queue/ لازم تطابق الواقع: (1) كل `queue/...` مذكور في الـmd موجود فعلًا، (2) كل sha256 مكتوب جنب ملف
+    بيطابق الهاش الحقيقي، (3) كل ملف mp4/png في queue/ تابع لحزمة md (مفيش ملف يتيم من فيديو اتمسح أو اتعاد بناؤه)،
+    (4) حزمة بحالة «منشور» ماتفضلش في queue/، (5) أي ملف upload/ مذكور في md."""
+    if not c.rel.startswith('queue/'):
+        return NA, 'الحزمة مش في queue/ (قبل النشر بس)'
+    P = []
+    refs = set(re.findall(r'`(queue/[^`\s]+\.(?:mp4|png))`', c.text))
+    for r in sorted(refs):
+        f = ROOT / r
+        if not f.exists():
+            P.append(f'{r} مذكور في الحزمة ومش موجود')
+            continue
+        full = hashlib.sha256(f.read_bytes()).hexdigest()
+        for line in c.text.split('\n'):
+            k = line.find(r)
+            if k < 0:
+                continue
+            seg = line[k + len(r):]
+            nxt = re.search(r'queue/\S+\.(?:mp4|png)', seg)   # الهاش بيتنسب لأقرب مسار قبله، مش لمسار تاني في نفس السطر
+            if nxt:
+                seg = seg[:nxt.start()]
+            for h in re.findall(r'\b[0-9a-f]{12,64}\b', seg):
+                if not full.startswith(h):
+                    P.append(f'{r}: الهاش {h[:12]} مش مطابق للملف الفعلي ({full[:12]})')
+    qdir = ROOT / 'queue'
+    mine = c.slug
+    stem_files = [p for p in list(qdir.glob(mine + '*')) + list((qdir / 'upload').glob(mine + '*')) if p.suffix in ('.mp4', '.png')]
+    for p in stem_files:
+        rel = str(p.relative_to(ROOT))
+        if rel not in refs:
+            P.append(f'{rel} موجود في الطابور ومش مذكور في {c.rel} (ملف قديم؟)')
+    if field(c.text, 'الحالة').startswith('منشور'):
+        P.append('الحالة منشور: الحزمة تنتقل لـ published/ وتتمسح ملفاتها من queue/')
+    return (FAIL, ' | '.join(P)[:600]) if P else (PASS, f'{len(refs)} ملف مذكور، كلها موجودة وهاشها مطابق، ومفيش ملف يتيم')
+
+
+
 @gate('FILE-FACTS', 1, 'المدة والحجم والهاش من الملف نفسه (1080×1920 + sha256)', 'docs/video-queue-system.md §2 و«قواعد الملف»', 'auto', 'pre_publish',
       ('package',))
 def g_facts(c):
