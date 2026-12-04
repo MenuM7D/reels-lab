@@ -323,6 +323,20 @@ def g_publish_file(c):
     return (FAIL, ' | '.join(e)[:600]) if e else (PASS, note)
 
 
+@gate('PUBLISH-HANDOFF', 1, 'حزمة النشر فيها سطر «**تسليم الناشر:**» (الناشر بياخد الماستر، أجزاء أقل من 20 ميجا لو لزم، مع sha256 ويتحقق منه قبل الرفع) وسطر «**تبريد إنستجرام:**» (بعد فشل Share استنى ~25 دقيقة وجرّب مرة واحدة، من غير محاولات سريعة)', 'docs/publishing-rule.md «تسليم الناشر وتبريد إنستجرام» (صاحب الحساب، 5 ديسمبر 01:30)', 'auto', 'pre_publish',
+      ('package',))
+def g_publish_handoff(c):
+    h = field(c.text, 'تسليم الناشر'); k = field(c.text, 'تبريد إنستجرام'); e = []
+    if not h: e.append('سطر «**تسليم الناشر:**» مش موجود')
+    else:
+        if 'sha256' not in h.lower(): e.append('تسليم الناشر لازم يذكر sha256')
+        if 'الماستر' not in h: e.append('تسليم الناشر لازم يقول إنه الماستر (مش نسخة upload)')
+        if 'قبل الرفع' not in h: e.append('لازم يقول إن الناشر يتحقق من الهاش قبل الرفع')
+    if not k: e.append('سطر «**تبريد إنستجرام:**» مش موجود')
+    elif '25' not in k or not re.search(r'مرة واحدة|محاولة واحدة', k): e.append('تبريد إنستجرام لازم يقول 25 دقيقة ومحاولة واحدة بس')
+    return (FAIL, ' | '.join(e)) if e else (PASS, 'تسليم الناشر (الماستر + sha256 قبل الرفع) وتبريد إنستجرام 25 دقيقة مكتوبين')
+
+
 @gate('FILE-FACTS', 1, 'المدة والحجم والهاش من الملف نفسه (1080×1920 + sha256)', 'docs/video-queue-system.md §2 و«قواعد الملف»', 'auto', 'pre_publish',
       ('package',))
 def g_facts(c):
