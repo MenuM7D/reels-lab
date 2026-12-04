@@ -281,6 +281,48 @@ def g_session(c):
     return (FAIL, ' | '.join(e)) if e else (PASS, 'جلسة النشر = المتصفح المحفوظ من غير تسجيل خروج، ومفيش خطوة خروج في الحزمة')
 
 
+@gate('PUBLISH-FILE', 1, 'ملف النشر هو الماستر 60fps بأعلى جودة (1080×1920، 60fps، 8 Mbps على الأقل) ومكتوب في سطر «**ملف النشر:**» باسمه وsha256 وfps وMbps مطابقين للملف الفعلي؛ نسخة النقل الصغيرة (*upload*، ~24 ميجا، لواتساب بس) ممنوع تكون ملف النشر', 'docs/publishing-rule.md «ملف النشر هو الماستر» (صاحب الحساب، 5 ديسمبر 00:27)', 'auto', 'pre_publish',
+      ('package',))
+def g_publish_file(c):
+    """(1) سطر «**ملف النشر:**» موجود، (2) المسار مش upload ومش في queue/upload/، (3) الملف الفعلي (لو موجود) 1080×1920 و60fps و>= 8 Mbps وهاشه مطابق،
+    (4) المكتوب في السطر من fps وMbps وsha256 يطابق الواقع (ومن غير الملف: المكتوب نفسه لازم يكون 60fps و>= 8 Mbps)."""
+    import subprocess
+    line = field(c.text, 'ملف النشر')
+    if not line:
+        return FAIL, 'سطر «**ملف النشر:**» مش موجود (مثال: `m7d-character/projects/<p>/out/<p>.mp4` | sha256 <هاش> | 60fps | 10.1 Mbps | <بايت>)'
+    m = re.search(r'`([^`\s]+\.mp4)`', line)
+    if not m:
+        return FAIL, 'سطر ملف النشر مفيهوش مسار mp4 بين backticks'
+    rel = m.group(1); e = []
+    if 'upload' in rel.lower() or '/upload/' in rel:
+        e.append(f'{rel} نسخة نقل صغيرة (upload): ممنوع تتنشر. انشر الماستر 60fps')
+    path = (Path('/home/sandbox') / rel) if rel.startswith('m7d-character/') else (ROOT / rel)
+    mb = re.search(r'(\d+(?:\.\d+)?)\s*Mbps', line); fp = re.search(r'\b(\d+)\s*fps', line, re.I)
+    claimed = float(mb.group(1)) if mb else None
+    if claimed is None: e.append('Mbps مش مكتوب في السطر')
+    elif claimed < 8: e.append(f'{claimed} Mbps أقل من حد الـ 8 Mbps')
+    if not fp or int(fp.group(1)) < 60: e.append('60fps مش مكتوب في السطر')
+    hs = re.findall(r'sha256[^0-9a-f]{0,3}([0-9a-f]{16,64})', line)
+    if not hs: e.append('sha256 مش مكتوب في السطر')
+    if path.exists():
+        try:
+            j = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,r_frame_rate:format=duration,size', '-of', 'json', str(path)], capture_output=True, text=True).stdout)
+            st = j['streams'][0]; a, b = st['r_frame_rate'].split('/'); real_fps = float(a) / float(b or 1)
+            real = int(j['format']['size']) * 8 / float(j['format']['duration']) / 1e6
+            if (st['width'], st['height']) != (1080, 1920): e.append(f'مقاس الملف {st["width"]}×{st["height"]}')
+            if real_fps < 59.9: e.append(f'الملف الفعلي {real_fps:.1f}fps')
+            if real < 8: e.append(f'الملف الفعلي {real:.1f} Mbps أقل من 8')
+            if claimed is not None and abs(claimed - real) > 0.6: e.append(f'المكتوب {claimed} Mbps والفعلي {real:.1f}')
+        except Exception as ex:
+            e.append(f'مش قادر أفحص الملف: {ex}')
+        full = hashlib.sha256(path.read_bytes()).hexdigest()
+        if hs and not any(full.startswith(h) for h in hs): e.append('الهاش المكتوب مش مطابق للملف الفعلي')
+        note = f'{rel} موجود وانفحص'
+    else:
+        note = f'{rel} مش موجود على الجهاز ده: اتفحص المكتوب بس'
+    return (FAIL, ' | '.join(e)[:600]) if e else (PASS, note)
+
+
 @gate('FILE-FACTS', 1, 'المدة والحجم والهاش من الملف نفسه (1080×1920 + sha256)', 'docs/video-queue-system.md §2 و«قواعد الملف»', 'auto', 'pre_publish',
       ('package',))
 def g_facts(c):
