@@ -6,16 +6,210 @@
 ## سير عمل أفكار مسح الترندات (قرار صاحب الحساب 1 ديسمبر 2026، 13:28)
 - مسح الترندات (كل 6 ساعات، `docs/ROUTINES.md` قسم 2) بيضيف أفكار جديدة تحت «قيد المراجعة» — **أفكار بس من غير سكريبتات** — وهو يراجع: مقبول يتجدول، مرفوض ميتكررش ولا يتقترح تاني.
 
-### قيد المراجعة (Pending)
-فاضية دلوقتي — كل الأفكار الـ22 اتمراجعت 1 ديسمبر 17:55-17:58 (20 مقبول، 2 مرفوض).
+## قنوات مرجعية (Reference channels — user-provided; scan EVERY run, study each new video one by one)
+Rules (user 2026-12-03 00:38): public viewing only, no sign-in, no account creation, no codes. Study each video: hook, structure, format, why it works, what we can adapt. Ideas of our own, never copies. If a site blocks public viewing, tell parent and do not work around it. The user will add more channels; add each here.
+TikTok profile pages load publicly in the browser (profile grid, view counts, captions). Opening a single video page triggers a login pop-up (including a Google one-tap showing his account): do NOT click it, and do not open video pages repeatedly; study from the profile grid (Latest/Popular tabs), captions and on-screen thumbnail text. Release the lease without saving cookies.
 
-ملاحظات من المسح (1 ديسمبر):
+Schedule (user approved 2026-12-03 01:43): the 14:10 Cairo run each day is the DEEP pass over all reference channels (study each video one by one, update study notes, extract ideas). The 02:10, 08:10 and 20:10 runs only glance at each channel for new videos. Sign-in attempt 2026-12-03 01:29 on TikTok (phone code) was refused with a max-attempts message; only public viewing is used unless the user signs in himself.
+
+1. https://www.tiktok.com/@abdallah.khraisat (Abdallah Khraisat, Jordan, AI agents and automation, 86.6K followers, 653.2K likes on 2026-12-03)
+   First pass 2026-12-03 (~40 videos seen across Latest and Popular):
+   - Format: Gulf/Jordanian-dialect talking presenter. Thumbnails show a split layout: tool/screen demo on the top half, his face on the bottom half, one bold Arabic keyword card in the middle. Captions open with a concrete result plus a 👀, then ask to comment a keyword ("اكتب WIFI / TRADE / GOOGLE") to receive a free guide. The one video I opened ran 51 s with 48.8K likes, 24.2K comments, 37.9K saves, 8.4K shares on a 1.6M-view count: the keyword-comment CTA drives comments and saves.
+   - Top performers: 1.6M older n8n "make a product video ad automatically" (full details in bio); 1.2M "هل ChatGPT دايما معك؟"; 929K "Claude skills to build/mod your own games"; 898K "new Google tool"; 613K "a full YouTube channel with AI"; 531K "15 free powerful Google tools"; 497K "from an app idea to your own copy (Replica)"; 353K "10,000 ways one trade can end (Trader skill on a Tesla stock example)"; 310K "AI now makes complete videos"; 297K "clean ads off Android TV"; 288K "Apple-style design review skill, before/after".
+   - Weak (under 20K): tool-feature explainers with no visible outcome: Install-as-app (16K), Meta-ads-in-Claude (7.6K), Dots vs Muse vs Grok Bot comparison (9K), Claude Duet "agent works while you sleep" (18K), animation-by-code with HyperFrames (10.6K), "why TVs are cheap" talk (12.7K), a Tesla "GTA screen" clip (3.8K).
+   - Why it works: (1) the title promises a concrete, visible outcome or a fun thing to try (games, trading simulation, cleaning a TV), not a feature name; (2) a repeated series format ("12 skills for LinkedIn", "skills for Instagram") gives steady 100K+ results; (3) "comment a word to get the guide" CTA; (4) free/Google/"new tool" hooks overperform; (5) top half shows real proof on screen.
+   - What we can adapt (ours, not copies): split layout with a visual proof on top and the mascot below; a "comment a word, get a free cheat-sheet" CTA (check with the user first, it needs a real freebie and DM/comment handling); outcome-first hooks; a repeated series name. Do not copy his Claude-skills niche: our audience is ordinary Egyptians, so use ChatGPT/Gemini/free tools and Egyptian use cases.
+   - Ideas drawn from this channel: 38, 40, 41 (pending), plus a note on 37.
+   - Study log: 2026-12-03 first pass done (metadata level, no full watch of each video, no audio). Next runs: re-open the Latest tab, study only videos not yet in this log, one by one.
+2. https://www.tiktok.com/@meftah.ai (Meftah AI, Egyptian-Arabic, Arabic AI platform "meftah.io", 3,457 followers, 21.9K likes on 2026-12-03; added by user 2026-12-03 13:56)
+   Deep pass 2026-12-03 (42 videos on the grid, captions read, no audio, grid view counts only):
+   - Format: Egyptian dialect, text-heavy caption with emoji bullets, numbers and a named source line ("المصادر: ..."). Recurring series: "نشرة مفتاح" (news bulletin, 2-3 items), "Keys to AI / Journey" episodes, and "Replying to @user" comment replies. Almost every caption ends with a comment question or a numbered vote ("اكتب الرقم", "اكتب آه ولا لأ"). Product plug (meftah.io, EGP pricing) is in some posts only.
+   - Top by views: 169.7K "Egyptians queueing for an assistant invite: what is true, what is a myth" (fact-check of rumors with company facts and a warning); 136.8K "new open-weight model from Amazon could threaten Claude" (price and speed comparison with numbers); 70.7K pinned "Gemini free vs paid"; 56.3K "Riemann proof was reviewed and held up"; 39.5K and 66.2K older grid items; 35.5K pinned intro. Many bulletin items sit at 2K-15K: news alone is average, a rumor check or a cost/price angle does best.
+   - Interesting hooks: (a) "half true, half false" structure on a viral rumor (GTA 6 PC by Claude) with a safety warning (fake downloads steal passwords); (b) price translated into EGP and physical terms ("27 million EGP and 130 kg server to run a free model, six times your internet bundle") at the current dollar rate with date; (c) a test with a number ("73 of 100 AIs recommend the same book; ask an AI to pick 1-100: most say 42, 47 or 73") plus a comment prompt; (d) a three-way vote at the end to choose the next video.
+   - Why it works: a concrete number or surprise in the first line, verifiable sources listed, an easy comment action, and replies to real comments make a feedback loop.
+   - What we can adapt (ours): fact-check of one viral AI rumor per video with a "صح / كدب" verdict; EGP cost translation; "ask 3 AIs the same weird question" tests; end card vote. Do not copy: their product plug, their bulletin topics, their titles.
+   - Ideas drawn: 44, 45, 47.
+3. https://www.instagram.com/khaam.hq/ (خام | مونتاج بالذكاء الاصطناعي, Gulf/Saudi dialect, AI video/motion without editing software, 16.1K followers, 0 following; added by user 2026-12-03 13:56; public profile and public reel pages load without sign-in)
+   Deep pass 2026-12-03: 12 recent posts read via profile grid and public reel captions (likes/comments only; no view counts shown signed out).
+   - Format: one short, practical tip per reel, caption in 3 lines: result promise, what to do, "اكتب [keyword] ويوصلك [prompt/link]" comment-to-get CTA. Posts daily. One-keyword-per-video CTA ("مسار", "إضاءة", "لقطات").
+   - Numbers: 816 likes / 492 comments on 2026-11-28 "why your video does not turn out like this: four things you tell it, the difference is visible"; 115 / 82 on Dec 1 "lighting has names: write the name in your request and the image changes"; 26 / 35 on Dec 2 "a whole film from one photo: ask for the shots before the video". Comment counts are high compared to likes: the CTA works.
+   - Why it works: a before/after promise, one reusable trick, one-word CTA with a free prompt list; tiny scope per video (lighting, shots).
+   - What we can adapt (ours): one-trick-per-video demos with a visible before/after using free tools; a free prompt cheat-sheet (needs a real freebie, ask the user first).
+   - Ideas drawn: 46.
+
+القواعد والجدول التفصيلي في `docs/reference-channels.md`، وملاحظات كل فيديو في `reference/channels/<handle>.md`.
+
+## قيد المراجعة (Pending, ranked)
+
+قيد المراجعة: 34 فكرة (23-59). الـ22 الأوائل اتمراجعت 1 ديسمبر 17:55-17:58 (20 مقبول، 2 مرفوض).
 Crowding note from feeds (Dec 1): Arabic tech Shorts/Reels are saturated with "Claude Code extensions / Claude Code free" lists and "faceless AI Shorts earning $X" claims. Avoid pure lists and money-claim hooks; prefer demos, tests and "AI fails". The study-with-AI angle ("why you forget after studying, fix with AI") also appears in the feed: could merge with idea 8.
 
 Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad top Egypt trends on Dec 1 (https://socialtrends.app/country/EG). Non-AI, only if tied to a useful angle.
 
-### مقبول (Accepted)
-1. [2026-12-01] "جوجل Flow هتقفل Veo 3.1 يوم 5 ديسمبر، تعمل إيه قبل ما يتقفل؟"
+23. [2026-12-01 run5] "Claude ولا ChatGPT ولا Gemini؟ نفس المهمة بالمصري، مين كسب؟"
+   Concept: one real Egyptian task (e.g. explain a school topic in Arabic, write a complaint message, plan a budget), same prompt to all three, show the three answers and a verdict. Our own test, not copied results.
+   Fit: comparison content line, demo/proof format, high search interest.
+   Evidence: several same-task tests published this week (newest, free versions of four chatbots, Dec 3: https://www.howtogeek.com/claude-chatgpt-grok-gemini-ran-all-through-same-tasks-to-find-the-winner/): https://notanaiapp.com/news/claude-vs-chatgpt-vs-gemini-test , https://www.aiformortals.co/blog/model-comparisons-guide
+24. [2026-12-01 run5] "استخدمت AI بدل جوجل أدوّر على سعر موبايل: مين طلع صح؟"
+   Concept: ask Gemini/ChatGPT/Claude and Google for the price of one phone in Egypt, check each answer against the real shop price, show who was wrong. Variant of 23 with a clear, relatable question; can be merged into 23 if the user prefers one video.
+   Evidence: Android Police test found AI price answers differed from each other and from Google ($569 vs $599 for the same item). https://www.androidpolice.com/used-gemini-chatgpt-claude-instead-of-google-search-one-won/
+25. [2026-12-01 run5] "AI agent بيشغّل موبايلك لوحده: Aira مجاني ومفتوح المصدر، آمن ولا لأ؟"
+   Concept: what a phone-controlling AI agent is, a short test of Aira (free, open-source), and a plain warning about permissions it asks for. Test safety before promoting; skip if it asks for risky access or cannot run in Arabic.
+   Evidence: Aira released Nov 29 2026 as a free open-source Android AI agent. https://dev.to/dhrubojyoti/aira-is-live-a-free-open-source-ai-agent-for-your-android-phone-om6
+
+26. [2026-12-01 run6 (02:20 Dec 2)] "Gemini Gems بقت Skills: اعمل مساعد شخصي لمذاكرتك أو شغلك في 5 خطوات"
+   Concept: build one useful Gem/skill live (e.g. a study-quiz maker) and show it working. Test before claiming anything; check it is available on free accounts.
+   Evidence: since Nov 17 2026 Google turns personal Gems into skills; tested walkthrough: https://thenextgenai.com/gemini-gems/
+27. [2026-12-01 run6] "حوّل مذكرتك لفيديو شرح سينمائي بالـ AI (Video Overview)"
+   Concept: upload notes, get a narrated animated video overview. Related to accepted idea 8 (could be its second episode or merged). Check Arabic support and free-plan access first.
+   Evidence: Cinematic Video Overviews, more than 80 languages claimed: https://pulsetech.news/article.php?id=1500 , https://diarioiaeducativa.github.io/en/2026-11-30/gemini-notebook-resumenes-video.html
+28. [2026-12-01 run6] "أكتر AI بيستخدمه المصريين: ChatGPT ولا Gemini؟ ومين بيكسب؟"
+   Concept: short data-led video on which assistants Egyptians use, why Gemini is catching up, and what a viewer should pick for what. Needs the article's numbers verified before use.
+   Evidence: https://www.voiceofemirates.com/en/science-and-tech/2026/12/01/chatgpt-leads-the-ai-race-in-egypt-and-faces-increasing-competition-from-gemini/
+29. [2026-12-01 run6] "دبلجة أي فيديو لأي لغة ببلاش على جهازك (بديل ElevenLabs المجاني)"
+   Concept: show free open-source local dubbing/voiceover tools (VoiceStudio, pyVideoTrans) turning one video into another language. Must test Arabic quality and licence first; also potentially useful for his own pipeline (ElevenLabs free tier is about 10 min/month, no cloning).
+   Evidence: https://www.scriptbyai.com/omnivoice-studio-elevenlabs-alternative/ , https://forgepc.co.uk/how-to/how-to-translate-and-dub-videos-locally-pyvideotrans , https://dev.to/virabuilds/elevenlabs-gives-you-10-free-minutes-a-month-i-built-a-free-voiceover-studio-that-runs-on-your-own-112n
+30. [2026-12-01 run6] "إنجليزي بالـ AI: أنهي تطبيق مجاني فعلا؟ (كام دقيقة وبعدين يطلب فلوس)"
+   Concept: tested comparison of AI English-speaking apps: how many free minutes each really gives. Our own timing test, not a list.
+   Evidence: https://kippy.ai/blog/free-ai-speaking-practice-apps , https://blog.vizovex.com/7987/best-free-apps-to-learn-english-with-an-ai-tutor/
+
+31. [2026-12-02 run7] "ليه ChatGPT بيخلّص بسرعة؟ حدود الاستخدام (Usage limits) وإزاي توفّرها"
+   Concept: explain in simple terms what a usage limit is, why GPT-6.2 models burn it faster, and 3 ways to save it; add what Gemini/Claude free plans allow. Use by Dec 6 while the topic is fresh. Frame for free users too (Plus is rare in Egypt); verify the free-plan limits first.
+   Evidence: OpenAI called the earlier usage counting a billing mistake; Plus users report fast burn. https://www.techradar.com/ai-platforms-assistants/im-already-down-25-percent-in-seven-minutes-chatgpt-plus-users-are-discovering-just-how-quickly-they-can-burn-through-their-new-usage-limits , https://aivy.com.au/resources/chatgpt-vs-claude-vs-gemini-pricing/
+32. [2026-12-02 run7, from YouTube home feed] Series: "أسئلة غريبة بإجابة في 30 ثانية" (e.g. "إزاي سفينة 200 ألف طن مش بتغرق؟"، "ليه القطر ليه عجل كاوتش؟")
+   Concept: everyday physics/engineering weird-question shorts, which is literally the channel bio ("weird questions answered in 30 seconds"). Pick our own questions, fact-check each from a real source, mascot explains with one visual.
+   Variant seen Dec 2: Egypt what-if questions ("لو النيل اختفى يوم واحد؟") and "things you don't know about Egyptian chocolate" were in his feed too; local angle works if facts are checked.
+   Evidence: Arabic Shorts on exactly these questions were in his YouTube feed on Dec 2 (no URL kept, read-only feed). Related English train-explainer interest: https://zolotube.com/watch?v=KZf1LFDkx84
+33. [2026-12-02 run7, from YouTube home feed] "الفيديو ده اتعمل بكود: موشن جرافيك كامل بالـ AI بدون After Effects"
+   Concept: behind-the-scenes of how our mascot videos are built with AI + code, a 30-60 s proof piece. Fit: his own differentiator; low cost, no outside source needed. Rank low until he says he wants to show the method.
+   Evidence: Arabic Shorts "عملت موشن جرافيك كامل بـ Claude بدون After Effects" and Claude-made documentary/animation videos were in his YouTube feed on Dec 2.
+
+34. [2026-12-02 run8] [USE BY Dec 12, 2026] "أندرويد بقى يحميك من النصب: ميزات الحماية الجديدة (December Android Drop)"
+   Concept: show the new Android scam-protection and security features and how to switch each on, with 1-2 realistic Egyptian scam examples (fake bank call, fake link). Check first which features reach Samsung/Egypt and which are Pixel-only.
+   Fit: practical safety tip for ordinary viewers, seasonal (new drop this week), not a crowded AI list.
+   Evidence: https://blog.google/security/new-android-security-features-dec-2026/ , https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/ , https://www.androidauthority.com/google-december-android-drop-all-new-features-3741530/
+35. [2026-12-02 run8] [USE BY Dec 10, 2026] "YouTube Recap 2026: شوف ملخص سنتك (وإزاي تعرف ذوقك اتغير ازاي)"
+   Concept: how to open your Recap, what the trivia cards and top-fan stats show, and a funny angle (what your recap says about you). Trend-riding the year-end recap wave; weaker evergreen value, so only if a slot is open before it fades.
+   Evidence: launched Dec 1 2026. https://blog.youtube/news-and-events/youtube-recap-2026/ , https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/
+
+38. [2026-12-03 ref: abdallah.khraisat, own adaptation] "النت بطيء؟ خلّي الـ AI يقولك السبب خطوة خطوة (راوتر، كابل، أجهزة)"
+   Concept: a no-code version for ordinary users: take a speed-test result and router info, ask ChatGPT/Gemini to diagnose and give 5 steps to try, show before/after speed. Very relatable in Egypt. Test on a real connection and keep advice safe (no router password changes shown on screen).
+   Evidence: his "slow Wi-Fi, diagnose with Claude Code" video got 73.7K (Latest tab, Dec 2026). https://www.tiktok.com/@abdallah.khraisat
+39. [2026-12-03 ref: abdallah.khraisat, own adaptation] "اعمل لعبة كاملة من جملة واحدة: جرّبت Gemini Canvas وChatGPT، مين طلع أحسن؟"
+   Concept: one sentence in, a playable game out, side-by-side of two free tools, then we play it. Strong visible outcome. Related to accepted idea 11 (Gemini Canvas) and the comparison format; test first, free tiers only.
+   Evidence: his Claude game-building skills video is among his top at 929K views. https://www.tiktok.com/@abdallah.khraisat
+40. [2026-12-03 ref: abdallah.khraisat, own adaptation] "ليه التليفزيون السمارت رخيص؟ بيبيعك إعلانات: إزاي تقفلها (Samsung/LG/Android TV)"
+   Concept: short explainer of why smart TVs are cheap (ads and data), then 3 settings to cut ads and tracking on the most common Egyptian brands. Verify the exact menu steps per brand before scripting.
+   Evidence: his Android-TV ad-cleaning video got 297K; the pure "why TVs are cheap" talk only 12.7K, so lead with the how-to. https://www.tiktok.com/@abdallah.khraisat
+
+41. [2026-12-03 run10] "الرابط ده نصب ولا لأ؟ جرّب ChatGPT وClaude قبل ما تدوس (وليه مش كافي لوحده)"
+   Concept: show how to paste a suspicious message/link text into an AI to get red flags, with 2-3 fake examples we write (never real victims or real bank links), then the honest limit: AI can miss things, so also check the sender and never enter card data. Pairs with accepted/pending scam-protection idea 34 but a different angle.
+   Fit: high relevance in Egypt, practical safety value. Keep it responsible: no real phishing URLs on screen.
+   Evidence: Al-Masry Al-Youm piece on using ChatGPT and Claude to detect booby-trapped links, Dec 2: https://www.almasryalyoum.com/news/details/4426948 ; Banque du Caire warning about fake ads using its name: https://www.bnok24.com/2026/11/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D9%87%D9%85%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D8%AE/
+42. [2026-12-03 run10] [USE BY Dec 10, 2026] "Gemini Tasks بقت مجانية في العالم: يعني إيه Tasks وتعمل بيها إيه؟"
+   Concept: explain what Gemini Tasks does (an assistant that carries out multi-step jobs), run 2 real tasks, show what it can and can't do. Verify it is live in Egypt and on a free account before scripting.
+   Evidence: Google is rolling out free Gemini Tasks worldwide (Dec 2 2026). https://9to5google.com/2026/12/02/gemini-tasks-free-world/ , https://jetstream.blog/en/google-gemini-tasks-free-rollout-190-countries/
+
+### 43. عملت mascot لقناتي من غير account ولا فلوس: تجربة Dreamixel
+- Concept: demo/test: نكتب وصف شخصية واحد ونشوف ال mascot generator يطلع إيه، ونقارنه بنتيجة تانية مجانية. النتيجة المرئية هي الهوك.
+- Fit: demo على أداة مجانية، مناسب لجمهور صناع المحتوى الصغار، ومرتبط بهوية القناة (mascot).
+- Evidence: Dreamixel launched 12 image tools on Dec 2 2026 (mascot, meme, movie poster, pixel art); free, browser, no account or credits, per maker listing. Source: https://weeklylaunches.com/launch/dreamixel-12-new-image-tools . Single self-reported source: TEST IT HANDS-ON before ready, and verify it opens in Egypt. Rank: low-medium.
+- Added: 2026-12-03 (run 11).
+
+### 44. سألت 3 AI يختاروا رقم من 1 لـ 100: كلهم اختاروا نفس الرقم؟
+- Concept: test: نسأل ChatGPT و Gemini و Claude (النسخ المجانية) نفس السؤال ونعرض الأرقام جنب بعض، وبعدين نقول إزاي تاخد إجابة مختلفة (قوله انت مين، اطلب 10 اختيارات). النتيجة المرئية هي الهوك.
+- Fit: test/comparison خفيف، مفيش setup، الناس تجرب وتكتب رقمها في الكومنتات.
+- Evidence: meftah.ai reported a study of 65 models x 127K questions (73 of 100 recommended the same book; most models picked 42, 47 or 73), crediting Cody Collier (a90.com). We cannot verify the study ourselves, so run our own live test and say the study claim only as "according to"; do not state its numbers as ours. Source: https://www.tiktok.com/@meftah.ai/video/7711761483000024341 . Rank: medium-high (our own test makes it original).
+- Added: 2026-12-03 (run 12).
+
+### 45. الخبر ده بالجنيه المصري: كام يكلّف فعلاً؟
+- Concept: series: ناخد خبر AI كبير ونترجمه لجنيه ولحاجات ملموسة (مثلاً سعر تشغيل model بنفسك مقابل رسالة على موقع، أو اشتراك بالدولار مقابل بالجنيه) بسعر الدولار في اليوم مع التاريخ والمصدر.
+- Fit: ربط الأخبار بحياة المصريين، رقم صادم في أول جملة.
+- Evidence: meftah.ai's EGP translation reply (hardware cost in EGP at 53.99 per dollar on Dec 3) and its Amazon model video at 136.8K views. The EGP reply itself was new (31 views at time of reading), so the angle is not yet proven. Source: https://www.tiktok.com/@meftah.ai/video/7715042822138744084 . Verify prices on the day and state the exchange rate. Rank: medium.
+- Added: 2026-12-03 (run 12).
+
+### 46. الإضاءة بتغيّر الصورة: 4 كلمات تكتبها للـ AI والفرق قدامك
+- Concept: demo before/after: نفس الطلب في صورة AI مجانية مرة بدون وصف إضاءة، ومرة بكلمة من (golden hour, rim light, soft box, backlight) ونعرض الفرق جنب بعض.
+- Fit: demo مرئي، خطوة وحدة قابلة للتكرار، مناسب لشكل split (دليل فوق، ال mascot تحت).
+- Evidence: khaam.hq lighting reel got 115 likes / 82 comments on Dec 1 and the "four things you tell it" reel 816 likes / 492 comments on Nov 28 (Instagram public pages). Source: https://www.instagram.com/khaam.hq/reel/DgaOnwAIfoq/ and https://www.instagram.com/khaam.hq/reel/DgSQhceIGIq/ . Verify the free image tool we use works in Egypt before shooting. Rank: medium-high.
+- Added: 2026-12-03 (run 12).
+
+### 47. نص صح ونص كدب: إشاعة AI مشهورة والحقيقة
+- Concept: series: ناخد إشاعة منتشرة عن AI، نفصّل الصح والكدب بمصدر لكل نقطة، وفي الآخر تحذير عملي (مثلاً روابط تحميل مزيفة). فيديو لكل إشاعة، بدون ذكر منتج معين.
+- Fit: fact-check يبني ثقة، مناسب للمصريين لأن الإشاعات بتنتشر، ويخلّي الناس تبعت الفيديو لغيرها.
+- Evidence: meftah.ai fact-check on a rumor about an assistant app got 169.7K views, the highest recent non-pinned video on the channel; its "GTA 6 PC by Claude: half true, half false" format also uses the structure. Source: https://www.tiktok.com/@meftah.ai/video/7712178746291178770 . Pick rumors with at least two reliable sources on the day. Rank: medium-high.
+- Added: 2026-12-03 (run 12).
+
+### 48. (Format idea) "اكتب كلمة وتوصلك النسخة": CTA بهدية حقيقية
+- Concept: نضيف لبعض الفيديوهات CTA: "اكتب [كلمة] في الكومنتات وتوصلك قائمة prompts أو cheat-sheet مجانية". الهدية لازم تكون حقيقية ومجانية. القرار عند المستخدم: ما هي الهدية وكيف تُسلَّم؟ PENDING USER DECISION.
+- Fit: يرفع التعليقات والحفظ، ويبني قائمة متابعين.
+- Evidence: khaam.hq reel with this CTA: 816 likes / 492 comments (https://www.instagram.com/khaam.hq/reel/DgSQhceIGIq/); abdallah.khraisat's guide-CTA video reached 1.6M views with 24.2K comments (https://www.tiktok.com/@abdallah.khraisat). Rank: medium, depends on the freebie.
+- Added: 2026-12-03 (run 12).
+
+### 49. USE BY 2026-12-10: جرّبت Gemini Tasks المجاني: اديته شغلانة وسبته يشتغل
+- Concept: test: نكلّف Gemini Tasks بمهمة يومية بسيطة (مثلاً متابعة سعر منتج أو تلخيص إيميلات newsletters) ونعرض النتيجة بعد ساعات، وأين فشل. نوضح الحدود (15 Tasks مع بعض).
+- Fit: demo عملي بنتيجة مرئية، لسه جديد فمنافسة قليلة، ويوضح مجانًا لأول مرة.
+- Evidence: Google expanded free Gemini Tasks to 190 countries and territories on Dec 2 2026 (not Europe); up to 15 running Tasks; uses connected apps, location, logged-in websites. Sources: https://9to5google.com/2026/12/02/gemini-tasks-free-world/ and https://digg.com/ai/tuqtxhh1 . UPDATE 2026-12-04: Google's Arabic MENA blog (https://blog.google/intl/ar-mena/products/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/, Dec 3) says Tasks is free for all eligible Gemini users in the Arab world, 18+ only, availability varies by region (Egypt not named explicitly). Still confirm "Task" appears next to "Chat" in an Egyptian account before shooting. Privacy note needed (it reads connected apps). Rank: high (time-sensitive).
+- Added: 2026-12-03 (run 12b).
+
+### 51. USE BY 2026-12-18: ده صوت بيغني من غير ولا AI ولا تسجيل: جرّبت Chimera
+- Concept: demo/test: نفتح Chimera في المتصفح، نكتب جملة أو أغنية معروفة ونسمع الراس الشفاف وهو بيغنيها، وبعدين نشرح بجملة إزاي بيطلع الصوت (محاكاة للحنجرة، مش AI). نجرب نغنّي كلمة مصرية لو بيدعم العربي.
+- Fit: demo غريب ومرئي، الصوت والشكل هو الهوك، مناسب لشكل 9:16.
+- Evidence: Soundverse article (Dec 3 2026) says Chimera, a free MIT-licensed browser voice synth, has pulled millions of views since early November; one TikTok passed 5.8M views; GitHub repo 3,700+ stars. Source: https://www.soundverse.ai/blog/article/chimera-vocal-synth-viral-tiktok-instagram . The numbers come from one article that sells a competing tool: treat as likely, not proven. Trend may fade in weeks, so shoot soon. Verify before ready: it opens in Egypt, six languages include Arabic or not (say it honestly if not). Rank: medium-high.
+- Added: 2026-12-04 (run 15).
+
+### 52. Google Pillowfort: لعبة من رسمة بخط إيدك؟
+- Concept: test: نرسم لعبة بسيطة على ورقة، نرفعها في Pillowfort ونشوف اللعبة الشغالة، ونوري اللي نجح واللي فشل.
+- Fit: demo بنتيجة مرئية (لعبة تتلعب)، فكرة "AI fail or win" قابلة للتكرار.
+- Evidence: Google Labs announced Pillowfort on Dec 3 2026 (build, iterate and export 2D/3D games from an idea, a sketch or a remix; built on Gemini 4 models). Source: https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/ . NOT READY: the post does not say if it is free or available in Egypt (Labs tools are often limited by country), so check access first; drop it if it is waitlisted or US-only. Rank: medium.
+- Added: 2026-12-04 (run 15).
+
+### 53. USE BY 2026-12-18: Claude Code بيشغّل لك ألعاب وهو شغال: skill اسمه Play
+- Concept: demo خفيف ومضحك: بنطلب من Claude Code مهمة طويلة وبنلعب 2048 / Snake جنبه وهو بيشتغل، ونعرض الشاشة المقسومة. الفكرة: "الـ AI بيشتغل وانت بتلعب".
+- Fit: زاوية قريبة من الناس، نتيجة مرئية من أول ثانية، من غير شرح تقني تقيل.
+- Evidence: Show HN on Dec 2 2026; open-source (MIT) skill "Play" (focks/playmod) opens 8 small games (2048 with Claude hints, Tetris, Snake, Sudoku, Bounce, Pong, tic-tac-toe, Tic-Tac-Go) in a pane beside Claude Code; needs Claude Code 2.1.333+, install with npx, run /play. Source: https://emergent.sh/news/play-adds-games-beside-claude-code-while-it and https://vuink.com/post/tvguho-d-dpbz/focks/playmod . Verify before ready: Claude Code access (account/plan) on the user's side in Egypt. Rank: medium (novelty fades fast).
+- Source of the finding: trend-scan agent report, Dec 3 00:19, relayed by user request 2026-12-04 14:00.
+- Added: 2026-12-04.
+
+### 54. USE BY 2026-12-14: جربت skill بيدور على الترند بدالي: last30days
+- Concept: demo: نكتب موضوع ونشغّل /last30days ونشوف التقرير اللي بيطلعه (Reddit, X, YouTube, TikTok, Hacker News) ونقيّمه: صح ولا بيلخبط؟ نختم بنتيجة عملية لقناة صغيرة.
+- Fit: demo + test بنتيجة قابلة للمشاهدة، وبيفيد صناع المحتوى المصريين.
+- Evidence: GitHub Trending #10 on Dec 3 2026; mvanhorn/last30days-skill, MIT, about 79.7K stars, 20+ sources scored by real engagement. Source (secondary, a documented read of the README, not a hands-on run): https://mokhames.com/en/articles/repo-of-the-day-8-last30days-skill/ . Verify the repo and that it works without paid API keys before calling it ready. Rank: medium-high.
+- Added: 2026-12-04.
+
+### 55. USE BY 2026-12-12: يعني إيه Skills over MCP؟ (مفيش شرح عربي لسه)
+- Concept: explainer بسيط بالمشهد: MCP = وصلة بين ال AI والأدوات، Skill = ورقة تعليمات، وإيه اللي اتغير لما اتجمعوا. مثال واحد بسيط من الحياة (مش كود).
+- Fit: فجوة عربية: مفيش شرح بالعربي في النتائج، وده نوع شرح قناتنا. يتعمل بسرعة قبل ما يتغطى.
+- Evidence: n8n added preview support for sharing skills over MCP on Dec 2-3 2026; Anthropic published its Skills over MCP post Nov 24; trend-scan agent found no Arabic explainer in results (Dec 3 and Dec 4). Sources: https://inite.ai/en/news/n8n-previews-sharing-agent-skills-with-mcp-clients , https://claude.com/resources/articles/skills-over-mcp-tasks-and-more , https://adamusesai.com/en/news/skills-over-mcp-beta . Risk: dev-heavy topic, keep it to one analogy and no setup. Rank: medium-high because of the gap.
+- Added: 2026-12-04.
+
+### 56. USE BY 2026-12-15: ليه كل AI بيختار نفس الاختيار؟ skill اسمه antialgorithm
+- Concept: test: نسأل AI عن اسم مشروع أو بوستر أو تصميم ونشوف الاختيار "المتوسط"، وبعدين نضيف antialgorithm ونقارن النتيجة قبل/بعد. (يربط بفكرة 44 لكن بنسخة قبل/بعد.) ملحوظة جانبية: skill-distill (MIT، 1.1K نجمة) بيخلّي Claude يعلّم موديل أرخص يكرر مهمة، لكنه للمطورين فنكتفي بذكره في جملة.
+- Fit: قبل/بعد مرئي، حل لمشكلة يحسها كل واحد بيستخدم AI.
+- Evidence: antialgorithm is an MIT skill with 1.2K GitHub stars that makes the agent name its default pick and move away from it; skill-distill, MIT, 1.1K stars, Dec 3 2026. Sources: https://explainx.ai/blog/antialgorithm-agent-skill-avoid-average-ai-picks-names-posters-ui-december-2026 and https://explainx.ai/blog/skill-distill-claude-code-codex-session-to-open-weight-model-skill-github-december-2026 . Verify both repos hands-on (star counts come from the blog). Rank: medium.
+- Added: 2026-12-04.
+
+### 57. USE BY 2026-12-18: بدل ما تتفرج وتنسى: skills بتخلي Claude Code يتعلم من فيديو يوتيوب أو كتاب
+- Concept: demo: نديه فيديو تعليمي قصير ونشوف Claude بيستخرج منه خطوات ويطبقها، ونقارن بالنسخة اللي بتتفرج فيها وبتنساها.
+- Fit: وعد واضح (بتتفرج وتنسى)، مناسب للطلبة، ونتيجة قابلة للعرض.
+- Evidence: two free MIT skills: /watch (reads a video as timestamped frames plus transcript) and book-to-skill (turns a book into chapter files); dev.to post Dec 3 2026. They work in Claude Code or Codex only, not regular Claude chat. Source: https://dev.to/aiskillsteam/teach-claude-code-from-youtube-videos-and-books-with-2-free-skills-5bo3 . Verify Claude Code access first. Rank: medium.
+- Added: 2026-12-04.
+
+### 58. (Format change, evergreen) الشخصية على الشاشة من أول فريم، من غير ترحيب صوتي، وقصة صغيرة أقل من 20 ثانية
+- Concept: مش فيديو، تعديل في بداية كل فيديو: الـ mascot يظهر من أول فريم والتعليق يبدأ فوقه بدل الترحيب. القصة: بداية / تحوّل / نتيجة في أقل من 20 ثانية. ملحوظة تعارض: المقدمة الثابتة "مش عارف؟ تعالى نعرفك في ثواني." (من قواعد القناة) هي ترحيب صوتي. القرار عند المستخدم: نجرّب نسخة بدون الترحيب في فيديو واحد ونقارن؟ PENDING USER DECISION.
+- Fit: تعديل بسيط على كل الفيديوهات.
+- Evidence: Blossom study (Nov 27 2026, 1,107 videos): an original character on screen from frame one reached 3.59x the account's usual views; opening with a spoken greeting reached 0.15x (73 videos); a mini story (start / turn / result) under 20 s did best. Source: https://blossai.com/blog/are-animation-videos-dead (vendor blog: sample and method not independently checked, so treat as a signal to test, not a rule). Rank: high impact if it holds, test on 2-3 videos.
+- Added: 2026-12-04.
+
+### 59. USE BY 2026-12-16: فيديو شرح بالورق المقصوص من برومبت واحد: skill اسمه paper-reel
+- Concept: نجرب paper-reel (mascot بقبعة مختلفة كل مشهد، كابشن بيظهر مع كل كلمة) على موضوع واحد، ونقول بصراحة اللي نجح واللي اتغيّر بعد أول رندر. ممكن كمان يلهم ستايل لقناتنا، مش نسخة منه.
+- Fit: بيتكلم عن "إزاي الفيديو اتعمل"، ولو الستايل مناسب نوفر وقت.
+- Evidence: dev.to post Dec 3 2026 by Haider Farooq: free Claude Code skill, 7 scenes from one prompt, renders about 30 s on a laptop, local Kokoro voice, whisper.cpp word timing; the author says the skill is MIT licensed with parts vendored from the MIT project "animate" (cth9191). Source: https://dev.to/haiderfarooq3/paper-reel-a-free-claude-code-skill-that-draws-cut-paper-explainer-reels-from-one-prompt-2nco . Repo (named in the post, not yet opened by me): https://github.com/haiderfarooq3/paper-reel . TO VERIFY: repo exists and its LICENSE file says MIT; Mac-first setup, Windows via Git Bash; the voice model is English (Arabic voice unverified), so check Arabic before use. Rank: medium.
+- Added: 2026-12-04.
+
+## مقبول (Accepted)
+
+1. [2026-12-01] [USE BY Dec 4, 2026] "جوجل Flow هتقفل Veo 3.1 يوم 5 ديسمبر، تعمل إيه قبل ما يتقفل؟"
    Concept: quick explainer of what is leaving Flow, what replaces it (Omni Flash 1.2), and what to save/export first.
    Fit: time-sensitive deadline (4 days), practical for people making AI video; he has Flow access himself.
    Evidence: Veo 3.1 Fast/Quality and Omni Flash 1.1 leave Google Flow on Dec 5, 2026. https://cameranotfound.com/news/google-flow-veo-3-1-retirement
@@ -84,11 +278,6 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
    Evidence: an Arabic video titled on exactly this sat in his YouTube recommended feed on Dec 1 (no URL kept, read-only feed browse); trend scan found humour scales best.
    Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).
 
-15. [2026-12-01 run3, from Instagram Reels feed] "يعني إيه MCP؟ بالبلدي في 30 ثانية"
-   Concept: plain-language explainer of MCP (how AI apps plug into tools) with a one-image analogy. Must be simple or it dies; skip if it feels too developer-only.
-   Evidence: Arabic reel by @mostafahamadadev with that title appeared in his Reels feed on Dec 1 (~3.1K likes at the time); Claude "skills over MCP" news Nov 24: https://claude.com/resources/articles/skills-over-mcp-tasks-and-more
-   Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).
-
 16. [2026-12-01 run3, from YouTube home feed] "بدائل مجانية لبرامج مدفوعة: جرّبتها فعلا" (comparison, not a list)
    Concept: pick 2-3 free open-source alternatives, show same task in paid vs free tool side by side. Fit: comparisons content line. Risk: "9 free GitHub tools" lists already in his feed, so only the test/side-by-side version.
    Evidence: Arabic "٩ أدوات مجانية على GitHub بدل برامج مدفوعة" seen in his YouTube feed Dec 1.
@@ -126,7 +315,19 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
    Evidence: https://www.atlascloud.ai/blog/tips/seal-filter , trend list: https://videoany.ai/blog/ai-video-trends-december-2026 , https://videosi.io/blog/ai-video-trends-2026-11-30
    Status: ACCEPTED by user 2026-12-01 17:58 (not yet scheduled/built).
 
-### مرفوض (Rejected — ميتكررش تاني)
+36. [2026-12-02 run9, from Instagram Reels feed] Series: "إزاي اتخترع...؟" (animated invention stories, e.g. the dishwasher)
+   Concept: 30-45 s animated story of how an everyday thing was invented, mascot narrates in Egyptian Arabic. Matches our character animation engine and the "weird questions" bio. Fact-check each story from a real source.
+   Evidence: an animated Arabic reel "إزاي اخترعت غسالة الأطباق" by @etsarraf was in his Reels feed on Dec 2 and showed much stronger numbers than its neighbours (about 53K on the first count shown, ~17.7K shares/saves column; exact labels unclear). Read-only feed, no URL kept.
+   Status: ACCEPTED by user 2026-12-03, for the future queue, not scheduled yet.
+
+37. [2026-12-02 run9, from YouTube home feed] "راتبك بيخلص قبل آخر الشهر؟ خلّي الـ AI يعمل لك ميزانية في دقيقة"
+   Concept: demo: paste a messy list of monthly expenses into an AI, get a clean budget table and 3 cuts. Practical, relatable, shows a real result. Use fake numbers, add a privacy line (don't paste real bank data). Related to accepted idea 12 but a different, hands-on angle.
+   Variant from reference channel (2026-12-03): his sales-table-to-phone-dashboard video got 121K, so a "sheet to dashboard" mini-demo can be an episode of this series.
+   Evidence: an Arabic podcast episode titled "لماذا ينتهي راتبك قبل نهاية الشهر؟" was in his YouTube feed Dec 2; ties to the Claude Personal Finance launch: https://www.fintech.am/en/anthropic-rolls-out-personal-finance-feature-claude/
+   Status: ACCEPTED by user 2026-12-03, for the future queue, not scheduled yet.
+
+## مرفوض (Rejected — ميتكررش تاني)
+
 18. [2026-12-01 run4] "Ask Maps في Google Maps: اسأل الخريطة بالكلام وتعملك خطة يوم"
    Concept: demo of Gemini-powered Ask Maps: ask a plain question, get places + a day itinerary. Check if it is live in Egypt/Arabic first; if not, cut or turn into "what's coming".
    Evidence: itinerary feature covered Nov 25-30 2026: https://www.androidpolice.com/gemini-prompts-google-maps-useful/ , https://www.ndtv.com/travel/google-maps-new-feature-plans-full-itinerary-gives-route-tips-and-real-time-updates-12339275
@@ -137,13 +338,49 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
    Evidence: The Neuron, Dec 1 2026. https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/
    Status: REJECTED by user 2026-12-01 17:58. Do not repeat.
 
-### سجل المسحات (Run log)
+## متنفذ (Used — ideas turned into videos; never reuse)
+
+15. [2026-12-01 run3, from Instagram Reels feed] "يعني إيه MCP؟ بالبلدي في 30 ثانية"
+   Concept: plain-language explainer of MCP (how AI apps plug into tools) with a one-image analogy. Must be simple or it dies; skip if it feels too developer-only.
+   Evidence: Arabic reel by @mostafahamadadev with that title appeared in his Reels feed on Dec 1 (~3.1K likes at the time); Claude "skills over MCP" news Nov 24: https://claude.com/resources/articles/skills-over-mcp-tasks-and-more
+   Status: USED (video in production), marked by user 2026-12-02 04:57.
+
+50. [2026-12-03 run13, USE BY 2026-12-04] "Veo 3.1 هيتشال من Flow يوم 5 ديسمبر: إيه اللي بيتغير وإيه البديل؟"
+   Concept: explainer + test سريع: إيه اللي بيتشال (Veo 3.1 Fast / Quality و Omni Flash 1.1) وإيه اللي بيفضل (Veo 3.1 Lite و Omni Flash 1.2)، وتحذير: صدّر أي فيديو قبل التاريخ. لو متاح مجانًا نعرض نفس الـ prompt على البديل.
+   Fit: خبر بتاريخ نهائي وفيه فعل واضح للمشاهد، لكن للجمهور اللي بيستخدم AI video فقط (نيش). 
+   Evidence: Google's Flow help page, as quoted by several outlets, retires these models on Dec 5 2026 and recommends Omni Flash 1.2 or Veo 3.1 Lite. Sources: https://cameranotfound.com/news/google-flow-veo-3-1-retirement and https://framewizards.com/blog/ai-video-news-flow-veo-retirement-kling-dolby-vision/ . Also seen in the user's YouTube home feed (Arabic video with the same topic) on 2026-12-03, so the topic is already covered for Arabic viewers: our angle must be the test, not the news. Verify Flow free tier in Egypt (credits may be paid) before calling it ready; if not free, drop it after Dec 5. Rank: medium, expires fast.
+   Added: 2026-12-03 (run 13).
+   Status: USED, marked by user 2026-12-04 (relayed by parent). Do not reuse.
+
+## سجل المسحات (Run log)
+
 - Run 1 (2026-12-01 14:12): public web only (AI launch roundups, Google Trends Egypt sources). No signed-in browsing. 7 ideas.
 - Run 2 (2026-12-01 15:12): public web only (ChatGPT/Gemini/Claude release news, AI video trend roundups, student tools). 6 ideas (8-13). Ranking within Pending is rough: time-sensitive and demo-able first.
 - Run 3 (2026-12-01 16:12): signed-in read-only feeds: YouTube home (one page) and Instagram Reels feed (one page), no interaction, no challenge. Ideas 14-16 and a crowding note. Next signed-in read: run 6 (19:00).
 - Run 4 (2026-12-01 17:12): public web only (HN/AI briefings, Samsung/WhatsApp/Maps news, AI-fail roundups). Ideas 17-22. Dropped as not useful: crypto/lattice HN stories, API-only release notes. Next signed-in read: run 6 (19:00).
 - 2026-12-01 17:55: user review applied: 19 accepted, 1 rejected (18), 2 pending (7, 10).
 - 2026-12-01 17:58: idea 7 rejected, idea 10 accepted. Pending list is now empty.
+- Run 5 (2026-12-01 20:22): public web only (social format roundups, Product Hunt, image-trend prompts, model comparisons, free Android AI apps). Ideas 23-25. Skipped: Instagram affiliate-link news (US-only), Christmas AI-photo prompts (overlaps accepted idea 10 and seasonally weak in Egypt). No signed-in read this run; next about 04:10.
+- Note: Accepted/Rejected marks in this file come from the user's review as relayed by the parent agent on 2026-12-01 17:55 and 17:58.
+- Run 6 (2026-12-02 02:20): public web only (AI release digests, Gemini Gems/Notebook, Egypt AI usage, dubbing tools, English-learning apps). Ideas 26-30. Skipped AWS re:Invent enterprise agent news (not useful for the audience). No signed-in read this run; next signed-in read at run 7 (08:10).
+- 2026-12-02 02:59: cadence is now ONE video daily. Pipeline size: 20 accepted ideas = about 20 days of slots (before the 8 pending). Target: keep at least 14 accepted/ready ideas ahead, add time-sensitive ones (deadlines, launches) with a 'use by' date. No-dead-ideas rule unchanged.
+- 2026-12-02 04:57: idea 15 moved to Used. Standing rule: used ideas leave Accepted/Pending and go to Used.
+- Run 7 (2026-12-02 08:22): signed-in read-only: YouTube home (one page) and Instagram Reels (one page, little useful), no interaction, no challenge. Plus public AI-news searches. Ideas 31-33. Next signed-in read: run 9 (20:10). Idea 1 flagged USE BY Dec 4.
+- Run 8 (2026-12-02 14:22): public web only. Ideas 34-35, both time-sensitive with use-by dates. Skipped as not useful/not for Egypt: Meta $299 Muse Charm gadget, Opera + ChatGPT/Claude connect, ChatGPT US college planner, dev-niche free coding model offers, Egyptian non-AI trends (sauce trend, trash-bag challenge: safety risk). No signed-in read; next at run 9 (20:10).
+- Run 9 (2026-12-02 20:22): signed-in read-only: YouTube home (one page) + Instagram Reels (one page), no interaction, no challenge. Ideas 36-37 and a local what-if variant added to 32. Next signed-in read: run 11 (08:10 Dec 3).
+- 2026-12-03 00:40: ideas 36 and 37 accepted by user (relayed by parent), moved to Accepted for the future queue.
+- 2026-12-03 00:40: reference-channel study started (abdallah.khraisat); ideas 38-40 added. Reference channels are scanned every run.
+- 2026-12-03 01:45: reference-channel schedule recorded (14:10 deep pass daily, other runs glance).
+- Run 10 (2026-12-03 02:22): reference-channel glance: abdallah.khraisat profile checked publicly, no new videos since the first pass (counts only moved slightly). Public web: ideas 41-42. No signed-in IG/YouTube read (next at 08:10). Skipped phone-battery tips (crowded, not AI).
+- Run 11 (2026-12-03 08:22): public web only; no signed-in read this run (window slipped, postponed to run 12 at 14:10 alongside the deep pass). TikTok glance: profile fetch timed out via web fetch, browser glance not done, deep pass at 14:10. Idea 43 (Dreamixel, thin evidence, needs hands-on test). Skipped: press-release AI tool spam (humanizers, SEO tools), Yandex Alice (not for Egypt), Flint 1.1 coding model (dev niche).
+- Run 12 (2026-12-03 14:00, deep pass): added reference channels 2 (tiktok meftah.ai) and 3 (instagram khaam.hq), both loaded publicly, no sign-in, no interaction. abdallah.khraisat: followers 86.8K, no new videos since first pass. Ideas 44-47. No signed-in YouTube/IG feed read this run (next due run 13, 20:10). Run 11 note: idea 43 only.
+- 2026-12-03 14:00: user said keep ideas 44-47 in the file (relayed by parent); idea 48 added (comment-word CTA, pending his decision on a real freebie).
+- Run 12b (2026-12-03 14:22): public web only (Gemini/ChatGPT free-feature news). Idea 49 (time-sensitive). Skipped: ChatGPT Dots (Plus price), ChatGPT US live events/showtimes, Gemini Personal Intelligence (US only). Reference deep pass was done at 13:57 (see run 12).
+- Run 13 (2026-12-03 20:24): glance (public): meftah.ai 3,748 followers, no new videos since the deep pass; abdallah.khraisat 87K, one new video 7715136053702561030 (Dec 3: build a preview of a local company's site with Claude Code and send it with an offer; setup guide via comment keyword; pattern: demo-before-pitch, niche for freelancers, not for our audience); khaam.hq one new reel Dec 3 (code DgfQ_BKN8h-, caption not read, deep pass tomorrow 14:10). Signed-in read-only: YouTube home (one page) on config-b, no challenge; Instagram Reels page returned no text (nothing usable). YouTube home is mostly lofi, Egyptian entertainment and Arabic AI content; one useful signal: Arabic Veo 3.1 shutdown video, the "viral animated shorts with Claude" tutorial, the YouTube-monetization-on-Arabic-content titles (money-claim pattern, avoid). Idea 50. Next signed-in read: run 15 (08:10 Dec 4).
+- Run 14 (2026-12-04 02:22): public glance only (no signed-in read, next 08:10). meftah.ai 3,995 followers, no new videos; abdallah.khraisat 87.3K, no new since Dec 3; khaam.hq no new reel since Dec 3 (DgfQ_BKN8h-, to read at 14:10 deep pass). Updated idea 49 with Google's Arabic MENA announcement (free in the Arab world, 18+). No new ideas: quality over volume. Seen and skipped: Yango Play Arabic assistant (product launch, no free-tier proof), Egyptian TokenAI open-weights coding model (dev niche), Egypt housing ministry assistant (government service, not a fit).
+- Run 15 (2026-12-04 08:23): public glance: meftah.ai 4,120 followers no new video; abdallah.khraisat 87.4K no new since Dec 3; khaam.hq no new reel (Dec 3 reel still to read at 14:10). Signed-in YouTube home read on config-b (one page, no challenge) returned no titles this time, nothing usable; IG signed-in skipped (gave nothing last time). Next signed-in read: run 17 (20:10). Ideas 51-52. Skipped: Flint/Forma/Jev dev-niche, Kai meeting tool, Yovid (no proof it is free or good).
+- 2026-12-04 14:10: per user request (14:00, relayed by parent) added ideas 53-59 from the Dec 3 trend-scan and motion-study reports: 53 Play, 54 last30days, 55 Skills over MCP, 56 antialgorithm/skill-distill, 57 /watch + book-to-skill, 58 Blossom opening change (needs his decision), 59 paper-reel. Sources re-checked on the web today; repos not opened.
+- 2026-12-04 (user, relayed by parent): idea 50 moved from Pending to Used; ideas 53-59 added to Pending.
 
 ## عمود "ليه؟"
 | # | الفكرة | الهوك المقترح | الحالة |
