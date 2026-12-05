@@ -1,19 +1,19 @@
 {
- "when": "2026-12-05 08:25:13",
+ "when": "2026-12-05 15:35:39",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "171adaf62f00",
- "relevant": 211,
- "always_on": 990,
+ "index_sha": "e3308a9ab9c5",
+ "relevant": 257,
+ "always_on": 1253,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 75,
   "history / superseded text with no rule left in it": 12,
-  "belongs to task 'brief', this task is 'package'": 341,
-  "belongs to task 'post_publish', this task is 'package'": 27,
-  "belongs to task 'stats', this task is 'package'": 79,
+  "belongs to task 'brief', this task is 'package'": 345,
+  "belongs to task 'post_publish', this task is 'package'": 35,
+  "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "a3b6d22098ae",
- "declaration": "مهمة package لـreels-lab بعد توحيد الترقيم: قريت القواعد، والمجموعات المستبعدة مش محتاجة."
+ "relevant_set": "20c305c14e1f",
+ "declaration": "قرأت القواعد اللي تخص المهمة دي (فهرس القواعد الحالي) وطبقتها على الوحدة"
 }

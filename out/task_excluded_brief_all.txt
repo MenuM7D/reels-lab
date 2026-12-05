@@ -1,4 +1,4 @@
-## belongs to task 'package', this task is 'brief' (247)
+## belongs to task 'package', this task is 'brief' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
 R-35d2caa3c3 docs/hashtag-method.md: - **43,702 بوست** (إنستجرام، نوفمبر 2026): عدد الهاشتاجات **مابيفرقش** في اللايكات ولا مشا
@@ -70,7 +70,7 @@ R-b3269fc8b1 docs/publishing-rule.md: - **فحص الجودة عدّى:** الص
 R-57de38398a docs/publishing-rule.md: 2. **نص الفريم الأول** — اللي بيظهر في أول 0.15 ثانية جوه الفيديو نفسه.
 R-8c512ba725 docs/publishing-rule.md: 3. **عنوان يوتيوب** + بديلين.
 R-2cee425d48 docs/publishing-rule.md: 4. **وصف يوتيوب** (فيه المصادر لو الفيديو فيه ادعاءات).
-R-c60d08ec61 docs/publishing-rule.md: 5. **كابشن إنستجرام** (أول سطرين هما الهوك، وفي آخره طلب واضح: احفظ / ابعت).
+R-c60d08ec61 docs/publishing-rule.md: 5. **كابشن إنستجرام** (أول سطرين هما الهوك، وفي آخره طلب واضح: احفظ / ابعت) — **ومقسوم سطو
 R-0aa2ebaa51 docs/publishing-rule.md: 7. **تعليق مثبّت** مقترح (سؤال بيحرّك الكومنتات).
 R-5a660752e3 docs/publishing-rule.md: **إزاي بنطبقها:**
 R-893d7d1454 docs/publishing-rule.md: 1. اكتب الكلمة ومعناها اللي إحنا قاصدينه في سطر واحد.
@@ -101,7 +101,7 @@ R-329db6287e docs/video-queue-system.md: <العنوان الأساسي> + بد�
 R-af4e955d12 docs/video-queue-system.md: ## الفريم الأول / الغلاف
 R-8f5781e9ef docs/video-queue-system.md: <وصف>
 R-8eb4448574 docs/video-queue-system.md: ## كابشن إنستجرام
-R-cbc3f9e826 docs/video-queue-system.md: <نص جاهز للنسخ>
+R-cbc3f9e826 docs/video-queue-system.md: <نص جاهز للنسخ + المصادر>
 R-8ba22507df docs/video-queue-system.md: ## كابشن يوتيوب (الوصف)
 R-f6099b7645 docs/video-queue-system.md: <نص جاهز للنسخ + المصادر>
 R-377068f5df docs/video-queue-system.md: ## الوسوم (نظام الخانات — `docs/hashtag-method.md` قسم 1.5)
@@ -235,10 +235,9 @@ R-11cb8e646e docs/video-queue-system.md: ## كابشن تيك توك
 R-094b65bbc2 docs/publishing-quality-per-platform.md: - بوابة `TIKTOK-CTA` بتفشل لو الكابشن فيه إحالة للبايو أو مفيهوش كلمة كومنت.
 R-7c0dc709ac docs/video-queue-system.md: **موعد تيك توك:** 21:00 القاهرة (مبدئي — يتأكد من نشاط المتابعين في Studio)
 R-82c81e9131 docs/video-queue-system.md: - **علامة الـAI على تيك توك:** اتحطت — More > Advanced settings → الخيار تحت «Content disc
-R-4eb7e9e885 docs/video-queue-system.md: ## بلوك الصوت (جاهز للـTTS)
-R-656708411b docs/video-queue-system.md: ## الـbeats
-R-319274abf3 docs/video-queue-system.md: | السطر | ملاحظة الصورة | المود |
-R-79b5e1dbcf docs/video-queue-system.md: | <السطر> | <إيه اللي على الشاشة> | <المود> |
+R-ae2dcbac99 docs/video-queue-system.md: [long pause]
+R-319274abf3 docs/video-queue-system.md: | # | نص الصوت | ملاحظة بصرية | المود |
+R-79b5e1dbcf docs/video-queue-system.md: | 1 | <السطر> | <إيه اللي على الشاشة> | <المود> |
 R-d988384b51 docs/publishing-quality-per-platform.md: - **الصوت اللي تيك توك بيحطه لوحده: بيتشال كل مرة.** التطبيق بيضيف تراك صوتي من عنده على ا
 R-15e79af152 docs/publishing-quality-per-platform.md: - **الظهور (Visibility) بيتأكد عليه كل نشر.** الافتراضي في التطبيق **Everyone**، وده الصح 
 R-24d3b136d7 docs/publishing-quality-per-platform.md: - **مسودة تجريبية على الحساب:** فيه درافت من غير كابشن على الحساب من تجربة المسار. **تتشال
@@ -246,6 +245,17 @@ R-732609d30d docs/publishing-rule.md: - **الصوت اللي التطبيق ب�
 R-813ab9f5a3 docs/publishing-rule.md: - **الظهور:** الافتراضي **Everyone** وهو الصح لنا، وبيتأكد على الشاشة كل نشر.
 R-33e3dc5ce8 docs/video-queue-system.md: - **صوت تيك توك:** الصوت اللي التطبيق حطه لوحده اتشال بـ X على شريحة الصوت قبل Next — التا
 R-ecee9c83d5 docs/video-queue-system.md: - **ظهور تيك توك:** Everyone، واتأكدت على الشاشة — التاريخ
+R-0b3f67e986 docs/video-queue-system.md: ## نص الصوت (انسخه زي ما هو)
+R-4c7c0860d9 docs/video-queue-system.md: ## المشاهد
+R-b8a6132646 docs/publishing-rule.md: 1. سطر واحد = فكرة واحدة. الكابشن من 2 لـ6 سطور قبل سطر الوسوم، مش فقرة واحدة.
+R-0bd8d994a8 docs/publishing-rule.md: 2. **أقصى طول للسطر 45 حرف** (بوابة `CAPTION-LINES` بتفشل لو زاد). أول سطر هوك قصير (25 حر
+R-b3e830154c docs/publishing-rule.md: 7. أي تعديل في الكابشن بعد كده يعدّي على البوابة تاني — الشكل جزء من الحزمة، مش زينة.
+R-fcc586b214 docs/publishing-rule.md: **الشكل المعتمد (اقتباس بالحرف من الكابشن اللي وافق عليه):**
+R-da1ffd8553 docs/publishing-rule.md: بتظبط فيديو اليوتيوب من السكريبت
+R-4a1352ee98 docs/publishing-rule.md: لحد SEO 👀
+R-634e792b05 docs/publishing-rule.md: #claude #ai #youtubetips #ذكاء_اصطناعي #صناعة_المحتوى
+R-208342261d docs/publishing-quality-per-platform.md: 3. **الغلاف** — مقاس المنصة، مش مقصوص، حاد، والكراكتر مش متقطع: مقصوص أو ناعم = FAIL.
+R-48f8f9c2d6 docs/publishing-quality-per-platform.md: 4. **أول فريم** — أسود أو مبلور أو في نص انتقال = FAIL.
 ## belongs to task 'stats', this task is 'brief' (83)
 R-978a51410d docs/stats-tracking.md: **مين بيعمل:** الـaccounts agent (المتصفح المسجّل) يقرأ الأرقام ويسلّمها، وهنا بتتسجّل. **
 R-4c3441f6ac docs/stats-tracking.md: - **قراءة مبكرة (أول ٢٤ ساعة تقريبًا):** إشارة أولى — الفيديو اشتغل ولا لأ. كل منصة ليها إ
@@ -468,7 +478,7 @@ R-c543a2fa5c docs/trend-study-2026-11-30.md: 2. المقارنات تتكتب ب
 R-38e7ecd34e docs/trend-study-2026-11-30.md: 3. عمود الـ AI ياخد فورمات ترند جاهز (5 مراحل / expectation vs reality) بدل شرح.
 R-5481cb1037 docs/trend-study-2026-11-30.md: 4. الطول تحت 30 ثانية.
 R-82530b4a13 docs/trend-study-2026-11-30.md: 5. أي معلومة تتحول لسكتش أو مقارنة، مش درس.
-## belongs to task 'post_publish', this task is 'brief' (28)
+## belongs to task 'post_publish', this task is 'brief' (35)
 R-a84346fcce docs/export-and-post-publish-checks.md: - **اللون:** BT.709 صريح (وسم الملف يتأكد بـffprobe). يوتيوب بيفترض 709 لو غير محدد، لكن a
 R-46234d25bd docs/export-and-post-publish-checks.md: - **الصوت:** AAC-LC، 128 kbps mono (توصية يوتيوب).
 R-477c760fb6 docs/export-and-post-publish-checks.md: - **الملف:** moov في أول الملف، المدة أقل من 3 دقايق.
@@ -497,6 +507,13 @@ R-a1fbc45a92 docs/video-ratings.md: | 2 | `ai-four-4-lines` — 4 جمل للـA
 R-e2086ea15d docs/video-ratings.md: **الحالة:** **معتمد** — منشور 30 نوفمبر 2026 (في `published/`).
 R-15b391f3c7 docs/publishing-rule.md: - **مراجعة بعد النشر:** بعد ما البوست ينزل مباشرة، نتأكد على النسخة الحيّة: الغلاف المصمّم
 R-08cf3b796c docs/export-and-post-publish-checks.md: 8. **تيك توك — الصوت والظهور:** الصوت اللي التطبيق بيحطه لوحده بيتشال بـ X على شريحة الصوت
+R-40fd6e4ec2 docs/publishing-rule.md: 8. بعد النشر: نتأكد على موبايل حقيقي إن كل سطر زي ما كتبناه (`docs/export-and-post-publish
+R-5893b85250 docs/export-and-post-publish-checks.md: **أهم حاجة (تعليماته، 5 ديسمبر 2026): «اهم حاجه الجوده بتاعت النشر تبقا مرضيه ف كل المنصات
+R-58d32fc196 docs/export-and-post-publish-checks.md: **العتبات أرقام مش انطباعات** (قال «ظبطها انت باحترافيه»، 5 ديسمبر 2026):
+R-652024f65a docs/export-and-post-publish-checks.md: | الغلاف | نفس مقاس المنصة، مش مقصوص، حاد، والكراكتر مش متقطع | نعومة بسيطة بالزوم | مقصوص
+R-72dc64248f docs/export-and-post-publish-checks.md: **اللي بيفضل FAIL في البوابة** هو نقص التسجيل مش حكم على الجودة: السطر مش موجود، أو منصة م
+R-320de07346 docs/export-and-post-publish-checks.md: **والتحذير مش كلام لوحده (أمره، 5 ديسمبر 2026): «ولو مثلا حاجه مبتتبعش المتطلبات وتبعتلي ا
+R-ee4cee93f5 docs/export-and-post-publish-checks.md: 1. **فريم العيب** — صورة من البوست الحيّ على الشاشة الكاملة في اللحظة اللي فيها العيب (`pu
 ## history / superseded text with no rule left in it (12)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
