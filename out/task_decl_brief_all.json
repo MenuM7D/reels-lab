@@ -1,0 +1,19 @@
+{
+ "when": "2026-12-05 06:48:26",
+ "task": "brief",
+ "stage": null,
+ "project": null,
+ "index_sha": "78b82a6b7d9e",
+ "relevant": 271,
+ "always_on": 964,
+ "not_relevant": {
+  "belongs to task 'docs', this task is 'brief'": 75,
+  "history / superseded text with no rule left in it": 8,
+  "belongs to task 'post_publish', this task is 'brief'": 27,
+  "belongs to task 'package', this task is 'brief'": 211,
+  "belongs to task 'stats', this task is 'brief'": 55,
+  "belongs to task 'scan', this task is 'brief'": 61
+ },
+ "relevant_set": "588fd8cb9d17",
+ "declaration": "فهمت قواعد المهمة brief على الفهرس الحالي"
+}

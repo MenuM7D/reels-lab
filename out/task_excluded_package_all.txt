@@ -1,0 +1,503 @@
+## belongs to task 'brief', this task is 'package' (271)
+R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
+R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
+R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
+R-6881537b4f docs/ai-skills-mcp-lane.md: 2. **المصادر الأولية والرسمية الأول:** مستودع GitHub نفسه (الترخيص وتاريخ آخر commit والنج
+R-4592d7d7e6 docs/ai-skills-mcp-lane.md: - سكيلز Claude / Claude Code الجديدة والمحدّثة (Agent Skills).
+R-2da851434c docs/ai-skills-mcp-lane.md: - MCP: سيرفرات وأدوات جديدة، وإيه اللي بتتيحه لواحد عادي.
+R-a0989bdd4c docs/ai-skills-mcp-lane.md: - مهارات وأدوات AI جديدة عمومًا بتتحرك دلوقتي.
+R-77f6b0812b docs/ai-skills-mcp-lane.md: - كل فكرة تعدّي الفلتر (مفيدة النهاردة، قابلة للإثبات، متعوب عليها، مبنية على التقييمات).
+R-bf90b1558b docs/ai-skills-mcp-lane.md: - لو الفكرة محتاجة تجربة فعلية، نقول إن التجربة ما اتعملتش.
+R-509660ec53 docs/ai-skills-mcp-lane.md: - مصطلحات زي Skills وMCP وClaude Code تفضل لاتيني في نص الصوت، وأي كلمة جديدة يتأكد معناها
+R-1c7717ccac docs/ai-skills-mcp-lane.md: - **Skills over MCP** (بيتا عامة، 24 نوفمبر 2026): سيرفرات MCP تقدر تنزّل **سكيلز** مع الأ
+R-5b82e417fd docs/ai-skills-mcp-lane.md: - **Tasks وElicitation** بقوا متاحين رسميًا (شغل طويل في الخلفية، وسؤال المستخدم قبل الإجر
+R-2b49b6ee7c docs/ai-skills-mcp-lane.md: - أرقام من Anthropic: أكتر من 700 مليون تحميل شهري لـSDK الخاص بـMCP، وأكتر من 10,000 موصّ
+R-758c56eaad docs/ai-skills-mcp-lane.md: - توثيق السكيلز في Claude Code: https://code.claude.com/docs/en/skills
+R-0d9b7faec5 docs/ai-skills-mcp-lane.md: - الأرقام اللي ذكرها (إنستجرام، بيشمل فيسبوك للي اتشارك): أول 4 ريلز عن Git وAPI وhashing 
+R-96f5f73482 docs/ai-skills-mcp-lane.md: - **الاستنتاج بتاعه (قوله هو):** الموضوع والهوك هما اللي فرقوا، مش المونتاج. «ما يتفرجش عل
+R-4ccd97f751 docs/ai-skills-mcp-lane.md: - **الصيغة:** تطبيق مشهور + لحظة الكل شافها + سؤال «إزاي؟». قصة بشخصية واحدة (رقم تليفون، 
+R-0b5aae6ae3 docs/ai-skills-mcp-lane.md: - طريقة الهوك: يطلب 7 هوكات ويختبرها «كأنه 10 ناس بيعملوا سكرول»، والفائز هو اللي يتستخدم.
+R-c8679d28cd docs/ai-skills-mcp-lane.md: 2. **زاوية أولى مقترحة:** «السكيل» كحاجة بتوفّر على الشخص العادي: سكيل واحد (أو MCP واحد) 
+R-27af18185d docs/ai-skills-mcp-lane.md: 3. **الهوك:** لحظة معروفة + سؤال، مش اسم الأداة. تتجرب 7 هوكات ونفلتر قبل الاختيار.
+R-a670af80f5 docs/ai-skills-mcp-lane.md: **طريقة المسح:** مرة واحدة، قراءة فقط، من متصفح الحسابات المسجّلة (بدون نشر ولا تفاعل ولا 
+R-8719b921cd docs/ai-skills-mcp-lane.md: - **الفيديوهات الطويلة في نفس الموضوع أقوى بكتير:** «شرح الفرق بين الـ MCP و الـ API من ال
+R-7da84349de docs/ai-skills-mcp-lane.md: - **الاستنتاج:** شكل «ما هو MCP؟» العام مزدحم وبيجيب أرقام ضعيفة كشورتس. اللي نجح هو الطوي
+R-02c6d62917 docs/ai-skills-mcp-lane.md: - **وش بيتكلم + هوك سلبي أو تحذير:** «DON'T»، «Não use o Claude».
+R-b4bd8f85c1 docs/ai-skills-mcp-lane.md: - **شخصيات 3D مرسومة** وسكريبت مكتوب على الشاشة.
+R-df1f9cb4a2 docs/ai-skills-mcp-lane.md: - **وعد شامل:** «Everything you need to edit your video with AI».
+R-229a55777c docs/ai-skills-mcp-lane.md: 1. **لا نعمل شورتس «ما هو MCP؟»**. مزدحم والنتايج ضعيفة.
+R-9eebbd9412 docs/ai-skills-mcp-lane.md: 2. **الأقوى دليلًا:** سكيلز Claude كقائمة أو نتيجة ملموسة («3 سكيلز بتوفرلك...»، «جربت سكي
+R-848263d335 docs/ai-skills-mcp-lane.md: 4. الفرضية دي لسه ما اتجرّبتش بأرقام قناتنا. أول فيديو في المسار هو الاختبار.
+R-d11efc69ad docs/content-strategy.md: سؤال غريب من الحياة اليومية، وإجابة علمية بسيطة في أقل من 30 ثانية.
+R-08dd901b40 docs/content-strategy.md: - **ليه شغال:** فضول + معلومة قابلة للحفظ والشير. المعلومة بتحسّن صورة الحساب.
+R-2e8b8468d5 docs/content-strategy.md: - **الفورمات:** سؤال على الشاشة في أول فريم → إجابة في 3 خطوات → جملة "الخلاصة".
+R-8a60f275d7 docs/content-strategy.md: - **أمثلة:** ليه البطارية بتخلص في الشتا؟ ليه النت بيبطّأ بالليل؟ ليه الأكل بيفضح في الميك
+R-bd043ed4df docs/content-strategy.md: - **المنصة الأولى:** يوتيوب شورتس (بحث) + تيك توك (بحث جوه التطبيق).
+R-964fd8b1ab docs/content-strategy.md: - **ليه شغال:** عناوين "X vs Y" جابت ضعف متوسط المشاهدات على الشورتس، والمقارنة بتخلي النا
+R-19a2163694 docs/content-strategy.md: - **الفورمات:** شاشة مقسومة أو كتس متبادلة → 3 فروق → "الفايز" + سؤال للجمهور.
+R-21056e2c0b docs/content-strategy.md: - **المنصة الأولى:** إنستجرام وتيك توك (الشير والكومنت).
+R-2ed1365eb2 docs/content-strategy.md: محتوى AI لكن في شكل ترند جاهز، مش شرح.
+R-da35df8828 docs/content-strategy.md: - **ليه شغال:** أنيمي/كرتون = 45× مشاهدات الحساب، وسكتشات الحياة اليومية = 13×، والشرح = 8
+R-2ca1a818ec docs/content-strategy.md: - **الفورمات:** فورمات ترند حالي + كراكتر + نهاية كوميدية.
+R-bbe4123521 docs/content-strategy.md: - **أمثلة:** 5 مراحل مع أي AI، الـ AI في الشغل vs في البيت، ليلة الامتحان مع الـ AI.
+R-4d55f82c25 docs/content-strategy.md: - **المنصة الأولى:** الأربعة (الترند بيعدّي في أي مكان).
+R-772c65bf81 docs/content-strategy.md: 2. كابشن محروق على الفيديو (80% بيتفرجوا بدون صوت).
+R-406c719c7d docs/content-strategy.md: 3. أقل من 30 ثانية، وإيقاع كتس كل 3–5 ثواني.
+R-52ea7c14bc docs/content-strategy.md: 4. نهاية بسؤال أو مفاجأة تخلّي الناس تعلّق.
+R-a89fbbd792 docs/content-strategy.md: 5. ماستر واحد نضيف، وكابشن مختلف لكل منصة.
+R-db142afb77 docs/content-strategy.md: - توزيع مقترح (اتحجّم لليومي بنفس النسب): 3 "ليه؟"، 2 مقارنة، 2 AI/ترند في الأسبوع.
+R-fb702e9a8c docs/content-strategy.md: | المقياس | إيه اللي بيقوله |
+R-29a889aa13 docs/content-strategy.md: | نسبة اللي عدّوا 3 ثواني | الهوك |
+R-52114b7931 docs/content-strategy.md: | متوسط المشاهدة ÷ الطول | الإيقاع والاحتفاظ |
+R-d798fc720e docs/content-strategy.md: | الشير + الحفظ | القيمة والوصول لغير المتابعين |
+R-a24369605f docs/content-strategy.md: | التعليقات | الجدل/السؤال في الآخر |
+R-bfa53ebbe1 docs/content-strategy.md: | متابعين جدد لكل فيديو | التحويل |
+R-000fd97796 docs/video-brief-template.md: - **الرقم/slug:** `<slug>` (حروف لاتينية صغيرة وأرقام وشرطات)
+R-de472ce0ae docs/video-brief-template.md: - **التاريخ:** <تاريخ>
+R-147230d1b2 docs/video-brief-template.md: - **المسار (lane):** <ليه؟ / مقارنات / AI وترندات / سكيلز AI وMCP / ...>
+R-241d6a9d79 docs/video-brief-template.md: - **الموضوع في جملة:**
+R-bfb548c29d docs/video-brief-template.md: - الترند إشارة موضوع بس. الزاوية بتاعتنا:
+R-7d731451c7 docs/video-brief-template.md: - **ما هو مختلف عن الموجود:**
+R-96ae58a76f docs/video-brief-template.md: - **اللي ما اتأكدش أو ما اتجرّبش:** (يتقال صراحة، وده بيعدّي للسكريبت)
+R-d513ba5d3a docs/video-brief-template.md: - دليل الترند (أرقام، تواريخ، مصادر، وحدود):
+R-57e73172f3 docs/video-brief-template.md: - من `docs/video-ratings.md`: إيه اللي بنكرره/بنتجنبه:
+R-c1edc02296 docs/video-brief-template.md: - هوك مقترح (أول ثانية، من غير «أهلاً»):
+R-7410d708a2 docs/video-brief-template.md: - بدايل (لو في): <3 إلى 7>
+R-92dfba2892 docs/video-brief-template.md: - المنصات: يوتيوب Shorts + إنستجرام Reels (حسب الحسابات المفعّلة)
+R-16fef64c7e docs/video-brief-template.md: - أي قيود خاصة بالموضوع (صور حقيقية مطلوبة، شاشة تسجيل، إلخ) والباقي بيتحدد هناك.
+R-3f1a576ffa docs/video-brief-template.md: - mp4 نهائي + ملف بيانات بأبعاده وبت ريته (ffprobe).
+R-737c80c59d docs/video-brief-template.md: - بعد الرجوع: حزمة النشر هنا (`docs/video-queue-system.md` قسم 2).
+R-e98f7cb9e9 ideas/idea-bank.md: كل فكرة هنا جاهزة تتحول لسكريبت. الترتيب مش أولوية — الأولوية بتتحدد من مسح الترندات ورد ف
+R-79fb2139d7 ideas/idea-bank.md: **الحالة:** فكرة / سكريبت / متنفذ / منشور / مقفول.
+R-bb2b687603 ideas/idea-bank.md: | # | الفكرة | الهوك المقترح | الحالة |
+R-d35d56c97a ideas/idea-bank.md: | 1 | ليه البطارية بتخلص في الشتا؟ | "موبايلك بيفصل بسرعة في الشتا؟ مش البطارية بايظة." | 
+R-7cd2688ba0 ideas/idea-bank.md: | 2 | ليه النت بيبطّأ بالليل؟ | "النت عندك بيبقى بطيء بعد العشا؟ مش الراوتر." | فكرة |
+R-f8d27ef54a ideas/idea-bank.md: | 3 | ليه الشاشة بتبان أغمق في الشمس؟ | "بتبص على موبايلك في الشمس ومش شايف حاجة؟" | فكرة 
+R-d388390ea6 ideas/idea-bank.md: | 4 | ليه الأكل بيسخن من بره ويسقع من جوه؟ | "الميكروويف بيسخّن من بره ليه؟" | فكرة |
+R-3f911e1580 ideas/idea-bank.md: | 5 | ليه بتنسى اللي دخلت عشانه الأوضة؟ | "بتدخل الأوضة وتنسى جيت ليه؟ في سبب." | فكرة |
+R-aa1aa94cf6 ideas/idea-bank.md: | 6 | ليه القهوة بتعملك صداع بعد ساعات؟ | "قهوتك هي سبب الصداع اللي بعد الضهر." | فكرة |
+R-da1efe6d01 ideas/idea-bank.md: | 7 | ليه الصوت بيبان أحلى في الحمام؟ | "بتغني أحلى في الحمام؟ مش إحساس." | فكرة |
+R-31b3e285d4 ideas/idea-bank.md: | 8 | اللي بيذاكر بالـ AI vs لوحده | "نفس الامتحان. نفس الليل." | سكريبت 002 |
+R-6b5662efab ideas/idea-bank.md: | 10 | موبايل vs لابتوب للشغل | "بـ نفس الفلوس: موبايل ولا لابتوب؟" | فكرة |
+R-5a34cf30ee ideas/idea-bank.md: | 11 | الأندرويد vs الآيفون في الكاميرا | "نفس الصورة، جهازين مختلفين." | فكرة |
+R-057d164a9d ideas/idea-bank.md: | 13 | المذاكرة بالليل vs الصبح | "اللي بيذاكر بالليل بجد بيكسب؟" | فكرة |
+R-77db5bc7ff ideas/idea-bank.md: | 14 | 5 مراحل مع أي AI | "خمس مراحل بتمر بيها مع أي AI." | سكريبت 003 |
+R-71d7e3b7b6 ideas/idea-bank.md: | 15 | الـ AI في الشغل vs في البيت | "نفس الأداة، شخصيتين." | فكرة |
+R-8311fe378f ideas/idea-bank.md: | 16 | ليلة الامتحان مع الـ AI | "ساعة واحدة على الامتحان وفتحت الـ AI." | فكرة |
+R-8746463018 ideas/idea-bank.md: | 17 | expectation vs reality: أول ما تستخدم AI | "توقعت إيه، وحصل إيه." | فكرة |
+R-76662e936f ideas/idea-bank.md: | 19 | أول أسبوع مع AI agent | "سبتله الشغل وسافرت… ورجعت لقيت إيه؟" | فكرة |
+R-90ab7ac1fe ideas/idea-bank.md: | 20 | الـ AI بيشرح لحد كبير في السن | "علمت جدتي تستخدم الـ AI." | فكرة |
+R-1b53ddf1ef ideas/idea-bank.md: | 21 | لو الـ AI كان زميلك في الشغل | "الزميل اللي بيشتغل 24 ساعة." | فكرة |
+R-7e3f686d26 ideas/idea-bank.md: | 22 | الـ AI بيعمل إيه في 30 ثانية | "دقيقة واحدة من شغلك = ثانية واحدة." | فكرة |
+R-4ca1cb8930 ideas/idea-bank.md: - مسح الترندات (كل 6 ساعات، `docs/ROUTINES.md` قسم 2) بيضيف أفكار جديدة تحت «قيد المراجعة»
+R-e1bad40ab8 ideas/idea-bank.md: Crowding note from feeds (Dec 1): Arabic tech Shorts/Reels are saturated with "Claude Code
+R-384be12ee5 ideas/idea-bank.md: Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad top Egypt t
+R-27ea2d5457 ideas/idea-bank.md: 1. [2026-12-01] [USE BY Dec 4, 2026] "جوجل Flow هتقفل Veo 3.1 يوم 5 ديسمبر، تعمل إيه قبل م
+R-43ee828735 ideas/idea-bank.md: 2. [2026-12-01] "فيديوهات AI بقت 15 ثانية في Flow، يعني إيه وإزاي تستفيد؟"
+R-db88a4bd8e ideas/idea-bank.md: Fit: demo-style, free-tier-friendly angle for ordinary users.
+R-c103c97424 ideas/idea-bank.md: Evidence: Omni 1.2 brings 15 s clips and scene extension to Flow. https://www.digitaltrend
+R-2c7ebe86d6 ideas/idea-bank.md: 3. [2026-12-01] "CapCut جوّه ChatGPT: تعمل فيديو وتعدله بالكلام"
+R-87c6dfa9f5 ideas/idea-bank.md: 5. [2026-12-01] "Meshy: جملة واحدة تطلع مجسم 3D جاهز للطباعة"
+R-5caebc53b4 ideas/idea-bank.md: Concept: demo of Meshy Agent desktop app (one sentence to printable 3D model). Needs a tes
+R-e00b63476b ideas/idea-bank.md: 6. [2026-12-01] "AI مبيقراش بياناتك: 3 أدوات خصوصية (Kagi Mail, Maple AI)"
+R-deeba5a93a ideas/idea-bank.md: Concept: how a student uploads lecture PDFs and gets summary/quiz/audio from only their ow
+R-088b5007c6 ideas/idea-bank.md: Fit: practical for Egyptian students, demo format, free.
+R-ceb5c77e0c ideas/idea-bank.md: Evidence: NotebookLM renamed Gemini Notebook; free plan 100 notebooks, 50 sources each (ch
+R-c32f8b7ea4 ideas/idea-bank.md: 9. [2026-12-01 run2] "ChatGPT Live Dictation: اتكلم وهو يكتب، ببلاش وبدون حد 10 دقايق"
+R-87b2efdce7 ideas/idea-bank.md: Concept: small, concrete tip: dictate emails/notes/study summaries by voice, free plan inc
+R-71d4d7bcb4 ideas/idea-bank.md: Evidence: rolled out globally to all plans, free included, from Nov 18 2026. https://thera
+R-8c39056ceb ideas/idea-bank.md: 11. [2026-12-01 run2] "Gemini Canvas: 4 حاجات مش بتعرفها (تعمل تطبيق وموقع من جملة)"
+R-4bb0183546 ideas/idea-bank.md: Concept: show the 4 underused Canvas features with one live result each. Fits his own buil
+R-db05581d83 ideas/idea-bank.md: 12. [2026-12-01 run2] "Claude بقى يحلل مصاريفك: الـ AI يعرف فلوسك راحت فين؟"
+R-293806cbbd ideas/idea-bank.md: 13. [2026-12-01 run2] "ChatGPT Health على أندرويد: بيقرأ نومك وخطواتك، تأمن؟"
+R-5da2cae81e ideas/idea-bank.md: 14. [2026-12-01 run3, from YouTube home feed + web] "ChatGPT بيكدب عليك وهو متأكد: إزاي تك
+R-5da7da6f03 ideas/idea-bank.md: Evidence: an Arabic video titled on exactly this sat in his YouTube recommended feed on De
+R-c0a51d0f01 ideas/idea-bank.md: 15. [2026-12-01 run3, from Instagram Reels feed] "يعني إيه MCP؟ بالبلدي في 30 ثانية"
+R-31b72e3f03 ideas/idea-bank.md: Concept: pick 2-3 free open-source alternatives, show same task in paid vs free tool side 
+R-f5fa212db6 ideas/idea-bank.md: 17. [2026-12-01 run4] "واتساب بقى يبعت رسايل مجدولة: إزاي تستخدمها (وتفكّر نفسك بكل حاجة)"
+R-af5a9eda47 ideas/idea-bank.md: 19. [2026-12-01 run4] "سؤال تافه لـ Gemini 15 مرة: ليه KFC اسمها KFC؟ (AI فقد أعصابه)"
+R-9c6ba18859 ideas/idea-bank.md: Concept: "AI fails" format: repeat the same question to several chatbots and compare the r
+R-68c578d5b5 ideas/idea-bank.md: 20. [2026-12-01 run4] "الـ AI بيتخبّى في الـ CV: ليه 1 من كل 100 سيرة ذاتية فيها كلام مخفي
+R-2b13b7710b ideas/idea-bank.md: 21. [2026-12-01 run4] "جالاكسي: تتحكم في شكل موبايلك بالكلام (One UI 9.5)"
+R-76ff72a35a ideas/idea-bank.md: Concept: Samsung phone AI customization coming in One UI 9.5 (he and many Egyptian viewers
+R-6e9211a9ab ideas/idea-bank.md: 22. [2026-12-01 run4] "فيديو ChatGPT شغّال بـ GPT-6.2: 5 حاجات جرّبها دلوقتي" (only as a t
+R-12c9e4a0cb ideas/idea-bank.md: 10. [2026-12-01 run2] "ترند الـ AI على Reels/TikTok: تحوّل قطتك/كلبك لفقمة (Seal filter)"
+R-ef973e8646 ideas/idea-bank.md: Concept: show how the trend is made from one photo and with which free tool; or "ليه الترن
+R-7afdf730d6 ideas/idea-bank.md: 18. [2026-12-01 run4] "Ask Maps في Google Maps: اسأل الخريطة بالكلام وتعملك خطة يوم"
+R-79e99f4544 ideas/idea-bank.md: Status: REJECTED by user 2026-12-01 17:55 ("not necessary"). Do not repeat.
+R-a737355728 ideas/idea-bank.md: 7. [2026-12-01] "Amazon Quick Docs/Sheets/Slides: بديل Office بالـ AI؟"
+R-bbd441a2b0 ideas/idea-bank.md: Status: REJECTED by user 2026-12-01 17:58. Do not repeat.
+R-ab424f9ff7 ideas/idea-bank.md: - Run 1 (2026-12-01 14:12): public web only (AI launch roundups, Google Trends Egypt sourc
+R-f6907bed9c ideas/idea-bank.md: - Run 2 (2026-12-01 15:12): public web only (ChatGPT/Gemini/Claude release news, AI video 
+R-5a2431c44a ideas/idea-bank.md: - Run 3 (2026-12-01 16:12): signed-in read-only feeds: YouTube home (one page) and Instagr
+R-fb2082603e ideas/idea-bank.md: - Run 4 (2026-12-01 17:12): public web only (HN/AI briefings, Samsung/WhatsApp/Maps news, 
+R-f5f0a7fb07 ideas/idea-bank.md: - 2026-12-01 17:55: user review applied: 19 accepted, 1 rejected (18), 2 pending (7, 10).
+R-ba4aed67bd ideas/idea-bank.md: - 2026-12-01 17:58: idea 7 rejected, idea 10 accepted. Pending list is now empty.
+R-8c7554283a ideas/idea-bank.md: **الأفكار المؤجلة والمقفولة** (اللي قال عليها «مش دلوقت» أو «لأ») في `ideas/deferred.md` —
+R-fcd9680c8f ideas/idea-bank.md: TikTok profile pages load publicly in the browser (profile grid, view counts, captions). O
+R-a98c00c761 ideas/idea-bank.md: Schedule (user approved 2026-12-03 01:43): the 14:10 Cairo run each day is the DEEP pass o
+R-034101971c ideas/idea-bank.md: 1. https://www.tiktok.com/@abdallah.khraisat (Abdallah Khraisat, Jordan, AI agents and aut
+R-514a5c966c ideas/idea-bank.md: - Format: Gulf/Jordanian-dialect talking presenter. Thumbnails show a split layout: tool/s
+R-1a5edd5975 ideas/idea-bank.md: - Top performers: 1.6M older n8n "make a product video ad automatically" (full details in 
+R-54d4297285 ideas/idea-bank.md: - Weak (under 20K): tool-feature explainers with no visible outcome: Install-as-app (16K),
+R-3ef3095e75 ideas/idea-bank.md: - Why it works: (1) the title promises a concrete, visible outcome or a fun thing to try (
+R-b07c87b848 ideas/idea-bank.md: - What we can adapt (ours, not copies): split layout with a visual proof on top and the ma
+R-609e9f68bb ideas/idea-bank.md: - Ideas drawn from this channel: 38, 40, 41 (pending), plus a note on 37.
+R-9c64d05feb ideas/idea-bank.md: - Study log: 2026-12-03 first pass done (metadata level, no full watch of each video, no a
+R-f8c6229aa2 ideas/idea-bank.md: 2. https://www.tiktok.com/@meftah.ai (Meftah AI, Egyptian-Arabic, Arabic AI platform "meft
+R-4725a57dd8 ideas/idea-bank.md: Deep pass 2026-12-03 (42 videos on the grid, captions read, no audio, grid view counts onl
+R-0f7dde0fcb ideas/idea-bank.md: - Top by views: 169.7K "Egyptians queueing for an assistant invite: what is true, what is 
+R-3f712999b0 ideas/idea-bank.md: - Interesting hooks: (a) "half true, half false" structure on a viral rumor (GTA 6 PC by C
+R-db5cf6dfbf ideas/idea-bank.md: - Why it works: a concrete number or surprise in the first line, verifiable sources listed
+R-7ee479b8ff ideas/idea-bank.md: - What we can adapt (ours): fact-check of one viral AI rumor per video with a "صح / كدب" v
+R-fde0ba2169 ideas/idea-bank.md: - Ideas drawn: 44, 45, 47.
+R-20ed342f90 ideas/idea-bank.md: 3. https://www.instagram.com/khaam.hq/ (خام | مونتاج بالذكاء الاصطناعي, Gulf/Saudi dialect
+R-8c4f892c29 ideas/idea-bank.md: Deep pass 2026-12-03: 12 recent posts read via profile grid and public reel captions (like
+R-d842bbf345 ideas/idea-bank.md: - Format: one short, practical tip per reel, caption in 3 lines: result promise, what to d
+R-69fb790468 ideas/idea-bank.md: - Numbers: 816 likes / 492 comments on 2026-11-28 "why your video does not turn out like t
+R-9451f7b4d0 ideas/idea-bank.md: - Why it works: a before/after promise, one reusable trick, one-word CTA with a free promp
+R-6f47883d62 ideas/idea-bank.md: - What we can adapt (ours): one-trick-per-video demos with a visible before/after using fr
+R-41ba704114 ideas/idea-bank.md: - Ideas drawn: 46.
+R-864361706d ideas/idea-bank.md: القواعد والجدول التفصيلي في `docs/reference-channels.md`، وملاحظات كل فيديو في `reference/
+R-bb25304f7c ideas/idea-bank.md: Evidence: several same-task tests published this week (newest, free versions of four chatb
+R-2d36193290 ideas/idea-bank.md: 24. [2026-12-01 run5] "استخدمت AI بدل جوجل أدوّر على سعر موبايل: مين طلع صح؟"
+R-2a78493349 ideas/idea-bank.md: Concept: ask Gemini/ChatGPT/Claude and Google for the price of one phone in Egypt, check e
+R-9a2eb37764 ideas/idea-bank.md: Evidence: Android Police test found AI price answers differed from each other and from Goo
+R-6bc1c9db10 ideas/idea-bank.md: Concept: what a phone-controlling AI agent is, a short test of Aira (free, open-source), a
+R-1fc65adc62 ideas/idea-bank.md: Evidence: Aira released Nov 29 2026 as a free open-source Android AI agent. https://dev.to
+R-a24fb6bafc ideas/idea-bank.md: 26. [2026-12-01 run6 (02:20 Dec 2)] "Gemini Gems بقت Skills: اعمل مساعد شخصي لمذاكرتك أو ش
+R-2cb7251184 ideas/idea-bank.md: Concept: build one useful Gem/skill live (e.g. a study-quiz maker) and show it working. Te
+R-72a47fa582 ideas/idea-bank.md: 27. [2026-12-01 run6] "حوّل مذكرتك لفيديو شرح سينمائي بالـ AI (Video Overview)"
+R-c64d8bdfc6 ideas/idea-bank.md: Concept: upload notes, get a narrated animated video overview. Related to accepted idea 8 
+R-851b60bbd9 ideas/idea-bank.md: Evidence: https://www.scriptbyai.com/omnivoice-studio-elevenlabs-alternative/ , https://fo
+R-d4f4ec8b3c ideas/idea-bank.md: Concept: tested comparison of AI English-speaking apps: how many free minutes each really 
+R-9737e1a098 ideas/idea-bank.md: Evidence: https://kippy.ai/blog/free-ai-speaking-practice-apps , https://blog.vizovex.com/
+R-229fb23b99 ideas/idea-bank.md: 31. [2026-12-02 run7] "ليه ChatGPT بيخلّص بسرعة؟ حدود الاستخدام (Usage limits) وإزاي توفّر
+R-4947b3e243 ideas/idea-bank.md: Concept: explain in simple terms what a usage limit is, why GPT-6.2 models burn it faster,
+R-1e97e4a857 ideas/idea-bank.md: 32. [2026-12-02 run7, from YouTube home feed] Series: "أسئلة غريبة بإجابة في 30 ثانية" (e.
+R-6e55ade3f2 ideas/idea-bank.md: Concept: everyday physics/engineering weird-question shorts, which is literally the channe
+R-4fe0c516ae ideas/idea-bank.md: Variant seen Dec 2: Egypt what-if questions ("لو النيل اختفى يوم واحد؟") and "things you d
+R-08775abaf1 ideas/idea-bank.md: Evidence: Arabic Shorts on exactly these questions were in his YouTube feed on Dec 2 (no U
+R-e9f9d575b7 ideas/idea-bank.md: 33. [2026-12-02 run7, from YouTube home feed] "الفيديو ده اتعمل بكود: موشن جرافيك كامل بال
+R-105b90018a ideas/idea-bank.md: Concept: behind-the-scenes of how our mascot videos are built with AI + code, a 30-60 s pr
+R-1a1fabac61 ideas/idea-bank.md: 34. [2026-12-02 run8] [USE BY Dec 12, 2026] "أندرويد بقى يحميك من النصب: ميزات الحماية الج
+R-2c7738db20 ideas/idea-bank.md: Concept: show the new Android scam-protection and security features and how to switch each
+R-2506b1ccde ideas/idea-bank.md: 35. [2026-12-02 run8] [USE BY Dec 10, 2026] "YouTube Recap 2026: شوف ملخص سنتك (وإزاي تعرف
+R-0a496e19d4 ideas/idea-bank.md: Concept: how to open your Recap, what the trivia cards and top-fan stats show, and a funny
+R-710e14f616 ideas/idea-bank.md: 38. [2026-12-03 ref: abdallah.khraisat, own adaptation] "النت بطيء؟ خلّي الـ AI يقولك السب
+R-fe09353b0d ideas/idea-bank.md: Concept: a no-code version for ordinary users: take a speed-test result and router info, a
+R-3faa420fdd ideas/idea-bank.md: 39. [2026-12-03 ref: abdallah.khraisat, own adaptation] "اعمل لعبة كاملة من جملة واحدة: جر
+R-6db6f2389d ideas/idea-bank.md: Concept: one sentence in, a playable game out, side-by-side of two free tools, then we pla
+R-1c91f593fe ideas/idea-bank.md: 40. [2026-12-03 ref: abdallah.khraisat, own adaptation] "ليه التليفزيون السمارت رخيص؟ بيبي
+R-154f5cf351 ideas/idea-bank.md: Evidence: his Android-TV ad-cleaning video got 297K; the pure "why TVs are cheap" talk onl
+R-d8ce6829ea ideas/idea-bank.md: 41. [2026-12-03 run10] "الرابط ده نصب ولا لأ؟ جرّب ChatGPT وClaude قبل ما تدوس (وليه مش كا
+R-17374df16e ideas/idea-bank.md: Fit: high relevance in Egypt, practical safety value. Keep it responsible: no real phishin
+R-cfb33a7562 ideas/idea-bank.md: Evidence: Al-Masry Al-Youm piece on using ChatGPT and Claude to detect booby-trapped links
+R-b3a626873a ideas/idea-bank.md: Concept: explain what Gemini Tasks does (an assistant that carries out multi-step jobs), r
+R-2c32a4eff7 ideas/idea-bank.md: Evidence: Google is rolling out free Gemini Tasks worldwide (Dec 2 2026). https://9to5goog
+R-77b50bcaad ideas/idea-bank.md: - Evidence: Dreamixel launched 12 image tools on Dec 2 2026 (mascot, meme, movie poster, p
+R-383f94e2b5 ideas/idea-bank.md: - Added: 2026-12-03 (run 11).
+R-82e3d575a5 ideas/idea-bank.md: - Evidence: meftah.ai reported a study of 65 models x 127K questions (73 of 100 recommende
+R-78e33fddf3 ideas/idea-bank.md: - Added: 2026-12-03 (run 12).
+R-0abb5f16eb ideas/idea-bank.md: - Evidence: meftah.ai's EGP translation reply (hardware cost in EGP at 53.99 per dollar on
+R-3176dc2b63 ideas/idea-bank.md: - Fit: demo مرئي، خطوة وحدة قابلة للتكرار، مناسب لشكل split (دليل فوق، ال mascot تحت).
+R-c9ff60c9e6 ideas/idea-bank.md: - Evidence: khaam.hq lighting reel got 115 likes / 82 comments on Dec 1 and the "four thin
+R-0d6a342df8 ideas/idea-bank.md: - Evidence: meftah.ai fact-check on a rumor about an assistant app got 169.7K views, the h
+R-d85869201f ideas/idea-bank.md: - Fit: يرفع التعليقات والحفظ، ويبني قائمة متابعين.
+R-54139909f5 ideas/idea-bank.md: - Evidence: khaam.hq reel with this CTA: 816 likes / 492 comments (https://www.instagram.c
+R-dd85014548 ideas/idea-bank.md: - Concept: test: نكلّف Gemini Tasks بمهمة يومية بسيطة (مثلاً متابعة سعر منتج أو تلخيص إيمي
+R-98573a0e40 ideas/idea-bank.md: - Evidence: Google expanded free Gemini Tasks to 190 countries and territories on Dec 2 20
+R-77f06865fc ideas/idea-bank.md: - Added: 2026-12-03 (run 12b).
+R-71c112bb47 ideas/idea-bank.md: - Fit: demo غريب ومرئي، الصوت والشكل هو الهوك، مناسب لشكل 9:16.
+R-085b7b7210 ideas/idea-bank.md: - Evidence: Soundverse article (Dec 3 2026) says Chimera, a free MIT-licensed browser voic
+R-103a6d0d06 ideas/idea-bank.md: - Added: 2026-12-04 (run 15).
+R-fd417aaa7a ideas/idea-bank.md: - Concept: test: نرسم لعبة بسيطة على ورقة، نرفعها في Pillowfort ونشوف اللعبة الشغالة، ونور
+R-9d82c87263 ideas/idea-bank.md: - Fit: demo بنتيجة مرئية (لعبة تتلعب)، فكرة "AI fail or win" قابلة للتكرار.
+R-b59cebd530 ideas/idea-bank.md: - Evidence: Google Labs announced Pillowfort on Dec 3 2026 (build, iterate and export 2D/3
+R-cdc4845637 ideas/idea-bank.md: - Concept: demo خفيف ومضحك: بنطلب من Claude Code مهمة طويلة وبنلعب 2048 / Snake جنبه وهو ب
+R-ec52fdf524 ideas/idea-bank.md: - Fit: زاوية قريبة من الناس، نتيجة مرئية من أول ثانية، من غير شرح تقني تقيل.
+R-88f94857b7 ideas/idea-bank.md: - Evidence: Show HN on Dec 2 2026; open-source (MIT) skill "Play" (focks/playmod) opens 8 
+R-3b3ff8e4f2 ideas/idea-bank.md: - Source of the finding: trend-scan agent report, Dec 3 00:19, relayed by user request 202
+R-0345537939 ideas/idea-bank.md: - Added: 2026-12-04.
+R-364fea2d37 ideas/idea-bank.md: - Concept: demo: نكتب موضوع ونشغّل /last30days ونشوف التقرير اللي بيطلعه (Reddit, X, YouTu
+R-a57d5032e7 ideas/idea-bank.md: - Evidence: GitHub Trending #10 on Dec 3 2026; mvanhorn/last30days-skill, MIT, about 79.7K
+R-a6889c1848 ideas/idea-bank.md: - Concept: explainer بسيط بالمشهد: MCP = وصلة بين ال AI والأدوات، Skill = ورقة تعليمات، وإ
+R-e91d04a6f5 ideas/idea-bank.md: - Evidence: n8n added preview support for sharing skills over MCP on Dec 2-3 2026; Anthrop
+R-947d5b0252 ideas/idea-bank.md: - Concept: test: نسأل AI عن اسم مشروع أو بوستر أو تصميم ونشوف الاختيار "المتوسط"، وبعدين ن
+R-7f980bf5c7 ideas/idea-bank.md: - Fit: قبل/بعد مرئي، حل لمشكلة يحسها كل واحد بيستخدم AI.
+R-a554993ebb ideas/idea-bank.md: - Evidence: antialgorithm is an MIT skill with 1.2K GitHub stars that makes the agent name
+R-165e5c26bf ideas/idea-bank.md: - Concept: demo: نديه فيديو تعليمي قصير ونشوف Claude بيستخرج منه خطوات ويطبقها، ونقارن بال
+R-91a2e8df58 ideas/idea-bank.md: - Fit: وعد واضح (بتتفرج وتنسى)، مناسب للطلبة، ونتيجة قابلة للعرض.
+R-596085c079 ideas/idea-bank.md: - Evidence: two free MIT skills: /watch (reads a video as timestamped frames plus transcri
+R-5ed8f1a9c3 ideas/idea-bank.md: - Fit: تعديل بسيط على كل الفيديوهات.
+R-0c8531bc37 ideas/idea-bank.md: - Evidence: Blossom study (Nov 27 2026, 1,107 videos): an original character on screen fro
+R-e860f78c22 ideas/idea-bank.md: - Concept: نجرب paper-reel (mascot بقبعة مختلفة كل مشهد، كابشن بيظهر مع كل كلمة) على موضوع
+R-75ee6a04b7 ideas/idea-bank.md: - Fit: بيتكلم عن "إزاي الفيديو اتعمل"، ولو الستايل مناسب نوفر وقت.
+R-25de716a20 ideas/idea-bank.md: - Evidence: dev.to post Dec 3 2026 by Haider Farooq: free Claude Code skill, 7 scenes from
+R-931926a757 ideas/idea-bank.md: 36. [2026-12-02 run9, from Instagram Reels feed] Series: "إزاي اتخترع...؟" (animated inven
+R-b7cdc096c3 ideas/idea-bank.md: Concept: 30-45 s animated story of how an everyday thing was invented, mascot narrates in 
+R-242984bf4e ideas/idea-bank.md: Evidence: an animated Arabic reel "إزاي اخترعت غسالة الأطباق" by @etsarraf was in his Reel
+R-44163a4843 ideas/idea-bank.md: 37. [2026-12-02 run9, from YouTube home feed] "راتبك بيخلص قبل آخر الشهر؟ خلّي الـ AI يعمل
+R-606141de58 ideas/idea-bank.md: Concept: demo: paste a messy list of monthly expenses into an AI, get a clean budget table
+R-05e3239086 ideas/idea-bank.md: Evidence: an Arabic podcast episode titled "لماذا ينتهي راتبك قبل نهاية الشهر؟" was in his
+R-1376eb6ffa ideas/idea-bank.md: 60. [2026-12-05, from series «جملة واحدة = نتيجة مبهرة»] "تطبيق شغال من جملة"
+R-0cc27d6202 ideas/idea-bank.md: Screen: بنكتب 45 من 60 فيطلع 75% و«جيد جدًا»، وبعدها ضغطة زرار تانية قدام الكاميرا والتطبي
+R-953863e5de ideas/idea-bank.md: Fit: أول ثانية مش شرح، ده تطبيق بيتضغط فعلًا ويرد — مش صورة تطبيق. ده اللي بيمسك 15 ثانية.
+R-1c5f8df385 ideas/idea-bank.md: 62. [2026-12-05, from series «جملة واحدة = نتيجة مبهرة»] "صورة ساكنة تبقى فيديو"
+R-2b0ad24a37 ideas/idea-bank.md: Sentence: «حوّل صورة العلبة دي لفيديو إعلان 6 ثواني، الكاميرا بتلف حوالين العلبة وإضاءة اس
+R-b3be7924ef ideas/idea-bank.md: Screen: صورة علبة ثابتة، وبعدها 6 ثواني كاميرا بتلف حوالين العلبة وإضاءة بتتغير.
+R-2887394303 ideas/idea-bank.md: 50. [2026-12-03 run13, USE BY 2026-12-04] "Veo 3.1 هيتشال من Flow يوم 5 ديسمبر: إيه اللي ب
+R-660ff49465 ideas/idea-bank.md: Fit: خبر بتاريخ نهائي وفيه فعل واضح للمشاهد، لكن للجمهور اللي بيستخدم AI video فقط (نيش).
+R-96c898fe29 ideas/idea-bank.md: Status: USED, marked by user 2026-12-04 (relayed by parent). Do not reuse.
+R-5614242aae ideas/idea-bank.md: - Run 5 (2026-12-01 20:22): public web only (social format roundups, Product Hunt, image-t
+R-72d1f39457 ideas/idea-bank.md: - Note: Accepted/Rejected marks in this file come from the user's review as relayed by the
+R-f2a62fbd85 ideas/idea-bank.md: - Run 6 (2026-12-02 02:20): public web only (AI release digests, Gemini Gems/Notebook, Egy
+R-d850659035 ideas/idea-bank.md: - 2026-12-02 02:59: cadence is now ONE video daily. Pipeline size: 20 accepted ideas = abo
+R-64abe7740e ideas/idea-bank.md: - 2026-12-02 04:57: idea 15 moved to Used. Standing rule: used ideas leave Accepted/Pendin
+R-6f3130494f ideas/idea-bank.md: - Run 7 (2026-12-02 08:22): signed-in read-only: YouTube home (one page) and Instagram Ree
+R-6711a8b940 ideas/idea-bank.md: - Run 8 (2026-12-02 14:22): public web only. Ideas 34-35, both time-sensitive with use-by 
+R-0e93f977a5 ideas/idea-bank.md: - Run 9 (2026-12-02 20:22): signed-in read-only: YouTube home (one page) + Instagram Reels
+R-c432d84582 ideas/idea-bank.md: - 2026-12-03 00:40: ideas 36 and 37 accepted by user (relayed by parent), moved to Accepte
+R-12972ca7c6 ideas/idea-bank.md: - 2026-12-03 00:40: reference-channel study started (abdallah.khraisat); ideas 38-40 added
+R-2d259ac13b ideas/idea-bank.md: - 2026-12-03 01:45: reference-channel schedule recorded (14:10 deep pass daily, other runs
+R-66d903c24a ideas/idea-bank.md: - Run 10 (2026-12-03 02:22): reference-channel glance: abdallah.khraisat profile checked p
+R-01e9967d16 ideas/idea-bank.md: - Run 11 (2026-12-03 08:22): public web only; no signed-in read this run (window slipped, 
+R-bf343f2dd8 ideas/idea-bank.md: - Run 12 (2026-12-03 14:00, deep pass): added reference channels 2 (tiktok meftah.ai) and 
+R-7db7c26795 ideas/idea-bank.md: - 2026-12-03 14:00: user said keep ideas 44-47 in the file (relayed by parent); idea 48 ad
+R-e2053fb16c ideas/idea-bank.md: - Run 12b (2026-12-03 14:22): public web only (Gemini/ChatGPT free-feature news). Idea 49 
+R-c310169069 ideas/idea-bank.md: - Run 13 (2026-12-03 20:24): glance (public): meftah.ai 3,748 followers, no new videos sin
+R-8f086383cb ideas/idea-bank.md: - Run 14 (2026-12-04 02:22): public glance only (no signed-in read, next 08:10). meftah.ai
+R-636269fc39 ideas/idea-bank.md: - Run 15 (2026-12-04 08:23): public glance: meftah.ai 4,120 followers no new video; abdall
+R-aca23e3f07 ideas/idea-bank.md: - 2026-12-04 14:10: per user request (14:00, relayed by parent) added ideas 53-59 from the
+R-cc41a57466 ideas/idea-bank.md: - 2026-12-04 (user, relayed by parent): idea 50 moved from Pending to Used; ideas 53-59 ad
+## belongs to task 'docs', this task is 'package' (75)
+R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
+R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
+R-0fcf85b21c docs/COMPREHENSION.md: python3 tools/rules_quiz.py --grade answers.json # التصحيح (بيكتب out/rules_quiz_evidence.
+R-6c6dd3dfce docs/COMPREHENSION.md: python3 tools/rules_quiz.py --check # البوابة اللي preflight بيعتمد عليها
+R-cc3a063840 docs/COMPREHENSION.md: 1. عدّل السؤال/الإجابة/الـ`quote` في `docs/RULES_QUIZ.json`.
+R-17caa3899f docs/COMPREHENSION.md: 2. `python3 tools/rules_quiz.py --rehash` — بيعيد ربط كل سؤال بملفه الحقيقي ويكتب الهاشات 
+R-9d8297622a docs/COMPREHENSION.md: - الكويز بيثبت إن الـagent **قال** القواعد صح في لحظة، مش إنه هيلتزم بيها ولا إنه بيفهم فع
+R-52b15f3703 docs/RUNBOOK.md: **إزاي بتشتغل الأداة:** الوحدة هي ملف بيانات واحد في مكانه الحقيقي:
+R-44cd8fd24f docs/RUNBOOK.md: python3 tools/preflight.py queue/ai-day1.md --stage pre_publish # حزمة قبل النشر
+R-63999d2d58 docs/RUNBOOK.md: python3 tools/preflight.py published/ai-four-4-lines.md --stage post_publish # حزمة بعد ال
+R-bdc83847cd docs/RUNBOOK.md: python3 tools/preflight.py docs/brief-<slug>.md --stage pre_publish # بريف
+R-5191117cb8 docs/RUNBOOK.md: python3 tools/preflight.py docs/video-stats.md --stage pre_publish # مسار الإحصائيات
+R-264f7d5e8f docs/RUNBOOK.md: python3 tools/preflight.py --list # جدول البوابات
+R-fba0a4f967 docs/RUNBOOK.md: `PASS` / `FAIL` / `N/A`. الـ`N/A` بس لما البوابة ماتخصّش نوع الوحدة أو مرحلتها، والأداة بت
+R-45e8cb8631 docs/RUNBOOK.md: بوابات المراجعة (`RULES-READ`، `POST-PUBLISH-CHECKS`) بتعدّي بس لما `out/review.json` فيه 
+R-bc5de6d0c9 docs/RUNBOOK.md: | # | الخطوة | البوابة |
+R-0ca2eca6c1 docs/RUNBOOK.md: | 3 | جدول المصادر الرسمية فيه لينكات، واللي ما اتأكدش يتقال صراحة. | `BRIEF-SOURCES` |
+R-5ffdde3351 docs/RUNBOOK.md: | 4 | فكرة الهوك (أول ثانية، من غير «أهلاً»). | `BRIEF-HOOK` |
+R-e0c32af0de docs/RUNBOOK.md: | 5 | مراجعة معاني الكلمات (قسم 6). | `WORD-MEANING` |
+R-f44422311b docs/RUNBOOK.md: شكل الملف: [`docs/video-queue-system.md`](video-queue-system.md) §2.
+R-7bfdead36a docs/RUNBOOK.md: | 1 | الفيديو المعتمد بيتحط في `queue/` باسم `<slug>.mp4` + `<slug>.md`، والحالة `جاهز` / 
+R-58b68a5fa6 docs/RUNBOOK.md: | 5 | نص الفريم الأول (اللي بيظهر في أول 0.15 ثانية). | `FIRST-FRAME` |
+R-dc74bb5582 docs/RUNBOOK.md: | 6 | عنوان يوتيوب + بديلين. | `YT-TITLE` |
+R-0eb6227fb4 docs/RUNBOOK.md: | 7 | وصف يوتيوب، وفيه المصادر لو فيه ادعاءات. | `YT-DESC` |
+R-a1ed2a2dff docs/RUNBOOK.md: | 8 | كابشن إنستجرام: أول سطرين هوك، وآخره طلب واضح (احفظ / ابعت). | `IG-CAPTION` |
+R-4d7cfd5dbc docs/RUNBOOK.md: | 10 | تعليق مثبّت مقترح. | `PINNED` |
+R-86656dcf3c docs/RUNBOOK.md: | 12 | فرضية القياس (إيه اللي يعتبر نجاح) + خطوات النشر. | `MEASURE-HYPOTHESIS`، `PUBLISH-
+R-a81dbdd355 docs/RUNBOOK.md: من [`docs/publishing-rule.md`](publishing-rule.md) بالحرف:
+R-4a70e7b366 docs/RUNBOOK.md: 2. **T−30 / T−15 / T−5:** تذكيرات متباعدة، كل واحد بيقول «الموعد بعد X دقيقة، ننشر؟».
+R-e8fa242e28 docs/RUNBOOK.md: | 1 | الحالة `منشور` + تاريخ ووقت النشر + لينك كل منصة في ملف البيانات. | `PUBLISHED-STATE
+R-4ae1a52f6b docs/RUNBOOK.md: | 2 | `git mv queue/<slug>.mp4 published/<slug>.mp4` ونفس الحاجة للـ`.md` — مايتمسحش حاجة.
+R-209c8fb6a9 docs/RUNBOOK.md: | 3 | السجل: التذكيرات ونتيجة الفحص ووقت النشر. | `PUBLISH-LOG` |
+R-9dba126a6a docs/RUNBOOK.md: | 4 | فحص من موبايل حقيقي على المنصتين (النسبة، الوضوح، الكابشن، الغلاف، الرفع بأعلى جودة)
+R-52e974f214 docs/RUNBOOK.md: | 5 | قسم للفيديو في [`docs/video-stats.md`](video-stats.md) فيه يوم وساعة النشر (تعلّم ال
+R-b017fa597f docs/RUNBOOK.md: التفاصيل: [`docs/export-and-post-publish-checks.md`](export-and-post-publish-checks.md) §2
+R-119a4be603 docs/RUNBOOK.md: - **إحصائيات كل فيديو منشور** حسب [`docs/stats-tracking.md`](stats-tracking.md) — والقراءا
+R-4cb4f3a104 docs/RUNBOOK.md: - **دراسة خوارزمية وهوك كل منصة لوحدها** — [`docs/platform-algorithms.md`](platform-algori
+R-c700dab5ba docs/RUNBOOK.md: - **الأفكار** في `ideas/idea-bank.md`، فكرة واحدة في المرة، وبتتعرض لما يُطلب بس.
+R-7fc78a2882 docs/RUNBOOK.md: | وحدة | البوابات |
+R-e75046b28e docs/RUNBOOK.md: | مسح ترند (`trends/<date>.md`) | `SCAN-DATE` (التاريخ مكتوب **جوه** الملف + عنوان لكل منص
+R-79c5fcd7ba docs/RUNBOOK.md: | الإحصائيات (`docs/video-stats.md`) | `STATS-READS` |
+R-caaf426909 docs/RUNBOOK.md: - الأداة بتقيس **وجود الدليل** في الملفات: حقل مكتوب، ملف موجود، هاش متطابق. مش بتقيس إن ا
+R-4c81228cc8 docs/rules-inventory-2026-12-01.md: | الملف | فيه إيه | الحالة |
+R-7eb05a7ec9 docs/rules-inventory-2026-12-01.md: | `docs/content-strategy.md` | 3 أعمدة، قواعد لكل فيديو، الإيقاع، مقاييس النجاح | باقي (ال
+R-624f4b641a docs/rules-inventory-2026-12-01.md: | `docs/platform-algorithms.md`، `hooks-and-algorithm-2026-11-30.md`، `hooks-and-timing-20
+R-b1490dba8e docs/rules-inventory-2026-12-01.md: | `docs/trend-scan-method.md`، `ai-skills-mcp-lane.md`، `trends/`، `skills/find-skills/` |
+R-131e627dde docs/rules-inventory-2026-12-01.md: | `docs/hashtag-method.md` | الهاشتاجات بالتحقق الحي لكل منصة | باقي (حزمة النشر) |
+R-cc960d07ce docs/rules-inventory-2026-12-01.md: | `docs/video-queue-system.md`، `queue/`، `published/` | نظام الفولدرات وملف البيانات والت
+R-6cdf1bb961 docs/rules-inventory-2026-12-01.md: | `docs/video-ratings.md` | سجل التقييمات | باقي |
+R-1be6680862 docs/rules-inventory-2026-12-01.md: | `docs/export-and-post-publish-checks.md` | قسم 1 (قبل التصدير)، 4 (السبب الجذري)، 5 (قوا
+R-60e94d3384 docs/rules-inventory-2026-12-01.md: | `plan/accounts-and-publishing.md`، `plan/posting-times.md` | الحسابات والجدولة والأوقات 
+R-48a502cb68 docs/rules-inventory-2026-12-01.md: | `ideas/idea-bank.md` | بنك الأفكار | باقي (فكرة واحدة في المرة ولما نُطلب) |
+R-9643961f17 docs/rules-inventory-2026-12-01.md: | `scripts/` (9 ملفات سكريبت) | سكريبتات اتكتبت هنا قبل التقسيم | باقي كأرشيف. السكريبتات 
+R-0a9d26a499 docs/rules-inventory-2026-12-01.md: 1. طول الفيديو (README بند 4، content-strategy بند 3).
+R-42b1f86b66 docs/rules-inventory-2026-12-01.md: 3. الكراكتر V5 (README بند 6).
+R-af80fefd5f docs/rules-inventory-2026-12-01.md: 6. مراجعة معاني الكلمات للسكريبت والكلام على الشاشة.
+R-5466118567 docs/rules-inventory-2026-12-01.md: 7. مواصفات التصدير: 8 لـ12 Mbps، BT.709، من الإطارات الأصلية، moov أول الملف، منطقة الأمان
+R-2ec6073edf docs/RUNBOOK.md: **البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `SKILLS-OK`، `SKILLS-APPLIED` (وقت التحضير بس —
+R-e7feca99f4 docs/RUNBOOK.md: | 9 | الوسوم لكل منصة في سطر واحد صريح: `**الوسوم لكل منصة:** يوتيوب: #a #b #c #Shorts — إ
+R-c6fcb4af13 docs/RUNBOOK.md: كل بند تحت ليه إثبات حي في `tools/preflight_selftest.py` (بيشغّل البوابة نفسها على وحدة مؤ
+R-7a41130d96 docs/RUNBOOK.md: | اللي كان بيحصل | اللي بقى |
+R-30c9bb3420 docs/RUNBOOK.md: | `PUBLISH-FILE` كانت بتعدّي لما الماستر مش على الجهاز («اتفحص المكتوب بس») | الغياب = FAI
+R-136a2ce341 docs/RUNBOOK.md: | `COVER-TWO` كانت بتتأكد من اسم الملف بس | المقاس الحقيقي بـ`ffprobe`، واسم غلط على مقاس 
+R-e9efa9e8a5 docs/RUNBOOK.md: | `WORD-MEANING` كانت بتعدّي على كلمة «معاني الكلمات» في الملف | جدول 3 كلمات على الأقل، ك
+R-c9a0d68f4d docs/RUNBOOK.md: | `SCAN-DATE` كانت بتتأكد إن كلمة «يوتيوب» و«إنستجرام» مذكورين في أي مكان | التاريخ جوه ال
+R-eee4f67a56 docs/RUNBOOK.md: | `.claude/skills` مكانش بيتفحص خالص (سجل سكيلز تاني) | السجلين الاتنين بيتفحصوا، وأي مجلد
+R-ac6932b1e9 docs/RUNBOOK.md: اتولدت في `GATE_EPOCH = 2026-12-05`. أي فيديو اتنشر قبل التاريخ ده بياخد `N/A` **بسبب مكتو
+R-1e7168ceae docs/RUNBOOK.md: **إثبات سريع:**
+R-87e1a74c20 docs/RUNBOOK.md: python3 tools/preflight_selftest.py # 17 حالة: كل بوابة اتقفلت بتفشل على الغياب وبتعدّي عل
+R-2cdff1b5e9 docs/RUNBOOK.md: python3 tools/preflight.py trends/YYYY-MM-DD.md --stage pre_publish # مسح ترند
+R-1d15f36bcf docs/RUNBOOK.md: - **مسح ترندات كل 6 ساعات (4 مسحات في اليوم)** — `docs/ROUTINES.md` قسم 2، وكل مسح في `tre
+R-e97ed688d1 docs/RUNBOOK.md: | 9ب | **محاور التنويع الستة** في سطر واحد: `**محاور التنويع:** الهوك: … | الفيجوال: … | ا
+R-beea031a57 docs/RUNBOOK.md: **نوع رابع للوحدة: «أرشيف».** أي ملف جوه `queue/archive/` أو `published/archive/` أو `tren
+R-4749ddb90f docs/RUNBOOK.md: **فحص المشروع كله (5 ديسمبر 2026):** `python3 tools/repo_check.py --units` — بيقارن الحالة
+R-fc04bb5070 docs/RUNBOOK.md: وفهرس القواعد نضيف، وكل وحدة بتعدّي بواباتها). بيطبع كمان عمر آخر مسح ترند.
+## belongs to task 'scan', this task is 'package' (61)
+R-a07c02d11d docs/trend-scan-method.md: **معيار الفكرة:** لو الفيديو خلص والمشاهد ما خدش حاجة يستعملها بكرة، الفكرة برة الخط.
+R-037719afa8 docs/trend-scan-method.md: **التنوع المسموح جوه الخط** (في الشكل والموضوع، مش في الخط نفسه):
+R-775d2a64c7 docs/trend-scan-method.md: | الشكل | إيه ده | مثال |
+R-f4f27999ad docs/trend-scan-method.md: | نصيحة/حيلة | جملة أو خطوة تتعمل دلوقتي | «4 جمل للـAI قبل ما يكتبلك كود» |
+R-857e68123d docs/trend-scan-method.md: | أداة جديدة ووظيفتها | تطبيق نزل وعمل إيه بلغة بسيطة | «الأداة دي بتعمل فيديو من صورة» |
+R-34141435e3 docs/trend-scan-method.md: | تصحيح اعتقاد | «اللي فاكره غلط…» + السبب الحقيقي | «الموبايل مش بايظ» |
+R-9fd77af218 docs/trend-scan-method.md: المسح بيغطي 4 طبقات، وكل مسح بيسجّل المصادر اللي اتقرأت فعلًا واللي ما اتقريتش:
+R-a2464c1ae6 docs/trend-scan-method.md: **أ) المنصات نفسها (ترندات المحتوى):**
+R-606f2709a0 docs/trend-scan-method.md: **ب) إطلاق الأدوات الجديدة:**
+R-a21d0af213 docs/trend-scan-method.md: **ج) المواقع المتخصصة اللي الناس بتدور فيها:**
+R-9bc383c981 docs/trend-scan-method.md: **د) الأرقام اللي عندنا:**
+R-878dcc20d6 docs/trend-scan-method.md: أداء فيديوهاتنا بعد النشر (نسبة اللي عدّوا 3 ثواني، متوسط المشاهدة، الحفظ، الشير) + سجل ال
+R-0291be703b docs/trend-scan-method.md: - أرقام المنصات من مواقع تتبع خارجية مش من المنصة نفسها (إلا لو الرقم مقروء من المنصة).
+R-4c4e47b7d2 docs/trend-scan-method.md: - أي رقم أو ترند ما اتأكدش، بيتكتب «ما اتأكدش» بدل ما نخمّنه.
+R-c195a5253c docs/trend-scan-method.md: 1. **مفيدة النهاردة** — المشاهد يستعملها في يومه، مش «معلومة حلوة».
+R-aa7675a1fc docs/trend-scan-method.md: 2. **قابلة للإثبات** — نقدر نوريها على الشاشة (قبل/بعد، تسجيل شاشة، خطوات حقيقية). لو محتا
+R-38328f6163 docs/trend-scan-method.md: 3. **متعوب عليها** — مش إعادة صياغة لكلام منتشر؛ فيها زاوية أو ترتيب أو مثال خاص بينا.
+R-d52ab0f8ef docs/trend-scan-method.md: 4. **مبنية على التقييمات** — لو الفكرة شبه حاجة واخدة درجة واطية في `docs/video-ratings.md
+R-6e9a457a4e docs/trend-scan-method.md: **الفورمات الأعلى تقييمًا لحد دلوقتي:** «N حاجات جاهزة تتنقل» (4 جمل / 5 أدوات / 3 إعدادات
+R-529e6185f1 docs/trend-scan-method.md: كل مسح بيطلع ملف في `trends/YYYY-MM-DD.md` (أو ملف أفكار منفصل لو المخزن كبر)، وكل فكرة في
+R-8a0a6f8417 docs/trend-scan-method.md: ### <اسم الفكرة>
+R-3d168cc599 docs/trend-scan-method.md: - **الفايدة للمشاهد:** <حاجة يستعملها>
+R-53ea402945 docs/trend-scan-method.md: - **زاوية الإثبات:** <إزاي نوريه على الشاشة>
+R-f685d4deb7 docs/trend-scan-method.md: - **الشكل:** نصيحة / أداة / مقارنة / تصحيح اعتقاد / توفير
+R-fd5ca5b600 docs/trend-scan-method.md: - **الخط:** <جوه الخط / برة الخط وليه>
+R-fa1e115bc9 docs/trend-scan-method.md: **ترتيب الأولوية:** الأداة الجديدة اللي نزلت الأسبوع ده، بعدها الحيلة اللي بتوفر وقت، بعده
+R-fe36f0db72 docs/trend-scan-method.md: - **كل مسح:** أهم 3–5 أفكار بس، مش لستة طويلة.
+R-860d65b562 docs/trend-scan-method.md: - **بعد كل نشر:** الأرقام بتتسجل في ملف الفيديو، واللي اشتغل بيتحول لفورمات متكرر.
+R-b268831c6a docs/trend-scan-method.md: - `docs/hooks-and-timing-2026-11-30.md` — الهوكس والمواعيد.
+R-512fb24a7e docs/trend-scan-method.md: - `docs/video-ratings.md` — التقييمات اللي بتوجّه اختيار الأفكار.
+R-d56ff4e185 docs/trend-scan-method.md: - `docs/video-queue-system.md` — فين بيتحط الفيديو بعد الاعتماد.
+R-8155bdd838 docs/trend-scan-method.md: - `trends/YYYY-MM-DD.md` — سجل المسح.
+R-8a01528ebe docs/trend-study-2026-11-30.md: - الأرقام دي **أنماط** من عينات، مش أرقام رسمية من المنصات. أول أسبوعين على الحساب هي اللي
+R-3356b51c5d docs/trend-study-2026-11-30.md: | الفورمات | وسيط المشاهدات |
+R-336d14a8b6 docs/trend-study-2026-11-30.md: | أنيميشن | 237,800 |
+R-2d73abc635 docs/trend-study-2026-11-30.md: | تصنيفات | 87,200 |
+R-dc3b2982d2 docs/trend-study-2026-11-30.md: | ASMR / مُرضي | 76,700 |
+R-cbaa922881 docs/trend-study-2026-11-30.md: | ستوريتايم | 70,900 |
+R-1db3e2826c docs/trend-study-2026-11-30.md: | لستة | 24,500 |
+R-426cb7ad65 docs/trend-study-2026-11-30.md: | مراجعة | 18,700 |
+R-2e35fe0174 docs/trend-study-2026-11-30.md: | تعليق إخباري | 10,900 |
+R-f49612534d docs/trend-study-2026-11-30.md: | شرح تعليمي | 8,200 |
+R-118e1c4c52 docs/trend-study-2026-11-30.md: | الفورمات | الوسيط |
+R-a137d7d67a docs/trend-study-2026-11-30.md: | أنيمي / كرتون | 45× |
+R-79e417c22d docs/trend-study-2026-11-30.md: | حيوانات مستحيلة / مهجنة | 24.4× |
+R-13a5d3e08b docs/trend-study-2026-11-30.md: | بيبي AI كوميدي | 21.2× |
+R-50283190f9 docs/trend-study-2026-11-30.md: | شخصيات تاريخية بلمسة حديثة | 15× |
+R-5e28b2893b docs/trend-study-2026-11-30.md: | سكتش حياة يومية | 13.3× |
+R-dc848bffb0 docs/trend-study-2026-11-30.md: | ديمو أداة AI | 8.7× |
+R-ba7454b014 docs/trend-study-2026-11-30.md: | ميكرودراما | 8.6× |
+R-09b47ad5e1 docs/trend-study-2026-11-30.md: | سكتش كوميدي بكراكتر AI | 7.7× |
+R-99dd2edeb3 docs/trend-study-2026-11-30.md: وفي عينة تانية: أنيميشن AI = 9.74× مقابل شرح تعليمي AI = 2.78×، وديمو الأداة 4.00×. والاست
+R-1c93ab29f5 docs/trend-study-2026-11-30.md: - "5 مراحل" (5 stages of being…)، "expectation vs reality"، "POV"، "nobody cares what you 
+R-0f40b0cb5a docs/trend-study-2026-11-30.md: - الفورمات دي جاهزة نلبسها محتوى بدل ما نخترع فورمات جديد.
+R-991c750912 docs/trend-study-2026-11-30.md: أعلى مشاهدات مصر آخر 24 ساعة (30 نوفمبر): فيديو كوميدي 28.1 مليون، محتوى ديني/عاطفي 25.3 م
+R-7e574ba325 docs/trend-study-2026-11-30.md: POV (ذروة)، This is your sign (صاعد)، Day 1 vs later (ذروة)، Unpopular opinion (ذروة)، Exp
+R-f7d2a97f8a docs/trend-study-2026-11-30.md: 1. كل فيديو "ليه؟" يبدأ بسؤال غريب + نتيجة على الشاشة، مش بمقدمة.
+R-c543a2fa5c docs/trend-study-2026-11-30.md: 2. المقارنات تتكتب بعنوان "X vs Y" حرفيًا في عنوان يوتيوب.
+R-38e7ecd34e docs/trend-study-2026-11-30.md: 3. عمود الـ AI ياخد فورمات ترند جاهز (5 مراحل / expectation vs reality) بدل شرح.
+R-5481cb1037 docs/trend-study-2026-11-30.md: 4. الطول تحت 30 ثانية.
+R-82530b4a13 docs/trend-study-2026-11-30.md: 5. أي معلومة تتحول لسكتش أو مقارنة، مش درس.
+## belongs to task 'stats', this task is 'package' (55)
+R-978a51410d docs/stats-tracking.md: **مين بيعمل:** الـaccounts agent (المتصفح المسجّل) يقرأ الأرقام ويسلّمها، وهنا بتتسجّل. **
+R-4c3441f6ac docs/stats-tracking.md: - **قراءة مبكرة (أول ٢٤ ساعة تقريبًا):** إشارة أولى — الفيديو اشتغل ولا لأ. كل منصة ليها إ
+R-fa264e560a docs/stats-tracking.md: - **بعدين حسب المنحنى:** طالما الرقم بيكبر بسرعة بنقرأ كل يوم-يومين؛ لما النمو يهدى بنباعد
+R-f8560c1c9b docs/stats-tracking.md: - **قراءة الحسم:** لما النمو يفرمل بوضوح (غالبًا أسبوع لأسبوعين في الشورتس/الريلز) — دي قر
+R-8967ff2e8d docs/stats-tracking.md: - **مقارنة شهرية** على كل المنشور: أعلى/أقل فيديو في الشهر وليه. (بتتقيّم في كل فحص من 12:
+R-68c467bf2e docs/stats-tracking.md: - القراءة الواحدة = فتح لوحة الإحصائيات وتسجيل الأرقام، من غير أي ضغط أو تحديث متكرر.
+R-af80bb5e94 docs/stats-tracking.md: | الرقم | مكانه |
+R-1e3dced499 docs/stats-tracking.md: | المشاهدات | نظرة عامة |
+R-15d3d50d1a docs/stats-tracking.md: | متوسط مدة المشاهدة + نسبة المشاهدة | التفاعل |
+R-58fc4d939d docs/stats-tracking.md: | نسبة اللي كمّلوا vs اللي عدّوا (swiped away) | الاحتفاظ بالجمهور |
+R-7eab53bafa docs/stats-tracking.md: | مصادر الزيارات (Shorts feed / بحث / خارجي) | الوصول |
+R-032fde9adb docs/stats-tracking.md: | مشتركين جداد من الفيديو | نظرة عامة |
+R-acdd228cd6 docs/stats-tracking.md: | الرقم | ملاحظة |
+R-611c2fd416 docs/stats-tracking.md: | المشاهدات (plays) والوصول | الرقم الأساسي |
+R-9d4efcabac docs/stats-tracking.md: | **الإرسالات (sends)** | أهم إشارة عندنا — فرضية النجاح في فيديوهاتنا مبنية عليها |
+R-dae5e904c6 docs/stats-tracking.md: | الحفظ واللايكات والتعليقات | تفاعل |
+R-1aeb1e3a07 docs/stats-tracking.md: | متوسط وقت المشاهدة | جودة الهوك والإيقاع |
+R-50a7e0de1e docs/stats-tracking.md: | متابعين جداد من الريل | نمو |
+R-7020c29d3a docs/stats-tracking.md: - **`docs/video-stats.md`:** قسم لكل فيديو منشور، وجدول فيه صف لكل قراءة (التاريخ، المنصة،
+R-b93cc3ab06 docs/stats-tracking.md: > «وتابع الفيديوهات الي بننشرها وسجل الاوقات الي جابت فيوز اكتر وغير وغيرو عشان تبقا دايما
+R-e47078469d docs/stats-tracking.md: - **وقت النشر بيتسجّل لكل فيديو على كل منصة** (اليوم + الساعة EET) في رأس قسم الفيديو في `
+R-8ed598eb5c docs/stats-tracking.md: - **جدول المواعيد مقابل المشاهدات:** تحت في نفس الملف — صف لكل نشر (الفيديو / المنصة / الي
+R-29c5301efc docs/stats-tracking.md: - الأرقام بتتكتب **زي ما هي**، من غير تجميل.
+R-e35b9f8660 docs/stats-tracking.md: - المقارنة دايمًا بالفيديوهات اللي قبله: «أعلى/أقل من مين، وليه».
+R-95b2256d86 docs/stats-tracking.md: - أي رقم مش متاح في اللوحة بيتكتب «مش متاح» بدل ما يتخمّن.
+R-1fa83a048c docs/video-stats.md: **الفيديوهات المنشورة لحد 5 ديسمبر 2026** (كل واحد له قسم تحت):
+R-000e3ab7b4 docs/video-stats.md: جدول التعلّم: كل نشر بيتسجّل هنا بيومه وساعته على كل منصة، والمشاهدات بتتكتب عند قراءة الح
+R-42e3901f97 docs/video-stats.md: | الفيديو | المنصة | اليوم | الساعة (EET) | المشاهدات عند الحسم |
+R-189fa1b509 docs/video-stats.md: | ai-four | يوتيوب | الاثنين 30 نوفمبر | 21:00 | _بعد قراءة الحسم_ |
+R-f5c9484224 docs/video-stats.md: | ai-four | إنستجرام | الاثنين 30 نوفمبر | 21:00 | _بعد قراءة الحسم_ |
+R-ebf4ae1dba docs/video-stats.md: | التاريخ | الفيديو | المنصة | المشاهدات | متوسط المشاهدة | نسبة الإكمال | إرسالات | حفظ |
+R-9b2c8a6d87 docs/video-stats.md: **سجل المنشور (إيه اللي نزل وإمتى وفين):** `docs/publication-register.md` — ده سجل الأرقام
+R-4244d1ac75 docs/video-stats.md: | الفيديو | الحزمة | نُشر | المنصات |
+R-f447b22b7a docs/video-stats.md: | ai-four («4 جمل للـAI») | `published/ai-four-4-lines.md` | 30 نوفمبر 2026، 21:00 | يوتيو
+R-3e29597d18 docs/video-stats.md: | ai-day1 («توقعت / حصل») | `published/ai-day1.md` | 1 ديسمبر 2026، 21:01 | يوتيوب + إنستج
+R-9b22a6e429 docs/video-stats.md: | veo_retire («Veo 3.1 هيتشال») | `published/veo_retire.md` | 3 ديسمبر 2026، 00:29 | يوتيو
+R-8be155f16f docs/video-stats.md: | mcp-hub («الحل MCP») | `published/mcp-hub.md` | 3 ديسمبر 2026، 21:03 | يوتيوب + إنستجرام
+R-92f311f63c docs/video-stats.md: | claude-5-skills («5 مهارات») | `published/claude-5-skills.md` | 4 ديسمبر 2026، 19:00 | ي
+R-d2de7637a7 docs/video-stats.md: **حالة الأرقام (5 ديسمبر 2026):** الأرقام التفصيلية لكل فيديو **مش مسجلة** هنا لسه — النظا
+R-47cad0d5f6 docs/video-stats.md: والقراءات اللي اتقالت في المحادثة (مشاهدات بالتقريب) مااتسجلتش بالجدول. أول قراءة كاملة لك
+R-986b2ce3b9 docs/video-stats.md: | ai-day1 | يوتيوب | الثلاثاء 1 ديسمبر | 21:01 | _بعد قراءة الحسم_ |
+R-8bc4814110 docs/video-stats.md: | ai-day1 | إنستجرام | الثلاثاء 1 ديسمبر | 21:03 | _بعد قراءة الحسم_ |
+R-58eae8b384 docs/video-stats.md: | veo_retire | يوتيوب | الخميس 3 ديسمبر | 00:34 | _بعد قراءة الحسم_ |
+R-7759550cff docs/video-stats.md: | veo_retire | إنستجرام | الخميس 3 ديسمبر | 00:29 | _بعد قراءة الحسم_ |
+R-1049528aa7 docs/video-stats.md: | mcp-hub | يوتيوب | الخميس 3 ديسمبر | 21:03 | _بعد قراءة الحسم_ |
+R-0608f2a6fc docs/video-stats.md: | mcp-hub | إنستجرام | الخميس 3 ديسمبر | 21:03 | _بعد قراءة الحسم_ |
+R-53ecbe208d docs/video-stats.md: | claude-5-skills | يوتيوب | الجمعة 4 ديسمبر | 19:00 | _بعد قراءة الحسم_ |
+R-86ec26da9f docs/video-stats.md: | claude-5-skills | إنستجرام | الجمعة 4 ديسمبر | 19:04 | _بعد قراءة الحسم_ |
+R-5552d3fcde docs/video-stats.md: | _لسه_ | | | | | | | | | | | |
+R-1f49e10dc5 docs/video-stats.md: - يوتيوب https://youtube.com/shorts/f-TeQUJJM8I — إنستجرام https://www.instagram.com/mesh3
+R-bf29025926 docs/video-stats.md: - يوتيوب https://youtube.com/shorts/mIfeu8iWiQY — إنستجرام https://www.instagram.com/mesh3
+R-bee3b72a45 docs/video-stats.md: - **إيه اللي اتعلمناه:** لسه — محتاج قراءة كاملة.
+R-ce769cad5b docs/video-stats.md: - يوتيوب https://youtube.com/shorts/4TcAqrWGuoo — إنستجرام https://www.instagram.com/mesh3
+R-28f1c7901a docs/video-stats.md: - يوتيوب https://youtube.com/shorts/HgJIDm-mecc — إنستجرام https://www.instagram.com/mesh3
+R-91b3ed4fe9 docs/video-stats.md: - يوتيوب https://youtube.com/shorts/oEF000OfS1I — إنستجرام https://www.instagram.com/reel/
+## belongs to task 'post_publish', this task is 'package' (27)
+R-a84346fcce docs/export-and-post-publish-checks.md: - **اللون:** BT.709 صريح (وسم الملف يتأكد بـffprobe). يوتيوب بيفترض 709 لو غير محدد، لكن a
+R-46234d25bd docs/export-and-post-publish-checks.md: - **الصوت:** AAC-LC، 128 kbps mono (توصية يوتيوب).
+R-477c760fb6 docs/export-and-post-publish-checks.md: - **الملف:** moov في أول الملف، المدة أقل من 3 دقايق.
+R-8393c65865 docs/export-and-post-publish-checks.md: - **المنتصف الآمن:** الجملة والنص والعناصر المهمة في المنتصف. شبكة بروفايل إنستجرام 3:4 بت
+R-b3e6cb9169 docs/export-and-post-publish-checks.md: - **فحص:** `ffprobe` على الملف قبل الرفع، وتسجيل الأبعاد والبت ريت في ملف البيانات.
+R-9e002979eb docs/export-and-post-publish-checks.md: 1. النسبة ملانة الشاشة من غير قص ولا أطراف سودا.
+R-74c04f74f2 docs/export-and-post-publish-checks.md: 2. النص الصغير مقروء، والصورة مش ناعمة (بلور).
+R-0a98627a67 docs/export-and-post-publish-checks.md: 3. الكفر والعنوان والكابشن والهاشتاجات اتحفظوا زي الباكدج (كابشن إنستجرام ما اتحفظش أول مر
+R-98ac739c9f docs/export-and-post-publish-checks.md: 7. أي مشكلة بتتسجل في ملف بيانات الفيديو.
+R-ca7ab2d28e docs/export-and-post-publish-checks.md: - **إنستجرام:** رافع الويب اختار افتراضيًا قص 1:1، فاتخزن الفيديو 720×720 بدل رأسي. **الحل
+R-e212118447 docs/export-and-post-publish-checks.md: - **يوتيوب:** المعالجة كانت سليمة. النعومة جت من التصدير بحوالي 1 Mbps.
+R-fa953896df docs/export-and-post-publish-checks.md: 1. نصدّر دايمًا بـ8 إلى 12 Mbps، ووسم BT.709 صريح، ومن الإطارات الأصلية (مش من نسخة مضغوطة
+R-599745ceb9 docs/export-and-post-publish-checks.md: 2. بعد النشر: نفحص على موبايل حقيقي (النسبة، الوضوح، الكابشن).
+R-51ff5e8ce2 docs/export-and-post-publish-checks.md: 3. على يوتيوب: نستنى معالجة الـHD قبل ما نحكم على الجودة.
+R-9dd0a6e7b6 docs/export-and-post-publish-checks.md: 4. على إنستجرام ويب: القص 9:16 أو Original، والمعاينة كاملة الطول قبل Share، وبعد النشر نت
+R-a06c8403df docs/hashtag-method.md: | **إنستجرام** | **5 هاشتاجات كحد أقصى** للمنشور والريل (من 18 ديسمبر 2025) | الهاشتاجات ب
+R-85ab560108 docs/publishing-quality-per-platform.md: - **إضافة وتعديل:** الكفر بيترفع من الاستوديو (Add from camera roll) قبل النشر، **وبيتغيّر
+R-a6d6f011c3 docs/publishing-rule.md: - **1 ديسمبر 2026:** اتضاف بند «قبل التصدير» وبند «بعد النشر» (فحص من موبايل حقيقي: النسبة
+R-20a0009784 docs/video-queue-system.md: | `published/` | نفس الفيديوهات بعد النشر + ملفات بياناتها | **مايتمسحش** — ده أرشيف الشغل
+R-198348f44a docs/video-queue-system.md: **الحالة:** جاهز | مجدول | منشور | متأجل
+R-11b8fb6589 docs/video-queue-system.md: - **النتيجة (بعد النشر):** مشاهدات IG / YT وملاحظات الوسوم
+R-c7291efa0b docs/video-queue-system.md: 4. بعد النشر: الحالة بتبقى `منشور`، بيتكتب تاريخ ووقت النشر ولينك كل منصة، والملفين بيتنقل
+R-aed40f123d docs/video-queue-system.md: | `ai-four-4-lines` — 4 جمل للـAI قبل ما يكتبلك كود | **منشور** | 9/10 | جاهز ومعتمد (1920
+R-7aa1f9b078 docs/video-queue-system.md: `published/` فيه `ai-four-4-lines` (منشور 30 نوفمبر). بعد كل نشر: نراجع الكابشن على الريل 
+R-a1fbc45a92 docs/video-ratings.md: | 2 | `ai-four-4-lines` — 4 جمل للـAI قبل ما يكتبلك كود | **9/10** | **معتمد** (منشور 30 ن
+R-e2086ea15d docs/video-ratings.md: **الحالة:** **معتمد** — منشور 30 نوفمبر 2026 (في `published/`).
+R-15b391f3c7 docs/publishing-rule.md: - **مراجعة بعد النشر:** بعد ما البوست ينزل مباشرة، نتأكد على النسخة الحيّة: الغلاف المصمّم
+## history / superseded text with no rule left in it (8)
+R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
+R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
+R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
+R-4df713f695 docs/video-ratings.md: **اللي ناقصه (8 مش 9 أو 10):** ما حددش. الفريق كان قاله ملاحظتين قبل التقييم: الخلفية لسه 
+R-8d0e78d9f2 docs/video-ratings.md: **اللي نتجنبه:** تسليم فيديو بخلفية قديمة لما فيه خلفية أحدث معتمدة، وكارت بيفضل فاضي لحظة
+R-22393a6375 plan/accounts-and-publishing.md: 3. مصير حسابه القديم على تيك توك.
+R-d210f6598c ideas/idea-bank.md: 8. [2026-12-01 run2] "Gemini Notebook (NotebookLM سابقا): ذاكر من ملفاتك ببلاش"
+R-2834faad3c docs/video-queue-system.md: - وقت ما فيديو يتمسح أو يتعاد بناؤه: ملفاته القديمة وحزمته بتتشال من `queue/` و`queue/uplo

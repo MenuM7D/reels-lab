@@ -1,0 +1,443 @@
+## belongs to task 'package', this task is 'brief' (211)
+R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
+R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
+R-35d2caa3c3 docs/hashtag-method.md: - **43,702 بوست** (إنستجرام، نوفمبر 2026): عدد الهاشتاجات **مابيفرقش** في اللايكات ولا مشا
+R-a74ba97e93 docs/hashtag-method.md: - **تيك توك، 9,682 فيديو:** 3–5 هاشتاجات موضوعية = **+3%** مشاهدات؛ و#fyp و#foryou و#viral
+R-89725f3605 docs/hashtag-method.md: - **Metricool (24.3 مليون بوست):** البوستات اللي فيها هاشتاجات كتير بتاخد مشاهدات أقل — بس
+R-cae517ec91 docs/hashtag-method.md: - **إنستجرام نفسه** قال من 2023 إن الهاشتاجات مبقتش محرك الاكتشاف الأساسي، والبحث النصي خد
+R-244ba7273b docs/hashtag-method.md: **الخلاصة العملية:** الهاشتاجات **مش** هي اللي بتجيب المشاهدات. اللي بتعمله: بتقول للمنصة 
+R-cdfe5fb035 docs/hashtag-method.md: - **S2 ترند/مجتمع:** هاشتاج الموضوع النشط دلوقتي (يتأكد حجمه وحداثة بوستاته يوم النشر).
+R-3834581edf docs/hashtag-method.md: - **S3 نيش/استخدام:** اللي المشاهد بيدور عليه (`#ذكاء_اصطناعي`، `#برمجة`).
+R-754eb433f9 docs/hashtag-method.md: - **S5 فورمات/سلسلة:** هاشتاج خاص بينا لبناء صفحة سلسلة (زي `#4جمل`)، أو ترند تاني.
+R-b4005f3046 docs/hashtag-method.md: - أول 3 هاشتاجات في الوصف هم الأرجح يظهروا فوق العنوان: مرساة الموضوع + ترند + نيش (نفس من
+R-5867bbb425 docs/hashtag-method.md: - جدول وسوم متجدد: الاسم / اللغة / الحجم التقريبي / آخر فحص / متعلق؟ — في ملاحظات المسح (`
+R-5b36d341fc docs/hashtag-method.md: 9. The Verge — حد الخمسة هاشتاجات على إنستجرام: https://www.theverge.com/news/847739/insta
+R-5aac964c56 docs/hashtag-method.md: 10. Indian Express — نفس الحد (18 ديسمبر 2025): https://indianexpress.com/article/technolo
+R-1518cf3733 docs/hashtag-method.md: 2. **اختبر الوجود والاستخدام على كل منصة لوحدها:**
+R-8cbb817820 docs/hashtag-method.md: - **يوتيوب:** اكتب `#` + الكلمة في البحث/الرفع وشوف الاقتراحات (يوتيوب بيقترح هاشتاجات شائ
+R-82280b882b docs/hashtag-method.md: - **الترند:** راجع قوائم الترند الشهرية (Metricool شهريًا) وشوف لو فيه هاشتاج في مجالك.
+R-84e1d001aa docs/hashtag-method.md: 3. **اختار لكل منصة مجموعة منفصلة:**
+R-00bb1f2eed docs/hashtag-method.md: 5. **سجّل الإثبات** في ملف الفيديو (جدول: الهاشتاج / المنصة / الدور / الحجم / الإثبات / ال
+R-8d37ba8049 docs/hashtag-method.md: - **شرطة سفلية بين الكلمات:** `#ذكاء_اصطناعي`، `#تعلم_البرمجة`.
+R-d6e8ff0cf7 docs/hashtag-method.md: - **من غير تشكيل.**
+R-dbec543c44 docs/hashtag-method.md: - **إملاء واحد:** في كلمات ليها إملاءين (`هاشتاق` / `هاشتاج`). نختار الإملاء اللي الناس بت
+R-f56ae44094 docs/hashtag-method.md: - **الكلمات التقنية بالإنجليزي** زي ما هي (`#ChatGPT`، `#AI`)، لأن دي اللي بتتكتب كده فعلً
+R-e11b39828a docs/hashtag-method.md: **إزاي:** من متصفح داخل حساب المشروع، مرة واحدة بس (من غير تكرار تحديث): صفحة بحث الهاشتاج
+R-13e3ff9df2 docs/hashtag-method.md: **النتيجة:**
+R-8202fc8ba4 docs/hashtag-method.md: | الهاشتاج | المنصة | اللي شفناه | الحكم |
+R-4904619cff docs/hashtag-method.md: | #شغل | إنستجرام | إعلانات وظائف وخدمات بلغات مختلطة | ❌ مش متعلق — اتشال |
+R-483073bff4 docs/hashtag-method.md: - **الحجم الكبير مش دليل.** `#مصر` أكبر هاشتاج في القايمة، واتشال لأنه مش بيوصف الفيديو.
+R-a0f2429fb8 docs/hashtag-method.md: - **الهاشتاج حي ≠ الهاشتاج مفيد.** `#ذكاء_اصطناعي` على يوتيوب ملوث بأغاني AI؛ سِبناه لأنه 
+R-ffd0ca448c docs/hashtag-method.md: - **الخمسة مش هدف.** استخدمنا 4 في فيديو ai_day1 لأن الخانة الخامسة مكانش ليها هاشتاج متحق
+R-9bbc58cac7 docs/hashtag-method.md: - **التحقق بيتعمل قبل النشر مش بعديه**، وبيتسجل في ملف الفيديو بتاريخه.
+R-9778015c38 docs/hashtag-method.md: - ❌ قوائم طويلة منسوخة (30 هاشتاج) — إنستجرام أصلاً بيمنعها من ديسمبر 2025.
+R-9991b75a00 docs/hashtag-method.md: - ❌ نفس القائمة على كل فيديو — المنصة بتشوف التكرار، والفيديو مش بيستفيد.
+R-5bdb270081 docs/hashtag-method.md: - ❌ أكتر من 60 هاشتاج على يوتيوب — كلهم بيبقوا لاغيين.
+R-48ad426141 docs/hashtag-method.md: ## الوسوم (متدراسة لكل منصة)
+R-041830e75d docs/hashtag-method.md: ### يوتيوب (3 فوق العنوان + #Shorts)
+R-f0c88b3cf7 docs/hashtag-method.md: | الهاشتاج | الدور | الإثبات (تاريخ) |
+R-108f3f3484 docs/hashtag-method.md: ...
+R-49a8353028 docs/hashtag-method.md: ### إنستجرام (5 كحد أقصى)
+R-f30c8d521e docs/hashtag-method.md: - `docs/publishing-rule.md` — حزمة النشر الكاملة (الهاشتاجات جزء منها).
+R-a46fbaad65 docs/hashtag-method.md: - `docs/video-queue-system.md` — شكل ملف بيانات الفيديو.
+R-02051801d4 docs/hashtag-method.md: - `docs/hooks-and-timing-2026-11-30.md` — الهوكس والمواعيد.
+R-d8c7b015dd docs/hashtag-method.md: 1. YouTube Help — Find playlists & videos using hashtags: https://support.google.com/youtu
+R-ee3aae7e19 docs/hashtag-method.md: 2. Digital Trends، 19 ديسمبر 2025 — Instagram now limits you to five hashtags per post: ht
+R-7e0cee663e docs/hashtag-method.md: 3. StoriesFly، 14 نوفمبر 2026 — Instagram's 5-Hashtag Limit: What 43,702 Posts Show: https
+R-13ebba3200 docs/hashtag-method.md: 4. Hashtag Tools، «State of Hashtags 2026» (تحديث 5 أكتوبر 2026): https://hashtagtools.io/
+R-ea5b7c0619 docs/hashtag-method.md: 5. Metricool، «Trending Hashtags on Instagram: June 2026»: https://metricool.com/hashtags-
+R-07a03746ab docs/publishing-quality-per-platform.md: - **الطول:** لحد 3 دقايق. أي Short فوق دقيقة وعليه copyright claim بيتحجب عالميًا (موجود ف
+R-0f104291f3 docs/publishing-quality-per-platform.md: - **حدود عامة للحسابات الموثّقة:** ملفات كبيرة جدًا مقبولة (الحد العام ليوتيوب 256 جيجا أو
+R-1a0e5d1344 docs/publishing-quality-per-platform.md: - **تغيّر رسمي مهم (24 يوليو 2026):** يوتيوب فعّلت الثامبنيل المخصص للشورتس. الحسابات المو
+R-66060c444d docs/publishing-quality-per-platform.md: - **المواصفات الرسمية:** 9:16، الأفضل 2160×3840، الحد الأدنى للارتفاع 640px، JPG أو PNG، ل
+R-d1bbc033f5 docs/publishing-quality-per-platform.md: - **تنبيه:** على الكمبيوتر بس (Studio ويب)، مش من الموبايل. يعني الكفر المخصص خطوة ديسكتوب
+R-c1da39f649 docs/publishing-quality-per-platform.md: - **العنوان:** 100 حرف كحد أقصى. **الوصف:** 5000 حرف. (توثيق يوتيوب العام؛ نكتب العنوان في
+R-da6fd264c7 docs/publishing-quality-per-platform.md: - **النسبة:** 9:16 موصى بيها رسميًا؛ نسب تانية بتترفع بس بتتقص أو تتعرض بأشرطة.
+R-3b0ed92745 docs/publishing-quality-per-platform.md: - **قاعدتنا:** كفر مصمم (مش فريم من الفيديو)، عنوان 3–5 كلمات كبار في المنتصف، ونفس القالب
+R-f19a7bf9b9 docs/publishing-quality-per-platform.md: - **الكابشن:** 2200 حرف كحد أقصى (حد صلب من توثيق Meta). التوصية العملية: أول سطر هو اللي 
+R-298ff282b3 docs/publishing-quality-per-platform.md: - **الهاشتاجات:** قاعدتنا الحالية (لحد 5 متحقق منها) متوافقة مع توجيه إنستجرام الحالي لتقل
+R-7caa200c85 docs/publishing-quality-per-platform.md: 1. الكفر المخصص اترفع وظاهر صح على المنصتين (يوتيوب: من Studio بعد الرفع؛ إنستجرام: قبل Sh
+R-a50c9f9d7d docs/publishing-quality-per-platform.md: 2. الكفر على شبكة إنستجرام مقروء من غير ما العنوان يتقص (فحص من البروفايل).
+R-32a0d30f5e docs/publishing-quality-per-platform.md: 3. العنوان والكابشن والهاشتاجات محفوظين زي الباكدج (اتأكدنا إن كابشن إنستجرام ممكن ما يتحف
+R-98d95e6dc6 docs/publishing-quality-per-platform.md: - أرقام قص الشبكة والمناطق الآمنة في إنستجرام كلها من مصادر ثانوية (إنستجرام مش ناشرة أرقا
+R-9f93e456d1 docs/publishing-quality-per-platform.md: 1. YouTube Blog — ثامبنيل مخصص للشورتس (24 يوليو 2026): https://blog.youtube/news-and-even
+R-f148864042 docs/publishing-quality-per-platform.md: 2. YouTube Help — Add custom thumbnails (شروط الشورتس: موثّق، Studio ديسكتوب، المواصفات): 
+R-403ea1e7c2 docs/publishing-quality-per-platform.md: 3. Meta API specs مجمّعة ومتحقق منها (11–12 نوفمبر 2026): https://www.thecontentpilotai.co
+R-437b061859 docs/publishing-quality-per-platform.md: 4. كفر الريل وقص الشبكة 3:4 (ثانوي، أكتوبر 2026): https://profilegridmaker.com/instagram-r
+R-8830ee796c docs/publishing-rule.md: **تنطبق على:** كل نشر على يوتيوب وإنستجرام في مشروع السوشيال ميديا.
+R-85742e4903 docs/publishing-rule.md: 2. **لو مردش، بنفكّره — مش مرة واحدة.** قبل الموعد بنبعت **تذكيرات متباعدة**: سؤال أول عند
+R-b3269fc8b1 docs/publishing-rule.md: - **فحص الجودة عدّى:** الصوت مسموع ونضيف، الكلام مفهوم من غير تشويش، الترجمات/الكابشن مظبو
+R-57de38398a docs/publishing-rule.md: 2. **نص الفريم الأول** — اللي بيظهر في أول 0.15 ثانية جوه الفيديو نفسه.
+R-8c512ba725 docs/publishing-rule.md: 3. **عنوان يوتيوب** + بديلين.
+R-2cee425d48 docs/publishing-rule.md: 4. **وصف يوتيوب** (فيه المصادر لو الفيديو فيه ادعاءات).
+R-c60d08ec61 docs/publishing-rule.md: 5. **كابشن إنستجرام** (أول سطرين هما الهوك، وفي آخره طلب واضح: احفظ / ابعت).
+R-0aa2ebaa51 docs/publishing-rule.md: 7. **تعليق مثبّت** مقترح (سؤال بيحرّك الكومنتات).
+R-5a660752e3 docs/publishing-rule.md: **إزاي بنطبقها:**
+R-893d7d1454 docs/publishing-rule.md: 1. اكتب الكلمة ومعناها اللي إحنا قاصدينه في سطر واحد.
+R-98d1e12195 docs/publishing-rule.md: - الغلاف الأول كان فيه كلمتين حسّ إنهم بيدّوا نفس المعنى، فطلب توضيح.
+R-6a36d11a98 docs/publishing-rule.md: - التجهيز: السكريبت، الصوت، المونتاج، الفحوصات، الرفع كـdraft أو scheduled.
+R-1da434411b docs/publishing-rule.md: - **اللي مش أوتوماتيك:** لحظة النشر نفسها — لسه بتمر على سؤال + تذكيرات + فحص جودة قبل ما 
+R-772bf33484 docs/publishing-rule.md: - **30 نوفمبر 2026، 17:47:** اتأكد إن «توقعت / حصل» في غلاف ai_day1 معتمدين زي ما هما؛ الم
+R-11f59f166e docs/publishing-rule.md: - **30 نوفمبر 2026، 17:45:** اتضافت «مراجعة معاني الكلمات» كخطوة ثابتة (بند 8 في حزمة النش
+R-b63303edab docs/publishing-rule.md: - **30 نوفمبر 2026، 17:00:** اتضافت «حزمة النشر الكاملة» كخطوة ثابتة قبل أي نشر.
+R-7c364fbdb0 docs/video-queue-system.md: - **اتقيّم واتقبل** → بيتحط في `queue/` مع ملف بياناته، وبيتكتب في `docs/video-ratings.md`
+R-c25d5784cf docs/video-queue-system.md: - **اتقيّم بس اتشال** → **مايتحطش هنا**، بس بيتكتب في `docs/video-ratings.md` بحالة «مش مع
+R-bea2dfb082 docs/video-queue-system.md: - **ما اتقيّمش** → مايتحطش هنا؛ الفيديو اللي لسه شغال أو بيتعدل بيتخزن برة المشروع عند الل
+R-e08d48c7b8 docs/video-queue-system.md: **الفرق باختصار:** السجل (`video-ratings.md`) = كل اللي اتقيّم، بحالته. الفولدرين (`queue/
+R-35bb1e8b69 docs/video-queue-system.md: | `queue/` | الفيديوهات المعتمدة اللي مستنية ميعاد النشر + ملف بيانات لكل واحد | الفيديو ب
+R-b8d7f3ceb8 docs/video-queue-system.md: git mv queue/ai-four-4-lines.mp4 published/ai-four-4-lines.mp4
+R-6a507554ac docs/video-queue-system.md: git mv queue/ai-four-4-lines.md published/ai-four-4-lines.md
+R-50ce0abe4e docs/video-queue-system.md: **`slug`:** حروف لاتينية صغيرة وأرقام وشرطات، بيوصف الموضوع: `ai-four-lines`، `battery-win
+R-cf1cabd1d9 docs/video-queue-system.md: كل فيديو ليه ملف `.md` بنفس الاسم. الحقول الأساسية:
+R-87f393d7ff docs/video-queue-system.md: # فيديو — <العنوان>
+R-f6a53a6b38 docs/video-queue-system.md: **المنصات:** يوتيوب (Shorts) + إنستجرام (Reels)
+R-ec208b243a docs/video-queue-system.md: **الموعد المقترح:** <اليوم> <التاريخ> <الوقت> بتوقيت القاهرة (مؤكد / مش مؤكد)
+R-71e91edc52 docs/video-queue-system.md: **السكريبت:** scripts/<ملف السكريبت>.md
+R-e4c4057fec docs/video-queue-system.md: ## حزمة النشر
+R-9cfaa4c91a docs/video-queue-system.md: - **نص الفريم الأول:** <النص اللي بيظهر في أول 0.15 ثانية>
+R-35fe9dcead docs/video-queue-system.md: - **تعليق مثبّت:** <سؤال مقترح>
+R-8a06612c44 docs/video-queue-system.md: ## عنوان يوتيوب
+R-329db6287e docs/video-queue-system.md: <العنوان الأساسي> + بدائل
+R-af4e955d12 docs/video-queue-system.md: ## الفريم الأول / الغلاف
+R-8f5781e9ef docs/video-queue-system.md: <وصف>
+R-8eb4448574 docs/video-queue-system.md: ## كابشن إنستجرام
+R-cbc3f9e826 docs/video-queue-system.md: <نص جاهز للنسخ>
+R-8ba22507df docs/video-queue-system.md: ## كابشن يوتيوب (الوصف)
+R-f6099b7645 docs/video-queue-system.md: <نص جاهز للنسخ + المصادر>
+R-377068f5df docs/video-queue-system.md: ## الوسوم (نظام الخانات — `docs/hashtag-method.md` قسم 1.5)
+R-caedbe33d6 docs/video-queue-system.md: - **يوتيوب (أول 3 في الوصف هم الظاهرين):** #__ #__ #__ (+ زيادة اختيارية لحد 5–8 إجمالي)
+R-654cbc3f2a docs/video-queue-system.md: - **اتفحص في (تاريخ):** الحجم وملاحظة أحدث البوستات لكل وسم
+R-215625b77b docs/video-queue-system.md: ## فرضية القياس
+R-b7fca88c76 docs/video-queue-system.md: <إيه اللي يعتبر نجاح>
+R-dd2911afb2 docs/video-queue-system.md: ## خطوات النشر
+R-1c6569aecb docs/video-queue-system.md: <سؤال T−60 + تذكيرات + فحص جودة + النشر + النقل>
+R-8b1b6e8f00 docs/video-queue-system.md: ## سجل
+R-6138c8ffd9 docs/video-queue-system.md: **قواعد الملف:**
+R-5acf3f4f0b docs/video-queue-system.md: - العنوان والكابشن والوسوم بيتكتبوا **قبل** سؤال النشر، عشان لو وافق على طول يبقى كل حاجة 
+R-d8ea8a418a docs/video-queue-system.md: - الفيديو الواحد ~9 ميجا، وبـ4–5 في الأسبوع المجلد بيكبر بسرعة (شهر ≈ 150–180 ميجا).
+R-6dccdabbb3 docs/video-queue-system.md: `docs/publishing-rule.md` بتحكم **لحظة النشر**، والنظام ده بيحكم **مكان الفيديو قبل وبعد**
+R-2f89b7c45f docs/video-queue-system.md: 1. الفيديو بيتعتمد → بيتحط في `queue/` مع ملف بياناته، حالته `جاهز`.
+R-82f7d8bc00 docs/video-queue-system.md: | الفيديو | الحالة | التقييم | الغلاف | الميعاد المقترح |
+R-0fd748a367 docs/video-queue-system.md: | `ai-day1` — توقعت إن الـAI هيخلص شغلي / اللي حصل فعلاً | جاهز | 8/10 | جاهز ومعتمد (1920
+R-a6f880aec8 docs/video-ratings.md: 1. **السجل = كل فيديو اتقيّم، معتمَد أو لأ.** الفيديو اللي أخد درجة واتشال بيفضل هنا بحالت
+R-e660114392 docs/video-ratings.md: | الدرجة | معناها |
+R-b2202bdc07 docs/video-ratings.md: | **9–10** | جاهز ومريح له، بيستحق المشاهدة. الفورمات والتنفيذ يتكرر. |
+R-e5b4cc6042 docs/video-ratings.md: | **7–8** | مقبول بس فيه حاجات محتاجة تظبيط (تنفيذ أو فكرة). |
+R-68bbc3e0c5 docs/video-ratings.md: | **5–6** | ناقص. مايتنشرش زي ما هو. |
+R-370052c267 docs/video-ratings.md: | **أقل من 5** | يتشال ويتبدل. |
+R-4055ec8676 docs/video-ratings.md: | # | الفيديو | الدرجة | الحالة | التاريخ |
+R-00bcb63b2b docs/video-ratings.md: | 1 | `doorway` — تأثير الباب | **7/10** | **مش معتمد** (اتشال) | 30 نوفمبر 2026 |
+R-61a47ea58b docs/video-ratings.md: | 3 | `ai-day1` — توقعت إن الـAI هيخلص شغلي / اللي حصل فعلاً | **8/10** | **معتمد** (في `q
+R-7d7b3cbbab docs/video-ratings.md: **كلامه بالحرف:**
+R-076db04aae docs/video-ratings.md: - «كويس 7/10» (واتساب 15:57)
+R-7183ae26ad docs/video-ratings.md: - «الخلفيه وكدا م احترافيه اوي وبعض الحاجات محتاجه تظبيط بس» (واتساب 16:01)
+R-7f4ecf8ffe docs/video-ratings.md: - «هنستثني بتاع الباب لانو حاسس فكرتو م عامليه» (واتساب 16:28) — يعني حاسس إن الفكرة مش عا
+R-213cb48574 docs/video-ratings.md: **الحالة:** **مش معتمد** — اتشال من خطة النشر. مايتحطش في `queue/`.
+R-a0a73ce7ed docs/video-ratings.md: **اللي نزّل الدرجة:**
+R-ef45727f7b docs/video-ratings.md: 1. **الخلفية مش احترافية كفاية** — ناقصة عمق وإضاءة وتفاصيل.
+R-4f69edb7b3 docs/video-ratings.md: 2. **بعض الحاجات محتاجة تظبيط** — تفاصيل بصرية صغيرة.
+R-2218d79374 docs/video-ratings.md: **اللي نتجنبه بعد كده:**
+R-af324fd671 docs/video-ratings.md: - ❌ خلفية سادة من غير عمق ولا إضاءة ولا تفاصيل.
+R-b42e616d12 docs/video-ratings.md: - ❌ عرض الفيديو قبل مراجعة التفاصيل الصغيرة (محاذاة، أحجام، عناصر ناقصة).
+R-93b23977b6 docs/video-ratings.md: - ❌ فكرة «حلوة» بس مش بتخص المشاهد العادي — قبل أي سكريبت نسأل: الفكرة دي بتخص مين بالظبط؟
+R-1fd7e06ed4 docs/video-ratings.md: **كلامه بالحرف:** «فيديو الـ4 جمل دا بيرفكت حرفيا وفعلا يستحق المشاهده جدا وتقيمي لي 9/10 
+R-ecb7b78bbf docs/video-ratings.md: **اللي عجبه:**
+R-762e11f847 docs/video-ratings.md: - **الفكرة عملية ومباشرة:** 4 جمل جاهزة تتنقل زي ما هي، والفايدة واضحة من غير مقدمات.
+R-5c1bfea119 docs/video-ratings.md: - **القيمة محسوسة:** «فعلا يستحق المشاهدة» — المشاهد بيطلع بحاجة يستخدمها.
+R-5981d277a5 docs/video-ratings.md: - **التنفيذ نضيف:** الإنترو والأوتر بتوعنا، الصوت بالمعدل المعتمد، والشكل العام عجبه.
+R-4a41655a7f docs/video-ratings.md: **اللي ناقصه (9 مش 10):** ما حددش حاجة ناقصة. لو قال، بيتكتب هنا.
+R-ed86c99906 docs/video-ratings.md: **اللي نكرره:**
+R-268878d4e1 docs/video-ratings.md: - ✅ **فورمات «N حاجات جاهزة تتنقل»** (4 جمل، 5 أدوات، 3 إعدادات) — أعلى درجة لحد دلوقتي.
+R-5b47fafc4d docs/video-ratings.md: - ✅ فايدة في أول ثانية، من غير مقدمات ولا كارت عنوان.
+R-11d65112e9 docs/video-ratings.md: - ✅ خلفية غنية + إنترو/أوتر ثابتين + الصوت المعتمد.
+R-74d21e092e docs/video-ratings.md: - ✅ المصادر الرسمية تحت الفيديو.
+R-89e3d77c1b docs/video-ratings.md: **كلامه بالحرف:** «بيرفكت 8/10 عاش اوي بجد تحسن كبير ف الشغل» (واتساب 16:58).
+R-270deb247b docs/video-ratings.md: **الحالة:** **معتمد** — في `queue/` مستني ميعاد النشر.
+R-7f2dcdfaf0 docs/video-ratings.md: - **تحسّن كبير في الشغل** — قالها صريح، وده أهم من الدرجة نفسها.
+R-d58ee62f7e docs/video-ratings.md: - **إصلاح القطع:** الإيد اللي كانت بتتقطع في المشهد الأخير اتصلحت، والكاراكتر اتحرك لليمين
+R-d164b528ab docs/video-ratings.md: - **الإنترو والأوتر** بتوعنا اتركبوا عليه، والصوت اتظبط بالطريقة المعتمدة.
+R-5641ac2d92 docs/video-ratings.md: - ✅ **الإصلاح الجذري مش الترقيع:** لما اتصلح القطع، اتحرك الكاراكتر في **كل** المشاهد واتع
+R-69e60d0ba0 docs/video-ratings.md: - ✅ **فحص كل الفريمات** قبل العرض (مش عيّنة) — قال «تحسن كبير» على نسخة اتفحصت فريم فريم.
+R-354c8c5bba docs/video-ratings.md: - ✅ الإنترو/الأوتر الثابتين + الصوت المعتمد على أي فيديو جديد.
+R-5514ce55c2 docs/video-ratings.md: 1. **قبل كتابة أي سكريبت:** اقرأ السجل كله، مش اللي معتمد بس. الفيديو اللي أخد درجة واطية 
+R-4cde27bafd docs/video-ratings.md: - `docs/video-queue-system.md` — نظام `queue/` و`published/` (المعتمد بس) وشكل ملف البيانا
+R-151c60440e docs/video-ratings.md: - `docs/trend-scan-method.md` — طريقة مسح الترندات وفلتر الأفكار.
+R-b11a452d3d docs/video-ratings.md: - `queue/<slug>.md` — ملف بيانات كل فيديو معتمد، فيه التقييم ونتيجة فحص الجودة.
+R-47f4d949a0 plan/accounts-and-publishing.md: | المنصة | المطلوب | ملاحظات |
+R-1fb8775e8a plan/accounts-and-publishing.md: | تيك توك | حساب جديد | تسجيل بإيميل أو رقم + كود تحقق |
+R-2d566a02a1 plan/accounts-and-publishing.md: | يوتيوب | حساب جوجل جديد = قناة | كود تحقق على الموبايل |
+R-b65bba16b3 plan/accounts-and-publishing.md: | إنستجرام | حساب جديد | يتحول لـ Business/Creator، ويتوصل بصفحة فيسبوك |
+R-130f2dd03d plan/accounts-and-publishing.md: | فيسبوك | صفحة (Page) من بروفايله الشخصي | ميتا مش بتحب البروفايلات الوهمية |
+R-d8b424e7e3 plan/accounts-and-publishing.md: - صورة من الكراكتر (نفس الصورة على الأربعة).
+R-b39c7d2961 plan/accounts-and-publishing.md: - نفس الهاندل على الأربع (لسه مستنيين اختياره).
+R-319380e304 plan/accounts-and-publishing.md: - بايو واحد قصير + لينك واحد.
+R-48e50b1693 plan/accounts-and-publishing.md: - الاسم الظاهر ثابت عشان البحث.
+R-f22e0d501b plan/accounts-and-publishing.md: - **الطريق العملي:** جدولة من لوحات المنصات نفسها من المتصفح:
+R-4cdc46302d plan/accounts-and-publishing.md: - تيك توك ستوديو (ديسكتوب) — لحد 10 أيام.
+R-0d08891758 plan/accounts-and-publishing.md: - Meta Business Suite (ديسكتوب) — إنستجرام + فيسبوك.
+R-0b1b056556 plan/accounts-and-publishing.md: - YouTube Studio — جدولة النشر.
+R-465d967306 plan/accounts-and-publishing.md: - النشر بيحصل تلقائي في الميعاد، والمتابعة (تحليل الأرقام) بعد 48 ساعة من كل بوست.
+R-73e761b6e2 plan/accounts-and-publishing.md: 2. كابشن مختلف لكل منصة + 3–5 هاشتاجات مرتبطة بالمحتوى.
+R-fc58dad25e plan/accounts-and-publishing.md: 4. فحص الشاشة: الكابشن مش مغطي وش الكراكتر، والكلام مفهوم بدون صوت.
+R-cc7ebb3ce6 plan/accounts-and-publishing.md: 1. الهاندل الموحد.
+R-078408eb53 plan/accounts-and-publishing.md: 2. الإيميل والرقم.
+R-5d01e50501 plan/posting-times.md: | المنصة | الوقت (بتوقيت مصر) | ملاحظة |
+R-67ae77bf36 plan/posting-times.md: | تيك توك | 7–11 مساءً + بعد نص الليل | أعلى نشاط للمراهقين والشباب |
+R-bf28ed69f2 plan/posting-times.md: | إنستجرام ريلز | 1–3 ظهرًا و8–11 مساءً | المساء أقوى للريلز |
+R-69b1149a0d plan/posting-times.md: | فيسبوك ريلز | 12–2 ظهرًا و8–10 مساءً | جمهور أكبر سنًا، تفاعل نهاري كويس |
+R-ee694ab635 plan/posting-times.md: | يوتيوب شورتس | 6–8 مساءً | قبل الذروة، عشان التوصية تلحق |
+R-da70e86165 plan/posting-times.md: - الجمعة والسبت أقوى أيام في مصر والخليج (الأسبوع مختلف عن دراسات الغرب).
+R-c7ad3e0ff9 plan/posting-times.md: - الأحد–الخميس: التركيز على المساء.
+R-5340791b7e plan/posting-times.md: - الاثنين صباحًا أضعف وقت للنشر.
+R-20cb3d1512 plan/posting-times.md: - كل فيديو يتنشر في نفس الوقت على كل منصة عشان المقارنة تبقى عادلة.
+R-e5ef88de7b plan/posting-times.md: - 3 نوافذ اختبار: 2 ظهرًا، 8 مساءً، 11 مساءً — كل نافذة مرتين على الأقل قبل الحكم.
+R-b1b65b1641 plan/posting-times.md: - بعد 14 يوم: نختار نافذتين لكل منصة ونثبت عليهم.
+R-44e87882af plan/posting-times.md: - يوتيوب: الجدولة من YouTube Studio قبل الميعاد بساعتين على الأقل.
+R-60837d7066 plan/posting-times.md: - إنستجرام: الجدولة من Meta Business Suite (ديسكتوب) أو من التطبيق.
+R-a652ddb3fa plan/posting-times.md: - تيك توك: الجدولة من TikTok Studio (ديسكتوب) لحد 10 أيام لقدام.
+R-e86f94d878 plan/posting-times.md: - فيسبوك: من Meta Business Suite على الصفحة.
+R-be2efb8385 docs/publishing-rule.md: 6. **الوسوم** لكل منصة، في سطر واحد صريح (البوابة `HASHTAGS` بتقرا السطر ده): `**الوسوم لك
+R-15b7f489d6 docs/publishing-rule.md: **التطبيق:**
+R-2da4b1cc40 docs/publishing-rule.md: 1. الغلاف بيتبنى من أسست المشروع (الكراكتر، اللوجوهات الرسمية للي اتذكر في الفيديو، الخطوط
+R-0fb63d7617 docs/publishing-rule.md: 2. النص على الغلاف من هوك الفيديو المعتمد، وكل كلمة فيها بتعدّي مراجعة معاني الكلمات زي با
+R-3d3b3dc42d docs/publishing-rule.md: - أي agent بينشر على يوتيوب أو إنستجرام بيستخدم **المتصفح المحفوظ (saving browser)** اللي 
+R-92c015a868 docs/publishing-rule.md: - البوابة `PUBLISH-SESSION` في `tools/preflight.py` بتفحص إن حزمة النشر مكتوب فيها سطر جلس
+R-064ac6629d docs/publishing-rule.md: - حادثة 4 ديسمبر: ريل «5 مهارات» اتنشر من نسخة النقل (2.9 Mbps) وطلع ضعيف، والماستر 10 Mbp
+R-07c2f5a864 docs/publishing-rule.md: - لو الماستر أكبر من حد رسالة الشات: يتبعت أجزاء (قص بدون إعادة ترميز، كل جزء تحت 20 ميجا)
+R-a03ca534f6 docs/publishing-rule.md: - **سجل الحادثة (4 ديسمبر 2026):** ريل «5 مهارات» اتنشر من نسخة النقل الصغيرة (2.9 Mbps، 2
+R-a303f85faf docs/video-queue-system.md: - **ملف النشر هو الماستر 60fps بأعلى جودة (8 Mbps على الأقل)، ومايتنشرش من نسخة upload الص
+R-33b2fe6f70 docs/video-ratings.md: - اعتمد السكريبت بتعديله بنفسه وإرساله (04:27) وسجّل الصوت بنفسه.
+R-c02b16c82d docs/video-ratings.md: - اعتمد معاينة الصوت v4 ونسخة IG النهائية (05:54)، وبعدين أكد إن فيديو IG «نهائي» (06:52) 
+R-e2735350b9 docs/video-ratings.md: **نقاط اتعلمناها أثناء الشغل (مسجلة بالتفصيل في m7d-character):**
+R-8e75efe975 docs/publishing-rule.md: 7ب. **محاور التنويع** الستة في سطر واحد (`docs/variety-rule.md`) — بوابة `VARIETY-DIFF`.
+## belongs to task 'docs', this task is 'brief' (75)
+R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
+R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
+R-0fcf85b21c docs/COMPREHENSION.md: python3 tools/rules_quiz.py --grade answers.json # التصحيح (بيكتب out/rules_quiz_evidence.
+R-6c6dd3dfce docs/COMPREHENSION.md: python3 tools/rules_quiz.py --check # البوابة اللي preflight بيعتمد عليها
+R-cc3a063840 docs/COMPREHENSION.md: 1. عدّل السؤال/الإجابة/الـ`quote` في `docs/RULES_QUIZ.json`.
+R-17caa3899f docs/COMPREHENSION.md: 2. `python3 tools/rules_quiz.py --rehash` — بيعيد ربط كل سؤال بملفه الحقيقي ويكتب الهاشات 
+R-9d8297622a docs/COMPREHENSION.md: - الكويز بيثبت إن الـagent **قال** القواعد صح في لحظة، مش إنه هيلتزم بيها ولا إنه بيفهم فع
+R-52b15f3703 docs/RUNBOOK.md: **إزاي بتشتغل الأداة:** الوحدة هي ملف بيانات واحد في مكانه الحقيقي:
+R-44cd8fd24f docs/RUNBOOK.md: python3 tools/preflight.py queue/ai-day1.md --stage pre_publish # حزمة قبل النشر
+R-63999d2d58 docs/RUNBOOK.md: python3 tools/preflight.py published/ai-four-4-lines.md --stage post_publish # حزمة بعد ال
+R-bdc83847cd docs/RUNBOOK.md: python3 tools/preflight.py docs/brief-<slug>.md --stage pre_publish # بريف
+R-5191117cb8 docs/RUNBOOK.md: python3 tools/preflight.py docs/video-stats.md --stage pre_publish # مسار الإحصائيات
+R-264f7d5e8f docs/RUNBOOK.md: python3 tools/preflight.py --list # جدول البوابات
+R-fba0a4f967 docs/RUNBOOK.md: `PASS` / `FAIL` / `N/A`. الـ`N/A` بس لما البوابة ماتخصّش نوع الوحدة أو مرحلتها، والأداة بت
+R-45e8cb8631 docs/RUNBOOK.md: بوابات المراجعة (`RULES-READ`، `POST-PUBLISH-CHECKS`) بتعدّي بس لما `out/review.json` فيه 
+R-bc5de6d0c9 docs/RUNBOOK.md: | # | الخطوة | البوابة |
+R-0ca2eca6c1 docs/RUNBOOK.md: | 3 | جدول المصادر الرسمية فيه لينكات، واللي ما اتأكدش يتقال صراحة. | `BRIEF-SOURCES` |
+R-5ffdde3351 docs/RUNBOOK.md: | 4 | فكرة الهوك (أول ثانية، من غير «أهلاً»). | `BRIEF-HOOK` |
+R-e0c32af0de docs/RUNBOOK.md: | 5 | مراجعة معاني الكلمات (قسم 6). | `WORD-MEANING` |
+R-f44422311b docs/RUNBOOK.md: شكل الملف: [`docs/video-queue-system.md`](video-queue-system.md) §2.
+R-7bfdead36a docs/RUNBOOK.md: | 1 | الفيديو المعتمد بيتحط في `queue/` باسم `<slug>.mp4` + `<slug>.md`، والحالة `جاهز` / 
+R-58b68a5fa6 docs/RUNBOOK.md: | 5 | نص الفريم الأول (اللي بيظهر في أول 0.15 ثانية). | `FIRST-FRAME` |
+R-dc74bb5582 docs/RUNBOOK.md: | 6 | عنوان يوتيوب + بديلين. | `YT-TITLE` |
+R-0eb6227fb4 docs/RUNBOOK.md: | 7 | وصف يوتيوب، وفيه المصادر لو فيه ادعاءات. | `YT-DESC` |
+R-a1ed2a2dff docs/RUNBOOK.md: | 8 | كابشن إنستجرام: أول سطرين هوك، وآخره طلب واضح (احفظ / ابعت). | `IG-CAPTION` |
+R-4d7cfd5dbc docs/RUNBOOK.md: | 10 | تعليق مثبّت مقترح. | `PINNED` |
+R-86656dcf3c docs/RUNBOOK.md: | 12 | فرضية القياس (إيه اللي يعتبر نجاح) + خطوات النشر. | `MEASURE-HYPOTHESIS`، `PUBLISH-
+R-a81dbdd355 docs/RUNBOOK.md: من [`docs/publishing-rule.md`](publishing-rule.md) بالحرف:
+R-4a70e7b366 docs/RUNBOOK.md: 2. **T−30 / T−15 / T−5:** تذكيرات متباعدة، كل واحد بيقول «الموعد بعد X دقيقة، ننشر؟».
+R-e8fa242e28 docs/RUNBOOK.md: | 1 | الحالة `منشور` + تاريخ ووقت النشر + لينك كل منصة في ملف البيانات. | `PUBLISHED-STATE
+R-4ae1a52f6b docs/RUNBOOK.md: | 2 | `git mv queue/<slug>.mp4 published/<slug>.mp4` ونفس الحاجة للـ`.md` — مايتمسحش حاجة.
+R-209c8fb6a9 docs/RUNBOOK.md: | 3 | السجل: التذكيرات ونتيجة الفحص ووقت النشر. | `PUBLISH-LOG` |
+R-9dba126a6a docs/RUNBOOK.md: | 4 | فحص من موبايل حقيقي على المنصتين (النسبة، الوضوح، الكابشن، الغلاف، الرفع بأعلى جودة)
+R-52e974f214 docs/RUNBOOK.md: | 5 | قسم للفيديو في [`docs/video-stats.md`](video-stats.md) فيه يوم وساعة النشر (تعلّم ال
+R-b017fa597f docs/RUNBOOK.md: التفاصيل: [`docs/export-and-post-publish-checks.md`](export-and-post-publish-checks.md) §2
+R-119a4be603 docs/RUNBOOK.md: - **إحصائيات كل فيديو منشور** حسب [`docs/stats-tracking.md`](stats-tracking.md) — والقراءا
+R-4cb4f3a104 docs/RUNBOOK.md: - **دراسة خوارزمية وهوك كل منصة لوحدها** — [`docs/platform-algorithms.md`](platform-algori
+R-c700dab5ba docs/RUNBOOK.md: - **الأفكار** في `ideas/idea-bank.md`، فكرة واحدة في المرة، وبتتعرض لما يُطلب بس.
+R-7fc78a2882 docs/RUNBOOK.md: | وحدة | البوابات |
+R-e75046b28e docs/RUNBOOK.md: | مسح ترند (`trends/<date>.md`) | `SCAN-DATE` (التاريخ مكتوب **جوه** الملف + عنوان لكل منص
+R-79c5fcd7ba docs/RUNBOOK.md: | الإحصائيات (`docs/video-stats.md`) | `STATS-READS` |
+R-caaf426909 docs/RUNBOOK.md: - الأداة بتقيس **وجود الدليل** في الملفات: حقل مكتوب، ملف موجود، هاش متطابق. مش بتقيس إن ا
+R-4c81228cc8 docs/rules-inventory-2026-12-01.md: | الملف | فيه إيه | الحالة |
+R-7eb05a7ec9 docs/rules-inventory-2026-12-01.md: | `docs/content-strategy.md` | 3 أعمدة، قواعد لكل فيديو، الإيقاع، مقاييس النجاح | باقي (ال
+R-624f4b641a docs/rules-inventory-2026-12-01.md: | `docs/platform-algorithms.md`، `hooks-and-algorithm-2026-11-30.md`، `hooks-and-timing-20
+R-b1490dba8e docs/rules-inventory-2026-12-01.md: | `docs/trend-scan-method.md`، `ai-skills-mcp-lane.md`، `trends/`، `skills/find-skills/` |
+R-131e627dde docs/rules-inventory-2026-12-01.md: | `docs/hashtag-method.md` | الهاشتاجات بالتحقق الحي لكل منصة | باقي (حزمة النشر) |
+R-cc960d07ce docs/rules-inventory-2026-12-01.md: | `docs/video-queue-system.md`، `queue/`، `published/` | نظام الفولدرات وملف البيانات والت
+R-6cdf1bb961 docs/rules-inventory-2026-12-01.md: | `docs/video-ratings.md` | سجل التقييمات | باقي |
+R-1be6680862 docs/rules-inventory-2026-12-01.md: | `docs/export-and-post-publish-checks.md` | قسم 1 (قبل التصدير)، 4 (السبب الجذري)، 5 (قوا
+R-60e94d3384 docs/rules-inventory-2026-12-01.md: | `plan/accounts-and-publishing.md`، `plan/posting-times.md` | الحسابات والجدولة والأوقات 
+R-48a502cb68 docs/rules-inventory-2026-12-01.md: | `ideas/idea-bank.md` | بنك الأفكار | باقي (فكرة واحدة في المرة ولما نُطلب) |
+R-9643961f17 docs/rules-inventory-2026-12-01.md: | `scripts/` (9 ملفات سكريبت) | سكريبتات اتكتبت هنا قبل التقسيم | باقي كأرشيف. السكريبتات 
+R-0a9d26a499 docs/rules-inventory-2026-12-01.md: 1. طول الفيديو (README بند 4، content-strategy بند 3).
+R-42b1f86b66 docs/rules-inventory-2026-12-01.md: 3. الكراكتر V5 (README بند 6).
+R-af80fefd5f docs/rules-inventory-2026-12-01.md: 6. مراجعة معاني الكلمات للسكريبت والكلام على الشاشة.
+R-5466118567 docs/rules-inventory-2026-12-01.md: 7. مواصفات التصدير: 8 لـ12 Mbps، BT.709، من الإطارات الأصلية، moov أول الملف، منطقة الأمان
+R-2ec6073edf docs/RUNBOOK.md: **البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `SKILLS-OK`، `SKILLS-APPLIED` (وقت التحضير بس —
+R-e7feca99f4 docs/RUNBOOK.md: | 9 | الوسوم لكل منصة في سطر واحد صريح: `**الوسوم لكل منصة:** يوتيوب: #a #b #c #Shorts — إ
+R-c6fcb4af13 docs/RUNBOOK.md: كل بند تحت ليه إثبات حي في `tools/preflight_selftest.py` (بيشغّل البوابة نفسها على وحدة مؤ
+R-7a41130d96 docs/RUNBOOK.md: | اللي كان بيحصل | اللي بقى |
+R-30c9bb3420 docs/RUNBOOK.md: | `PUBLISH-FILE` كانت بتعدّي لما الماستر مش على الجهاز («اتفحص المكتوب بس») | الغياب = FAI
+R-136a2ce341 docs/RUNBOOK.md: | `COVER-TWO` كانت بتتأكد من اسم الملف بس | المقاس الحقيقي بـ`ffprobe`، واسم غلط على مقاس 
+R-e9efa9e8a5 docs/RUNBOOK.md: | `WORD-MEANING` كانت بتعدّي على كلمة «معاني الكلمات» في الملف | جدول 3 كلمات على الأقل، ك
+R-c9a0d68f4d docs/RUNBOOK.md: | `SCAN-DATE` كانت بتتأكد إن كلمة «يوتيوب» و«إنستجرام» مذكورين في أي مكان | التاريخ جوه ال
+R-eee4f67a56 docs/RUNBOOK.md: | `.claude/skills` مكانش بيتفحص خالص (سجل سكيلز تاني) | السجلين الاتنين بيتفحصوا، وأي مجلد
+R-ac6932b1e9 docs/RUNBOOK.md: اتولدت في `GATE_EPOCH = 2026-12-05`. أي فيديو اتنشر قبل التاريخ ده بياخد `N/A` **بسبب مكتو
+R-1e7168ceae docs/RUNBOOK.md: **إثبات سريع:**
+R-87e1a74c20 docs/RUNBOOK.md: python3 tools/preflight_selftest.py # 17 حالة: كل بوابة اتقفلت بتفشل على الغياب وبتعدّي عل
+R-2cdff1b5e9 docs/RUNBOOK.md: python3 tools/preflight.py trends/YYYY-MM-DD.md --stage pre_publish # مسح ترند
+R-1d15f36bcf docs/RUNBOOK.md: - **مسح ترندات كل 6 ساعات (4 مسحات في اليوم)** — `docs/ROUTINES.md` قسم 2، وكل مسح في `tre
+R-e97ed688d1 docs/RUNBOOK.md: | 9ب | **محاور التنويع الستة** في سطر واحد: `**محاور التنويع:** الهوك: … | الفيجوال: … | ا
+R-beea031a57 docs/RUNBOOK.md: **نوع رابع للوحدة: «أرشيف».** أي ملف جوه `queue/archive/` أو `published/archive/` أو `tren
+R-4749ddb90f docs/RUNBOOK.md: **فحص المشروع كله (5 ديسمبر 2026):** `python3 tools/repo_check.py --units` — بيقارن الحالة
+R-fc04bb5070 docs/RUNBOOK.md: وفهرس القواعد نضيف، وكل وحدة بتعدّي بواباتها). بيطبع كمان عمر آخر مسح ترند.
+## belongs to task 'scan', this task is 'brief' (61)
+R-a07c02d11d docs/trend-scan-method.md: **معيار الفكرة:** لو الفيديو خلص والمشاهد ما خدش حاجة يستعملها بكرة، الفكرة برة الخط.
+R-037719afa8 docs/trend-scan-method.md: **التنوع المسموح جوه الخط** (في الشكل والموضوع، مش في الخط نفسه):
+R-775d2a64c7 docs/trend-scan-method.md: | الشكل | إيه ده | مثال |
+R-f4f27999ad docs/trend-scan-method.md: | نصيحة/حيلة | جملة أو خطوة تتعمل دلوقتي | «4 جمل للـAI قبل ما يكتبلك كود» |
+R-857e68123d docs/trend-scan-method.md: | أداة جديدة ووظيفتها | تطبيق نزل وعمل إيه بلغة بسيطة | «الأداة دي بتعمل فيديو من صورة» |
+R-34141435e3 docs/trend-scan-method.md: | تصحيح اعتقاد | «اللي فاكره غلط…» + السبب الحقيقي | «الموبايل مش بايظ» |
+R-9fd77af218 docs/trend-scan-method.md: المسح بيغطي 4 طبقات، وكل مسح بيسجّل المصادر اللي اتقرأت فعلًا واللي ما اتقريتش:
+R-a2464c1ae6 docs/trend-scan-method.md: **أ) المنصات نفسها (ترندات المحتوى):**
+R-606f2709a0 docs/trend-scan-method.md: **ب) إطلاق الأدوات الجديدة:**
+R-a21d0af213 docs/trend-scan-method.md: **ج) المواقع المتخصصة اللي الناس بتدور فيها:**
+R-9bc383c981 docs/trend-scan-method.md: **د) الأرقام اللي عندنا:**
+R-878dcc20d6 docs/trend-scan-method.md: أداء فيديوهاتنا بعد النشر (نسبة اللي عدّوا 3 ثواني، متوسط المشاهدة، الحفظ، الشير) + سجل ال
+R-0291be703b docs/trend-scan-method.md: - أرقام المنصات من مواقع تتبع خارجية مش من المنصة نفسها (إلا لو الرقم مقروء من المنصة).
+R-4c4e47b7d2 docs/trend-scan-method.md: - أي رقم أو ترند ما اتأكدش، بيتكتب «ما اتأكدش» بدل ما نخمّنه.
+R-c195a5253c docs/trend-scan-method.md: 1. **مفيدة النهاردة** — المشاهد يستعملها في يومه، مش «معلومة حلوة».
+R-aa7675a1fc docs/trend-scan-method.md: 2. **قابلة للإثبات** — نقدر نوريها على الشاشة (قبل/بعد، تسجيل شاشة، خطوات حقيقية). لو محتا
+R-38328f6163 docs/trend-scan-method.md: 3. **متعوب عليها** — مش إعادة صياغة لكلام منتشر؛ فيها زاوية أو ترتيب أو مثال خاص بينا.
+R-d52ab0f8ef docs/trend-scan-method.md: 4. **مبنية على التقييمات** — لو الفكرة شبه حاجة واخدة درجة واطية في `docs/video-ratings.md
+R-6e9a457a4e docs/trend-scan-method.md: **الفورمات الأعلى تقييمًا لحد دلوقتي:** «N حاجات جاهزة تتنقل» (4 جمل / 5 أدوات / 3 إعدادات
+R-529e6185f1 docs/trend-scan-method.md: كل مسح بيطلع ملف في `trends/YYYY-MM-DD.md` (أو ملف أفكار منفصل لو المخزن كبر)، وكل فكرة في
+R-8a0a6f8417 docs/trend-scan-method.md: ### <اسم الفكرة>
+R-3d168cc599 docs/trend-scan-method.md: - **الفايدة للمشاهد:** <حاجة يستعملها>
+R-53ea402945 docs/trend-scan-method.md: - **زاوية الإثبات:** <إزاي نوريه على الشاشة>
+R-f685d4deb7 docs/trend-scan-method.md: - **الشكل:** نصيحة / أداة / مقارنة / تصحيح اعتقاد / توفير
+R-fd5ca5b600 docs/trend-scan-method.md: - **الخط:** <جوه الخط / برة الخط وليه>
+R-fa1e115bc9 docs/trend-scan-method.md: **ترتيب الأولوية:** الأداة الجديدة اللي نزلت الأسبوع ده، بعدها الحيلة اللي بتوفر وقت، بعده
+R-fe36f0db72 docs/trend-scan-method.md: - **كل مسح:** أهم 3–5 أفكار بس، مش لستة طويلة.
+R-860d65b562 docs/trend-scan-method.md: - **بعد كل نشر:** الأرقام بتتسجل في ملف الفيديو، واللي اشتغل بيتحول لفورمات متكرر.
+R-b268831c6a docs/trend-scan-method.md: - `docs/hooks-and-timing-2026-11-30.md` — الهوكس والمواعيد.
+R-512fb24a7e docs/trend-scan-method.md: - `docs/video-ratings.md` — التقييمات اللي بتوجّه اختيار الأفكار.
+R-d56ff4e185 docs/trend-scan-method.md: - `docs/video-queue-system.md` — فين بيتحط الفيديو بعد الاعتماد.
+R-8155bdd838 docs/trend-scan-method.md: - `trends/YYYY-MM-DD.md` — سجل المسح.
+R-8a01528ebe docs/trend-study-2026-11-30.md: - الأرقام دي **أنماط** من عينات، مش أرقام رسمية من المنصات. أول أسبوعين على الحساب هي اللي
+R-3356b51c5d docs/trend-study-2026-11-30.md: | الفورمات | وسيط المشاهدات |
+R-336d14a8b6 docs/trend-study-2026-11-30.md: | أنيميشن | 237,800 |
+R-2d73abc635 docs/trend-study-2026-11-30.md: | تصنيفات | 87,200 |
+R-dc3b2982d2 docs/trend-study-2026-11-30.md: | ASMR / مُرضي | 76,700 |
+R-cbaa922881 docs/trend-study-2026-11-30.md: | ستوريتايم | 70,900 |
+R-1db3e2826c docs/trend-study-2026-11-30.md: | لستة | 24,500 |
+R-426cb7ad65 docs/trend-study-2026-11-30.md: | مراجعة | 18,700 |
+R-2e35fe0174 docs/trend-study-2026-11-30.md: | تعليق إخباري | 10,900 |
+R-f49612534d docs/trend-study-2026-11-30.md: | شرح تعليمي | 8,200 |
+R-118e1c4c52 docs/trend-study-2026-11-30.md: | الفورمات | الوسيط |
+R-a137d7d67a docs/trend-study-2026-11-30.md: | أنيمي / كرتون | 45× |
+R-79e417c22d docs/trend-study-2026-11-30.md: | حيوانات مستحيلة / مهجنة | 24.4× |
+R-13a5d3e08b docs/trend-study-2026-11-30.md: | بيبي AI كوميدي | 21.2× |
+R-50283190f9 docs/trend-study-2026-11-30.md: | شخصيات تاريخية بلمسة حديثة | 15× |
+R-5e28b2893b docs/trend-study-2026-11-30.md: | سكتش حياة يومية | 13.3× |
+R-dc848bffb0 docs/trend-study-2026-11-30.md: | ديمو أداة AI | 8.7× |
+R-ba7454b014 docs/trend-study-2026-11-30.md: | ميكرودراما | 8.6× |
+R-09b47ad5e1 docs/trend-study-2026-11-30.md: | سكتش كوميدي بكراكتر AI | 7.7× |
+R-99dd2edeb3 docs/trend-study-2026-11-30.md: وفي عينة تانية: أنيميشن AI = 9.74× مقابل شرح تعليمي AI = 2.78×، وديمو الأداة 4.00×. والاست
+R-1c93ab29f5 docs/trend-study-2026-11-30.md: - "5 مراحل" (5 stages of being…)، "expectation vs reality"، "POV"، "nobody cares what you 
+R-0f40b0cb5a docs/trend-study-2026-11-30.md: - الفورمات دي جاهزة نلبسها محتوى بدل ما نخترع فورمات جديد.
+R-991c750912 docs/trend-study-2026-11-30.md: أعلى مشاهدات مصر آخر 24 ساعة (30 نوفمبر): فيديو كوميدي 28.1 مليون، محتوى ديني/عاطفي 25.3 م
+R-7e574ba325 docs/trend-study-2026-11-30.md: POV (ذروة)، This is your sign (صاعد)، Day 1 vs later (ذروة)، Unpopular opinion (ذروة)، Exp
+R-f7d2a97f8a docs/trend-study-2026-11-30.md: 1. كل فيديو "ليه؟" يبدأ بسؤال غريب + نتيجة على الشاشة، مش بمقدمة.
+R-c543a2fa5c docs/trend-study-2026-11-30.md: 2. المقارنات تتكتب بعنوان "X vs Y" حرفيًا في عنوان يوتيوب.
+R-38e7ecd34e docs/trend-study-2026-11-30.md: 3. عمود الـ AI ياخد فورمات ترند جاهز (5 مراحل / expectation vs reality) بدل شرح.
+R-5481cb1037 docs/trend-study-2026-11-30.md: 4. الطول تحت 30 ثانية.
+R-82530b4a13 docs/trend-study-2026-11-30.md: 5. أي معلومة تتحول لسكتش أو مقارنة، مش درس.
+## belongs to task 'stats', this task is 'brief' (55)
+R-978a51410d docs/stats-tracking.md: **مين بيعمل:** الـaccounts agent (المتصفح المسجّل) يقرأ الأرقام ويسلّمها، وهنا بتتسجّل. **
+R-4c3441f6ac docs/stats-tracking.md: - **قراءة مبكرة (أول ٢٤ ساعة تقريبًا):** إشارة أولى — الفيديو اشتغل ولا لأ. كل منصة ليها إ
+R-fa264e560a docs/stats-tracking.md: - **بعدين حسب المنحنى:** طالما الرقم بيكبر بسرعة بنقرأ كل يوم-يومين؛ لما النمو يهدى بنباعد
+R-f8560c1c9b docs/stats-tracking.md: - **قراءة الحسم:** لما النمو يفرمل بوضوح (غالبًا أسبوع لأسبوعين في الشورتس/الريلز) — دي قر
+R-8967ff2e8d docs/stats-tracking.md: - **مقارنة شهرية** على كل المنشور: أعلى/أقل فيديو في الشهر وليه. (بتتقيّم في كل فحص من 12:
+R-68c467bf2e docs/stats-tracking.md: - القراءة الواحدة = فتح لوحة الإحصائيات وتسجيل الأرقام، من غير أي ضغط أو تحديث متكرر.
+R-af80bb5e94 docs/stats-tracking.md: | الرقم | مكانه |
+R-1e3dced499 docs/stats-tracking.md: | المشاهدات | نظرة عامة |
+R-15d3d50d1a docs/stats-tracking.md: | متوسط مدة المشاهدة + نسبة المشاهدة | التفاعل |
+R-58fc4d939d docs/stats-tracking.md: | نسبة اللي كمّلوا vs اللي عدّوا (swiped away) | الاحتفاظ بالجمهور |
+R-7eab53bafa docs/stats-tracking.md: | مصادر الزيارات (Shorts feed / بحث / خارجي) | الوصول |
+R-032fde9adb docs/stats-tracking.md: | مشتركين جداد من الفيديو | نظرة عامة |
+R-acdd228cd6 docs/stats-tracking.md: | الرقم | ملاحظة |
+R-611c2fd416 docs/stats-tracking.md: | المشاهدات (plays) والوصول | الرقم الأساسي |
+R-9d4efcabac docs/stats-tracking.md: | **الإرسالات (sends)** | أهم إشارة عندنا — فرضية النجاح في فيديوهاتنا مبنية عليها |
+R-dae5e904c6 docs/stats-tracking.md: | الحفظ واللايكات والتعليقات | تفاعل |
+R-1aeb1e3a07 docs/stats-tracking.md: | متوسط وقت المشاهدة | جودة الهوك والإيقاع |
+R-50a7e0de1e docs/stats-tracking.md: | متابعين جداد من الريل | نمو |
+R-7020c29d3a docs/stats-tracking.md: - **`docs/video-stats.md`:** قسم لكل فيديو منشور، وجدول فيه صف لكل قراءة (التاريخ، المنصة،
+R-b93cc3ab06 docs/stats-tracking.md: > «وتابع الفيديوهات الي بننشرها وسجل الاوقات الي جابت فيوز اكتر وغير وغيرو عشان تبقا دايما
+R-e47078469d docs/stats-tracking.md: - **وقت النشر بيتسجّل لكل فيديو على كل منصة** (اليوم + الساعة EET) في رأس قسم الفيديو في `
+R-8ed598eb5c docs/stats-tracking.md: - **جدول المواعيد مقابل المشاهدات:** تحت في نفس الملف — صف لكل نشر (الفيديو / المنصة / الي
+R-29c5301efc docs/stats-tracking.md: - الأرقام بتتكتب **زي ما هي**، من غير تجميل.
+R-e35b9f8660 docs/stats-tracking.md: - المقارنة دايمًا بالفيديوهات اللي قبله: «أعلى/أقل من مين، وليه».
+R-95b2256d86 docs/stats-tracking.md: - أي رقم مش متاح في اللوحة بيتكتب «مش متاح» بدل ما يتخمّن.
+R-1fa83a048c docs/video-stats.md: **الفيديوهات المنشورة لحد 5 ديسمبر 2026** (كل واحد له قسم تحت):
+R-000e3ab7b4 docs/video-stats.md: جدول التعلّم: كل نشر بيتسجّل هنا بيومه وساعته على كل منصة، والمشاهدات بتتكتب عند قراءة الح
+R-42e3901f97 docs/video-stats.md: | الفيديو | المنصة | اليوم | الساعة (EET) | المشاهدات عند الحسم |
+R-189fa1b509 docs/video-stats.md: | ai-four | يوتيوب | الاثنين 30 نوفمبر | 21:00 | _بعد قراءة الحسم_ |
+R-f5c9484224 docs/video-stats.md: | ai-four | إنستجرام | الاثنين 30 نوفمبر | 21:00 | _بعد قراءة الحسم_ |
+R-ebf4ae1dba docs/video-stats.md: | التاريخ | الفيديو | المنصة | المشاهدات | متوسط المشاهدة | نسبة الإكمال | إرسالات | حفظ |
+R-9b2c8a6d87 docs/video-stats.md: **سجل المنشور (إيه اللي نزل وإمتى وفين):** `docs/publication-register.md` — ده سجل الأرقام
+R-4244d1ac75 docs/video-stats.md: | الفيديو | الحزمة | نُشر | المنصات |
+R-f447b22b7a docs/video-stats.md: | ai-four («4 جمل للـAI») | `published/ai-four-4-lines.md` | 30 نوفمبر 2026، 21:00 | يوتيو
+R-3e29597d18 docs/video-stats.md: | ai-day1 («توقعت / حصل») | `published/ai-day1.md` | 1 ديسمبر 2026، 21:01 | يوتيوب + إنستج
+R-9b22a6e429 docs/video-stats.md: | veo_retire («Veo 3.1 هيتشال») | `published/veo_retire.md` | 3 ديسمبر 2026، 00:29 | يوتيو
+R-8be155f16f docs/video-stats.md: | mcp-hub («الحل MCP») | `published/mcp-hub.md` | 3 ديسمبر 2026، 21:03 | يوتيوب + إنستجرام
+R-92f311f63c docs/video-stats.md: | claude-5-skills («5 مهارات») | `published/claude-5-skills.md` | 4 ديسمبر 2026، 19:00 | ي
+R-d2de7637a7 docs/video-stats.md: **حالة الأرقام (5 ديسمبر 2026):** الأرقام التفصيلية لكل فيديو **مش مسجلة** هنا لسه — النظا
+R-47cad0d5f6 docs/video-stats.md: والقراءات اللي اتقالت في المحادثة (مشاهدات بالتقريب) مااتسجلتش بالجدول. أول قراءة كاملة لك
+R-986b2ce3b9 docs/video-stats.md: | ai-day1 | يوتيوب | الثلاثاء 1 ديسمبر | 21:01 | _بعد قراءة الحسم_ |
+R-8bc4814110 docs/video-stats.md: | ai-day1 | إنستجرام | الثلاثاء 1 ديسمبر | 21:03 | _بعد قراءة الحسم_ |
+R-58eae8b384 docs/video-stats.md: | veo_retire | يوتيوب | الخميس 3 ديسمبر | 00:34 | _بعد قراءة الحسم_ |
+R-7759550cff docs/video-stats.md: | veo_retire | إنستجرام | الخميس 3 ديسمبر | 00:29 | _بعد قراءة الحسم_ |
+R-1049528aa7 docs/video-stats.md: | mcp-hub | يوتيوب | الخميس 3 ديسمبر | 21:03 | _بعد قراءة الحسم_ |
+R-0608f2a6fc docs/video-stats.md: | mcp-hub | إنستجرام | الخميس 3 ديسمبر | 21:03 | _بعد قراءة الحسم_ |
+R-53ecbe208d docs/video-stats.md: | claude-5-skills | يوتيوب | الجمعة 4 ديسمبر | 19:00 | _بعد قراءة الحسم_ |
+R-86ec26da9f docs/video-stats.md: | claude-5-skills | إنستجرام | الجمعة 4 ديسمبر | 19:04 | _بعد قراءة الحسم_ |
+R-5552d3fcde docs/video-stats.md: | _لسه_ | | | | | | | | | | | |
+R-1f49e10dc5 docs/video-stats.md: - يوتيوب https://youtube.com/shorts/f-TeQUJJM8I — إنستجرام https://www.instagram.com/mesh3
+R-bf29025926 docs/video-stats.md: - يوتيوب https://youtube.com/shorts/mIfeu8iWiQY — إنستجرام https://www.instagram.com/mesh3
+R-bee3b72a45 docs/video-stats.md: - **إيه اللي اتعلمناه:** لسه — محتاج قراءة كاملة.
+R-ce769cad5b docs/video-stats.md: - يوتيوب https://youtube.com/shorts/4TcAqrWGuoo — إنستجرام https://www.instagram.com/mesh3
+R-28f1c7901a docs/video-stats.md: - يوتيوب https://youtube.com/shorts/HgJIDm-mecc — إنستجرام https://www.instagram.com/mesh3
+R-91b3ed4fe9 docs/video-stats.md: - يوتيوب https://youtube.com/shorts/oEF000OfS1I — إنستجرام https://www.instagram.com/reel/
+## belongs to task 'post_publish', this task is 'brief' (27)
+R-a84346fcce docs/export-and-post-publish-checks.md: - **اللون:** BT.709 صريح (وسم الملف يتأكد بـffprobe). يوتيوب بيفترض 709 لو غير محدد، لكن a
+R-46234d25bd docs/export-and-post-publish-checks.md: - **الصوت:** AAC-LC، 128 kbps mono (توصية يوتيوب).
+R-477c760fb6 docs/export-and-post-publish-checks.md: - **الملف:** moov في أول الملف، المدة أقل من 3 دقايق.
+R-8393c65865 docs/export-and-post-publish-checks.md: - **المنتصف الآمن:** الجملة والنص والعناصر المهمة في المنتصف. شبكة بروفايل إنستجرام 3:4 بت
+R-b3e6cb9169 docs/export-and-post-publish-checks.md: - **فحص:** `ffprobe` على الملف قبل الرفع، وتسجيل الأبعاد والبت ريت في ملف البيانات.
+R-9e002979eb docs/export-and-post-publish-checks.md: 1. النسبة ملانة الشاشة من غير قص ولا أطراف سودا.
+R-74c04f74f2 docs/export-and-post-publish-checks.md: 2. النص الصغير مقروء، والصورة مش ناعمة (بلور).
+R-0a98627a67 docs/export-and-post-publish-checks.md: 3. الكفر والعنوان والكابشن والهاشتاجات اتحفظوا زي الباكدج (كابشن إنستجرام ما اتحفظش أول مر
+R-98ac739c9f docs/export-and-post-publish-checks.md: 7. أي مشكلة بتتسجل في ملف بيانات الفيديو.
+R-ca7ab2d28e docs/export-and-post-publish-checks.md: - **إنستجرام:** رافع الويب اختار افتراضيًا قص 1:1، فاتخزن الفيديو 720×720 بدل رأسي. **الحل
+R-e212118447 docs/export-and-post-publish-checks.md: - **يوتيوب:** المعالجة كانت سليمة. النعومة جت من التصدير بحوالي 1 Mbps.
+R-fa953896df docs/export-and-post-publish-checks.md: 1. نصدّر دايمًا بـ8 إلى 12 Mbps، ووسم BT.709 صريح، ومن الإطارات الأصلية (مش من نسخة مضغوطة
+R-599745ceb9 docs/export-and-post-publish-checks.md: 2. بعد النشر: نفحص على موبايل حقيقي (النسبة، الوضوح، الكابشن).
+R-51ff5e8ce2 docs/export-and-post-publish-checks.md: 3. على يوتيوب: نستنى معالجة الـHD قبل ما نحكم على الجودة.
+R-9dd0a6e7b6 docs/export-and-post-publish-checks.md: 4. على إنستجرام ويب: القص 9:16 أو Original، والمعاينة كاملة الطول قبل Share، وبعد النشر نت
+R-a06c8403df docs/hashtag-method.md: | **إنستجرام** | **5 هاشتاجات كحد أقصى** للمنشور والريل (من 18 ديسمبر 2025) | الهاشتاجات ب
+R-85ab560108 docs/publishing-quality-per-platform.md: - **إضافة وتعديل:** الكفر بيترفع من الاستوديو (Add from camera roll) قبل النشر، **وبيتغيّر
+R-a6d6f011c3 docs/publishing-rule.md: - **1 ديسمبر 2026:** اتضاف بند «قبل التصدير» وبند «بعد النشر» (فحص من موبايل حقيقي: النسبة
+R-20a0009784 docs/video-queue-system.md: | `published/` | نفس الفيديوهات بعد النشر + ملفات بياناتها | **مايتمسحش** — ده أرشيف الشغل
+R-198348f44a docs/video-queue-system.md: **الحالة:** جاهز | مجدول | منشور | متأجل
+R-11b8fb6589 docs/video-queue-system.md: - **النتيجة (بعد النشر):** مشاهدات IG / YT وملاحظات الوسوم
+R-c7291efa0b docs/video-queue-system.md: 4. بعد النشر: الحالة بتبقى `منشور`، بيتكتب تاريخ ووقت النشر ولينك كل منصة، والملفين بيتنقل
+R-aed40f123d docs/video-queue-system.md: | `ai-four-4-lines` — 4 جمل للـAI قبل ما يكتبلك كود | **منشور** | 9/10 | جاهز ومعتمد (1920
+R-7aa1f9b078 docs/video-queue-system.md: `published/` فيه `ai-four-4-lines` (منشور 30 نوفمبر). بعد كل نشر: نراجع الكابشن على الريل 
+R-a1fbc45a92 docs/video-ratings.md: | 2 | `ai-four-4-lines` — 4 جمل للـAI قبل ما يكتبلك كود | **9/10** | **معتمد** (منشور 30 ن
+R-e2086ea15d docs/video-ratings.md: **الحالة:** **معتمد** — منشور 30 نوفمبر 2026 (في `published/`).
+R-15b391f3c7 docs/publishing-rule.md: - **مراجعة بعد النشر:** بعد ما البوست ينزل مباشرة، نتأكد على النسخة الحيّة: الغلاف المصمّم
+## history / superseded text with no rule left in it (8)
+R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
+R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
+R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
+R-4df713f695 docs/video-ratings.md: **اللي ناقصه (8 مش 9 أو 10):** ما حددش. الفريق كان قاله ملاحظتين قبل التقييم: الخلفية لسه 
+R-8d0e78d9f2 docs/video-ratings.md: **اللي نتجنبه:** تسليم فيديو بخلفية قديمة لما فيه خلفية أحدث معتمدة، وكارت بيفضل فاضي لحظة
+R-22393a6375 plan/accounts-and-publishing.md: 3. مصير حسابه القديم على تيك توك.
+R-d210f6598c ideas/idea-bank.md: 8. [2026-12-01 run2] "Gemini Notebook (NotebookLM سابقا): ذاكر من ملفاتك ببلاش"
+R-2834faad3c docs/video-queue-system.md: - وقت ما فيديو يتمسح أو يتعاد بناؤه: ملفاته القديمة وحزمته بتتشال من `queue/` و`queue/uplo

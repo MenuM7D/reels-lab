@@ -44,7 +44,7 @@ Notes live in `reference/channels/<handle>.md`, one section per reel, newest fir
 ```
 
 ## Where this connects
-- `reference/NOTES.md`: notes on the videos the owner sends directly.
-- `reference/videos/README.md`: the single videos the owner sends to learn from (list, style notes, local files gitignored).
+- **This file is the single home for channel notes** (owner decision, 5 Dec 2026 06:43). Notes on channels and on the single videos he sends live here, in the note format below — there is no second notes file. Duplicates were removed on 5 Dec 2026: the old pointer to a second notes file was dead, and there is no second notes file.
+- `reference/videos/README.md`: the list of the single videos the owner sends (files are local and gitignored); the notes themselves go in this file.
 - `docs/hooks-and-algorithm-2026-11-30.md and the daily scan notes`: trends from the daily scans. Cite the reference note a trend idea came from.
 - the m7d-character repo carries the REFERENCE-INSPIRATION gate (tools/preflight.py).

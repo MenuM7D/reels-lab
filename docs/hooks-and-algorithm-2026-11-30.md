@@ -280,7 +280,7 @@
 23. CreatorsCompanion، هل الوقت بيفرق: https://www.creatorscompanion.com/research/best-time-to-post
 
 **الترند**
-24. مسح الترندات 30 نوفمبر 2026 (داخل الريبو): `trends/2026-11-30.md`
+24. مسح الترندات 30 نوفمبر 2026 (داخل الريبو): `trends/archive/2026-11-30.md`
 
 ---
 

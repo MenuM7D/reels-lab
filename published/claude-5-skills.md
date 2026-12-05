@@ -1,8 +1,13 @@
 # حزمة نشر — «5 مهارات لـ Claude Code هتفرق معاك أوي» (نسختا إنستجرام ويوتيوب)
 
-**الحالة:** مجدول — الموعد 4 ديسمبر 2026، 19:00 بتوقيت القاهرة حسب أمر صاحب الحساب (4 ديسمبر 17:44، بلّغه Main). النسخة دي هي المعتمدة الوحيدة؛ نسخة 2 ديسمبر اتمسحت.
-**الملف:** `queue/upload/claude-5-skills-ig.mp4` (IG) — 1080×1920، 60fps، 61.88 ثانية، 23,784,825 بايت، sha256 `8045879542dbf5dc7d09f72ba7faef64a098766a0977c058b27c1e8c071d1700`؛ `queue/upload/claude-5-skills-yt.mp4` (YT) — 1080×1920، 60fps، 64.57 ثانية، 23,821,906 بايت، sha256 `0adea00e74fc074746c5cd1b42eb5626fcfedcb0fd06e007782db11884737d96`.
-**ملف النشر:** `m7d-character/projects/claude_skills/out/claude_skills.mp4` (ماستر IG) | sha256 842c958594f6ad2854b852312e31729500c52a7add27c08fd9de38c95f7eee23 | 60fps | 10.1 Mbps | 78,925,324 بايت. ماستر YT: `m7d-character/projects/claude_skills_yt/out/claude_skills_yt.mp4` | sha256 5b66761eeeda61cde8b373f2b03674419596313ebf6e25b10aafa49872e5de36 | 60fps | 10.1 Mbps | 82,324,650 بايت. الملفات `queue/upload/*` تحت نسخ نقل صغيرة (~24 ميجا، 2.9 Mbps) للتحويل عبر واتساب بس، **ممنوع تتنشر** (حادثة 4 ديسمبر: الريل اتنشر منها وطلع ضعيف).
+**الحالة:** منشور ✅ — يوتيوب 4 ديسمبر 2026 19:00، إنستجرام 4 ديسمبر 2026 19:04؛ وبعد إعادة النشر من الماستر: يوتيوب 5 ديسمبر 2026 01:11، إنستجرام 5 ديسمبر 2026 01:29 (توقيت القاهرة).
+**تاريخ النشر:** 2026-12-04
+**اللينكات (النسخ الحيّة من الماستر):** يوتيوب https://youtube.com/shorts/oEF000OfS1I — إنستجرام https://www.instagram.com/reel/Dgi4UohTosb/
+**نسخ أقدم لسه موجودة:** يوتيوب https://youtube.com/shorts/IXVKiQb83vU (نُشر 4 ديسمبر 19:00) — إنستجرام https://www.instagram.com/reel/DgiLvtFTTIN/ (4 ديسمبر 19:04). القرار فيهم لصاحب الحساب: مايتمسحوش غير بأمره.
+**محاور التنويع:** الهوك: عدد | الفيجوال: كراكتر+قائمة | المسار: سكيلز AI | الطول: طويل | CTA: تعليق بكلمة | الصيغة: قائمة
+**سجل الإحصائيات:** claude-5-skills
+**الملف:** `published/claude-5-skills-ig-upload.mp4` (IG) — 1080×1920، 60fps، 61.88 ثانية، 23,784,825 بايت، sha256 `8045879542dbf5dc7d09f72ba7faef64a098766a0977c058b27c1e8c071d1700`؛ `published/claude-5-skills-yt-upload.mp4` (YT) — 1080×1920، 60fps، 64.57 ثانية، 23,821,906 بايت، sha256 `0adea00e74fc074746c5cd1b42eb5626fcfedcb0fd06e007782db11884737d96`.
+**ملف النشر:** `m7d-character/projects/claude_skills/out/claude_skills.mp4` (ماستر IG) | sha256 842c958594f6ad2854b852312e31729500c52a7add27c08fd9de38c95f7eee23 | 60fps | 10.1 Mbps | 78,925,324 بايت. ماستر YT: `m7d-character/projects/claude_skills_yt/out/claude_skills_yt.mp4` | sha256 5b66761eeeda61cde8b373f2b03674419596313ebf6e25b10aafa49872e5de36 | 60fps | 10.1 Mbps | 82,324,650 بايت. الملفات `published/claude-5-skills-ig-upload.mp4` و`published/claude-5-skills-yt-upload.mp4` تحت نسخ نقل صغيرة (~24 ميجا، 2.9 Mbps) للتحويل عبر واتساب بس، **ممنوع تتنشر** (حادثة 4 ديسمبر: الريل اتنشر منها وطلع ضعيف).
 **تسليم الناشر:** الماستر (مش نسخة upload) أجزاء أقل من 20 ميجا لو لزم، مع sha256 والحجم والـ fps والبت ريت؛ الناشر يتحقق من الهاش والبت ريت قبل الرفع.
 **تبريد إنستجرام:** بعد فشل Share استنى ~25 دقيقة وجرّب مرة واحدة؛ ممنوع محاولات سريعة.
 **النسخ:** IG (ريلز، CTA تعليق بكلمة skills) + YT (شورتس، CTA وصف + أول تعليق مثبت).
@@ -14,10 +19,10 @@
 
 | الملف في الريبو | sha256 | الحجم (بايت) |
 |---|---|---|
-| `queue/upload/claude-5-skills-ig.mp4` (IG، 60fps) | `8045879542dbf5dc7d09f72ba7faef64a098766a0977c058b27c1e8c071d1700` | 23,784,825 |
-| `queue/upload/claude-5-skills-yt.mp4` (YT، 60fps) | `0adea00e74fc074746c5cd1b42eb5626fcfedcb0fd06e007782db11884737d96` | 23,821,906 |
-| `queue/claude-5-skills-cover-1080x1920.png` | `702c317a05bb6a07e3515e93214a27a2a9e78873ee2c5e5c798cb4a73dc1c12d` | |
-| `queue/claude-5-skills-cover-1080x1350.png` | `2698e596439b89768bfb2a351f33be351c2b02479a5a866e3fcce3679e582f2e` | |
+| `published/claude-5-skills-ig-upload.mp4` (IG، 60fps) | `8045879542dbf5dc7d09f72ba7faef64a098766a0977c058b27c1e8c071d1700` | 23,784,825 |
+| `published/claude-5-skills-yt-upload.mp4` (YT، 60fps) | `0adea00e74fc074746c5cd1b42eb5626fcfedcb0fd06e007782db11884737d96` | 23,821,906 |
+| `published/claude-5-skills-cover-1080x1920.png` | `702c317a05bb6a07e3515e93214a27a2a9e78873ee2c5e5c798cb4a73dc1c12d` | |
+| `published/claude-5-skills-cover-1080x1350.png` | `2698e596439b89768bfb2a351f33be351c2b02479a5a866e3fcce3679e582f2e` | |
 
 الماسترات (79 و82 ميجا) مش في الريبو؛ ملفات النشر دي هي اللي بتترفع. التحقق: `python3 tools/queue_check.py`.
 

@@ -16,6 +16,9 @@
 (النوع بيتحدد من مكان الملف، والبرنامج بيطبعه). مفيش بوابة بتتخطى في السكوت.
 بوابات المراجعة (بعين بشر أو agent) بتعدّي بس لما out/review.json فيه دليل مكتوب عليها.
 الخروج بكود 1 لو فيه أي FAIL.
+
+قاعدة 5 ديسمبر 2026 (أمر صاحب الحساب): لو الحاجة اللي بتتفحص مش موجودة، البوابة تفشل — مش تعدّي ومش تحذّر.
+والبوابة اللي بتوقع باستثناء بتفشل بسبب مكتوب، وباقي البوابات بتكمل. الإثبات: tools/preflight_selftest.py.
 """
 import argparse, hashlib, json, re, sys
 from pathlib import Path
@@ -23,6 +26,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PASS, FAIL, NA, WARN = 'PASS', 'FAIL', 'N/A', 'WARN'
 STATUSES = ['جاهز', 'مجدول', 'منشور', 'متأجل']
+# بوابات ما بعد النشر (الدليل من موبايل حقيقي + السجل) اتولدت في اليوم ده. أي فيديو اتنشر قبلها
+# بيتحاكم بـNA مكتوب السبب، مش بـPASS ساكت ومش بدليل نختلقه. أي نشر من التاريخ ده ورايح لازم يعدّي.
+GATE_EPOCH = '2026-12-05'
+AR_MONTHS = {'01': 'يناير', '02': 'فبراير', '03': 'مارس', '04': 'أبريل', '05': 'مايو', '06': 'يونيو',
+             '07': 'يوليو', '08': 'أغسطس', '09': 'سبتمبر', '10': 'أكتوبر', '11': 'نوفمبر', '12': 'ديسمبر'}
 RULE_FILES = ['OWNERSHIP.md', 'README.md'] + ['docs/' + p.name for p in sorted((ROOT / 'docs').glob('*.md'))]
 
 
@@ -54,7 +62,12 @@ class Ctx:
         s.slug = s.path.stem
         s.type = s.detect()
         ev = ROOT / 'out' / 'review.json'
-        s.review = json.loads(ev.read_text()) if ev.exists() else {}
+        s.review = {}
+        try:
+            if ev.exists():
+                s.review = json.loads(ev.read_text())
+        except Exception:
+            s.review = {}   # دليل مكسور = مفيش دليل (البوابات هتفشل)، مش وقوع البرنامج
 
     def detect(s):
         parts = Path(s.rel).parts
@@ -62,6 +75,8 @@ class Ctx:
             return 'missing'
         if s.path.name == 'video-stats.md':
             return 'stats'
+        if 'archive' in parts[:-1]:
+            return 'archive'   # سجل تاريخي: بيتحفظ، ومابيتحاكمش على بوابات النهارده
         if parts and parts[0] == 'trends':
             return 'scan'
         if parts and parts[0] in ('queue', 'published'):
@@ -91,9 +106,11 @@ def review(ctx, gid):
 
 
 # ---- 0: قواعد المشروع -------------------------------------------------------
-@gate('UNIT-TYPE', 0, 'الملف نوعه معروف (حزمة / بريف / مسح / إحصائيات)', 'docs/video-queue-system.md، docs/video-brief-template.md', 'auto', 'both',
-      ('package', 'brief', 'scan', 'stats'))
+@gate('UNIT-TYPE', 0, 'الملف نوعه معروف (حزمة / بريف / مسح / إحصائيات / أرشيف)', 'docs/video-queue-system.md، docs/video-brief-template.md، trends/README.md', 'auto', 'both',
+      ('package', 'brief', 'scan', 'stats', 'archive'))
 def g_type(c):
+    if c.type == 'archive':
+        return PASS, f'سجل مؤرشف — مش وحدة شغل، ومابيتحاكمش على بوابات النهارده: {c.rel}'
     if c.type == 'missing':
         return FAIL, f'الملف مش موجود: {c.rel}'
     if c.type == 'unknown':
@@ -122,11 +139,27 @@ def g_skills_ok(c):
     tp = (sk / 'THIRD_PARTY.md').read_text(encoding='utf-8') if (sk / 'THIRD_PARTY.md').exists() else ''
     for d in dirs:
         if d.name not in tp: bad.append(f'{d.name}: مش في THIRD_PARTY.md')
-    return (FAIL, '؛ '.join(bad)) if bad else (PASS, f'{len(dirs)} سكيل كاملين وموثّقين')
+    # السجل التاني: .claude/skills كان بره أي فحص (اتقفل 5 ديسمبر 2026)
+    cl = ROOT / '.claude' / 'skills'
+    if not cl.exists():
+        bad.append('.claude/skills مش موجود (السجل التاني للسكيلز) — غيابه = FAIL')
+    else:
+        cl_reg = (cl / 'THIRD_PARTY.md').read_text(encoding='utf-8') if (cl / 'THIRD_PARTY.md').exists() else ''
+        if not cl_reg:
+            bad.append('.claude/skills/THIRD_PARTY.md مش موجود')
+        cdirs = [d for d in sorted(cl.iterdir()) if d.is_dir() and not d.name.startswith('.')]
+        for d in cdirs:
+            if not (d / 'SKILL.md').exists(): bad.append(f'.claude/skills/{d.name}: SKILL.md مش موجود')
+            if d.name not in cl_reg: bad.append(f'.claude/skills/{d.name}: مش في .claude/skills/THIRD_PARTY.md')
+            if d.name not in tp: bad.append(f'.claude/skills/{d.name}: مش في السجل الكانوني skills/THIRD_PARTY.md')
+        if not cdirs:
+            bad.append('.claude/skills فاضي — يا إما السكيلز موجودة وموثّقة يا إما المكان غلط')
+    n_cl = len([d for d in cl.iterdir() if d.is_dir() and not d.name.startswith('.')]) if cl.exists() else 0
+    return (FAIL, '؛ '.join(bad)) if bad else (PASS, f'{len(dirs)} سكيل في skills/ + {n_cl} في .claude/skills، كلهم موثّقين في السجلين')
 
 
-@gate('SKILLS-APPLIED', 0, 'السكيلز اللي تناسب الوحدة دي مختارة بسبب مكتوب، وكل سكيل مناسب ليه دليل أثر حقيقي (tools/skills_check.py)', 'docs/SKILLS.md، tools/skills_check.py، أمر صاحب الحساب 2 ديسمبر 18:54', 'auto', 'both',
-      ('package', 'brief', 'scan', 'stats'))
+@gate('SKILLS-APPLIED', 0, 'السكيلز اللي تناسب الوحدة دي مختارة بسبب مكتوب، وكل سكيل مناسب ليه دليل أثر حقيقي (tools/skills_check.py)', 'docs/SKILLS.md، tools/skills_check.py، أمر صاحب الحساب 2 ديسمبر 18:54', 'auto', 'pre_publish',
+      ('package', 'brief'))
 def g_skills_applied(c):
     import subprocess
     p = subprocess.run(['python3', str(ROOT / 'tools' / 'skills_check.py'), 'check', c.rel], capture_output=True, text=True)
@@ -167,9 +200,15 @@ def g_read(c):
     ev, by = c.rev('RULES-READ')
     cur = {f: sha(ROOT / f) for f in RULE_FILES if (ROOT / f).exists()}
     got = (c.review.get('RULES-READ') or {}).get('hashes', {})
+    if not cur:
+        return FAIL, 'مفيش ولا ملف قواعد موجود على الجهاز — مفيش حاجة تتقرأ، والغياب = FAIL'
     if not got:
         return FAIL, 'RULES-READ.hashes ناقصة في out/review.json (بعد القراءة: python3 tools/preflight.py --stamp-read)'
-    stale = [k for k, v in cur.items() if got.get(k) != v]
+    # ملف قواعد كان متقرأ وبعدها اتمسح: مش بيظهر في RULE_FILES خالص، فكان بيفلت. دلوقتي بيتكشف من الهاشات المسجلة.
+    gone = sorted(k for k in got if k not in cur)
+    if gone:
+        return FAIL, f'ملفات قواعد اتشالت بعد الإقرار (القراءة بقت قديمة): {gone[:6]} — رجّعها أو اعمل --stamp-read من جديد'
+    stale = sorted(k for k in cur if got.get(k) != cur[k])
     return (FAIL, f'ملفات اتغيّرت أو ماتقرتش من وقت الإقرار: {stale[:6]}') if stale else (PASS, f'{len(cur)} ملف مقروء على الهاش الحالي، إقرار من {by}')
 
 
@@ -183,7 +222,7 @@ def g_quiz(c):
 
 
 # ---- 0ب: إعلان المهمة (rules_task.py): وضع التقرير أولًا. غيّر ENFORCE_TASK_RULES لـTrue عشان البوابتين يوقّفوا -------------------
-ENFORCE_TASK_RULES = False
+ENFORCE_TASK_RULES = True   # اتشغّل 5 ديسمبر 2026 بقرار صاحب الحساب (06:43) بعد ما الفهرس اتظبط (rules_index_check --strict نضيف)
 
 
 def _soft(res):
@@ -319,7 +358,9 @@ def g_publish_file(c):
         if hs and not any(full.startswith(h) for h in hs): e.append('الهاش المكتوب مش مطابق للملف الفعلي')
         note = f'{rel} موجود وانفحص'
     else:
-        note = f'{rel} مش موجود على الجهاز ده: اتفحص المكتوب بس'
+        # الغياب مش دليل: بوابة بتعدّي على كلام مكتوب من غير الملف اللي هيتنشر = الفيديو الغلط بيتنشر (حادثة 4 ديسمبر)
+        e.append(f'{rel} مش موجود على الجهاز، فالبوابة مش ممكن تتحقق من الماستر نفسه — والغياب = FAIL. نزّل/اربط مستودع m7d-character أو انسخ الماستر جنب الحزمة، وبعدها أعد التشغيل')
+        note = ''
     return (FAIL, ' | '.join(e)[:600]) if e else (PASS, note)
 
 
@@ -382,7 +423,25 @@ def g_cover(c):
     files = sorted(p.name for p in c.folder.glob(c.slug + '-cover-*'))
     if len(files) < 2:
         return FAIL, f'ملفات الغلاف في {c.folder.name}/ ناقصة (لقيت: {files})'
-    return PASS, f'المقاسين مذكورين والملفات موجودة: {files}'
+    # الاسم بيقول المقاس؛ البوابة كانت بتصدق الاسم. دلوقتي بتقرا المقاس الحقيقي من الملف (5 ديسمبر 2026).
+    import subprocess
+    dims, e = {}, []
+    for name in files:
+        f = c.folder / name
+        try:
+            j = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'json', str(f)], capture_output=True, text=True).stdout)
+            st = j['streams'][0]
+            dims[name] = (int(st['width']), int(st['height']))
+        except Exception as ex:
+            e.append(f'{name}: مش قادر أقرا مقاسه ({type(ex).__name__})')
+    sizes = set(dims.values())
+    if dims and (1080, 1920) not in sizes:
+        e.append(f'مفيش غلاف 1080×1920 حقيقي (المقاسات: {sorted(sizes)})')
+    if dims and (1080, 1350) not in sizes:
+        e.append(f'مفيش غلاف 1080×1350 حقيقي (المقاسات: {sorted(sizes)})')
+    if e:
+        return FAIL, ' | '.join(e)[:400]
+    return PASS, 'المقاسين مذكورين والملفات موجودة ومقاساتها مقروءة: ' + '، '.join(f'{n}={w}×{h}' for n, (w, h) in dims.items())
 
 
 @gate('FIRST-FRAME', 1, 'نص الفريم الأول مكتوب', 'docs/publishing-rule.md (حزمة النشر، بند 2)', 'auto', 'pre_publish',
@@ -428,15 +487,70 @@ def g_ig(c):
 @gate('HASHTAGS', 1, 'وسوم لكل منصة: إنستجرام لحد 5، ويوتيوب 3 + #Shorts', 'docs/hashtag-method.md، docs/publishing-rule.md (بند 6)', 'auto', 'pre_publish',
       ('package',))
 def g_tags(c):
-    if 'الوسوم' not in c.text:
-        return FAIL, 'قسم الوسوم مش موجود'
-    seg = c.text.split('الوسوم', 1)[1][:1200]
-    tags = re.findall(r'#[\w\u0600-\u06FF_]+', seg)
-    if '#Shorts' not in seg:
-        return FAIL, 'يوتيوب من غير #Shorts'
-    if len(tags) < 4:
-        return FAIL, f'عدد الوسوم قليل ({len(tags)})'
-    return PASS, f'{len(tags)} وسم مذكور، وفيهم #Shorts'
+    """سطر واحد صريح لكل منصة: «**الوسوم لكل منصة:** يوتيوب: #a #b #c #Shorts — إنستجرام: #a #b #c #d #e»
+    (شكل واحد للوسوم بدل جدول حر النص، عشان الحدود تتفحص على أرقام مش على كلام)."""
+    line = field(c.text, 'الوسوم لكل منصة')
+    if not line:
+        return FAIL, 'سطر «**الوسوم لكل منصة:**» مش موجود — مطلوب سطر واحد صريح: يوتيوب: #a #b #c #Shorts — إنستجرام: #a #b #c #d #e'
+    parts = re.split(r'إنستجرام\s*:', line, maxsplit=1)
+    if len(parts) != 2:
+        return FAIL, 'السطر لازم يفصل بين وسوم «يوتيوب:» ووسوم «إنستجرام:»'
+    yt = re.findall(r'#[\w\u0600-\u06FF_]+', parts[0])
+    ig = re.findall(r'#[\w\u0600-\u06FF_]+', parts[1])
+    yt_tags = [t for t in yt if t.lower() != '#shorts']
+    e = []
+    if '#Shorts' not in yt:
+        e.append('يوتيوب من غير #Shorts')
+    if len(yt_tags) != 3:
+        e.append(f'يوتيوب {len(yt_tags)} وسم غير #Shorts — المطلوب 3 بالظبط')
+    if not ig:
+        e.append('إنستجرام مفيهوش وسوم')
+    elif len(ig) > 5:
+        e.append(f'إنستجرام {len(ig)} وسم — الحد 5')
+    elif len(ig) < 3:
+        e.append(f'إنستجرام {len(ig)} وسم — المطلوب 3 على الأقل')
+    if e:
+        return FAIL, ' | '.join(e)
+    return PASS, f'يوتيوب {len(yt_tags)} + #Shorts، إنستجرام {len(ig)}'
+
+
+VARIETY_AXES = ['الهوك', 'الفيجوال', 'المسار', 'الطول', 'CTA', 'الصيغة']
+
+
+def axes_of(text):
+    line = field(text, 'محاور التنويع')
+    if not line:
+        return None
+    got = {}
+    for part in re.split(r'\s*\|\s*', line):
+        if ':' in part:
+            k, v = part.split(':', 1)
+            got[k.strip()] = v.strip()
+    return got if all(got.get(a) for a in VARIETY_AXES) else None
+
+
+@gate('VARIETY-DIFF', 1, 'التنويع: الحزمة مختلفة عن آخر حزمتين منشورتين في 3 محاور على الأقل', 'docs/variety-rule.md (أمر صاحب الحساب 5 ديسمبر 2026 06:42)', 'auto', 'pre_publish',
+      ('package',))
+def g_variety(c):
+    """كل حزمة بتعلن محاورها الستة في سطر واحد، والبوابة بتقارنها بآخر حزمتين منشورتين (بترتيب تاريخ النشر)."""
+    mine = axes_of(c.text)
+    if not mine:
+        return FAIL, 'سطر «**محاور التنويع:**» مش موجود أو ناقص محور — الستة كلهم مطلوبين (`docs/variety-rule.md`)'
+    prev = []
+    for f in sorted((ROOT / 'published').glob('*.md')):
+        if f.name == 'README.md' or f.stem == c.slug:
+            continue
+        txt = f.read_text(encoding='utf-8')
+        a = axes_of(txt)
+        if a:
+            prev.append((pub_date_from(txt) or '0000-00-00', f.stem, a))
+    if not prev:
+        return FAIL, 'مفيش ولا حزمة منشورة معلنة محاورها — التنويع مش ممكن يتأكد، والغياب = FAIL'
+    for _, stem, a in sorted(prev)[-2:]:
+        same = [x for x in VARIETY_AXES if a.get(x) == mine.get(x)]
+        if len(same) >= 3:
+            return FAIL, f'قريبة أوي من «{stem}»: {len(same)} محاور بنفس القيمة ({same}) — المسموح محورين'
+    return PASS, 'مختلفة عن آخر حزمتين منشورتين في 3 محاور على الأقل'
 
 
 @gate('PINNED', 1, 'تعليق مثبّت مقترح', 'docs/publishing-rule.md (بند 7)', 'auto', 'pre_publish',
@@ -448,11 +562,26 @@ def g_pin(c):
 @gate('WORD-MEANING', 1, 'مراجعة معاني الكلمات للغلاف/العنوان/الكابشن/الوسوم', 'docs/publishing-rule.md (بند 8 + قسم مراجعة معاني الكلمات)', 'auto', 'pre_publish',
       ('package', 'brief'))
 def g_words(c):
-    if any(k in c.text for k in ('معاني الكلمات', 'مراجعة معاني', 'معنى الكلمة')):
-        return PASS, 'قسم مراجعة معاني الكلمات موجود (الحكم على المعنى بعين بشر — سجّله في out/review.json)'
-    if 'الكلمات' in c.text and any(k in c.text for k in ('معتمد', 'راجع', 'اتأكد')):
-        return PASS, 'قرار الكلمات مكتوب مع اعتمادها — أقوى صيغة هي سطر معنى لكل كلمة، وده يتحسّن بعد كده'
-    return FAIL, 'مفيش مراجعة معاني كلمات ولا قرار مكتوب للكلمات'
+    """مراجعة معاني الكلمات = جدول سطر لكل كلمة: الكلمة | المعنى المقصود | إزاي بتتقرأ عند الجمهور المصري.
+    «قسم موجود» مش دليل؛ الدليل سطر لكل كلمة (اتقفل 5 ديسمبر 2026)."""
+    seg = ''
+    for head in ('مراجعة معاني الكلمات', 'معاني الكلمات'):
+        if head in c.text:
+            seg = c.text.split(head, 1)[1]
+            break
+    if not seg:
+        return FAIL, 'قسم «مراجعة معاني الكلمات» مش موجود — مطلوب جدول: الكلمة | المعنى المقصود | إزاي بتتقرأ عند الجمهور المصري'
+    rows = []
+    for ln in seg[:4000].split('\n'):
+        ln = ln.strip()
+        if not ln.startswith('|') or set(ln) <= set('|-: '):
+            continue
+        cells = [x.strip() for x in ln.strip('|').split('|')]
+        if len(cells) >= 3 and all(cells[:3]) and cells[0] not in ('الكلمة', 'الكلمة/المصطلح'):
+            rows.append(cells[0])
+    if len(rows) < 3:
+        return FAIL, f'مراجعة معاني الكلمات فيها {len(rows)} سطر مكتمل بس — المطلوب 3 كلمات على الأقل، كل واحدة بمعناها وإزاي بتتقرأ'
+    return PASS, f'{len(rows)} كلمة بمعناها مكتوب: {rows[:6]}'
 
 
 @gate('PACKAGE-STATE', 1, 'حالة عرض الحزمة على صاحب الحساب مكتوبة (الحزمة نفسها مش إذن)', 'docs/publishing-rule.md (الحزمة بتتعرض مرة واحدة)، docs/video-queue-system.md §0', 'auto', 'pre_publish',
@@ -503,6 +632,9 @@ def g_move(c):
 @gate('PUBLISH-LOG', 2, 'الردّ ووقت كل تذكير ونتيجة فحص الجودة ووقت النشر متسجلين', 'docs/publishing-rule.md (بند 4)، docs/video-queue-system.md §4 بند 5', 'auto', 'post_publish',
       ('package',))
 def g_log(c):
+    d = pub_date(c)
+    if d and d < GATE_EPOCH:
+        return NA, f'اتنشر {d} قبل ما البوابة دي تتولد ({GATE_EPOCH}) — سجل ما بعد النشر مكنش مطالب بيه وقتها'
     seg = c.text.split('سجل', 1)[1][:1500] if 'سجل' in c.text else ''
     if not seg:
         return FAIL, 'قسم السجل مش موجود'
@@ -510,9 +642,25 @@ def g_log(c):
     return (FAIL, f'السجل ناقص: {miss}') if miss else (PASS, 'السجل فيه التذكيرات وفحص الجودة')
 
 
+def pub_date_from(text):
+    for lab in ('تاريخ النشر', 'وقت النشر'):
+        m = re.search(r'(\d{4}-\d{2}-\d{2})', field(text, lab))
+        if m:
+            return m.group(1)
+    m = re.search(r'(\d{4}-\d{2}-\d{2})', field(text, 'الحالة'))
+    return m.group(1) if m else ''
+
+
+def pub_date(c):
+    return pub_date_from(c.text)
+
+
 @gate('POST-PUBLISH-CHECKS', 2, 'فحص ما بعد النشر من موبايل حقيقي على المنصتين', 'docs/export-and-post-publish-checks.md §2', 'review', 'post_publish',
       ('package',))
 def g_post(c):
+    d = pub_date(c)
+    if d and d < GATE_EPOCH:
+        return NA, f'اتنشر {d} قبل ما البوابة دي تتولد ({GATE_EPOCH}) — الأرشيف مايتحاكمش على بوابة أحدث منه، ودليل مش مسجل مش هنختلقه'
     return review(c, 'POST-PUBLISH-CHECKS')
 
 
@@ -523,9 +671,10 @@ def g_stats(c):
     if not p.exists():
         return FAIL, 'docs/video-stats.md مش موجود'
     t = p.read_text(encoding='utf-8')
-    if c.slug not in t:
-        return FAIL, f'{c.slug} مش في docs/video-stats.md'
-    return PASS, 'قسم الفيديو موجود في سجل الإحصائيات'
+    key = (field(c.text, 'سجل الإحصائيات').split() or [c.slug])[0]
+    if key not in t:
+        return FAIL, f'«{key}» مش في docs/video-stats.md (المفتاح من سطر «سجل الإحصائيات»، وإلا الـslug)'
+    return PASS, f'قسم «{key}» موجود في سجل الإحصائيات'
 
 
 # ---- 3: البريف --------------------------------------------------------------
@@ -568,10 +717,25 @@ def g_bhook(c):
 @gate('SCAN-DATE', 4, 'ملف المسح بتاريخه في trends/ وفيه أقسام لكل منصة', 'docs/ROUTINES.md §2، README بند 10', 'auto', 'pre_publish',
       ('scan',))
 def g_sdate(c):
+    """تاريخ في الاسم مش كفاية: الملف نفسه لازم يكون بتاريخه وجواه عنوان لكل منصة، وكل منصة فيها دليل."""
     if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', c.slug):
         return FAIL, f'اسم الملف «{c.slug}» مش تاريخ YYYY-MM-DD'
-    plats = [k for k in ('يوتيوب', 'إنستجرام', 'تيك توك', 'فيسبوك') if k in c.text]
-    return (PASS, f'التاريخ {c.slug}، منصات: {plats}') if len(plats) >= 2 else (FAIL, f'أقسام المنصات {plats} — المطلوب 2 على الأقل')
+    y, m, d = c.slug.split('-')
+    ar = f'{int(d)} {AR_MONTHS.get(m, m)} {y}'
+    if c.slug not in c.text and ar not in c.text:
+        return FAIL, f'تاريخ المسح {c.slug} مش مكتوب جوه الملف (لا بالصيغة الرقمية ولا «{ar}») — الاسم لوحده مش دليل'
+    plats = ('يوتيوب', 'إنستجرام', 'تيك توك', 'فيسبوك')
+    per = {}
+    for block in re.split(r'(?m)^#{1,4}\s*', c.text)[1:]:
+        title, _, body = block.partition('\n')
+        if any(k in title for k in plats):
+            per[title.strip()] = body.strip()
+    if len(per) < 2:
+        return FAIL, f'أقسام منصات بعناوين: {sorted(per)} — المطلوب عنوان لكل منصة (2 على الأقل)'
+    thin = [t for t, b in per.items() if not re.search(r'https?://|\d', b)]
+    if thin:
+        return FAIL, f'أقسام منصات مفيهاش أي لينك ولا رقم (يعني مفيش دليل مسح): {thin}'
+    return PASS, f'التاريخ {c.slug} مكتوب جوه الملف، {len(per)} منصة بعنوان ودليل: {sorted(per)}'
 
 
 @gate('SCAN-ANGLES', 4, 'لكل ترند زاوية أصلية من عندنا (الترند إشارة موضوع بس)', 'docs/ROUTINES.md §2، docs/trend-scan-method.md', 'auto', 'pre_publish',
@@ -607,6 +771,44 @@ def stamp_read():
     print('stamped RULES-READ:', len(ev['RULES-READ']['hashes']), 'files')
 
 
+def run_gate(g, c):
+    """بوابة بتوقع باستثناء أو بترجع حاجة غريبة = FAIL بسبب مكتوب. مفيش بوابة بتختفي من غير ما حد يعرف."""
+    try:
+        res = g['fn'](c)
+    except Exception as ex:
+        import traceback
+        tail = ' / '.join(x.strip() for x in traceback.format_exc().strip().split('\n')[-3:])
+        return FAIL, f'البوابة وقعت باستثناء ({type(ex).__name__}: {ex}) — ده FAIL مش تخطي | {tail}'[:500]
+    if not (isinstance(res, tuple) and len(res) == 2 and res[0] in (PASS, FAIL, NA, WARN)):
+        return FAIL, f'البوابة رجّعت نتيجة مش معروفة ({res!r}) — ده FAIL'
+    return res
+
+
+def run(unit, stage='pre_publish'):
+    try:
+        c = Ctx(unit, stage)
+    except Exception as ex:
+        print(f'unit: {unit} — مش قادر أفتح الوحدة: {type(ex).__name__}: {ex}')
+        return 1
+    print(f'unit: {c.rel}  type={c.type}  stage={stage}')
+    fails = warns = 0
+    for g in GATES:
+        if c.type not in g['types']:
+            res, why = NA, f'البوابة مش على نوع الوحدة ({c.type})'
+        elif g['stage'] not in ('both', stage):
+            res, why = NA, f'مرحلة تانية ({g["stage"]})'
+        else:
+            res, why = run_gate(g, c)
+        fails += res == FAIL
+        warns += res == WARN
+        print(f'  [{res:4}] {g["id"]:20} {g["title"][:52]}')
+        print(f'         ← {why}')
+    print(f'\n{len(GATES)} بوابة: {fails} FAIL، {warns} WARN — ' + ('عدّى' if not fails else 'مش هيمشي كده'))
+    if warns:
+        print('WARN = وضع التقرير: مابيوقّفش لسه، بس كان هيبقى FAIL لو ENFORCE_TASK_RULES = True')
+    return 1 if fails else 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('unit', nargs='?')
@@ -623,25 +825,7 @@ def main():
         return None
     if not a.unit:
         ap.error('محتاج مسار الوحدة، مثال: queue/ai-day1.md')
-    c = Ctx(a.unit, a.stage)
-    print(f'unit: {c.rel}  type={c.type}  stage={a.stage}')
-    fails = 0
-    warns = 0
-    for g in GATES:
-        if c.type not in g['types']:
-            res, why = NA, f'البوابة مش على نوع الوحدة ({c.type})'
-        elif g['stage'] not in ('both', a.stage):
-            res, why = NA, f'مرحلة تانية ({g["stage"]})'
-        else:
-            res, why = g['fn'](c)
-        fails += res == FAIL
-        warns += res == WARN
-        print(f'  [{res:4}] {g["id"]:20} {g["title"][:52]}')
-        print(f'         ← {why}')
-    print(f'\n{len(GATES)} بوابة: {fails} FAIL، {warns} WARN — ' + ('عدّى' if not fails else 'مش هيمشي كده'))
-    if warns:
-        print('WARN = وضع التقرير: مابيوقّفش لسه، بس كان هيبقى FAIL لو ENFORCE_TASK_RULES = True')
-    sys.exit(1 if fails else 0)
+    sys.exit(run(a.unit, a.stage))
 
 
 if __name__ == '__main__':

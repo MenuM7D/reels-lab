@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-1236 rows: gate 3, quiz 5, triage 1228; prose_allow 99
+1686 rows: gate 3, quiz 5, triage 1678; prose_allow 130
 
 
 ## OWNERSHIP.md
@@ -16,7 +16,7 @@
 | R-c56ccde3d2 | الشغلة بتاعة المشروع ده | - **حزم النشر:** العناوين، الكابشن، الهاشتاجات، الأغلفة. | triage (RULES-READ) |
 | R-b4850539f6 | الشغلة بتاعة المشروع ده | - الحسابات، وقواعد النشر والمواعيد، وفحص ما بعد النشر. | triage (RULES-READ) |
 | R-932e7dd605 | الشغلة بتاعة المشروع ده | - `queue/` و`published/` (المعتمد بس). | triage (RULES-READ) |
-| R-8732de919a | الشغلة بتاعة المشروع ده | - **الروتين الدائم:** متابعة إحصائيات المنشور، مسح ترندات مرتين يوميًا (12:00 و00:00 بتوقي | triage (RULES-READ) |
+| R-8732de919a | الشغلة بتاعة المشروع ده | - **الروتين الدائم:** متابعة إحصائيات المنشور، مسح ترندات كل 6 ساعات (4 مسحات في اليوم، `d | triage (RULES-READ) |
 | R-2241c2d4a0 | اللي المشروع ده **مش** بيملكه | **كيف الفيديو بيتعمل** (HOW) = مشروع **`m7d-character`**: تحويل الـbrief المعتمد لسكريبت،  | triage (RULES-READ) |
 | R-f0a662afbb | اللي المشروع ده **مش** بيملكه | - لو محتاج أي حاجة من دول، روح `m7d-character` (ابدأ بـ`AGENTS.md` هناك). | triage (RULES-READ) |
 | R-2ded764184 | اللي المشروع ده **مش** بيملكه | - النص الكامل لقواعد الإنتاج اللي كانت هنا متجمّع في `docs/production-rules-for-character- | triage (RULES-READ) |
@@ -33,7 +33,7 @@
 | R-4fbefb4fd0 | اتحسم (1 ديسمبر 2026، 01:31 و01:39، اليوزر عبر Main) | - **مثال غلاف ai_day1:** الزوج المعتمد هو **«توقعت / حصل»**. التغيير المؤقت لـ«حصل / محصلش | triage (RULES-READ) |
 | R-9773c77ff6 | اتحسم (1 ديسمبر 2026، 01:31 و01:39، اليوزر عبر Main) | - **غلاف ai_day1 النهائي = غلاف B** (01:39): «توقعت 1h متخطاها → حصل 2h». اتبدّل الغلافان  | triage (RULES-READ) |
 | R-254e193dec | لسه مفتوح | - مفيش حاجة مفتوحة من التعارضات المنقولة. | triage (RULES-READ) |
-| R-ef7ae25418 | روتين واقف (1 ديسمبر 2026، 01:41، اليوزر) | قواعد الشغل الدائمة (إحصائيات، ترندات مرتين يوميًا 12:00 و00:00 القاهرة، خوارزميات، تطوير، | triage (RULES-READ) |
+| R-ef7ae25418 | روتين واقف (1 ديسمبر 2026، 01:41، اليوزر) | قواعد الشغل الدائمة (إحصائيات، ترندات كل 6 ساعات، خوارزميات، تطوير، ورفع بعد الموافقة بس)  | triage (RULES-READ) |
 
 ## README.md
 
@@ -42,8 +42,8 @@
 | R-06e31edefc | reels-lab — معمل محتوى الريلز والشورتس | الغرض: دراسة الترندات الحقيقية، بنك أفكار، سكريبتات، خطة نشر، وسجل ترندات دوري — كل ده في  | triage (MOVED-TO-PUBLISHED) |
 | R-dc78822c14 | reels-lab — معمل محتوى الريلز والشورتس | **الحالة (30 نوفمبر 2026):** مرحلة دراسة وتجهيز. مفيش حسابات اتعملت ولا بوست اتنشر، ومفيش  | triage (MOVED-TO-PUBLISHED) |
 | R-cd4e4ab0fc | القواعد الثابتة | > **قرار 1 ديسمبر 2026 (اليوزر عبر Main، 01:24): الكراكتر V7 المرسوم هو الرسمي (بند 6 تاري | triage (MOVED-TO-PUBLISHED) |
-| R-79edb2997a | القواعد الثابتة | > **قرار 1 ديسمبر 2026 (اليوزر عبر Main): مفيش طول ثابت، بند 4 (أقل من 30 ثانية) اتلغى. ال | triage (MOVED-TO-PUBLISHED) |
-| R-a3c973ce08 | القواعد الثابتة | > **قرار 1 ديسمبر 2026 (اليوزر، واتساب 01:41): الروتين الدائم للشغل مسجّل في `docs/ROUTINE | triage (MOVED-TO-PUBLISHED) |
+| R-79edb2997a | القواعد الثابتة | > **قرار 1 ديسمبر 2026 (اليوزر عبر Main، 01:24): الكراكتر V7 المرسوم هو الرسمي (بند 6 تاري | triage (MOVED-TO-PUBLISHED) |
+| R-a3c973ce08 | القواعد الثابتة | > **قرار 1 ديسمبر 2026 (اليوزر عبر Main، 01:24): الكراكتر V7 المرسوم هو الرسمي (بند 6 تاري | triage (MOVED-TO-PUBLISHED) |
 | R-b58aa40a6c | القواعد الثابتة | 1. **مفيش محتوى قديم** ومفيش إعادة استخدام لفيديوهات سابقة. كل فيديو جديد من الصفر. | triage (MOVED-TO-PUBLISHED) |
 | R-b0f8e8b30d | القواعد الثابتة | 2. **مفيش PMTLand** في المحتوى. | triage (MOVED-TO-PUBLISHED) |
 | R-02c8432e24 | القواعد الثابتة | 3. **تلات أعمدة بس:** "ليه؟" (سؤال + إجابة في 30 ثانية)، مقارنات (X vs Y)، AI وترندات. | triage (MOVED-TO-PUBLISHED) |
@@ -61,7 +61,7 @@
 | R-bbeff29edc | الهيكل | - `plan/accounts-and-publishing.md` — الحسابات المطلوبة، طريقة الجدولة، واللي محتاجينه من  | triage (MOVED-TO-PUBLISHED) |
 | R-5ce70af6e3 | الهيكل | - `scripts/` — السكريبتات الجاهزة للموافقة والتنفيذ. | triage (MOVED-TO-PUBLISHED) |
 | R-6ba366e7b1 | الهيكل | - `ideas/idea-bank.md` — بنك أفكار متجدد. | triage (MOVED-TO-PUBLISHED) |
-| R-94446368a4 | الهيكل | - `trends/` — سجل مسح الترندات (مرتين يوميًا). | triage (MOVED-TO-PUBLISHED) |
+| R-94446368a4 | الهيكل | - `trends/` — سجل مسح الترندات (كل 6 ساعات، ملف لكل يوم — `trends/README.md`)، والأرشيف في | triage (MOVED-TO-PUBLISHED) |
 | R-8f9732a373 | الهيكل | - `docs/ROUTINES.md` — الروتين الدائم الواقف من صاحب الحساب (1 ديسمبر 2026). | triage (MOVED-TO-PUBLISHED) |
 | R-adf8165fdc | الهيكل | - `docs/stats-tracking.md` — إجراء قراءة إحصائيات كل فيديو منشور (إمتى وإيه). | triage (MOVED-TO-PUBLISHED) |
 | R-61504b1f3b | الهيكل | - `docs/video-stats.md` — سجل أرقام الفيديوهات المنشورة. | triage (MOVED-TO-PUBLISHED) |
@@ -162,7 +162,7 @@
 | R-44cd8fd24f | 0. قبل أي شغل (كل وحدة، كل مرحلة) | python3 tools/preflight.py queue/ai-day1.md --stage pre_publish # حزمة قبل النشر | triage (RUNBOOK-SYNC) |
 | R-63999d2d58 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | python3 tools/preflight.py published/ai-four-4-lines.md --stage post_publish # حزمة بعد ال | triage (RUNBOOK-SYNC) |
 | R-bdc83847cd | 0. قبل أي شغل (كل وحدة، كل مرحلة) | python3 tools/preflight.py docs/brief-<slug>.md --stage pre_publish # بريف | triage (RUNBOOK-SYNC) |
-| R-45ae685b32 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | python3 tools/preflight.py trends/2026-11-30.md --stage pre_publish # مسح ترند | triage (RUNBOOK-SYNC) |
+| R-45ae685b32 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | / 1 / اقرا ملفات القواعد الحالية: `OWNERSHIP.md`، `README.md`، وكل `docs/*.md` اللي تخص ال | triage (RUNBOOK-SYNC) |
 | R-5191117cb8 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | python3 tools/preflight.py docs/video-stats.md --stage pre_publish # مسار الإحصائيات | triage (RUNBOOK-SYNC) |
 | R-264f7d5e8f | 0. قبل أي شغل (كل وحدة، كل مرحلة) | python3 tools/preflight.py --list # جدول البوابات | triage (RUNBOOK-SYNC) |
 | R-fba0a4f967 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | `PASS` / `FAIL` / `N/A`. الـ`N/A` بس لما البوابة ماتخصّش نوع الوحدة أو مرحلتها، والأداة بت | triage (RUNBOOK-SYNC) |
@@ -181,14 +181,14 @@
 | R-7bfdead36a | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 1 / الفيديو المعتمد بيتحط في `queue/` باسم `<slug>.mp4` + `<slug>.md`، والحالة `جاهز` /  | triage (RUNBOOK-SYNC) |
 | R-0e2571be15 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 2 / الأبعاد والمدة والحجم والهاش من الملف نفسه (`ffprobe` / `sha256`)، مش من الذاكرة. /  | triage (RUNBOOK-SYNC) |
 | R-796377d0be | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 3 / درجة صاحب الحساب في الملف وفي [`docs/video-ratings.md`](video-ratings.md)، أو «لسه». | triage (RUNBOOK-SYNC) |
-| R-19855b5880 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 4 / غلافين: `queue/<slug>-cover-1080x1920.png` و`-cover-1080x1350.png`. / `COVER-TWO` / | triage (RUNBOOK-SYNC) |
+| R-19855b5880 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 4 / غلافين: `queue/<slug>-cover-1080x1920.png` و`-cover-1080x1350.png`، **والبوابة بتقرا | triage (RUNBOOK-SYNC) |
 | R-58b68a5fa6 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 5 / نص الفريم الأول (اللي بيظهر في أول 0.15 ثانية). / `FIRST-FRAME` / | triage (RUNBOOK-SYNC) |
 | R-dc74bb5582 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 6 / عنوان يوتيوب + بديلين. / `YT-TITLE` / | triage (RUNBOOK-SYNC) |
 | R-0eb6227fb4 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 7 / وصف يوتيوب، وفيه المصادر لو فيه ادعاءات. / `YT-DESC` / | triage (RUNBOOK-SYNC) |
 | R-a1ed2a2dff | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 8 / كابشن إنستجرام: أول سطرين هوك، وآخره طلب واضح (احفظ / ابعت). / `IG-CAPTION` / | triage (RUNBOOK-SYNC) |
 | R-e38c300e22 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 9 / الوسوم لكل منصة: إنستجرام لحد 5، يوتيوب 3 + `#Shorts`. / `HASHTAGS` / | triage (RUNBOOK-SYNC) |
 | R-4d7cfd5dbc | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 10 / تعليق مثبّت مقترح. / `PINNED` / | triage (RUNBOOK-SYNC) |
-| R-d42538a6bd | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 11 / مراجعة معاني الكلمات لكل كلمة في الغلاف/العنوان/الكابشن/الوسوم. / `WORD-MEANING` / | triage (RUNBOOK-SYNC) |
+| R-d42538a6bd | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 11 / مراجعة معاني الكلمات في جدول سطر لكل كلمة: `الكلمة \/ المعنى المقصود \/ إزاي بتتقرأ | triage (RUNBOOK-SYNC) |
 | R-86656dcf3c | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 12 / فرضية القياس (إيه اللي يعتبر نجاح) + خطوات النشر. / `MEASURE-HYPOTHESIS`، `PUBLISH- | triage (RUNBOOK-SYNC) |
 | R-4be3907102 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 13 / سطر حالة عرض الحزمة على صاحب الحساب («الحزمة معتمدة» بعد رده). / `PACKAGE-STATE` / | triage (RUNBOOK-SYNC) |
 | R-cf7712ea3a | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | **تنبيه مهم:** `PACKAGE-STATE` بتتحقق إن الحالة **مكتوبة**، مش إن الموافقة حصلت. الموافقة  | triage (RUNBOOK-SYNC) |
@@ -211,10 +211,10 @@
 | R-65223a8399 | 5. الروتين اليومي (مش مربوط بفيديو واحد) | - **رأينا الصريح مطلوب:** لو الفيديو أو الفكرة مش هتفيد، نقولها ونقترح الإلغاء ونناقش. الق | triage (RUNBOOK-SYNC) |
 | R-3cdb437eca | 5. الروتين اليومي (مش مربوط بفيديو واحد) | - **مفيش push من غير موافقته** — دي قاعدة واقفة على كل حاجة. | triage (RUNBOOK-SYNC) |
 | R-7fc78a2882 | 5. الروتين اليومي (مش مربوط بفيديو واحد) | / وحدة / البوابات / | triage (RUNBOOK-SYNC) |
-| R-e75046b28e | 5. الروتين اليومي (مش مربوط بفيديو واحد) | / مسح ترند (`trends/<date>.md`) / `SCAN-DATE`، `SCAN-ANGLES`، `SCAN-SOURCES` / | triage (RUNBOOK-SYNC) |
+| R-e75046b28e | 5. الروتين اليومي (مش مربوط بفيديو واحد) | / مسح ترند (`trends/<date>.md`) / `SCAN-DATE` (التاريخ مكتوب **جوه** الملف + عنوان لكل منص | triage (RUNBOOK-SYNC) |
 | R-79c5fcd7ba | 5. الروتين اليومي (مش مربوط بفيديو واحد) | / الإحصائيات (`docs/video-stats.md`) / `STATS-READS` / | triage (RUNBOOK-SYNC) |
 | R-caaf426909 | 6. حدود الأداة (بصراحة) | - الأداة بتقيس **وجود الدليل** في الملفات: حقل مكتوب، ملف موجود، هاش متطابق. مش بتقيس إن ا | triage (RUNBOOK-SYNC) |
-| R-028d2393f3 | 6. حدود الأداة (بصراحة) | - `RULES-READ` إقرار ذاتي + هاشات؛ بتكشف إن ملف قواعد اتغيّر بعد الإقرار، مش إن حد قراه فع | triage (RUNBOOK-SYNC) |
+| R-028d2393f3 | 6. حدود الأداة (بصراحة) | - `RULES-READ` إقرار ذاتي + هاشات؛ بتكشف إن ملف قواعد اتغيّر **أو اتشال** بعد الإقرار (الم | triage (RUNBOOK-SYNC) |
 | R-7e9bc48d66 | 6. حدود الأداة (بصراحة) | - `COMPREHENSION` بيثبت إن الـagent يقدر يقول القواعد في لحظة، مش إنه هيلتزم بيها ولا إن ق | triage (RUNBOOK-SYNC) |
 | R-23599039d1 | 6. حدود الأداة (بصراحة) | - الأداة ما بتعرفش حاجة عن الموافقات: أي «معتمد» جوه ملف هو **نص**، والإذن الحقيقي هو رسال | triage (RUNBOOK-SYNC) |
 
@@ -341,7 +341,7 @@
 | R-128a93ffbd | مواصفات التصدير وفحص ما بعد النشر | **المصدر:** صاحب الحساب (عبر Main)، 1 ديسمبر 2026: إضافة بندي «قبل التصدير» و«بعد النشر» ل | triage (POST-PUBLISH-CHECKS) |
 | R-ac39a5d472 | مواصفات التصدير وفحص ما بعد النشر | > **إشارة (1 ديسمبر 2026):** قسم 1 و4 و5 (مواصفات التصدير وقواعدها) مالكها `m7d-character` | triage (POST-PUBLISH-CHECKS) |
 | R-ab9a4b3a45 | 1. قبل التصدير | - **الأبعاد:** 1080×1920، نسبة 9:16، SAR 1:1، من غير rotation. | triage (POST-PUBLISH-CHECKS) |
-| R-68d8edc390 | 1. قبل التصدير | - **الفيديو:** H.264 High، progressive، 4:2:0، فريم ريت ثابت. 30 fps يكفي لمحتوانا (60 مش  | triage (POST-PUBLISH-CHECKS) |
+| R-68d8edc390 | 1. قبل التصدير | - **الفيديو:** H.264 High، progressive، 4:2:0، فريم ريت ثابت. **النشر 60fps بس، ممنوع 30 ( | triage (POST-PUBLISH-CHECKS) |
 | R-65130e3e75 | 1. قبل التصدير | - **البت ريت:** من 8 إلى 12 Mbps. توصية يوتيوب الرسمية لـ1080p: 8 Mbps (24/25/30 fps) و12  | triage (POST-PUBLISH-CHECKS) |
 | R-a84346fcce | 1. قبل التصدير | - **اللون:** BT.709 صريح (وسم الملف يتأكد بـffprobe). يوتيوب بيفترض 709 لو غير محدد، لكن a | triage (POST-PUBLISH-CHECKS) |
 | R-46234d25bd | 1. قبل التصدير | - **الصوت:** AAC-LC، 128 kbps mono (توصية يوتيوب). | triage (POST-PUBLISH-CHECKS) |
@@ -610,7 +610,7 @@
 | R-285222ce5b | 8. المصادر | 22. TheTabber (Africa/Cairo): https://thetabber.com/blog/best-time-to-post-on-instagram-af | triage () |
 | R-667d7c0fb4 | 8. المصادر | 23. CreatorsCompanion، هل الوقت بيفرق: https://www.creatorscompanion.com/research/best-tim | triage () |
 | R-0dba5d5e8c | 8. المصادر | **الترند** | triage () |
-| R-f9950a35ab | 8. المصادر | 24. مسح الترندات 30 نوفمبر 2026 (داخل الريبو): `trends/2026-11-30.md` | triage () |
+| R-f9950a35ab | 8. المصادر | 24. مسح الترندات 30 نوفمبر 2026 (داخل الريبو): `trends/archive/2026-11-30.md` | triage () |
 | R-15db8150ac | 9. اللي لسه مش معروف | - **أوزان الإشارات**: مفيش منصة بتقول وزن كل إشارة. أي رقم زي "الشير = 5 لايكات" تخمين. | triage () |
 | R-b8e6ce2a83 | 9. اللي لسه مش معروف | - **أرقام الهوك**: مفيش دراسة منصة منشورة. الأرقام من عينات طرف تالت، بناخدها كاتجاه مش كق | triage () |
 | R-8380cbb685 | 9. اللي لسه مش معروف | - **أوقات مصر**: مفيش مصدر قوي. الحل أرقامنا بعد 3 أسابيع. | triage () |
@@ -1084,8 +1084,8 @@
 | R-71e91edc52 | 2. ملف البيانات (شكل موحد) | **السكريبت:** scripts/<ملف السكريبت>.md | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-f00c8f85f8 | 2. ملف البيانات (شكل موحد) | **تقييم صاحب الحساب:** <x>/10 (تاريخ) — أو «لسه» — التفاصيل في `docs/video-ratings.md` | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-e4c4057fec | 2. ملف البيانات (شكل موحد) | ## حزمة النشر | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
-| R-cccb043e5d | 2. ملف البيانات (شكل موحد) | - **الغلاف 1080×1920:** <وصف + النص بالظبط + مكانه> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
-| R-bae868a9a0 | 2. ملف البيانات (شكل موحد) | - **الغلاف 1080×1350 (4:5):** <نفس التصميم مقصوص لـ4:5> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
+| R-cccb043e5d | 2. ملف البيانات (شكل موحد) | - **الغلاف 1080×1920:** <وصف + النص بالظبط + مكانه> — مصمّم مخصوص، مش فريم من الفيديو (`do | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
+| R-bae868a9a0 | 2. ملف البيانات (شكل موحد) | - **الغلاف 1080×1350 (4:5):** <نفس لغة التصميم بتكوين 4:5 مستقل، الكراكتر مؤطَّر كامل — مف | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-9cfaa4c91a | 2. ملف البيانات (شكل موحد) | - **نص الفريم الأول:** <النص اللي بيظهر في أول 0.15 ثانية> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-35fe9dcead | 2. ملف البيانات (شكل موحد) | - **تعليق مثبّت:** <سؤال مقترح> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-8a06612c44 | 2. ملف البيانات (شكل موحد) | ## عنوان يوتيوب | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
@@ -1206,14 +1206,14 @@
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
 | R-222ca4a5a0 | سجل أرقام الفيديوهات المنشورة | **المصدر والإجراء:** `docs/stats-tracking.md` (قرار صاحب الحساب 1 ديسمبر 2026، 01:41). الأ | triage () |
-| R-1fa83a048c | سجل أرقام الفيديوهات المنشورة | **الفيديوهات المنشورة لحد دلوقتي:** | triage () |
+| R-1fa83a048c | سجل أرقام الفيديوهات المنشورة | **الفيديوهات المنشورة لحد 5 ديسمبر 2026** (كل واحد له قسم تحت): | triage () |
 | R-f7270447c0 | سجل أرقام الفيديوهات المنشورة | - **ai-four** («أربع جمل للـAI») — اتنشر 30 نوفمبر 2026 على يوتيوب وإنستجرام. لسه ما اتسجل | triage () |
 | R-2de9bb5ef6 | سجل أرقام الفيديوهات المنشورة | - **ai-day1** («توقعت / حصل») — معتمد، مستني ميعاد النشر. أول قراءة هتكون T+1 من نشره. | triage () |
 | R-000e3ab7b4 | المواعيد مقابل المشاهدات (قاعدة 03:06) | جدول التعلّم: كل نشر بيتسجّل هنا بيومه وساعته على كل منصة، والمشاهدات بتتكتب عند قراءة الح | triage () |
 | R-42e3901f97 | المواعيد مقابل المشاهدات (قاعدة 03:06) | / الفيديو / المنصة / اليوم / الساعة (EET) / المشاهدات عند الحسم / | triage () |
 | R-189fa1b509 | المواعيد مقابل المشاهدات (قاعدة 03:06) | / ai-four / يوتيوب / الاثنين 30 نوفمبر / 21:00 / _بعد قراءة الحسم_ / | triage () |
 | R-f5c9484224 | المواعيد مقابل المشاهدات (قاعدة 03:06) | / ai-four / إنستجرام / الاثنين 30 نوفمبر / 21:00 / _بعد قراءة الحسم_ / | triage () |
-| R-ebf4ae1dba | ai-four (30 نوفمبر 2026) | / التاريخ / المنصة / المشاهدات / متوسط المشاهدة / نسبة الإكمال / إرسالات / حفظ / لايكات /  | triage () |
+| R-ebf4ae1dba | جدول القراءة الموحد (لكل فيديو) | / التاريخ / الفيديو / المنصة / المشاهدات / متوسط المشاهدة / نسبة الإكمال / إرسالات / حفظ / | triage () |
 | R-998cbcac2a | ai-four (30 نوفمبر 2026) | / _أول قراءة مبكرة بعد استقرار النشر_ / / / / / / / / / / / | triage () |
 | R-668a7442de | ai-four (30 نوفمبر 2026) | **إيه اللي اتعلمناه (بعد قراءة الحسم):** — | triage () |
 
@@ -1327,7 +1327,7 @@
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
 | R-e62b490a9b | 0. قبل أي شغل (كل وحدة، كل مرحلة) | / 2ب / إعلان المهمة: `python3 tools/rules_task.py --task <brief/package/post_publish/scan/ | gate:TASK-DECL |
-| R-2ec6073edf | 0. قبل أي شغل (كل وحدة، كل مرحلة) | **البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `RULES-READ`، `COMPREHENSION`، `TASK-DECL`، `UN | gate:TASK-DECL |
+| R-2ec6073edf | 0. قبل أي شغل (كل وحدة، كل مرحلة) | **البوابات:** `UNIT-TYPE`، `RUNBOOK-SYNC`، `SKILLS-OK`، `SKILLS-APPLIED` (وقت التحضير بس — | gate:TASK-DECL |
 
 ## README.md
 
@@ -1356,7 +1356,7 @@
 | R-aecae7f5cb | قيد المراجعة (Pending) | فاضية دلوقتي — كل الأفكار الـ22 اتمراجعت 1 ديسمبر 17:55-17:58 (20 مقبول، 2 مرفوض). | triage () |
 | R-e1bad40ab8 | قيد المراجعة (Pending) | Crowding note from feeds (Dec 1): Arabic tech Shorts/Reels are saturated with "Claude Code | triage () |
 | R-384be12ee5 | قيد المراجعة (Pending) | Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad top Egypt t | triage () |
-| R-27ea2d5457 | مقبول (Accepted) | 1. [2026-12-01] "جوجل Flow هتقفل Veo 3.1 يوم 5 ديسمبر، تعمل إيه قبل ما يتقفل؟" | triage () |
+| R-27ea2d5457 | مقبول (Accepted) | 1. [2026-12-01] [USE BY Dec 4, 2026] "جوجل Flow هتقفل Veo 3.1 يوم 5 ديسمبر، تعمل إيه قبل م | triage () |
 | R-43ee828735 | مقبول (Accepted) | 2. [2026-12-01] "فيديوهات AI بقت 15 ثانية في Flow، يعني إيه وإزاي تستفيد؟" | triage () |
 | R-db88a4bd8e | مقبول (Accepted) | Fit: demo-style, free-tier-friendly angle for ordinary users. | triage () |
 | R-c103c97424 | مقبول (Accepted) | Evidence: Omni 1.2 brings 15 s clips and scene extension to Flow. https://www.digitaltrend | triage () |
@@ -1403,3 +1403,583 @@
 | R-fb2082603e | سجل المسحات (Run log) | - Run 4 (2026-12-01 17:12): public web only (HN/AI briefings, Samsung/WhatsApp/Maps news,  | triage () |
 | R-f5f0a7fb07 | سجل المسحات (Run log) | - 2026-12-01 17:55: user review applied: 19 accepted, 1 rejected (18), 2 pending (7, 10). | triage () |
 | R-ba4aed67bd | سجل المسحات (Run log) | - 2026-12-01 17:58: idea 7 rejected, idea 10 accepted. Pending list is now empty. | triage () |
+
+## OWNERSHIP.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-e5323d811a | قرارات صاحب الحساب في 1 ديسمبر 2026 (01:21 لـ01:23، عبر Main | - **الـfps:** ~~30 الافتراضي، و60 للنهائي لو الحجم يسمح~~ **اتحدّث 2 ديسمبر 2026 (18:55):  | triage (RULES-READ) |
+
+## README.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-561b4012ef | القواعد الثابتة | > **قرار 1 ديسمبر 2026 (اليوزر عبر Main): مفيش طول ثابت، بند 4 (أقل من 30 ثانية) اتلغى. ال | triage (UNIT-TYPE, MOVED-TO-PUBLISHED) |
+| R-c1dd6f610c | القواعد الثابتة | > **قرار 2 ديسمبر 2026 (اليوزر، 18:55): النشر 60fps بس، ممنوع 30 — النسخة النهائية ونسخة ا | triage (UNIT-TYPE, MOVED-TO-PUBLISHED) |
+| R-b1550d1a76 | الهيكل | - `ideas/deferred.md` — الأفكار المؤجلة والمقفولة (اللي قال عليها «مش دلوقت» أو «لأ»). | triage (UNIT-TYPE, MOVED-TO-PUBLISHED) |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-376aa11f8e | 0. قبل أي شغل (كل وحدة، كل مرحلة) | / 4 / السكيلز المثبتة كاملة: كل مجلد في `skills/` فيه SKILL.md + LICENSE ومتسجل في `skills | triage (RUNBOOK-SYNC) |
+| R-0606c11558 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | / 5 / السكيلز بتتستعمل فعلًا مش بتتذكر بس: `python3 tools/skills_check.py fit <الوحدة>` بي | triage (RUNBOOK-SYNC) |
+| R-550c26b9e1 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 1 / **الطابور ماينفعش يتقادم (قاعدة صاحب الحساب 4 ديسمبر 2026 17:44):** كل حزمة في `queu | triage (RUNBOOK-SYNC) |
+| R-63ee370845 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 1 / **جلسة النشر (صاحب الحساب 4 ديسمبر 17:51):** النشر بالمتصفح المحفوظ بس (اللوجين الدا | triage (RUNBOOK-SYNC) |
+| R-c1208b55a8 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 1 / **ملف النشر هو الماستر (صاحب الحساب 5 ديسمبر 00:27):** اللي بيتنشر على إنستجرام ويوت | triage (RUNBOOK-SYNC) |
+| R-d6f8fe8938 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 1 / **تسليم الناشر وتبريد إنستجرام (صاحب الحساب 5 ديسمبر 01:30):** الناشر بياخد **الماست | triage (RUNBOOK-SYNC) |
+| R-39bb4441cf | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 2ب / **النشر 60fps بس:** ملف الفيديو الحقيقي بيتفحص بـ`ffprobe` — أقل من 59.9 فريم = ممن | triage (RUNBOOK-SYNC) |
+| R-e7feca99f4 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 9 / الوسوم لكل منصة في سطر واحد صريح: `**الوسوم لكل منصة:** يوتيوب: #a #b #c #Shorts — إ | triage (RUNBOOK-SYNC) |
+| R-8ce21bbf9a | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | صاحب الحساب أمر 5 ديسمبر 2026 (06:42): **لو الحاجة اللي بتتفحص مش موجودة، لازم تفشل، مش تع | triage (RUNBOOK-SYNC) |
+| R-c6fcb4af13 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | كل بند تحت ليه إثبات حي في `tools/preflight_selftest.py` (بيشغّل البوابة نفسها على وحدة مؤ | triage (RUNBOOK-SYNC) |
+| R-7a41130d96 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | / اللي كان بيحصل / اللي بقى / | triage (RUNBOOK-SYNC) |
+| R-30c9bb3420 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | / `PUBLISH-FILE` كانت بتعدّي لما الماستر مش على الجهاز («اتفحص المكتوب بس») / الغياب = FAI | triage (RUNBOOK-SYNC) |
+| R-136a2ce341 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | / `COVER-TWO` كانت بتتأكد من اسم الملف بس / المقاس الحقيقي بـ`ffprobe`، واسم غلط على مقاس  | triage (RUNBOOK-SYNC) |
+| R-f329538b1c | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | / `HASHTAGS` كانت بتعدّي على أي 4 وسوم، والحد بتاع إنستجرام (5) مكانش بيتفحص / سطر «الوسوم | triage (RUNBOOK-SYNC) |
+| R-e9efa9e8a5 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | / `WORD-MEANING` كانت بتعدّي على كلمة «معاني الكلمات» في الملف / جدول 3 كلمات على الأقل، ك | triage (RUNBOOK-SYNC) |
+| R-c9a0d68f4d | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | / `SCAN-DATE` كانت بتتأكد إن كلمة «يوتيوب» و«إنستجرام» مذكورين في أي مكان / التاريخ جوه ال | triage (RUNBOOK-SYNC) |
+| R-0f456d7d6b | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | / `RULES-READ` مكانت شايفة ملف قواعد اتمسح بعد الإقرار / الملفات المشيلة بتتكشف من الهاشات | triage (RUNBOOK-SYNC) |
+| R-4cf78e435b | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | / البوابة لو وقعت باستثناء كانت بتكسر الأداة كلها (traceback) / البوابة بتفشل بسبب مكتوب،  | triage (RUNBOOK-SYNC) |
+| R-eee4f67a56 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | / `.claude/skills` مكانش بيتفحص خالص (سجل سكيلز تاني) / السجلين الاتنين بيتفحصوا، وأي مجلد | triage (RUNBOOK-SYNC) |
+| R-69e8c56d74 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | **قاعدة التاريخ:** بوابات ما بعد النشر اللي بتطلب دليل من موبايل حقيقي (`POST-PUBLISH-CHEC | triage (RUNBOOK-SYNC) |
+| R-ac6932b1e9 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | اتولدت في `GATE_EPOCH = 2026-12-05`. أي فيديو اتنشر قبل التاريخ ده بياخد `N/A` **بسبب مكتو | triage (RUNBOOK-SYNC) |
+| R-8d3b413ba1 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | أحدث منه، والدليل مش مسجل ومش هنختلقه). أي نشر من التاريخ ده ورايح لازم يعدّي. | triage (RUNBOOK-SYNC) |
+| R-1e7168ceae | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | **إثبات سريع:** | triage (RUNBOOK-SYNC) |
+| R-87e1a74c20 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | python3 tools/preflight_selftest.py # 17 حالة: كل بوابة اتقفلت بتفشل على الغياب وبتعدّي عل | triage (RUNBOOK-SYNC) |
+
+## docs/SKILLS.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-76f32b3882 | Skills | Installed third-party skills (sources, commits and licenses: skills/THIRD_PARTY.md). Setup | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-f015b002ff | Smart wiring (how skills are used per unit) | Not a fixed checklist: `python3 tools/skills_check.py fit <unit.md>` derives from the unit | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-fa1b2accba | Smart wiring (how skills are used per unit) | {"<skill>": {"used_for": "what the skill offers that you used", "effect": "the concrete ch | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-f850b5a2ce | Smart wiring (how skills are used per unit) | The SKILLS-APPLIED gate (`tools/skills_check.py check`) verifies the fit list is current,  | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-75a5da2f9e | Stage map: which skill, when | / stage / skill / use it for / | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-80fff057a6 | Stage map: which skill, when | / idea / hook / ad-hook-analyzer / score hooks when choosing and ranking the next video id | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-f6bd948c95 | Stage map: which skill, when | / brief / script / short-form-video-script, copywriting / structure the short-form script  | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-bf9f00dc5d | Stage map: which skill, when | / queue planning / content-strategy / plan and balance the video queue / | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-dc5db832ec | Stage map: which skill, when | / publishing (YouTube) / youtube-seo, youtube-shorts / titles, descriptions, keywords, Sho | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-17da3e3b1c | Stage map: which skill, when | / publishing (Instagram) / instagram-reels-publishing / Reels checklist and settings / | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-032651abc1 | Stage map: which skill, when | / finding more skills / find-skills / `npx skills find` for new gaps; install only with th | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-0aaab9af6e | Notes | - The video brief handed to the character repo names the hook score and the skills used, s | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-19673ea982 | Notes | - Packaging text (titles, descriptions, hashtags) must match what the owner approved; thes | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-5c81845a82 | Notes | - find-skills: vet before install (free license, read every file, no network calls or obfu | triage (SKILLS-OK, SKILLS-APPLIED) |
+| R-b5897ec5e0 | Claude Code skills (`.claude/skills/`) | A second, separate set that Claude Code loads directly: the eleven `yt-*` skills from `you | triage (SKILLS-OK, SKILLS-APPLIED) |
+
+## docs/mesh3arf-voice.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-8937fc27b2 | Fixed, never rewritten | - **Intro line:** «مش عارف؟ تعالى نعرّفك في ثواني.» It is a separate recorded clip, and pe | triage () |
+| R-1abfc02e5d | Fixed, never rewritten | - **Outro line:** «كده بقيت عارف، تابعنا عشان تفضل عارف.» with the constant sting and the  | triage () |
+| R-59edfa11d6 | Fixed, never rewritten | - The intro and the outro run at the video's own voice tempo, never at raw speed. | triage () |
+| R-9dc0574330 | How it talks | - Egyptian colloquial Arabic. Tech words stay in Latin letters, the way people actually sa | triage () |
+| R-b61ae921dc | How it talks | - The hook comes right after the fixed intro: first second, no welcome, no "النهارده هنشرح | triage () |
+| R-c59032b091 | How it talks | - One idea per sentence, short sentences, spoken not written. Captions are burned in and c | triage () |
+| R-9ed4f85735 | How it talks | - Talk to one person. Direct, warm, no lecture tone, no corporate phrasing. | triage () |
+| R-b0044ee171 | How it talks | - Explain the "why" with something concrete: a comparison, a before/after, a thing that ha | triage () |
+| R-e5b15b9c2f | Never | - **Never invent a number.** No statistic, percentage, price, date, count or "studies say" | triage () |
+| R-fe8a15d146 | Never | - Never claim a demo, test or personal experience the character did not have. | triage () |
+| R-61acb3c569 | Never | - Never promise results (money, followers, virality). | triage () |
+| R-cac01f6b75 | Never | - Never label the content as anything other than AI-made: the AI disclosure stays on every | triage () |
+
+## docs/production-rules-for-character-repo.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-1b23b7466e | Dec 2 21:40 owner rules mirrored from m7d-character (commit  | - Each video gets a bespoke physical place fitted to its own idea, a new metaphor every ti | triage () |
+| R-354d12942e | Dec 2 21:40 owner rules mirrored from m7d-character (commit  | - Dark + neon glow only when the idea needs it and the brief says why; never on consecutiv | triage () |
+| R-ade0beef4a | Dec 2 21:40 owner rules mirrored from m7d-character (commit  | - Every on-screen element has a one-line purpose; no progress bars, timelines, scrubbers,  | triage () |
+| R-ca591cf27b | Dec 2 21:40 owner rules mirrored from m7d-character (commit  | - A video deleted from the platforms and rebuilt later keeps its row in the structure log, | triage () |
+| R-3a3b9487fa | Dec 2 21:40 owner rules mirrored from m7d-character (commit  | - Publishing stays strictly 60fps. The character has no glow. | triage () |
+| R-0023b72c40 | Dec 3 owner rules mirrored from m7d-character (commit b29703 | - Reference channels: the owner gives channels to learn from (first: @abdallah.khraisat on | triage () |
+| R-f340205e2d | Dec 3 owner rules mirrored from m7d-character (commit b29703 | - Published-video lessons: captions stay at y 260 or lower (safe area); status stamps (OFF | triage () |
+| R-3530638563 | Dec 3 owner rules mirrored from m7d-character (commit b29703 | - motion_check fix: edge frames and masked slide samples no longer leak into the pulse mea | triage () |
+| R-52584f4a44 | Dec 3 owner rules mirrored from m7d-character (commit b29703 | - Large upload files go to the publisher as split parts (`split -b 12700000`, `.part1.bin` | triage () |
+| R-bbb06bc3a6 | Dec 3 owner rules mirrored from m7d-character (commit b29703 | - New preflight gates in m7d-character: REFERENCE-INSPIRATION and CONTENT-COVERAGE (report | triage () |
+
+## docs/publication-register.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-62ce5d773c | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | **القاعدة:** كل فيديو اتنشر لازم يكون له سطر هنا **وحزمة في `published/`**. الاتنين بيتفحص | triage () |
+| R-7afe47128d | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | (`tools/repo_check.py`): سطر في السجل من غير حزمة = FAIL، وحزمة في `published/` مش في السج | triage () |
+| R-458e5d5cbd | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | **الغرض:** أي agent أو أي حد يفتح المشروع يعرف في ثانية إيه اللي نزل، إمتى، وفين. من غير م | triage () |
+| R-369555b0c5 | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | / # / الفيديو / الحزمة / تاريخ النشر (EET) / يوتيوب / إنستجرام / | triage () |
+| R-b3a82a6ecf | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | / 1 / «4 جمل للـAI قبل ما يكتبلك كود» (ai-four) / `published/ai-four-4-lines.md` / 2026-11 | triage () |
+| R-a6982a4aa5 | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | / 2 / «توقعت إن الـAI هيخلص شغلي» (ai-day1) / `published/ai-day1.md` / 2026-12-01 21:01 /  | triage () |
+| R-a506e9cfd6 | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | / 3 / «Veo 3.1 هيتشال يوم 5 ديسمبر» (veo_retire) / `published/veo_retire.md` / 2026-12-03  | triage () |
+| R-060f5aa7fa | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | / 4 / «الـAI معزول عن شغلك — الحل MCP» (mcp-hub) / `published/mcp-hub.md` / 2026-12-03 21: | triage () |
+| R-2d12fe5a48 | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | / 5 / «5 مهارات لـClaude Code» (claude-5-skills) / `published/claude-5-skills.md` / 2026-1 | triage () |
+| R-366111343b | نزل من غير تسجيل كامل (معروف باللينك، ومش معروف إيه هو) | لكن الفيديو والحزمة مش في الريبو ومش عارفين إيه هما بالظبط. **مش بيتحسبوا FAIL** لأنهم مسج | triage () |
+| R-3ec1e65a5f | نزل من غير تسجيل كامل (معروف باللينك، ومش معروف إيه هو) | بشكل صريح — بس دول آخر حالتين مسموح بيهم بالشكل ده: أي نشر من 5 ديسمبر ورايح لازم يبقى له  | triage () |
+| R-25c665d354 | نزل من غير تسجيل كامل (معروف باللينك، ومش معروف إيه هو) | / # / الفيديو / اللينك / ملاحظة / | triage () |
+| R-d8a97df11c | نزل من غير تسجيل كامل (معروف باللينك، ومش معروف إيه هو) | / — / مش معروف / يوتيوب https://youtube.com/shorts/jSxSlsAb1Uw — إنستجرام https://www.inst | triage () |
+| R-b1a857f902 | نزل من غير تسجيل كامل (معروف باللينك، ومش معروف إيه هو) | / — / مش معروف / يوتيوب https://youtube.com/shorts/ZAqao0dKSHw — إنستجرام https://www.inst | triage () |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-be2efb8385 | حزمة النشر الكاملة (خطوة ثابتة) | 6. **الوسوم** لكل منصة، في سطر واحد صريح (البوابة `HASHTAGS` بتقرا السطر ده): `**الوسوم لك | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-dc2e968c48 | قاعدة الغلاف المصمّم (خطوة ثابتة) | **المصدر:** تعليمات صاحب الحساب، 2 ديسمبر 2026 (واتساب ~10:31–10:33، بعد ما اتعرض عليه غلا | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-3292f9fb55 | قاعدة الغلاف المصمّم (خطوة ثابتة) | **القاعدة:** كل فيديو ليه **غلاف مصمّم مخصوص ليه** بالمقاسين 1080×1920 (9:16) و1080×1350 ( | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-15b7f489d6 | قاعدة الغلاف المصمّم (خطوة ثابتة) | **التطبيق:** | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-2da4b1cc40 | قاعدة الغلاف المصمّم (خطوة ثابتة) | 1. الغلاف بيتبنى من أسست المشروع (الكراكتر، اللوجوهات الرسمية للي اتذكر في الفيديو، الخطوط | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-0fb63d7617 | قاعدة الغلاف المصمّم (خطوة ثابتة) | 2. النص على الغلاف من هوك الفيديو المعتمد، وكل كلمة فيها بتعدّي مراجعة معاني الكلمات زي با | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-99f9cc2743 | قاعدة الغلاف المصمّم (خطوة ثابتة) | 3. المقاسان بيتفحصوا بالزوم قبل العرض، ويتعرضوا على صاحب الحساب للاعتماد قبل النشر (زي باق | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-1027820eef | قاعدة الغلاف المصمّم (خطوة ثابتة) | 4. **نسخة 4:5 لازم تكون مؤطَّرة كاملة:** ممنوع أجزاء مقطوعة من الكراكتر — الراس والياقة وا | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-3fbcec0a12 | قاعدة الغلاف المصمّم (خطوة ثابتة) | 5. **ممنوع الأرقام العربية المشرقية (٠١٢٣٤٥) في نص الغلاف** بخط Noto Kufi: بتترسم كنقط (٥  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-329041e9fb | سجل التغييرات | - **2 ديسمبر 2026، 10:33:** اتضافت «قاعدة الغلاف المصمّم» — كل فيديو ليه غلاف مصمّم مخصوص  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-aa96ef2149 | سجل التغييرات | - **2 ديسمبر 2026، 10:39–10:44:** اتضاف بندا تأطير 4:5 الكامل (ممنوع أجزاء مقطوعة) ومنع ال | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-0c84434ce6 | قاعدة نسخة الرفع ومراجعة ما بعد النشر (صاحب الحساب، 2 ديسمبر | - **نسخة الرفع:** الفيديو كامل الطول، **دايمًا 60fps — النشر 60fps بس وممنوع 30 في أي نسخة | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-15b391f3c7 | قاعدة نسخة الرفع ومراجعة ما بعد النشر (صاحب الحساب، 2 ديسمبر | - **مراجعة بعد النشر:** بعد ما البوست ينزل مباشرة، نتأكد على النسخة الحيّة: الغلاف المصمّم | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-3d3b3dc42d | جلسة النشر: المتصفح المحفوظ بس، ومفيش تسجيل خروج (صاحب الحسا | - أي agent بينشر على يوتيوب أو إنستجرام بيستخدم **المتصفح المحفوظ (saving browser)** اللي  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-e32188c4af | جلسة النشر: المتصفح المحفوظ بس، ومفيش تسجيل خروج (صاحب الحسا | - **ممنوع تسجيل الخروج** من جوجل / يوتيوب / إنستجرام، وممنوع تكرار دورات دخول وخروج. الدخو | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-2fe764ddb4 | جلسة النشر: المتصفح المحفوظ بس، ومفيش تسجيل خروج (صاحب الحسا | - لو اللوجين فعلًا ناقص: اطلب كود SMS **بس** لو صاحب الحساب موجود ورد، ومتكررش الطلب. | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-92c015a868 | جلسة النشر: المتصفح المحفوظ بس، ومفيش تسجيل خروج (صاحب الحسا | - البوابة `PUBLISH-SESSION` في `tools/preflight.py` بتفحص إن حزمة النشر مكتوب فيها سطر جلس | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-a8df6cc5cf | ملف النشر هو الماستر، مش نسخة النقل (صاحب الحساب، 5 ديسمبر 2 | - اللي بيتنشر على إنستجرام ويوتيوب هو **ماستر 60fps** بأعلى جودة: 1080×1920، **8 Mbps على  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-26e5563a0f | ملف النشر هو الماستر، مش نسخة النقل (صاحب الحساب، 5 ديسمبر 2 | - نسخة `*upload*` الصغيرة (~24 ميجا، 1 إلى 3 Mbps) اتعملت **للنقل عبر واتساب بس** (سقف 24  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-064ac6629d | ملف النشر هو الماستر، مش نسخة النقل (صاحب الحساب، 5 ديسمبر 2 | - حادثة 4 ديسمبر: ريل «5 مهارات» اتنشر من نسخة النقل (2.9 Mbps) وطلع ضعيف، والماستر 10 Mbp | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-07c2f5a864 | ملف النشر هو الماستر، مش نسخة النقل (صاحب الحساب، 5 ديسمبر 2 | - لو الماستر أكبر من حد رسالة الشات: يتبعت أجزاء (قص بدون إعادة ترميز، كل جزء تحت 20 ميجا) | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-c727b96e18 | ملف النشر هو الماستر، مش نسخة النقل (صاحب الحساب، 5 ديسمبر 2 | - حزمة النشر لازم فيها سطر «**ملف النشر:**» فيه مسار الماستر (`m7d-character/projects/<p>/ | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-a03ca534f6 | تسليم الناشر وتبريد إنستجرام (صاحب الحساب، 5 ديسمبر 2026 01: | - **سجل الحادثة (4 ديسمبر 2026):** ريل «5 مهارات» اتنشر من نسخة النقل الصغيرة (2.9 Mbps، 2 | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-193d317c92 | تسليم الناشر وتبريد إنستجرام (صاحب الحساب، 5 ديسمبر 2026 01: | - **التسليم:** الناشر بياخد **الماستر** مش نسخة `upload`. لو أكبر من رسالة واحدة يتبعت أجز | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-56271516fc | تسليم الناشر وتبريد إنستجرام (صاحب الحساب، 5 ديسمبر 2026 01: | - **تبريد إنستجرام:** بعد فشل Share انتظر حوالي 25 دقيقة وجرّب **مرة واحدة**. ممنوع محاولا | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-5599a55b81 | تسليم الناشر وتبريد إنستجرام (صاحب الحساب، 5 ديسمبر 2026 01: | - **حزمة النشر:** لازم فيها سطر «**تسليم الناشر:**» وسطر «**تبريد إنستجرام:**» (البوابة `P | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+
+## docs/reference-channels.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-138584ab16 | Reference channels (owner standing order, Dec 3 2026) | The owner gives us channels whose reels we watch and study one by one. The point is ideas  | triage () |
+| R-5f5c6eb6bc | Rules | - Public viewing only. No sign-in, no account, no cookies, no downloads of private content | triage () |
+| R-e24864c74e | Rules | - Study one reel at a time and write one note per reel (format below). Do not skim ten and | triage () |
+| R-136e8503c8 | Rules | - Daily scans (the scheduled idea runs) read this list first. Which run does what is in "D | triage () |
+| R-63e21b7bea | Rules | - Every new video's `out/review.json` carries a `REFERENCE-INSPIRATION` entry: the referen | triage () |
+| R-80aa2c4209 | Rules | - Media stays local and gitignored (`reference/*.mp4`). Only notes are committed, and note | triage () |
+| R-210bedbd83 | Rules | - The owner keeps adding channels. Add each one to the list below the day he sends it, wit | triage () |
+| R-8535bd7b52 | Daily schedule (owner, Dec 3 01:44, Cairo time) | - 14:10 run: the dedicated deep pass over ALL reference channels. Study each video one by  | triage () |
+| R-1cbdef0599 | Daily schedule (owner, Dec 3 01:44, Cairo time) | - 02:10, 08:10 and 20:10 runs: only check each channel for new videos (list them in the ch | triage () |
+| R-ce325884a1 | Daily schedule (owner, Dec 3 01:44, Cairo time) | - The deep pass studies new videos first, then the least recently studied ones. | triage () |
+| R-3f5f4cc203 | Channel list | / handle / platform / added / by / status / | triage () |
+| R-365d5d6cec | Channel list | / @abdallah.khraisat / TikTok, https://www.tiktok.com/@abdallah.khraisat / 2026-12-03 / ow | triage () |
+| R-f09a4868e3 | Channel list | / @meftah.ai / TikTok, https://www.tiktok.com/@meftah.ai / 2026-12-03 / owner (WhatsApp, v | triage () |
+| R-de27991f32 | Channel list | / khaam.hq / Instagram, https://www.instagram.com/khaam.hq/ / 2026-12-03 / owner (WhatsApp | triage () |
+| R-2149c52291 | Channel list | / contentlab.cc / Instagram, https://www.instagram.com/contentlab.cc / 2026-12-05 / owner  | triage () |
+| R-db5030942e | Channel list | / jesserurka / Instagram, https://www.instagram.com/jesserurka / 2026-12-05 / owner (via m | triage () |
+| R-93e6bf5365 | Channel list | Learning channels (the owner's own label, Dec 3): @meftah.ai and khaam.hq are added to lea | triage () |
+| R-9adad47e10 | Study note format | ### <date studied> <reel link or id> (<duration>) | triage () |
+| R-3fe6bd4ea8 | Study note format | - Hook (first 2 s): what is on screen and said, why it stops the scroll | triage () |
+| R-18fab70a41 | Study note format | - Structure: beats in order with rough times, where the payoff sits | triage () |
+| R-457b376ea2 | Study note format | - Format: layout, type, colour, motion, real visuals used, captions | triage () |
+| R-1f9cc9a255 | Study note format | - Why it works: one or two sentences | triage () |
+| R-f807aba8ff | Study note format | - Idea for us: a concrete idea in our style (character, bespoke environment, Egyptian Arab | triage () |
+| R-a85c003cf0 | Study note format | - How ours would differ: what we change so it is not a copy | triage () |
+| R-5b83c0a8ff | Where this connects | - `reference/NOTES.md`: notes on the videos the owner sends directly. | triage () |
+| R-577ff54a23 | Where this connects | - `reference/videos/README.md`: the list of the single videos the owner sends (files are l | triage () |
+| R-9010c94efd | Where this connects | - `docs/hooks-and-algorithm-2026-11-30.md and the daily scan notes`: trends from the daily | triage () |
+| R-7ce3423330 | Where this connects | - the m7d-character repo carries the REFERENCE-INSPIRATION gate (tools/preflight.py). | triage () |
+
+## docs/video-queue-system.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-37e58c3094 | 2. ملف البيانات (شكل موحد) | **ملف النشر:** `<مسار الماستر>.mp4` / sha256 <هاش> / 60fps / <N> Mbps (8 على الأقل) / <باي | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-d5881dd1ba | 2. ملف البيانات (شكل موحد) | - **تسليم الناشر وتبريد إنستجرام:** سطر «**تسليم الناشر:**» (الماستر + sha256 ويتحقق منه ق | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-a303f85faf | 2. ملف البيانات (شكل موحد) | - **ملف النشر هو الماستر 60fps بأعلى جودة (8 Mbps على الأقل)، ومايتنشرش من نسخة upload الص | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-8c6d0a16c6 | 7. الطابور ماينفعش يتقادم (قاعدة ثابتة، 4 ديسمبر 2026 17:44) | حصل إن حزمة «5 مهارات» القديمة (2 ديسمبر) فضلت في `queue/` بعد ما الفيديو اتعاد بناؤه، وكا | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-3f95a41db9 | 7. الطابور ماينفعش يتقادم (قاعدة ثابتة، 4 ديسمبر 2026 17:44) | - كل حزمة في `queue/` لازم تطابق آخر نسخة معتمدة: الملفات (mp4 والأغلفة) بهاشها، وحالة الا | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-2834faad3c | 7. الطابور ماينفعش يتقادم (قاعدة ثابتة، 4 ديسمبر 2026 17:44) | - وقت ما فيديو يتمسح أو يتعاد بناؤه: ملفاته القديمة وحزمته بتتشال من `queue/` و`queue/uplo | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-4ae15b3346 | 7. الطابور ماينفعش يتقادم (قاعدة ثابتة، 4 ديسمبر 2026 17:44) | - أي agent لازم يتأكد من الحالة الفعلية (الملف على القرص، git، والحزمة) قبل ما يبلّغ أو ين | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-bb8d35635e | 7. الطابور ماينفعش يتقادم (قاعدة ثابتة، 4 ديسمبر 2026 17:44) | - البوابة `QUEUE-CONSISTENCY` في `tools/preflight.py` بتفحص ده: كل `queue/...` مذكور موجود | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+
+## docs/video-ratings.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-dd87de4cc2 | 2. السجل | / 4 / `claude-5-skills` — ٥ مهارات لـ Claude Code / **—** (مفيش درجة رقمية لسه) / **معتمد* | triage (RATING) |
+| R-9a64645db0 | 4) `claude-5-skills` — ٥ مهارات لـ Claude Code — **مفيش درجة | **الاعتماد (مُبلَّغ عبر المساعد الرئيسي من واتساب صاحب الحساب، مش نص حرفي):** | triage (RATING) |
+| R-33b2fe6f70 | 4) `claude-5-skills` — ٥ مهارات لـ Claude Code — **مفيش درجة | - اعتمد السكريبت بتعديله بنفسه وإرساله (04:27) وسجّل الصوت بنفسه. | triage (RATING) |
+| R-c02b16c82d | 4) `claude-5-skills` — ٥ مهارات لـ Claude Code — **مفيش درجة | - اعتمد معاينة الصوت v4 ونسخة IG النهائية (05:54)، وبعدين أكد إن فيديو IG «نهائي» (06:52)  | triage (RATING) |
+| R-57598ce997 | 4) `claude-5-skills` — ٥ مهارات لـ Claude Code — **مفيش درجة | - راجع نسخة المعاينة من YT والمسودات (07:37)، وطلب رفع النسختين كجاهزين للنشر في الفولدر ا | triage (RATING) |
+| R-62d16b63bc | 4) `claude-5-skills` — ٥ مهارات لـ Claude Code — **مفيش درجة | **الحالة:** **معتمد** — في `queue/` بنسختيه (ig وyt). لسه مفيش درجة رقمية /10 — أول درجة م | triage (RATING) |
+| R-e2735350b9 | 4) `claude-5-skills` — ٥ مهارات لـ Claude Code — **مفيش درجة | **نقاط اتعلمناها أثناء الشغل (مسجلة بالتفصيل في m7d-character):** | triage (RATING) |
+| R-cd7564d9cf | 4) `claude-5-skills` — ٥ مهارات لـ Claude Code — **مفيش درجة | - رفض الكابشن الحركي كلمة-كلمة (04:20) — ممنوع يتقترح تاني. | triage (RATING) |
+| R-1af16c27cd | 4) `claude-5-skills` — ٥ مهارات لـ Claude Code — **مفيش درجة | - قاعدة دائمة: المقدمة والخاتمة المسجلين بيشتغلوا بسرعة صوت الفيديو (1.25) — اتكوددت واتدف | triage (RATING) |
+| R-e7fd735bd7 | 4) `claude-5-skills` — ٥ مهارات لـ Claude Code — **مفيش درجة | - الكلمات العربية المدموجة (زي «ومشبه») محتاجة استبدال جملة كاملة مش كلمة عند ترقيع الصوت. | triage (RATING) |
+| R-5a4ac3d79e | 4) `claude-5-skills` — ٥ مهارات لـ Claude Code — **مفيش درجة | - إعادة الريندر بتحسب الفريمات الموجودة «خلصانة» — لازم تطهير/فحص تواريخ الفريمات قبل أي م | triage (RATING) |
+
+## docs/video-stats.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-9b2c8a6d87 | سجل أرقام الفيديوهات المنشورة | **سجل المنشور (إيه اللي نزل وإمتى وفين):** `docs/publication-register.md` — ده سجل الأرقام | triage () |
+| R-4244d1ac75 | سجل أرقام الفيديوهات المنشورة | / الفيديو / الحزمة / نُشر / المنصات / | triage () |
+| R-f447b22b7a | سجل أرقام الفيديوهات المنشورة | / ai-four («4 جمل للـAI») / `published/ai-four-4-lines.md` / 30 نوفمبر 2026، 21:00 / يوتيو | triage () |
+| R-3e29597d18 | سجل أرقام الفيديوهات المنشورة | / ai-day1 («توقعت / حصل») / `published/ai-day1.md` / 1 ديسمبر 2026، 21:01 / يوتيوب + إنستج | triage () |
+| R-9b22a6e429 | سجل أرقام الفيديوهات المنشورة | / veo_retire («Veo 3.1 هيتشال») / `published/veo_retire.md` / 3 ديسمبر 2026، 00:29 / يوتيو | triage () |
+| R-8be155f16f | سجل أرقام الفيديوهات المنشورة | / mcp-hub («الحل MCP») / `published/mcp-hub.md` / 3 ديسمبر 2026، 21:03 / يوتيوب + إنستجرام | triage () |
+| R-92f311f63c | سجل أرقام الفيديوهات المنشورة | / claude-5-skills («5 مهارات») / `published/claude-5-skills.md` / 4 ديسمبر 2026، 19:00 / ي | triage () |
+| R-d2de7637a7 | سجل أرقام الفيديوهات المنشورة | **حالة الأرقام (5 ديسمبر 2026):** الأرقام التفصيلية لكل فيديو **مش مسجلة** هنا لسه — النظا | triage () |
+| R-47cad0d5f6 | سجل أرقام الفيديوهات المنشورة | والقراءات اللي اتقالت في المحادثة (مشاهدات بالتقريب) مااتسجلتش بالجدول. أول قراءة كاملة لك | triage () |
+| R-986b2ce3b9 | المواعيد مقابل المشاهدات (قاعدة 03:06) | / ai-day1 / يوتيوب / الثلاثاء 1 ديسمبر / 21:01 / _بعد قراءة الحسم_ / | triage () |
+| R-8bc4814110 | المواعيد مقابل المشاهدات (قاعدة 03:06) | / ai-day1 / إنستجرام / الثلاثاء 1 ديسمبر / 21:03 / _بعد قراءة الحسم_ / | triage () |
+| R-58eae8b384 | المواعيد مقابل المشاهدات (قاعدة 03:06) | / veo_retire / يوتيوب / الخميس 3 ديسمبر / 00:34 / _بعد قراءة الحسم_ / | triage () |
+| R-7759550cff | المواعيد مقابل المشاهدات (قاعدة 03:06) | / veo_retire / إنستجرام / الخميس 3 ديسمبر / 00:29 / _بعد قراءة الحسم_ / | triage () |
+| R-1049528aa7 | المواعيد مقابل المشاهدات (قاعدة 03:06) | / mcp-hub / يوتيوب / الخميس 3 ديسمبر / 21:03 / _بعد قراءة الحسم_ / | triage () |
+| R-0608f2a6fc | المواعيد مقابل المشاهدات (قاعدة 03:06) | / mcp-hub / إنستجرام / الخميس 3 ديسمبر / 21:03 / _بعد قراءة الحسم_ / | triage () |
+| R-53ecbe208d | المواعيد مقابل المشاهدات (قاعدة 03:06) | / claude-5-skills / يوتيوب / الجمعة 4 ديسمبر / 19:00 / _بعد قراءة الحسم_ / | triage () |
+| R-86ec26da9f | المواعيد مقابل المشاهدات (قاعدة 03:06) | / claude-5-skills / إنستجرام / الجمعة 4 ديسمبر / 19:04 / _بعد قراءة الحسم_ / | triage () |
+| R-5552d3fcde | جدول القراءة الموحد (لكل فيديو) | / _لسه_ / / / / / / / / / / / / | triage () |
+| R-1f49e10dc5 | ai-four (30 نوفمبر 2026) | - يوتيوب https://youtube.com/shorts/f-TeQUJJM8I — إنستجرام https://www.instagram.com/mesh3 | triage () |
+| R-52a88b3f57 | ai-four (30 نوفمبر 2026) | - **إيه اللي اتعلمناه:** كابشن إنستجرام ما اتحفظش في أول نشر واتصلّح بعد 3 دقايق — القاعدة | triage () |
+| R-bf29025926 | ai-day1 (1 ديسمبر 2026) | - يوتيوب https://youtube.com/shorts/mIfeu8iWiQY — إنستجرام https://www.instagram.com/mesh3 | triage () |
+| R-bee3b72a45 | ai-day1 (1 ديسمبر 2026) | - **إيه اللي اتعلمناه:** لسه — محتاج قراءة كاملة. | triage () |
+| R-ce769cad5b | veo_retire (3 ديسمبر 2026) | - يوتيوب https://youtube.com/shorts/4TcAqrWGuoo — إنستجرام https://www.instagram.com/mesh3 | triage () |
+| R-28f1c7901a | mcp-hub (3 ديسمبر 2026) | - يوتيوب https://youtube.com/shorts/HgJIDm-mecc — إنستجرام https://www.instagram.com/mesh3 | triage () |
+| R-91b3ed4fe9 | claude-5-skills (4 ديسمبر 2026) | - يوتيوب https://youtube.com/shorts/oEF000OfS1I — إنستجرام https://www.instagram.com/reel/ | triage () |
+| R-0b26a1c2c5 | claude-5-skills (4 ديسمبر 2026) | - **إيه اللي اتعلمناه:** نُشر أول مرة من نسخة نقل صغيرة (2.9 Mbps) واتعاد من الماستر بعدها | triage () |
+
+## docs/youtube-agent-skill.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-3801333cb6 | YouTube agent skill (third-party, local install) | Installed 2026-12-03 from https://github.com/Jakeschincariol/youtube-agent-skill at commit | triage () |
+| R-3a862eff6e | How we use it here | - **Order matters.** Start with `/yt-retention`, `/yt-shorts`, `/yt-edit`, `/yt-chapters`. | triage () |
+| R-bafd33905b | How we use it here | - **Ignore the hook and title scores on Arabic until they are tested.** `hookscore.py` and | triage () |
+| R-e77d18e573 | How we use it here | - **Drafts only.** Nothing in this skill set publishes, uploads or touches an account. Out | triage () |
+| R-c11143420b | How we use it here | - **The character repo owns production.** These skills do not change how a video is made ( | triage () |
+| R-457acdecbd | How we use it here | - **Numbers rule.** Nothing here licenses inventing a number. If a skill's output needs a  | triage () |
+| R-156763667a | What each one is for | / skill / use it for / | triage () |
+| R-171fa540ae | What each one is for | / yt-retention / read a Studio retention export, say where viewers leave and what to chang | triage () |
+| R-3f82a82ece | What each one is for | / yt-shorts / Shorts packaging and settings / | triage () |
+| R-24712b85f0 | What each one is for | / yt-edit / find dead air and tighten an edit / | triage () |
+| R-e896cc48dc | What each one is for | / yt-chapters / chapter markers from a transcript / | triage () |
+| R-eead800689 | What each one is for | / yt-audit / channel-level audit / | triage () |
+| R-1b4a4b2ee5 | What each one is for | / yt-package / title, description, thumbnail text as one package / | triage () |
+| R-cbb6124cdd | What each one is for | / yt-plan / plan a channel's next videos / | triage () |
+| R-d3460d82ec | What each one is for | / yt-script / script structure / | triage () |
+| R-18146711a7 | What each one is for | / yt-seo / keywords and search-side metadata / | triage () |
+| R-0734c43327 | What each one is for | / yt-comment / comment handling / | triage () |
+| R-af570d4961 | What each one is for | / yt-viral / swipe-file and pattern study / | triage () |
+
+## ideas/deferred.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-dfaa0e321a | الأفكار المؤجلة والمقفولة | الأفكار اللي صاحب المشروع قال عليها «مش دلوقت» (مؤجلة) أو «لأ» (مقفولة). القاعدة: **مفيش ح | triage () |
+| R-22b7476ae9 | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | - **الفكرة:** كل يوم في الأسبوع ليه شكل واحد ثابت والجمهور يتعلمه: | triage () |
+| R-551b3c2508 | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | / اليوم / الشكل / | triage () |
+| R-391a792d99 | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | / السبت / «توقعت / حصل» / | triage () |
+| R-67143b4c91 | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | / الأحد / «أداة في 30 ثانية» / | triage () |
+| R-d4c213b2cc | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | / الاتنين / «مقارنة» / | triage () |
+| R-aa93b0300e | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | / التلات / «حقيقة ولا كذبة» / | triage () |
+| R-055c3d5e6f | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | / الأربع / «الجملة الواحدة» / | triage () |
+| R-8d82e6bd71 | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | / الخميس / «غلطة بتعمليها» / | triage () |
+| R-2254b52e7f | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | / الجمعة / «ترند الأسبوع» / | triage () |
+| R-8c76694ad1 | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | - **ليه اترشحت:** النشر اليومي من غير احتراق — قرار الهوك والهيكل بيتكرر، فالوقت بيقل مش ب | triage () |
+| R-7da881e278 | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | - **مقياس النجاح اللي كان مقترح:** بعد أسبوعين، شكلين على الأقل يبانوا أعلى في متوسط مدة ا | triage () |
+| R-958dcb18c8 | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | - **القرار:** **مؤجلة، مش مرفوضة.** كلامه (واتساب 2026-12-05 05:29): «3 بلاش عمتا حاليا مم | triage () |
+| R-9088f0f3c6 | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | - **إمتى نرجع لها:** لما يقول هو. متترشحش تاني ولا تتطبق من نفسنا. | triage () |
+| R-aa0a426917 | DEF-1. «7 أيام = 7 أشكال» — شكل ثابت لكل يوم في الأسبوع | - **المصدر:** من التلات مقترحات اللي اتشرحت له 2026-12-05 05:27 (أصلها 2 ديسمبر 2026). | triage () |
+| R-9de650f3a3 | DEC-1. «جاهز للريلز» في dfast — زرار واحد بعد أي تحميل | - **الفكرة:** بعد أي تحميل في dfast، زرار واحد يقص أو يحشو الفيديو 9:16 مع تريم اختياري، و | triage () |
+| R-30fa4a5a5f | DEC-1. «جاهز للريلز» في dfast — زرار واحد بعد أي تحميل | - **ليه اترشحت:** dfast كان لسه ريباند لـ YTDLnis، والفيتشر دي كانت هتديه حاجة خاصة بيه. ص | triage () |
+| R-dd3ecaed49 | DEC-1. «جاهز للريلز» في dfast — زرار واحد بعد أي تحميل | - **مقياس النجاح اللي كان مقترح:** 5 فيديوهات مختلفة تطلع 9:16 نضيف من غير خطوط سودة ولا ت | triage () |
+| R-89fe46cece | DEC-1. «جاهز للريلز» في dfast — زرار واحد بعد أي تحميل | - **القرار:** **مقفولة.** كلامه (واتساب 2026-12-05 05:29): «2 لا م عايزها». والسبب اللي وص | triage () |
+| R-777e6820e1 | DEC-1. «جاهز للريلز» في dfast — زرار واحد بعد أي تحميل | - **المشروع بتاعها:** **dfast** (تطبيق أندرويد)، مش reels-lab. متسجلة هنا عشان متترجعش كاق | triage () |
+| R-d0cba5953c | DEC-1. «جاهز للريلز» في dfast — زرار واحد بعد أي تحميل | - **إمتى نرجع لها:** هو بس لو فتحها. | triage () |
+| R-3778117141 | سجل | - 2026-12-05 05:31: الملف اتعمل بطلبه «ضيفهم كلهم لقائمة الافكار المؤجلة ف المشروع المناسب | triage () |
+
+## ideas/idea-bank.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-8c7554283a | بنك الأفكار | **الأفكار المؤجلة والمقفولة** (اللي قال عليها «مش دلوقت» أو «لأ») في `ideas/deferred.md` — | triage () |
+| R-c88454f4e8 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | Rules (user 2026-12-03 00:38): public viewing only, no sign-in, no account creation, no co | triage () |
+| R-fcd9680c8f | قنوات مرجعية (Reference channels — user-provided; scan EVERY | TikTok profile pages load publicly in the browser (profile grid, view counts, captions). O | triage () |
+| R-a98c00c761 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | Schedule (user approved 2026-12-03 01:43): the 14:10 Cairo run each day is the DEEP pass o | triage () |
+| R-034101971c | قنوات مرجعية (Reference channels — user-provided; scan EVERY | 1. https://www.tiktok.com/@abdallah.khraisat (Abdallah Khraisat, Jordan, AI agents and aut | triage () |
+| R-514a5c966c | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Format: Gulf/Jordanian-dialect talking presenter. Thumbnails show a split layout: tool/s | triage () |
+| R-1a5edd5975 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Top performers: 1.6M older n8n "make a product video ad automatically" (full details in  | triage () |
+| R-54d4297285 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Weak (under 20K): tool-feature explainers with no visible outcome: Install-as-app (16K), | triage () |
+| R-3ef3095e75 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Why it works: (1) the title promises a concrete, visible outcome or a fun thing to try ( | triage () |
+| R-b07c87b848 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - What we can adapt (ours, not copies): split layout with a visual proof on top and the ma | triage () |
+| R-609e9f68bb | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Ideas drawn from this channel: 38, 40, 41 (pending), plus a note on 37. | triage () |
+| R-9c64d05feb | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Study log: 2026-12-03 first pass done (metadata level, no full watch of each video, no a | triage () |
+| R-f8c6229aa2 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | 2. https://www.tiktok.com/@meftah.ai (Meftah AI, Egyptian-Arabic, Arabic AI platform "meft | triage () |
+| R-4725a57dd8 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | Deep pass 2026-12-03 (42 videos on the grid, captions read, no audio, grid view counts onl | triage () |
+| R-c6c05c17db | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Format: Egyptian dialect, text-heavy caption with emoji bullets, numbers and a named sou | triage () |
+| R-0f7dde0fcb | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Top by views: 169.7K "Egyptians queueing for an assistant invite: what is true, what is  | triage () |
+| R-3f712999b0 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Interesting hooks: (a) "half true, half false" structure on a viral rumor (GTA 6 PC by C | triage () |
+| R-db5cf6dfbf | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Why it works: a concrete number or surprise in the first line, verifiable sources listed | triage () |
+| R-7ee479b8ff | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - What we can adapt (ours): fact-check of one viral AI rumor per video with a "صح / كدب" v | triage () |
+| R-fde0ba2169 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Ideas drawn: 44, 45, 47. | triage () |
+| R-20ed342f90 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | 3. https://www.instagram.com/khaam.hq/ (خام / مونتاج بالذكاء الاصطناعي, Gulf/Saudi dialect | triage () |
+| R-8c4f892c29 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | Deep pass 2026-12-03: 12 recent posts read via profile grid and public reel captions (like | triage () |
+| R-d842bbf345 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Format: one short, practical tip per reel, caption in 3 lines: result promise, what to d | triage () |
+| R-69fb790468 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Numbers: 816 likes / 492 comments on 2026-11-28 "why your video does not turn out like t | triage () |
+| R-9451f7b4d0 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Why it works: a before/after promise, one reusable trick, one-word CTA with a free promp | triage () |
+| R-6f47883d62 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - What we can adapt (ours): one-trick-per-video demos with a visible before/after using fr | triage () |
+| R-41ba704114 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | - Ideas drawn: 46. | triage () |
+| R-864361706d | قنوات مرجعية (Reference channels — user-provided; scan EVERY | القواعد والجدول التفصيلي في `docs/reference-channels.md`، وملاحظات كل فيديو في `reference/ | triage () |
+| R-07e93bf317 | قيد المراجعة (Pending, ranked) | 23. [2026-12-01 run5] "Claude ولا ChatGPT ولا Gemini؟ نفس المهمة بالمصري، مين كسب؟" | triage () |
+| R-bb25304f7c | قيد المراجعة (Pending, ranked) | Evidence: several same-task tests published this week (newest, free versions of four chatb | triage () |
+| R-2d36193290 | قيد المراجعة (Pending, ranked) | 24. [2026-12-01 run5] "استخدمت AI بدل جوجل أدوّر على سعر موبايل: مين طلع صح؟" | triage () |
+| R-2a78493349 | قيد المراجعة (Pending, ranked) | Concept: ask Gemini/ChatGPT/Claude and Google for the price of one phone in Egypt, check e | triage () |
+| R-9a2eb37764 | قيد المراجعة (Pending, ranked) | Evidence: Android Police test found AI price answers differed from each other and from Goo | triage () |
+| R-1d829d62fa | قيد المراجعة (Pending, ranked) | 25. [2026-12-01 run5] "AI agent بيشغّل موبايلك لوحده: Aira مجاني ومفتوح المصدر، آمن ولا لأ | triage () |
+| R-6bc1c9db10 | قيد المراجعة (Pending, ranked) | Concept: what a phone-controlling AI agent is, a short test of Aira (free, open-source), a | triage () |
+| R-1fc65adc62 | قيد المراجعة (Pending, ranked) | Evidence: Aira released Nov 29 2026 as a free open-source Android AI agent. https://dev.to | triage () |
+| R-a24fb6bafc | قيد المراجعة (Pending, ranked) | 26. [2026-12-01 run6 (02:20 Dec 2)] "Gemini Gems بقت Skills: اعمل مساعد شخصي لمذاكرتك أو ش | triage () |
+| R-2cb7251184 | قيد المراجعة (Pending, ranked) | Concept: build one useful Gem/skill live (e.g. a study-quiz maker) and show it working. Te | triage () |
+| R-72a47fa582 | قيد المراجعة (Pending, ranked) | 27. [2026-12-01 run6] "حوّل مذكرتك لفيديو شرح سينمائي بالـ AI (Video Overview)" | triage () |
+| R-c64d8bdfc6 | قيد المراجعة (Pending, ranked) | Concept: upload notes, get a narrated animated video overview. Related to accepted idea 8  | triage () |
+| R-6bd3c918f8 | قيد المراجعة (Pending, ranked) | 28. [2026-12-01 run6] "أكتر AI بيستخدمه المصريين: ChatGPT ولا Gemini؟ ومين بيكسب؟" | triage () |
+| R-1d8eba8918 | قيد المراجعة (Pending, ranked) | 29. [2026-12-01 run6] "دبلجة أي فيديو لأي لغة ببلاش على جهازك (بديل ElevenLabs المجاني)" | triage () |
+| R-a1a4e05c9e | قيد المراجعة (Pending, ranked) | Concept: show free open-source local dubbing/voiceover tools (VoiceStudio, pyVideoTrans) t | triage () |
+| R-851b60bbd9 | قيد المراجعة (Pending, ranked) | Evidence: https://www.scriptbyai.com/omnivoice-studio-elevenlabs-alternative/ , https://fo | triage () |
+| R-d720d1facb | قيد المراجعة (Pending, ranked) | 30. [2026-12-01 run6] "إنجليزي بالـ AI: أنهي تطبيق مجاني فعلا؟ (كام دقيقة وبعدين يطلب فلوس | triage () |
+| R-d4f4ec8b3c | قيد المراجعة (Pending, ranked) | Concept: tested comparison of AI English-speaking apps: how many free minutes each really  | triage () |
+| R-9737e1a098 | قيد المراجعة (Pending, ranked) | Evidence: https://kippy.ai/blog/free-ai-speaking-practice-apps , https://blog.vizovex.com/ | triage () |
+| R-229fb23b99 | قيد المراجعة (Pending, ranked) | 31. [2026-12-02 run7] "ليه ChatGPT بيخلّص بسرعة؟ حدود الاستخدام (Usage limits) وإزاي توفّر | triage () |
+| R-4947b3e243 | قيد المراجعة (Pending, ranked) | Concept: explain in simple terms what a usage limit is, why GPT-6.2 models burn it faster, | triage () |
+| R-1e97e4a857 | قيد المراجعة (Pending, ranked) | 32. [2026-12-02 run7, from YouTube home feed] Series: "أسئلة غريبة بإجابة في 30 ثانية" (e. | triage () |
+| R-6e55ade3f2 | قيد المراجعة (Pending, ranked) | Concept: everyday physics/engineering weird-question shorts, which is literally the channe | triage () |
+| R-4fe0c516ae | قيد المراجعة (Pending, ranked) | Variant seen Dec 2: Egypt what-if questions ("لو النيل اختفى يوم واحد؟") and "things you d | triage () |
+| R-08775abaf1 | قيد المراجعة (Pending, ranked) | Evidence: Arabic Shorts on exactly these questions were in his YouTube feed on Dec 2 (no U | triage () |
+| R-e9f9d575b7 | قيد المراجعة (Pending, ranked) | 33. [2026-12-02 run7, from YouTube home feed] "الفيديو ده اتعمل بكود: موشن جرافيك كامل بال | triage () |
+| R-105b90018a | قيد المراجعة (Pending, ranked) | Concept: behind-the-scenes of how our mascot videos are built with AI + code, a 30-60 s pr | triage () |
+| R-1a1fabac61 | قيد المراجعة (Pending, ranked) | 34. [2026-12-02 run8] [USE BY Dec 12, 2026] "أندرويد بقى يحميك من النصب: ميزات الحماية الج | triage () |
+| R-2c7738db20 | قيد المراجعة (Pending, ranked) | Concept: show the new Android scam-protection and security features and how to switch each | triage () |
+| R-2506b1ccde | قيد المراجعة (Pending, ranked) | 35. [2026-12-02 run8] [USE BY Dec 10, 2026] "YouTube Recap 2026: شوف ملخص سنتك (وإزاي تعرف | triage () |
+| R-0a496e19d4 | قيد المراجعة (Pending, ranked) | Concept: how to open your Recap, what the trivia cards and top-fan stats show, and a funny | triage () |
+| R-710e14f616 | قيد المراجعة (Pending, ranked) | 38. [2026-12-03 ref: abdallah.khraisat, own adaptation] "النت بطيء؟ خلّي الـ AI يقولك السب | triage () |
+| R-fe09353b0d | قيد المراجعة (Pending, ranked) | Concept: a no-code version for ordinary users: take a speed-test result and router info, a | triage () |
+| R-3faa420fdd | قيد المراجعة (Pending, ranked) | 39. [2026-12-03 ref: abdallah.khraisat, own adaptation] "اعمل لعبة كاملة من جملة واحدة: جر | triage () |
+| R-6db6f2389d | قيد المراجعة (Pending, ranked) | Concept: one sentence in, a playable game out, side-by-side of two free tools, then we pla | triage () |
+| R-1c91f593fe | قيد المراجعة (Pending, ranked) | 40. [2026-12-03 ref: abdallah.khraisat, own adaptation] "ليه التليفزيون السمارت رخيص؟ بيبي | triage () |
+| R-154f5cf351 | قيد المراجعة (Pending, ranked) | Evidence: his Android-TV ad-cleaning video got 297K; the pure "why TVs are cheap" talk onl | triage () |
+| R-d8ce6829ea | قيد المراجعة (Pending, ranked) | 41. [2026-12-03 run10] "الرابط ده نصب ولا لأ؟ جرّب ChatGPT وClaude قبل ما تدوس (وليه مش كا | triage () |
+| R-4d1f9fef07 | قيد المراجعة (Pending, ranked) | Concept: show how to paste a suspicious message/link text into an AI to get red flags, wit | triage () |
+| R-17374df16e | قيد المراجعة (Pending, ranked) | Fit: high relevance in Egypt, practical safety value. Keep it responsible: no real phishin | triage () |
+| R-cfb33a7562 | قيد المراجعة (Pending, ranked) | Evidence: Al-Masry Al-Youm piece on using ChatGPT and Claude to detect booby-trapped links | triage () |
+| R-6bd8481a3a | قيد المراجعة (Pending, ranked) | 42. [2026-12-03 run10] [USE BY Dec 10, 2026] "Gemini Tasks بقت مجانية في العالم: يعني إيه  | triage () |
+| R-b3a626873a | قيد المراجعة (Pending, ranked) | Concept: explain what Gemini Tasks does (an assistant that carries out multi-step jobs), r | triage () |
+| R-2c32a4eff7 | قيد المراجعة (Pending, ranked) | Evidence: Google is rolling out free Gemini Tasks worldwide (Dec 2 2026). https://9to5goog | triage () |
+| R-c6e2fef3b3 | 43. عملت mascot لقناتي من غير account ولا فلوس: تجربة Dreami | - Concept: demo/test: نكتب وصف شخصية واحد ونشوف ال mascot generator يطلع إيه، ونقارنه بنتي | triage () |
+| R-c757c2bf88 | 43. عملت mascot لقناتي من غير account ولا فلوس: تجربة Dreami | - Fit: demo على أداة مجانية، مناسب لجمهور صناع المحتوى الصغار، ومرتبط بهوية القناة (mascot | triage () |
+| R-77b50bcaad | 43. عملت mascot لقناتي من غير account ولا فلوس: تجربة Dreami | - Evidence: Dreamixel launched 12 image tools on Dec 2 2026 (mascot, meme, movie poster, p | triage () |
+| R-383f94e2b5 | 43. عملت mascot لقناتي من غير account ولا فلوس: تجربة Dreami | - Added: 2026-12-03 (run 11). | triage () |
+| R-da791c1d68 | 44. سألت 3 AI يختاروا رقم من 1 لـ 100: كلهم اختاروا نفس الرق | - Concept: test: نسأل ChatGPT و Gemini و Claude (النسخ المجانية) نفس السؤال ونعرض الأرقام  | triage () |
+| R-c141894ec9 | 44. سألت 3 AI يختاروا رقم من 1 لـ 100: كلهم اختاروا نفس الرق | - Fit: test/comparison خفيف، مفيش setup، الناس تجرب وتكتب رقمها في الكومنتات. | triage () |
+| R-82e3d575a5 | 44. سألت 3 AI يختاروا رقم من 1 لـ 100: كلهم اختاروا نفس الرق | - Evidence: meftah.ai reported a study of 65 models x 127K questions (73 of 100 recommende | triage () |
+| R-78e33fddf3 | 44. سألت 3 AI يختاروا رقم من 1 لـ 100: كلهم اختاروا نفس الرق | - Added: 2026-12-03 (run 12). | triage () |
+| R-1236e7c34f | 45. الخبر ده بالجنيه المصري: كام يكلّف فعلاً؟ | - Concept: series: ناخد خبر AI كبير ونترجمه لجنيه ولحاجات ملموسة (مثلاً سعر تشغيل model بن | triage () |
+| R-79f57b4302 | 45. الخبر ده بالجنيه المصري: كام يكلّف فعلاً؟ | - Fit: ربط الأخبار بحياة المصريين، رقم صادم في أول جملة. | triage () |
+| R-0abb5f16eb | 45. الخبر ده بالجنيه المصري: كام يكلّف فعلاً؟ | - Evidence: meftah.ai's EGP translation reply (hardware cost in EGP at 53.99 per dollar on | triage () |
+| R-ee51a30968 | 46. الإضاءة بتغيّر الصورة: 4 كلمات تكتبها للـ AI والفرق قدام | - Concept: demo before/after: نفس الطلب في صورة AI مجانية مرة بدون وصف إضاءة، ومرة بكلمة م | triage () |
+| R-3176dc2b63 | 46. الإضاءة بتغيّر الصورة: 4 كلمات تكتبها للـ AI والفرق قدام | - Fit: demo مرئي، خطوة وحدة قابلة للتكرار، مناسب لشكل split (دليل فوق، ال mascot تحت). | triage () |
+| R-c9ff60c9e6 | 46. الإضاءة بتغيّر الصورة: 4 كلمات تكتبها للـ AI والفرق قدام | - Evidence: khaam.hq lighting reel got 115 likes / 82 comments on Dec 1 and the "four thin | triage () |
+| R-2ebbca6c38 | 47. نص صح ونص كدب: إشاعة AI مشهورة والحقيقة | - Concept: series: ناخد إشاعة منتشرة عن AI، نفصّل الصح والكدب بمصدر لكل نقطة، وفي الآخر تح | triage () |
+| R-2b59df67c5 | 47. نص صح ونص كدب: إشاعة AI مشهورة والحقيقة | - Fit: fact-check يبني ثقة، مناسب للمصريين لأن الإشاعات بتنتشر، ويخلّي الناس تبعت الفيديو  | triage () |
+| R-0d6a342df8 | 47. نص صح ونص كدب: إشاعة AI مشهورة والحقيقة | - Evidence: meftah.ai fact-check on a rumor about an assistant app got 169.7K views, the h | triage () |
+| R-8417e3fdfb | 48. (Format idea) "اكتب كلمة وتوصلك النسخة": CTA بهدية حقيقي | - Concept: نضيف لبعض الفيديوهات CTA: "اكتب [كلمة] في الكومنتات وتوصلك قائمة prompts أو che | triage () |
+| R-d85869201f | 48. (Format idea) "اكتب كلمة وتوصلك النسخة": CTA بهدية حقيقي | - Fit: يرفع التعليقات والحفظ، ويبني قائمة متابعين. | triage () |
+| R-54139909f5 | 48. (Format idea) "اكتب كلمة وتوصلك النسخة": CTA بهدية حقيقي | - Evidence: khaam.hq reel with this CTA: 816 likes / 492 comments (https://www.instagram.c | triage () |
+| R-dd85014548 | 49. USE BY 2026-12-10: جرّبت Gemini Tasks المجاني: اديته شغل | - Concept: test: نكلّف Gemini Tasks بمهمة يومية بسيطة (مثلاً متابعة سعر منتج أو تلخيص إيمي | triage () |
+| R-7498fc2da9 | 49. USE BY 2026-12-10: جرّبت Gemini Tasks المجاني: اديته شغل | - Fit: demo عملي بنتيجة مرئية، لسه جديد فمنافسة قليلة، ويوضح مجانًا لأول مرة. | triage () |
+| R-98573a0e40 | 49. USE BY 2026-12-10: جرّبت Gemini Tasks المجاني: اديته شغل | - Evidence: Google expanded free Gemini Tasks to 190 countries and territories on Dec 2 20 | triage () |
+| R-77f06865fc | 49. USE BY 2026-12-10: جرّبت Gemini Tasks المجاني: اديته شغل | - Added: 2026-12-03 (run 12b). | triage () |
+| R-965a3973d0 | 51. USE BY 2026-12-18: ده صوت بيغني من غير ولا AI ولا تسجيل: | - Concept: demo/test: نفتح Chimera في المتصفح، نكتب جملة أو أغنية معروفة ونسمع الراس الشفا | triage () |
+| R-71c112bb47 | 51. USE BY 2026-12-18: ده صوت بيغني من غير ولا AI ولا تسجيل: | - Fit: demo غريب ومرئي، الصوت والشكل هو الهوك، مناسب لشكل 9:16. | triage () |
+| R-085b7b7210 | 51. USE BY 2026-12-18: ده صوت بيغني من غير ولا AI ولا تسجيل: | - Evidence: Soundverse article (Dec 3 2026) says Chimera, a free MIT-licensed browser voic | triage () |
+| R-103a6d0d06 | 51. USE BY 2026-12-18: ده صوت بيغني من غير ولا AI ولا تسجيل: | - Added: 2026-12-04 (run 15). | triage () |
+| R-fd417aaa7a | 52. Google Pillowfort: لعبة من رسمة بخط إيدك؟ | - Concept: test: نرسم لعبة بسيطة على ورقة، نرفعها في Pillowfort ونشوف اللعبة الشغالة، ونور | triage () |
+| R-9d82c87263 | 52. Google Pillowfort: لعبة من رسمة بخط إيدك؟ | - Fit: demo بنتيجة مرئية (لعبة تتلعب)، فكرة "AI fail or win" قابلة للتكرار. | triage () |
+| R-b59cebd530 | 52. Google Pillowfort: لعبة من رسمة بخط إيدك؟ | - Evidence: Google Labs announced Pillowfort on Dec 3 2026 (build, iterate and export 2D/3 | triage () |
+| R-cdc4845637 | 53. USE BY 2026-12-18: Claude Code بيشغّل لك ألعاب وهو شغال: | - Concept: demo خفيف ومضحك: بنطلب من Claude Code مهمة طويلة وبنلعب 2048 / Snake جنبه وهو ب | triage () |
+| R-ec52fdf524 | 53. USE BY 2026-12-18: Claude Code بيشغّل لك ألعاب وهو شغال: | - Fit: زاوية قريبة من الناس، نتيجة مرئية من أول ثانية، من غير شرح تقني تقيل. | triage () |
+| R-88f94857b7 | 53. USE BY 2026-12-18: Claude Code بيشغّل لك ألعاب وهو شغال: | - Evidence: Show HN on Dec 2 2026; open-source (MIT) skill "Play" (focks/playmod) opens 8  | triage () |
+| R-3b3ff8e4f2 | 53. USE BY 2026-12-18: Claude Code بيشغّل لك ألعاب وهو شغال: | - Source of the finding: trend-scan agent report, Dec 3 00:19, relayed by user request 202 | triage () |
+| R-0345537939 | 53. USE BY 2026-12-18: Claude Code بيشغّل لك ألعاب وهو شغال: | - Added: 2026-12-04. | triage () |
+| R-364fea2d37 | 54. USE BY 2026-12-14: جربت skill بيدور على الترند بدالي: la | - Concept: demo: نكتب موضوع ونشغّل /last30days ونشوف التقرير اللي بيطلعه (Reddit, X, YouTu | triage () |
+| R-1c5a496832 | 54. USE BY 2026-12-14: جربت skill بيدور على الترند بدالي: la | - Fit: demo + test بنتيجة قابلة للمشاهدة، وبيفيد صناع المحتوى المصريين. | triage () |
+| R-a57d5032e7 | 54. USE BY 2026-12-14: جربت skill بيدور على الترند بدالي: la | - Evidence: GitHub Trending #10 on Dec 3 2026; mvanhorn/last30days-skill, MIT, about 79.7K | triage () |
+| R-a6889c1848 | 55. USE BY 2026-12-12: يعني إيه Skills over MCP؟ (مفيش شرح ع | - Concept: explainer بسيط بالمشهد: MCP = وصلة بين ال AI والأدوات، Skill = ورقة تعليمات، وإ | triage () |
+| R-5a7bb991f3 | 55. USE BY 2026-12-12: يعني إيه Skills over MCP؟ (مفيش شرح ع | - Fit: فجوة عربية: مفيش شرح بالعربي في النتائج، وده نوع شرح قناتنا. يتعمل بسرعة قبل ما يتغ | triage () |
+| R-e91d04a6f5 | 55. USE BY 2026-12-12: يعني إيه Skills over MCP؟ (مفيش شرح ع | - Evidence: n8n added preview support for sharing skills over MCP on Dec 2-3 2026; Anthrop | triage () |
+| R-947d5b0252 | 56. USE BY 2026-12-15: ليه كل AI بيختار نفس الاختيار؟ skill  | - Concept: test: نسأل AI عن اسم مشروع أو بوستر أو تصميم ونشوف الاختيار "المتوسط"، وبعدين ن | triage () |
+| R-7f980bf5c7 | 56. USE BY 2026-12-15: ليه كل AI بيختار نفس الاختيار؟ skill  | - Fit: قبل/بعد مرئي، حل لمشكلة يحسها كل واحد بيستخدم AI. | triage () |
+| R-a554993ebb | 56. USE BY 2026-12-15: ليه كل AI بيختار نفس الاختيار؟ skill  | - Evidence: antialgorithm is an MIT skill with 1.2K GitHub stars that makes the agent name | triage () |
+| R-165e5c26bf | 57. USE BY 2026-12-18: بدل ما تتفرج وتنسى: skills بتخلي Clau | - Concept: demo: نديه فيديو تعليمي قصير ونشوف Claude بيستخرج منه خطوات ويطبقها، ونقارن بال | triage () |
+| R-91a2e8df58 | 57. USE BY 2026-12-18: بدل ما تتفرج وتنسى: skills بتخلي Clau | - Fit: وعد واضح (بتتفرج وتنسى)، مناسب للطلبة، ونتيجة قابلة للعرض. | triage () |
+| R-596085c079 | 57. USE BY 2026-12-18: بدل ما تتفرج وتنسى: skills بتخلي Clau | - Evidence: two free MIT skills: /watch (reads a video as timestamped frames plus transcri | triage () |
+| R-be21a5c18f | 58. (Format change, evergreen) الشخصية على الشاشة من أول فري | - Concept: مش فيديو، تعديل في بداية كل فيديو: الـ mascot يظهر من أول فريم والتعليق يبدأ فو | triage () |
+| R-5ed8f1a9c3 | 58. (Format change, evergreen) الشخصية على الشاشة من أول فري | - Fit: تعديل بسيط على كل الفيديوهات. | triage () |
+| R-0c8531bc37 | 58. (Format change, evergreen) الشخصية على الشاشة من أول فري | - Evidence: Blossom study (Nov 27 2026, 1,107 videos): an original character on screen fro | triage () |
+| R-e860f78c22 | 59. USE BY 2026-12-16: فيديو شرح بالورق المقصوص من برومبت وا | - Concept: نجرب paper-reel (mascot بقبعة مختلفة كل مشهد، كابشن بيظهر مع كل كلمة) على موضوع | triage () |
+| R-75ee6a04b7 | 59. USE BY 2026-12-16: فيديو شرح بالورق المقصوص من برومبت وا | - Fit: بيتكلم عن "إزاي الفيديو اتعمل"، ولو الستايل مناسب نوفر وقت. | triage () |
+| R-25de716a20 | 59. USE BY 2026-12-16: فيديو شرح بالورق المقصوص من برومبت وا | - Evidence: dev.to post Dec 3 2026 by Haider Farooq: free Claude Code skill, 7 scenes from | triage () |
+| R-1e0ed32ea3 | مقبول (Accepted) | - سلسلة «جملة واحدة = نتيجة مبهرة»: موافَق عليها 2026-12-05، ومش بادئة الآن. قراره 2026-12 | triage () |
+| R-931926a757 | مقبول (Accepted) | 36. [2026-12-02 run9, from Instagram Reels feed] Series: "إزاي اتخترع...؟" (animated inven | triage () |
+| R-b7cdc096c3 | مقبول (Accepted) | Concept: 30-45 s animated story of how an everyday thing was invented, mascot narrates in  | triage () |
+| R-242984bf4e | مقبول (Accepted) | Evidence: an animated Arabic reel "إزاي اخترعت غسالة الأطباق" by @etsarraf was in his Reel | triage () |
+| R-44163a4843 | مقبول (Accepted) | 37. [2026-12-02 run9, from YouTube home feed] "راتبك بيخلص قبل آخر الشهر؟ خلّي الـ AI يعمل | triage () |
+| R-606141de58 | مقبول (Accepted) | Concept: demo: paste a messy list of monthly expenses into an AI, get a clean budget table | triage () |
+| R-05e3239086 | مقبول (Accepted) | Evidence: an Arabic podcast episode titled "لماذا ينتهي راتبك قبل نهاية الشهر؟" was in his | triage () |
+| R-1376eb6ffa | مقبول (Accepted) | 60. [2026-12-05, from series «جملة واحدة = نتيجة مبهرة»] "تطبيق شغال من جملة" | triage () |
+| R-0cc27d6202 | مقبول (Accepted) | Screen: بنكتب 45 من 60 فيطلع 75% و«جيد جدًا»، وبعدها ضغطة زرار تانية قدام الكاميرا والتطبي | triage () |
+| R-953863e5de | مقبول (Accepted) | Fit: أول ثانية مش شرح، ده تطبيق بيتضغط فعلًا ويرد — مش صورة تطبيق. ده اللي بيمسك 15 ثانية. | triage () |
+| R-94cbb14fd9 | مقبول (Accepted) | Status: DEFERRED by user 2026-12-05 05:35 — "نسيبها، هنعملها بعدين". مش مجدولة، مفيش سكريب | triage () |
+| R-61b2894a7b | مقبول (Accepted) | 61. [2026-12-05, from series «جملة واحدة = نتيجة مبهرة»] "بوستر عربي مكتوب صح" | triage () |
+| R-bd8f0717bf | مقبول (Accepted) | Sentence: «صمّم بوستر لمحل عصير في بورسعيد مكتوب عليه: عصير طازة كل يوم — بخط عربي واضح، م | triage () |
+| R-35b6634bc9 | مقبول (Accepted) | Concept: حلقة ديمو: جملة واحدة تطلع بوستر إعلاني رأسي، والكلام العربي مكتوب صح مش رموز. ال | triage () |
+| R-9f8a59e37c | مقبول (Accepted) | Screen: بوستر رأسي كامل، الكلام العربي مظبوط وواضح، ينفع ينزل لمحل حقيقي مش تجربة. | triage () |
+| R-11607d82c1 | مقبول (Accepted) | Fit: كل الناس متوقعة إن الـAI بيكسر العربي وبيطلع رموز؛ هنا الكلام صح، وده اللي بيوقف النا | triage () |
+| R-2b92ba371e | مقبول (Accepted) | Evidence: Qwen Chat مجاني بحساب ومفيش خطة مدفوعة للمستخدم العادي: https://blog.paulbreit.c | triage () |
+| R-1c5f8df385 | مقبول (Accepted) | 62. [2026-12-05, from series «جملة واحدة = نتيجة مبهرة»] "صورة ساكنة تبقى فيديو" | triage () |
+| R-2b0ad24a37 | مقبول (Accepted) | Sentence: «حوّل صورة العلبة دي لفيديو إعلان 6 ثواني، الكاميرا بتلف حوالين العلبة وإضاءة اس | triage () |
+| R-47c7c58465 | مقبول (Accepted) | Concept: حلقة ديمو: صورة منتج ثابتة تتحول لكليب إعلان قصير. الأداة: Qwen Chat → وضع الفيدي | triage () |
+| R-b3be7924ef | مقبول (Accepted) | Screen: صورة علبة ثابتة، وبعدها 6 ثواني كاميرا بتلف حوالين العلبة وإضاءة بتتغير. | triage () |
+| R-238afab174 | مقبول (Accepted) | Fit: تحويل صورة ساكنة لحركة كاميرا هو أكتر حاجة الناس مش متوقعينها من موقع مجاني. | triage () |
+| R-b3de38b3bf | مقبول (Accepted) | Evidence: وضع الفيديو في Qwen Chat مجاني بعدد كليبات قليل في اليوم (تقارير مستخدمين، الحد  | triage () |
+| R-2887394303 | متنفذ (Used — ideas turned into videos; never reuse) | 50. [2026-12-03 run13, USE BY 2026-12-04] "Veo 3.1 هيتشال من Flow يوم 5 ديسمبر: إيه اللي ب | triage () |
+| R-fe42f925b3 | متنفذ (Used — ideas turned into videos; never reuse) | Concept: explainer + test سريع: إيه اللي بيتشال (Veo 3.1 Fast / Quality و Omni Flash 1.1)  | triage () |
+| R-660ff49465 | متنفذ (Used — ideas turned into videos; never reuse) | Fit: خبر بتاريخ نهائي وفيه فعل واضح للمشاهد، لكن للجمهور اللي بيستخدم AI video فقط (نيش). | triage () |
+| R-9e64fdff2b | متنفذ (Used — ideas turned into videos; never reuse) | Evidence: Google's Flow help page, as quoted by several outlets, retires these models on D | triage () |
+| R-96c898fe29 | متنفذ (Used — ideas turned into videos; never reuse) | Status: USED, marked by user 2026-12-04 (relayed by parent). Do not reuse. | triage () |
+| R-5614242aae | سجل المسحات (Run log) | - Run 5 (2026-12-01 20:22): public web only (social format roundups, Product Hunt, image-t | triage () |
+| R-72d1f39457 | سجل المسحات (Run log) | - Note: Accepted/Rejected marks in this file come from the user's review as relayed by the | triage () |
+| R-f2a62fbd85 | سجل المسحات (Run log) | - Run 6 (2026-12-02 02:20): public web only (AI release digests, Gemini Gems/Notebook, Egy | triage () |
+| R-d850659035 | سجل المسحات (Run log) | - 2026-12-02 02:59: cadence is now ONE video daily. Pipeline size: 20 accepted ideas = abo | triage () |
+| R-64abe7740e | سجل المسحات (Run log) | - 2026-12-02 04:57: idea 15 moved to Used. Standing rule: used ideas leave Accepted/Pendin | triage () |
+| R-6f3130494f | سجل المسحات (Run log) | - Run 7 (2026-12-02 08:22): signed-in read-only: YouTube home (one page) and Instagram Ree | triage () |
+| R-6711a8b940 | سجل المسحات (Run log) | - Run 8 (2026-12-02 14:22): public web only. Ideas 34-35, both time-sensitive with use-by  | triage () |
+| R-0e93f977a5 | سجل المسحات (Run log) | - Run 9 (2026-12-02 20:22): signed-in read-only: YouTube home (one page) + Instagram Reels | triage () |
+| R-c432d84582 | سجل المسحات (Run log) | - 2026-12-03 00:40: ideas 36 and 37 accepted by user (relayed by parent), moved to Accepte | triage () |
+| R-12972ca7c6 | سجل المسحات (Run log) | - 2026-12-03 00:40: reference-channel study started (abdallah.khraisat); ideas 38-40 added | triage () |
+| R-2d259ac13b | سجل المسحات (Run log) | - 2026-12-03 01:45: reference-channel schedule recorded (14:10 deep pass daily, other runs | triage () |
+| R-66d903c24a | سجل المسحات (Run log) | - Run 10 (2026-12-03 02:22): reference-channel glance: abdallah.khraisat profile checked p | triage () |
+| R-01e9967d16 | سجل المسحات (Run log) | - Run 11 (2026-12-03 08:22): public web only; no signed-in read this run (window slipped,  | triage () |
+| R-bf343f2dd8 | سجل المسحات (Run log) | - Run 12 (2026-12-03 14:00, deep pass): added reference channels 2 (tiktok meftah.ai) and  | triage () |
+| R-7db7c26795 | سجل المسحات (Run log) | - 2026-12-03 14:00: user said keep ideas 44-47 in the file (relayed by parent); idea 48 ad | triage () |
+| R-e2053fb16c | سجل المسحات (Run log) | - Run 12b (2026-12-03 14:22): public web only (Gemini/ChatGPT free-feature news). Idea 49  | triage () |
+| R-c310169069 | سجل المسحات (Run log) | - Run 13 (2026-12-03 20:24): glance (public): meftah.ai 3,748 followers, no new videos sin | triage () |
+| R-8f086383cb | سجل المسحات (Run log) | - Run 14 (2026-12-04 02:22): public glance only (no signed-in read, next 08:10). meftah.ai | triage () |
+| R-636269fc39 | سجل المسحات (Run log) | - Run 15 (2026-12-04 08:23): public glance: meftah.ai 4,120 followers no new video; abdall | triage () |
+| R-aca23e3f07 | سجل المسحات (Run log) | - 2026-12-04 14:10: per user request (14:00, relayed by parent) added ideas 53-59 from the | triage () |
+| R-cc41a57466 | سجل المسحات (Run log) | - 2026-12-04 (user, relayed by parent): idea 50 moved from Pending to Used; ideas 53-59 ad | triage () |
+| R-7762b8549c | سجل المسحات (Run log) | - 2026-12-05 05:31: قراره في التلات مقترحات (أصلها 2 ديسمبر): «جملة واحدة = نتيجة مبهرة» م | triage () |
+
+## OWNERSHIP.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-9e59d7b5ba | اللي مايتغيّرش أبدًا — قائمة واحدة | **قرار صاحب الحساب، 5 ديسمبر 2026 06:42.** أي حاجة في الجدول ده مش موضوع نقاش ولا «تحسين»: | triage (RULES-READ) |
+| R-c9ac0d1e31 | اللي مايتغيّرش أبدًا — قائمة واحدة | كل سطر بيشاور على الملف اللي بيملك الحاجة، والبوابة اللي بتمنع تغييرها من غير ما حد ياخد ب | triage (RULES-READ) |
+| R-3589cb3225 | اللي مايتغيّرش أبدًا — قائمة واحدة | / الحاجة / الملف المالك / اللي بيمنع التغيير الساكت / | triage (RULES-READ) |
+| R-0263c9f8da | اللي مايتغيّرش أبدًا — قائمة واحدة | / اسم البراند وهاندل الحساب (mesh3arf official) / `docs/mesh3arf-voice.md` / — (مراجعة بشر | triage (RULES-READ) |
+| R-ed0e4286e7 | اللي مايتغيّرش أبدًا — قائمة واحدة | / جملة الإنترو الثابتة (النص) / `docs/mesh3arf-voice.md` «Fixed, never rewritten» / — (الن | triage (RULES-READ) |
+| R-e4d91ca09b | اللي مايتغيّرش أبدًا — قائمة واحدة | / جملة الأوتر الثابتة (النص) / `docs/mesh3arf-voice.md` «Fixed, never rewritten» / — / | triage (RULES-READ) |
+| R-7d4dc8fdb5 | اللي مايتغيّرش أبدًا — قائمة واحدة | / ملفات الصوت للإنترو/الأوتر وإعداداتها / `m7d-character/docs/CONFIG_REFERENCE.md` (الإنتا | triage (RULES-READ) |
+| R-d91ab50e56 | اللي مايتغيّرش أبدًا — قائمة واحدة | / الكراكتر V7 المرسوم هو الرسمي / `m7d-character` (مش هنا) / — / | triage (RULES-READ) |
+| R-1dbaf4e2da | اللي مايتغيّرش أبدًا — قائمة واحدة | / النشر 60fps بس (النهائي ونسخة النشر) / `docs/publishing-rule.md` / `FPS-60-PUBLISH` / | triage (RULES-READ) |
+| R-bc7e70c157 | اللي مايتغيّرش أبدًا — قائمة واحدة | / ملف النشر = الماستر (مش نسخة `upload`) / `docs/publishing-rule.md` / `PUBLISH-FILE` / | triage (RULES-READ) |
+| R-08b5cc4568 | اللي مايتغيّرش أبدًا — قائمة واحدة | / غلافين: 1080×1920 و1080×1350 / `docs/publishing-rule.md` / `COVER-TWO` / | triage (RULES-READ) |
+| R-6e066eaaee | اللي مايتغيّرش أبدًا — قائمة واحدة | / الوسوم: يوتيوب 3 + `#Shorts`، إنستجرام 3–5 / `docs/hashtag-method.md` + `docs/publishing | triage (RULES-READ) |
+| R-77d701f52a | اللي مايتغيّرش أبدًا — قائمة واحدة | / علامة المحتوى المولّد بالـAI على كل منصة / `README.md` بند 8 / — (مراجعة بشر) / | triage (RULES-READ) |
+| R-603b1672bd | اللي مايتغيّرش أبدًا — قائمة واحدة | / PMTLand مستثنى من كل الخطط / `docs/ROUTINES.md` قسم 2 / — / | triage (RULES-READ) |
+| R-7e003c2e91 | اللي مايتغيّرش أبدًا — قائمة واحدة | / مفيش push من غير موافقته / `docs/ROUTINES.md` قسم 5 / — / | triage (RULES-READ) |
+| R-a3e09f7b09 | اللي مايتغيّرش أبدًا — قائمة واحدة | / مفيش مسح لملف أو فيديو أو قاعدة / `OWNERSHIP.md` «قاعدة الحفاظ على القواعد» + `published | triage (RULES-READ) |
+| R-323496a805 | اللي مايتغيّرش أبدًا — قائمة واحدة | / مصدر واحد لملاحظات القنوات / `docs/reference-channels.md` / — / | triage (RULES-READ) |
+
+## README.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-bf8a510fe8 | القواعد الثابتة | > **قرار 1 ديسمبر 2026 (اليوزر، واتساب 01:41): الروتين الدائم للشغل مسجّل في `docs/ROUTINE | triage (UNIT-TYPE, MOVED-TO-PUBLISHED) |
+| R-01205e2a5c | القواعد الثابتة | 10. **مسح ترندات كل 6 ساعات (4 مسحات في اليوم)** — قرار اليوزر 1 ديسمبر 2026، 13:16-13:28  | triage (UNIT-TYPE, MOVED-TO-PUBLISHED) |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-2cdff1b5e9 | 0. قبل أي شغل (كل وحدة، كل مرحلة) | python3 tools/preflight.py trends/YYYY-MM-DD.md --stage pre_publish # مسح ترند | triage (RUNBOOK-SYNC) |
+| R-1d15f36bcf | 5. الروتين اليومي (مش مربوط بفيديو واحد) | - **مسح ترندات كل 6 ساعات (4 مسحات في اليوم)** — `docs/ROUTINES.md` قسم 2، وكل مسح في `tre | triage (RUNBOOK-SYNC) |
+
+## docs/hashtag-method.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-a80f7e5613 | دراسة صفحات الهاشتاج (جزء من كل مسح — كل 6 ساعات) | - في كل مسح (كل 6 ساعات، 4 مسحات في اليوم — `docs/ROUTINES.md` قسم 2): صفحات الهاشتاجات ال | triage (HASHTAGS) |
+
+## docs/mesh3arf-voice.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-da5ade4931 | Fixed, never rewritten | **Single source (5 Dec 2026):** the **wording** of both lines lives here and nowhere else. | triage () |
+
+## docs/production-rules-for-character-repo.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-ca57f3557c | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - جملة اليوزر الثابتة **كليب منفصل ومابتدخلش نص الصوت أبدًا**. نص الجملة نفسه وصياغته مصدر | triage () |
+
+## docs/reference-channels.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-a8c24c673e | Where this connects | - **This file is the single home for channel notes** (owner decision, 5 Dec 2026 06:43). N | triage () |
+
+## docs/trend-scan-method.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-178b5e9070 | 5. الإيقاع | - **كل 6 ساعات: 4 مسحات في اليوم** (قرار صاحب الحساب 1 ديسمبر 2026، 13:16-13:28 بنصه في `d | triage (SCAN-ANGLES) |
+
+## docs/variety-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-37f2d4a197 | قاعدة التنويع (فيديوهات وإعلانات) | **المصدر:** أمر صاحب الحساب، 5 ديسمبر 2026 06:42 (قاعدة التنويع تغطي الفيديوهات والإعلانات | triage (VARIETY-DIFF) |
+| R-55255b5715 | قاعدة التنويع (فيديوهات وإعلانات) | **تنطبق على:** كل مادة بتتنشر للبراند — فيديوهات السلسلة، الريلز، وأي إعلان أو برومو. | triage (VARIETY-DIFF) |
+| R-932cf4b7c1 | المشكلة اللي بتحلها | لو كل فيديو بنفس الشكل، الجمهور بيحس إنه شاف الفيديو ده قبل كده، والمنصة بتقلل الوصول لأن  | triage (VARIETY-DIFF) |
+| R-d905f5ac92 | المشكلة اللي بتحلها | التنويع مش تغيير لمجرد التغيير: كل محور بيتغيّر لما يخدم الموضوع، والقاعدة بتمنع التكرار * | triage (VARIETY-DIFF) |
+| R-297993c296 | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / المحور / القيم المستعملة / معناه / | triage (VARIETY-DIFF) |
+| R-6a3f2da1a1 | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / الهوك / عدد · وعد معاكس · خبر عاجل · مشكلة-حل · سؤال / أول حاجة بتشد في أول ثانية بعد ال | triage (VARIETY-DIFF) |
+| R-4c5d47f3b6 | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / الفيجوال / كراكتر+بيئة · كراكتر+مقارنة · كراكتر+قائمة · كراكتر+شرح تشبيه · سكرين ريكورد  | triage (VARIETY-DIFF) |
+| R-03ace221fe | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / المسار / AI والبرمجة · AI في الشغل · أدوات وإطلاقات · سكيلز AI · مقارنات / موضوع الفيديو | triage (VARIETY-DIFF) |
+| R-75387395c8 | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / الطول / قصير (أقل من 40ث) · متوسط (40–60ث) · طويل (أكثر من 60ث) / مدة الفيديو النهائي / | triage (VARIETY-DIFF) |
+| R-d8e2ef877b | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / CTA / احفظ · ابعت لحد · تعليق بكلمة · زيارة لينك / الطلب الأخير من المشاهد / | triage (VARIETY-DIFF) |
+| R-d62f27a34f | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / الصيغة / قائمة · توقع مقابل الواقع · خبر + بديل · شرح مفهوم · مقارنة / بنية الفيديو نفسه | triage (VARIETY-DIFF) |
+| R-ea1c0e3e38 | القاعدة المفروضة | **ممنوع فيديوهين متتاليين يتشاركوا 3 محاور أو أكتر بنفس القيمة.** البوابة `VARIETY-DIFF` ب | triage (VARIETY-DIFF) |
+| R-667962e090 | اللي مفروض واللي مش مفروض | **مفروض آليًا (`VARIETY-DIFF`):** المحاور الستة اللي فوق — بشرط إن كل حزمة تعلن سطرها. حزم | triage (VARIETY-DIFF) |
+| R-c90cc79073 | اللي مفروض واللي مش مفروض | «محاور التنويع» = FAIL، لأن السكوت مش تنويع. | triage (VARIETY-DIFF) |
+| R-e5d9137e5a | اللي مفروض واللي مش مفروض | **مش مفروض آليًا (مراجعة بعين بشر، وبتتسجل في `out/review.json`):** | triage (VARIETY-DIFF) |
+| R-a4686e28a7 | اللي مفروض واللي مش مفروض | - الزاوية جوه نفس المسار (فكرتين عن نفس الأداة بزاويتين مختلفتين = تنويع حقيقي، والبوابة م | triage (VARIETY-DIFF) |
+| R-44ef23dd60 | اللي مفروض واللي مش مفروض | - اختيار الغلاف والكلمة اللي عليه، ونوع الموسيقى، وإيقاع المونتاج، وطول المشهد. | triage (VARIETY-DIFF) |
+| R-d147a8d43c | اللي مفروض واللي مش مفروض | - هل التنويع مناسب للموضوع ولا اتنوّع لمجرد التنويع (وده اللي رأينا الصريح بيمنعه — `docs/ | triage (VARIETY-DIFF) |
+| R-ba11756c3c | الإعلانات | الإعلان/البرومو بيدخل نفس القاعدة: بيعلن محاوره الستة، ومحور الـCTA بيتكتب فيه الطلب الفعل | triage (VARIETY-DIFF) |
+| R-4136d8d5da | الإعلانات | تسجيل). إعلانين ورا بعض بنفس الهوك ونفس الشكل ونفس الـCTA = FAIL زي أي فيديو. | triage (VARIETY-DIFF) |
+| R-d163d84b50 | علاقتها بالقواعد التانية | - مش بديلة عن `docs/content-rule.md` (قيمة أولًا) ولا عن قاعدة «الأصل مش النسخ» — التنويع  | triage (VARIETY-DIFF) |
+| R-92dbb3867b | علاقتها بالقواعد التانية | - مابتلغيش أسلوب البراند: الإنترو والأوتر الثابتين مش محور تنويع (`docs/mesh3arf-voice.md` | triage (VARIETY-DIFF) |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-e97ed688d1 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 9ب / **محاور التنويع الستة** في سطر واحد: `**محاور التنويع:** الهوك: … / الفيجوال: … / ا | triage (RUNBOOK-SYNC) |
+| R-beea031a57 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | **نوع رابع للوحدة: «أرشيف».** أي ملف جوه `queue/archive/` أو `published/archive/` أو `tren | triage (RUNBOOK-SYNC) |
+| R-839b08a847 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | وكل البوابات بترجع `N/A` بسببه المكتوب: سجل تاريخي بيتحفظ، ومابيتحاكمش على بوابات النهارده | triage (RUNBOOK-SYNC) |
+| R-4749ddb90f | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | **فحص المشروع كله (5 ديسمبر 2026):** `python3 tools/repo_check.py --units` — بيقارن الحالة | triage (RUNBOOK-SYNC) |
+| R-dbf4504672 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | (مفيش حزمة في `queue/` حالتها «منشور»، ولا slug في المكانين، وكل حزمة منشورة ليها تاريخ ول | triage (RUNBOOK-SYNC) |
+| R-9cca9a6e4e | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | ومفيش ملف ميديا يتيم، وسجل المنشور `docs/publication-register.md` مطابق للحزم في الاتجاهين | triage (RUNBOOK-SYNC) |
+| R-fc04bb5070 | 7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026 | وفهرس القواعد نضيف، وكل وحدة بتعدّي بواباتها). بيطبع كمان عمر آخر مسح ترند. | triage (RUNBOOK-SYNC) |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-8e75efe975 | حزمة النشر الكاملة (خطوة ثابتة) | 7ب. **محاور التنويع** الستة في سطر واحد (`docs/variety-rule.md`) — بوابة `VARIETY-DIFF`. | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
