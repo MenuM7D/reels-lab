@@ -44,5 +44,6 @@ Notes live in `reference/channels/<handle>.md`, one section per reel, newest fir
 
 ## Where this connects
 - `reference/NOTES.md`: notes on the videos the owner sends directly.
+- `reference/videos/README.md`: the single videos the owner sends to learn from (list, style notes, local files gitignored).
 - `docs/hooks-and-algorithm-2026-11-30.md and the daily scan notes`: trends from the daily scans. Cite the reference note a trend idea came from.
 - the m7d-character repo carries the REFERENCE-INSPIRATION gate (tools/preflight.py).
