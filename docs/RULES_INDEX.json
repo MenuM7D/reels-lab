@@ -17193,7 +17193,8 @@
     "basis": "seeded, not assigned",
     "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-f7270447c0",
@@ -17237,19 +17238,21 @@
     "candidates": [],
     "basis": "seeded, not assigned"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-42e3901f97",
    "kind": "rule",
    "file": "docs/video-stats.md",
    "heading": "المواعيد مقابل المشاهدات (قاعدة 03:06)",
-   "anchor": "| الفيديو | المنصة | اليوم | الساعة (EET) | المشاهدات عند الحسم |",
-   "hash": "3a86914e7c",
+   "anchor": "| الفيديو | المنصة | اليوم | الساعة (EET) | المشاهدات عند القراءة (5 ديسمبر 06:59) |",
+   "hash": "cc58d77dc9",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -17258,12 +17261,13 @@
    "kind": "rule",
    "file": "docs/video-stats.md",
    "heading": "المواعيد مقابل المشاهدات (قاعدة 03:06)",
-   "anchor": "| ai-four | يوتيوب | الاثنين 30 نوفمبر | 21:00 | _بعد قراءة الحسم_ |",
-   "hash": "1ce368e297",
+   "anchor": "| ai-four | يوتيوب | الاثنين 30 نوفمبر (الحي على يوتيوب: 1 ديسمبر) | 01:24 | 18 |",
+   "hash": "05f7dd4a04",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -17272,12 +17276,13 @@
    "kind": "rule",
    "file": "docs/video-stats.md",
    "heading": "المواعيد مقابل المشاهدات (قاعدة 03:06)",
-   "anchor": "| ai-four | إنستجرام | الاثنين 30 نوفمبر | 21:00 | _بعد قراءة الحسم_ |",
-   "hash": "73f0b34abe",
+   "anchor": "| ai-four | إنستجرام | الاثنين 30 نوفمبر | مش متاح (إنستجرام ما بيعرضش ساعة النشر) | 1,209",
+   "hash": "9789524fc3",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -20408,12 +20413,13 @@
    "kind": "rule",
    "file": "docs/publication-register.md",
    "heading": "سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل»",
-   "anchor": "| 1 | «4 جمل للـAI قبل ما يكتبلك كود» (ai-four) | `published/ai-four-4-lines.md` | 2026-11",
-   "hash": "903bf5d361",
+   "anchor": "| 1 | «4 جمل للـAI قبل ما يكتبلك كود» (ai-four) | `published/ai-four-4-lines.md` | 2026-12",
+   "hash": "6958ca136a",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -20465,11 +20471,12 @@
    "file": "docs/publication-register.md",
    "heading": "سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل»",
    "anchor": "| 5 | «5 مهارات لـClaude Code» (claude-5-skills) | `published/claude-5-skills.md` | 2026-1",
-   "hash": "b1884efbfc",
+   "hash": "6abfbab88f",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -20485,7 +20492,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-3ec1e65a5f",
@@ -20499,7 +20507,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-25c665d354",
@@ -20513,7 +20522,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-d8a97df11c",
@@ -20527,7 +20537,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-b1a857f902",
@@ -20541,7 +20552,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-be2efb8385",
@@ -21853,19 +21865,21 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-f447b22b7a",
    "kind": "rule",
    "file": "docs/video-stats.md",
-   "heading": "سجل أرقام الفيديوهات المنشورة",
-   "anchor": "| ai-four («4 جمل للـAI») | `published/ai-four-4-lines.md` | 30 نوفمبر 2026، 21:00 | يوتيو",
-   "hash": "f16cfa15cb",
+   "heading": "الفيديوهات المنشورة (5)",
+   "anchor": "| ai-four («4 جمل للـAI») | `published/ai-four-4-lines.md` | https://youtube.com/shorts/3g",
+   "hash": "27216d4f2c",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -21873,13 +21887,14 @@
    "id": "R-3e29597d18",
    "kind": "rule",
    "file": "docs/video-stats.md",
-   "heading": "سجل أرقام الفيديوهات المنشورة",
-   "anchor": "| ai-day1 («توقعت / حصل») | `published/ai-day1.md` | 1 ديسمبر 2026، 21:01 | يوتيوب + إنستج",
-   "hash": "ec16ebe47c",
+   "heading": "الفيديوهات المنشورة (5)",
+   "anchor": "| ai-day1 («توقعت / حصل») | `published/ai-day1.md` | https://youtube.com/shorts/mIfeu8iWiQ",
+   "hash": "07e5ed306d",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -21887,13 +21902,14 @@
    "id": "R-9b22a6e429",
    "kind": "rule",
    "file": "docs/video-stats.md",
-   "heading": "سجل أرقام الفيديوهات المنشورة",
-   "anchor": "| veo_retire («Veo 3.1 هيتشال») | `published/veo_retire.md` | 3 ديسمبر 2026، 00:29 | يوتيو",
-   "hash": "81225743e5",
+   "heading": "الفيديوهات المنشورة (5)",
+   "anchor": "| veo_retire («Veo 3.1 هيتشال») | `published/veo_retire.md` | https://youtube.com/shorts/4",
+   "hash": "30553f0c3c",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -21901,13 +21917,14 @@
    "id": "R-8be155f16f",
    "kind": "rule",
    "file": "docs/video-stats.md",
-   "heading": "سجل أرقام الفيديوهات المنشورة",
-   "anchor": "| mcp-hub («الحل MCP») | `published/mcp-hub.md` | 3 ديسمبر 2026، 21:03 | يوتيوب + إنستجرام",
-   "hash": "7469311cc1",
+   "heading": "الفيديوهات المنشورة (5)",
+   "anchor": "| mcp-hub («الحل MCP») | `published/mcp-hub.md` | https://youtube.com/shorts/HgJIDm-mecc |",
+   "hash": "3bf78104b2",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -21915,13 +21932,14 @@
    "id": "R-92f311f63c",
    "kind": "rule",
    "file": "docs/video-stats.md",
-   "heading": "سجل أرقام الفيديوهات المنشورة",
-   "anchor": "| claude-5-skills («5 مهارات») | `published/claude-5-skills.md` | 4 ديسمبر 2026، 19:00 | ي",
-   "hash": "8947db3a0e",
+   "heading": "الفيديوهات المنشورة (5)",
+   "anchor": "| claude-5-skills («5 مهارات») | `published/claude-5-skills.md` | https://youtube.com/shor",
+   "hash": "87be2b5e83",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -21937,7 +21955,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-47cad0d5f6",
@@ -21951,19 +21970,21 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-986b2ce3b9",
    "kind": "rule",
    "file": "docs/video-stats.md",
    "heading": "المواعيد مقابل المشاهدات (قاعدة 03:06)",
-   "anchor": "| ai-day1 | يوتيوب | الثلاثاء 1 ديسمبر | 21:01 | _بعد قراءة الحسم_ |",
-   "hash": "fb881cd9e2",
+   "anchor": "| ai-day1 | يوتيوب | الثلاثاء 1 ديسمبر | 21:00 | 1,073 |",
+   "hash": "89fd0b8ad7",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -21972,12 +21993,13 @@
    "kind": "rule",
    "file": "docs/video-stats.md",
    "heading": "المواعيد مقابل المشاهدات (قاعدة 03:06)",
-   "anchor": "| ai-day1 | إنستجرام | الثلاثاء 1 ديسمبر | 21:03 | _بعد قراءة الحسم_ |",
-   "hash": "380382cf02",
+   "anchor": "| ai-day1 | إنستجرام | الثلاثاء 1 ديسمبر | 21:03 (سجل النشر) | 212 |",
+   "hash": "0f505f8f31",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -21986,12 +22008,13 @@
    "kind": "rule",
    "file": "docs/video-stats.md",
    "heading": "المواعيد مقابل المشاهدات (قاعدة 03:06)",
-   "anchor": "| veo_retire | يوتيوب | الخميس 3 ديسمبر | 00:34 | _بعد قراءة الحسم_ |",
-   "hash": "5a08a344c0",
+   "anchor": "| veo_retire | يوتيوب | الخميس 3 ديسمبر | 00:29 | 323 |",
+   "hash": "e62cf6a59e",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -22000,12 +22023,13 @@
    "kind": "rule",
    "file": "docs/video-stats.md",
    "heading": "المواعيد مقابل المشاهدات (قاعدة 03:06)",
-   "anchor": "| veo_retire | إنستجرام | الخميس 3 ديسمبر | 00:29 | _بعد قراءة الحسم_ |",
-   "hash": "9f7f1509af",
+   "anchor": "| veo_retire | إنستجرام | الخميس 3 ديسمبر | 00:29 (سجل النشر) | 112 |",
+   "hash": "50b6b80f56",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -22014,12 +22038,13 @@
    "kind": "rule",
    "file": "docs/video-stats.md",
    "heading": "المواعيد مقابل المشاهدات (قاعدة 03:06)",
-   "anchor": "| mcp-hub | يوتيوب | الخميس 3 ديسمبر | 21:03 | _بعد قراءة الحسم_ |",
-   "hash": "edda38199a",
+   "anchor": "| mcp-hub | يوتيوب | الخميس 3 ديسمبر | 21:00 | 307 |",
+   "hash": "6817d956fd",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -22028,12 +22053,13 @@
    "kind": "rule",
    "file": "docs/video-stats.md",
    "heading": "المواعيد مقابل المشاهدات (قاعدة 03:06)",
-   "anchor": "| mcp-hub | إنستجرام | الخميس 3 ديسمبر | 21:03 | _بعد قراءة الحسم_ |",
-   "hash": "0e7faf32bf",
+   "anchor": "| mcp-hub | إنستجرام | الخميس 3 ديسمبر | 21:03 (سجل النشر) | 121 |",
+   "hash": "00a69ea2d2",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -22042,12 +22068,13 @@
    "kind": "rule",
    "file": "docs/video-stats.md",
    "heading": "المواعيد مقابل المشاهدات (قاعدة 03:06)",
-   "anchor": "| claude-5-skills | يوتيوب | الجمعة 4 ديسمبر | 19:00 | _بعد قراءة الحسم_ |",
-   "hash": "33562e7d5e",
+   "anchor": "| claude-5-skills | يوتيوب | السبت 5 ديسمبر | 01:08 | 7 |",
+   "hash": "032b2729fa",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -22056,12 +22083,13 @@
    "kind": "rule",
    "file": "docs/video-stats.md",
    "heading": "المواعيد مقابل المشاهدات (قاعدة 03:06)",
-   "anchor": "| claude-5-skills | إنستجرام | الجمعة 4 ديسمبر | 19:04 | _بعد قراءة الحسم_ |",
-   "hash": "5a29d53344",
+   "anchor": "| claude-5-skills | إنستجرام | الجمعة 4 ديسمبر | 19:04 (سجل النشر) | 114 |",
+   "hash": "797e711e98",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -22077,19 +22105,21 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-1f49e10dc5",
    "kind": "rule",
    "file": "docs/video-stats.md",
-   "heading": "ai-four (30 نوفمبر 2026)",
-   "anchor": "- يوتيوب https://youtube.com/shorts/f-TeQUJJM8I — إنستجرام https://www.instagram.com/mesh3",
-   "hash": "afe504f1cd",
+   "heading": "ai-four (نُشر 30 نوفمبر 2026، والنسخة الحيّة على يوتيوب 1 دي",
+   "anchor": "- يوتيوب https://youtube.com/shorts/3gxksxs_Dvs — إنستجرام https://www.instagram.com/mesh3",
+   "hash": "929dcaf56e",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -22097,13 +22127,14 @@
    "id": "R-52a88b3f57",
    "kind": "rule",
    "file": "docs/video-stats.md",
-   "heading": "ai-four (30 نوفمبر 2026)",
-   "anchor": "- **إيه اللي اتعلمناه:** كابشن إنستجرام ما اتحفظش في أول نشر واتصلّح بعد 3 دقايق — القاعدة",
-   "hash": "0b93255a82",
+   "heading": "ai-four (نُشر 30 نوفمبر 2026، والنسخة الحيّة على يوتيوب 1 دي",
+   "anchor": "- **إيه اللي اتعلمناه:** أقوى فيديو على إنستجرام (1,209 مشاهدة، 19 حفظ، 13 لايك) وأضعف واح",
+   "hash": "09a384644b",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -22125,13 +22156,14 @@
    "id": "R-bee3b72a45",
    "kind": "rule",
    "file": "docs/video-stats.md",
-   "heading": "ai-day1 (1 ديسمبر 2026)",
-   "anchor": "- **إيه اللي اتعلمناه:** لسه — محتاج قراءة كاملة.",
-   "hash": "fbbc62b710",
+   "heading": "ai-four (نُشر 30 نوفمبر 2026، والنسخة الحيّة على يوتيوب 1 دي",
+   "anchor": "- **إيه اللي اتعلمناه:** أقوى فيديو على إنستجرام (1,209 مشاهدة، 19 حفظ، 13 لايك) وأضعف واح",
+   "hash": "09a384644b",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -22181,13 +22213,14 @@
    "id": "R-0b26a1c2c5",
    "kind": "rule",
    "file": "docs/video-stats.md",
-   "heading": "claude-5-skills (4 ديسمبر 2026)",
-   "anchor": "- **إيه اللي اتعلمناه:** نُشر أول مرة من نسخة نقل صغيرة (2.9 Mbps) واتعاد من الماستر بعدها",
-   "hash": "7a4dfbed1f",
+   "heading": "ai-four (نُشر 30 نوفمبر 2026، والنسخة الحيّة على يوتيوب 1 دي",
+   "anchor": "- **إيه اللي اتعلمناه:** أقوى فيديو على إنستجرام (1,209 مشاهدة، 19 حفظ، 13 لايك) وأضعف واح",
+   "hash": "09a384644b",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -26111,6 +26144,860 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-7d07128911",
+   "kind": "rule",
+   "file": "docs/publication-register.md",
+   "heading": "اللينكات القديمة اللي بقت ميتة (والنسخ الحيّة بدالها)",
+   "anchor": "| الفيديو | اللينك القديم (ميت) | اللينك الحي |",
+   "hash": "3cadea0637",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-677dbfddf5",
+   "kind": "rule",
+   "file": "docs/publication-register.md",
+   "heading": "اللينكات القديمة اللي بقت ميتة (والنسخ الحيّة بدالها)",
+   "anchor": "| ai-four | يوتيوب `f-TeQUJJM8I` · إنستجرام `DgYGv6XT0b8` | يوتيوب https://youtube.com/sho",
+   "hash": "26b732c6d5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-565478e3e8",
+   "kind": "rule",
+   "file": "docs/publication-register.md",
+   "heading": "اللينكات القديمة اللي بقت ميتة (والنسخ الحيّة بدالها)",
+   "anchor": "| claude-5-skills | يوتيوب `IXVKiQb83vU` | يوتيوب https://youtube.com/shorts/oEF000OfS1I (",
+   "hash": "8314465d02",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-017a1666e2",
+   "kind": "rule",
+   "file": "docs/publication-register.md",
+   "heading": "اللينكات القديمة اللي بقت ميتة (والنسخ الحيّة بدالها)",
+   "anchor": "- **الدليل إن القديم ميت:** يوتيوب ما بترجّعش أي بيانات للفيديو القديم، والقناة فيها 5 شور",
+   "hash": "8f8d25a139",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-61cbd8b4d0",
+   "kind": "rule",
+   "file": "docs/publication-register.md",
+   "heading": "اللينكات القديمة اللي بقت ميتة (والنسخ الحيّة بدالها)",
+   "anchor": "- السجل كان بيقول ai-four نُشر 30 نوفمبر 21:00، والمنصة بتقول 1 ديسمبر 01:24 EET. الفرق مش",
+   "hash": "fed065d2d2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b2533d72df",
+   "kind": "rule",
+   "file": "docs/publication-register.md",
+   "heading": "الحالتين اللي كانوا «مش معروفين» (اتعرفوا 5 ديسمبر 2026)",
+   "anchor": "| # | الفيديو (اتعرف) | اللينك (ميت) | إيه اللي حصل |",
+   "hash": "a81f94f442",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b71ced3fb9",
+   "kind": "rule",
+   "file": "docs/publication-register.md",
+   "heading": "الحالتين اللي كانوا «مش معروفين» (اتعرفوا 5 ديسمبر 2026)",
+   "anchor": "| — | **النسخة الأولى من فيديو Veo 3.1** («Veo 3.1 هيتشال يوم 5 ديسمبر») | يوتيوب https://",
+   "hash": "ccb0220010",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-81db4a5ee2",
+   "kind": "rule",
+   "file": "docs/publication-register.md",
+   "heading": "الحالتين اللي كانوا «مش معروفين» (اتعرفوا 5 ديسمبر 2026)",
+   "anchor": "| — | **النسخة الأولى من فيديو MCP** («الـAI شاطر في الكلام بس معزول عن شغلك، الحل: MCP») ",
+   "hash": "5c345bb618",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-426f7094c6",
+   "kind": "rule",
+   "file": "docs/publication-register.md",
+   "heading": "خسارة تاريخية معروفة (مش بنحاول نرجّعها)",
+   "anchor": "- **اللي ضاع:** النسختين الأصليتين من فيديو Veo وفيديو MCP (2 ديسمبر) — الملفات نفسها مش ف",
+   "hash": "75ec86146c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2b23ef1770",
+   "kind": "rule",
+   "file": "docs/publication-register.md",
+   "heading": "خسارة تاريخية معروفة (مش بنحاول نرجّعها)",
+   "anchor": "- **القرار:** صاحب الحساب طلب الحذف صريحًا (2 ديسمبر 2026، 18:52) عشان الفيديوهين يتعملوا ",
+   "hash": "8615067a8a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cb65e701b1",
+   "kind": "rule",
+   "file": "docs/publication-register.md",
+   "heading": "خسارة تاريخية معروفة (مش بنحاول نرجّعها)",
+   "anchor": "- **القاعدة اللي طلعت منه:** مفيش نشر من غير حزمة في `published/` وسطر في السجل — عشان أي ",
+   "hash": "9a043b9256",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-09d9119eac",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "سجل أرقام الفيديوهات المنشورة",
+   "anchor": "**آخر قراءة: 5 ديسمبر 2026، 06:59–07:03 EET.** كل رقم تحت مقروء من المنصة نفسها في اللحظة ",
+   "hash": "c6497463dc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-632fbc624d",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "الفيديوهات المنشورة (5)",
+   "anchor": "| الفيديو | الحزمة | يوتيوب (الرابط الحي) | إنستجرام (الرابط الحي) |",
+   "hash": "fe1b0ceeb7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-aa00c6c315",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "الفيديوهات المنشورة (5)",
+   "anchor": "**نسخ قديمة اتحذفت:** ai-four كان `f-TeQUJJM8I` وclaude-5-skills كان `IXVKiQb83vU` — الاتن",
+   "hash": "b7715c02f1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f554854628",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "يوتيوب (من ستوديو يوتيوب)",
+   "anchor": "| الفيديو | نُشر (EET، من فيد القناة) | مشاهدات | وقت مشاهدة | لايكات | تعليقات | مشتركين ",
+   "hash": "1f39075eb9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-dfb83749d7",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "يوتيوب (من ستوديو يوتيوب)",
+   "anchor": "| ai-four | 1 ديسمبر 01:24 | 18 | 0.2 ساعة | 0 | 1 | 0 | 50% / 50% | صفحات القناة: 1 |",
+   "hash": "6b72fbb559",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-129800cc9b",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "يوتيوب (من ستوديو يوتيوب)",
+   "anchor": "| ai-day1 | 1 ديسمبر 21:00 | 1,073 | 3.3 ساعة | 5 | 1 | +2 | 43.9% / 56.1% | صفحات القناة:",
+   "hash": "60a5cd9324",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-67f5f35917",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "يوتيوب (من ستوديو يوتيوب)",
+   "anchor": "| veo_retire | 3 ديسمبر 00:29 | 323 | 1.0 ساعة | 1 | 1 | 0 | 48.4% / 51.6% | خلاصة Shorts:",
+   "hash": "6d68150279",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-165ff260f5",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "يوتيوب (من ستوديو يوتيوب)",
+   "anchor": "| mcp-hub | 3 ديسمبر 21:00 | 307 | 0.6 ساعة | 4 | 1 | +1 | 23.0% / 77.0% | خلاصة Shorts: 2",
+   "hash": "021b103d87",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-54604df5ca",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "يوتيوب (من ستوديو يوتيوب)",
+   "anchor": "| claude-5-skills | 5 ديسمبر 01:08 | 7 | 0.1 ساعة | 0 | 1 | 0 | 100% / 0% (عيّنة صغيرة جدً",
+   "hash": "f033f74503",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1fef104a96",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "يوتيوب (من ستوديو يوتيوب)",
+   "anchor": "- المشاهدات من جدول المحتوى في ستوديو في نفس اللحظة؛ تبويب التحليلات بيدّي نفس الرقم بفارق",
+   "hash": "30f29f171c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8e4a0152e8",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "يوتيوب (من ستوديو يوتيوب)",
+   "anchor": "- **متوسط مدة المشاهدة بالثواني مش متاح** — اللي اتقرأ هو وقت المشاهدة بالساعات + نسبة الل",
+   "hash": "5641edb257",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7b6f9ef1ba",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "يوتيوب (من ستوديو يوتيوب)",
+   "anchor": "- «تعليقات: 1» في كل فيديو = التعليق المثبّت بتاعنا؛ مفيش تعليق من مشاهد في القراءة دي.",
+   "hash": "3cd3740389",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5f3bf25f1d",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "يوتيوب (من ستوديو يوتيوب)",
+   "anchor": "- أوقات النشر من فيد القناة نفسه (UTC + 2 = EET)، مش من السجل.",
+   "hash": "42ab5330f1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-513cc5f1a6",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "إنستجرام (من لوحة إحصاءات كل ريل)",
+   "anchor": "| الفيديو | مشاهدات | مشاهدين | لايكات | تعليقات | حفظ | شير | متابعين جداد |",
+   "hash": "f67eca7293",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cdd9ff634e",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "إنستجرام (من لوحة إحصاءات كل ريل)",
+   "anchor": "| ai-four | 1,209 | 1,117 | 13 | 0 | 19 | 3 | 0 |",
+   "hash": "aafd46375f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a45db3628b",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "إنستجرام (من لوحة إحصاءات كل ريل)",
+   "anchor": "| ai-day1 | 212 | 192 | 0 | 0 | 1 | 0 | 0 |",
+   "hash": "6eb499cc4e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5295578741",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "إنستجرام (من لوحة إحصاءات كل ريل)",
+   "anchor": "| veo_retire | 112 | 103 | 0 | 0 | 0 | 0 | 0 |",
+   "hash": "cda25c7d7a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8ba2709cb0",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "إنستجرام (من لوحة إحصاءات كل ريل)",
+   "anchor": "| mcp-hub | 121 | 108 | 0 | 0 | 1 | 3 | 0 |",
+   "hash": "df0877aa59",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2c3249a009",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "إنستجرام (من لوحة إحصاءات كل ريل)",
+   "anchor": "| claude-5-skills | 114 | 106 | 0 | 0 | 4 | 1 | 1 |",
+   "hash": "b190c64bf7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cdf9128158",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "إنستجرام (من لوحة إحصاءات كل ريل)",
+   "anchor": "- المجموع اتطابق مع «Reels interactions» في اللوحة (ai-four: 13 لايك + 19 حفظ + 3 شير = 35",
+   "hash": "49f937d2b0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8b5a42f4e5",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "إنستجرام (من لوحة إحصاءات كل ريل)",
+   "anchor": "- نسبة الجمهور: 0% متابعين و100% غير متابعين في الريلز الخمسة — التوزيع جاي من التوصيات مش",
+   "hash": "c668bdcbdd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-697d5a3844",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "إنستجرام (من لوحة إحصاءات كل ريل)",
+   "anchor": "- **متوسط وقت المشاهدة على إنستجرام مش متاح** في اللوحة اللي اتقرأت.",
+   "hash": "79a5c3c2b6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a770123379",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "جدول القراءة الموحد",
+   "anchor": "| 2026-12-05 | ai-four | يوتيوب | 18 | مش متاح | 50% كمّلوا | مش متاح | — | 0 | 1 | 0 | صف",
+   "hash": "fadae7c773",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c9fa30b6fd",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "جدول القراءة الموحد",
+   "anchor": "| 2026-12-05 | ai-four | إنستجرام | 1,209 | مش متاح | مش متاح | 3 | 19 | 13 | 0 | 0 | مش م",
+   "hash": "64c4adb934",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-36e3b6ff17",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "جدول القراءة الموحد",
+   "anchor": "| 2026-12-05 | ai-day1 | يوتيوب | 1,073 | مش متاح | 43.9% كمّلوا | مش متاح | — | 5 | 1 | +",
+   "hash": "86451ca672",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3ba5219378",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "جدول القراءة الموحد",
+   "anchor": "| 2026-12-05 | ai-day1 | إنستجرام | 212 | مش متاح | مش متاح | 0 | 1 | 0 | 0 | 0 | مش متاح ",
+   "hash": "e7b7252f04",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-866d9dcaac",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "جدول القراءة الموحد",
+   "anchor": "| 2026-12-05 | veo_retire | يوتيوب | 323 | مش متاح | 48.4% كمّلوا | مش متاح | — | 1 | 1 | ",
+   "hash": "2922300e66",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ebe22baf24",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "جدول القراءة الموحد",
+   "anchor": "| 2026-12-05 | veo_retire | إنستجرام | 112 | مش متاح | مش متاح | 0 | 0 | 0 | 0 | 0 | مش مت",
+   "hash": "bf67a72e21",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-918896ed73",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "جدول القراءة الموحد",
+   "anchor": "| 2026-12-05 | mcp-hub | يوتيوب | 307 | مش متاح | 23.0% كمّلوا | مش متاح | — | 4 | 1 | +1 ",
+   "hash": "a7c8fa9492",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8d7224afdb",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "جدول القراءة الموحد",
+   "anchor": "| 2026-12-05 | mcp-hub | إنستجرام | 121 | مش متاح | مش متاح | 3 | 1 | 0 | 0 | 0 | مش متاح ",
+   "hash": "7d52100147",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b52799f647",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "جدول القراءة الموحد",
+   "anchor": "| 2026-12-05 | claude-5-skills | يوتيوب | 7 | مش متاح | عيّنة صغيرة | مش متاح | — | 0 | 1 ",
+   "hash": "af33058651",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7a061e9330",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "جدول القراءة الموحد",
+   "anchor": "| 2026-12-05 | claude-5-skills | إنستجرام | 114 | مش متاح | مش متاح | 1 | 4 | 0 | 0 | 1 | ",
+   "hash": "922b43d8d1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b45f4bcafa",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "ai-day1 (نُشر 1 ديسمبر 2026، 21:00)",
+   "anchor": "- **إيه اللي اتعلمناه:** أعلى فيديو على يوتيوب (1,073) وأقل واحد على إنستجرام (212) — العك",
+   "hash": "8f2b8f78fd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c834984770",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "veo_retire (نُشر 3 ديسمبر 2026، 00:29)",
+   "anchor": "- **إيه اللي اتعلمناه:** 323 على يوتيوب (خلاصة Shorts 279) و112 على إنستجرام. خبر «حاجة هت",
+   "hash": "aace8e188a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-974c3ba05d",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "mcp-hub (نُشر 3 ديسمبر 2026، 21:00)",
+   "anchor": "- **إيه اللي اتعلمناه:** 307 على يوتيوب و+1 مشترك، بس أقل نسبة إكمال (23.0%) — أول 3 ثواني",
+   "hash": "51d93bc9dd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1dbc810215",
+   "kind": "rule",
+   "file": "docs/video-stats.md",
+   "heading": "claude-5-skills (نُشر 5 ديسمبر 2026، 01:08)",
+   "anchor": "- **إيه اللي اتعلمناه:** لسه بدري — أقل من 6 ساعات من النشر، والرقم الحالي (7 على يوتيوب) ",
+   "hash": "26b1445e65",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5d8fa2cebc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "60. اسأل الـAI عن نفسك: هو عارف عنك إيه؟",
+   "anchor": "- Concept: test: بنسأل ChatGPT وGemini أسئلة عن محافظتنا وشغلنا وأكلنا الشعبي، ونوري على ا",
+   "hash": "b25d1c6e71",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-888913f4e0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "60. اسأل الـAI عن نفسك: هو عارف عنك إيه؟",
+   "anchor": "- Fit: فضول + فايدة عملية (خصوصية وإعدادات)، وتجربة على الشاشة من غير أي شراء.",
+   "hash": "5998b0b07b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-19b7ec8c4e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "60. اسأل الـAI عن نفسك: هو عارف عنك إيه؟",
+   "anchor": "- Evidence: أعلى نتيجة في بحث يوتيوب «ذكاء اصطناعي مصر» كانت «سألنا الذكاء الاصطناعي عن رأ",
+   "hash": "561b58595a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a8e468c816",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "60. اسأل الـAI عن نفسك: هو عارف عنك إيه؟",
+   "anchor": "- Added: 2026-12-05 (run 16، مسح `trends/2026-12-05.md`).",
+   "hash": "84fbd30b77",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e4ad04f391",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "61. الترجمة الفورية: جرّبها في موقف مصري حقيقي",
+   "anchor": "- Concept: demo: نفتح Gemini 4 Live Translate في موقف يومي (فاتورة إنجليزي، فيديو شرح أجنب",
+   "hash": "731e4210ac",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7b7e49447f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "61. الترجمة الفورية: جرّبها في موقف مصري حقيقي",
+   "anchor": "- Fit: أداة جديدة ووظيفتها بلغة بسيطة، ونتيجة مرئية فورًا.",
+   "hash": "d77a91c188",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a3ce274b97",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "61. الترجمة الفورية: جرّبها في موقف مصري حقيقي",
+   "anchor": "- Evidence: Google أعلنت Gemini 4 Live Translate في 2 ديسمبر 2026 (70+ لغة، زمن بدء ترجمة ",
+   "hash": "c0e98884ef",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-aaf1ff7332",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "61. الترجمة الفورية: جرّبها في موقف مصري حقيقي",
+   "anchor": "- Added: 2026-12-05 (run 16).",
+   "hash": "d426879d68",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fb1791fcdc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "62. إيه اللي نزل في جوجل الشهر ده واللي تقدر تستخدمه فعلاً",
+   "anchor": "- Concept: filtering: نعرض إطلاقات Google Workspace لشهر ديسمبر (AI Inbox في Gmail، فيديو ",
+   "hash": "8598d9506e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6a4e049e21",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "62. إيه اللي نزل في جوجل الشهر ده واللي تقدر تستخدمه فعلاً",
+   "anchor": "- Fit: تصحيح اعتقاد + توفير وقت: الناس بتشوف إعلانات حاجات مش متاحة لهم.",
+   "hash": "5f563086c4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8eea493f3e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "62. إيه اللي نزل في جوجل الشهر ده واللي تقدر تستخدمه فعلاً",
+   "anchor": "- Evidence: Workspace Drops، 2 ديسمبر 2026: AI Inbox متاح لباقات Plus/Standard/Starter في ",
+   "hash": "e4839bd622",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a252195bc0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "63. 4 جمل تقولها للـAI قبل ما تطلب منه خطة أو ميزانية",
+   "anchor": "- Concept: تكرار الفورمات الأعلى تقييمًا على مجال جديد: 4 جمل تتنقل (الميزانية بالجنيه، عد",
+   "hash": "637edd87df",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-caab4c9445",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "63. 4 جمل تقولها للـAI قبل ما تطلب منه خطة أو ميزانية",
+   "anchor": "- Fit: نفس الفورمات اللي جاب أعلى حفظ (ai-four: 19 حفظ على إنستجرام)، ومفيد النهاردة.",
+   "hash": "50dfcd772b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b5396c15f6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "63. 4 جمل تقولها للـAI قبل ما تطلب منه خطة أو ميزانية",
+   "anchor": "- Evidence: أرقامنا في `docs/video-stats.md` (ai-four هو أعلى ريل عندنا: 1,209 مشاهدة و19 ",
+   "hash": "345bb8a1cc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
@@ -26715,12 +27602,6 @@
    "reason": "added 5 Dec 2026: no rule marker on the line"
   },
   {
-   "file": "docs/publication-register.md",
-   "hash": "14e38931fb",
-   "text": "الحالتين دول اتنشروا 2 ديسمبر 2026 والسجل ماكانش موجود لسه. اللينكات ا",
-   "reason": "added 5 Dec 2026: no rule marker on the line"
-  },
-  {
    "file": "docs/reference-channels.md",
    "hash": "8b9c2096b7",
    "text": "id: reference-channels",
@@ -26892,6 +27773,18 @@
    "file": "docs/variety-rule.md",
    "hash": "292ad0af47",
    "text": "حزمتين منشورتين (من `published/`، بترتيب تاريخ النشر) وبتفشل لو التطاب",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/publication-register.md",
+   "hash": "5c40454d59",
+   "text": "فيديوهين اتنشروا أكتر من مرة، والسجل كان فيه اللينك القديم. القراءة ال",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/publication-register.md",
+   "hash": "e546daafc1",
+   "text": "الحالتين دول اتنشروا 2 ديسمبر 2026 والسجل ماكانش موجود لسه، واتحذفوا ف",
    "reason": "added 5 Dec 2026: no rule marker on the line"
   }
  ]

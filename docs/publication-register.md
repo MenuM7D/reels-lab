@@ -7,19 +7,35 @@
 
 | # | الفيديو | الحزمة | تاريخ النشر (EET) | يوتيوب | إنستجرام |
 |---|---|---|---|---|---|
-| 1 | «4 جمل للـAI قبل ما يكتبلك كود» (ai-four) | `published/ai-four-4-lines.md` | 2026-11-30 21:00 | https://youtube.com/shorts/f-TeQUJJM8I | https://www.instagram.com/mesh3arf.official/reel/DgYGv6XT0b8/ |
+| 1 | «4 جمل للـAI قبل ما يكتبلك كود» (ai-four) | `published/ai-four-4-lines.md` | 2026-12-01 01:24 (يوتيوب، من فيد القناة) | https://youtube.com/shorts/3gxksxs_Dvs | https://www.instagram.com/mesh3arf.official/reel/DgYkeelTUj2/ |
 | 2 | «توقعت إن الـAI هيخلص شغلي» (ai-day1) | `published/ai-day1.md` | 2026-12-01 21:01 | https://youtube.com/shorts/mIfeu8iWiQY | https://www.instagram.com/mesh3arf.official/reel/Dgari9OTaLH/ |
 | 3 | «Veo 3.1 هيتشال يوم 5 ديسمبر» (veo_retire) | `published/veo_retire.md` | 2026-12-03 00:29 | https://youtube.com/shorts/4TcAqrWGuoo | https://www.instagram.com/mesh3arf.official/reel/DgdoEVaT-nZ/ |
 | 4 | «الـAI معزول عن شغلك — الحل MCP» (mcp-hub) | `published/mcp-hub.md` | 2026-12-03 21:03 | https://youtube.com/shorts/HgJIDm-mecc | https://www.instagram.com/mesh3arf.official/reel/Dgf0v1LTHnL/ |
-| 5 | «5 مهارات لـClaude Code» (claude-5-skills) | `published/claude-5-skills.md` | 2026-12-04 19:00 | https://youtube.com/shorts/oEF000OfS1I | https://www.instagram.com/reel/Dgi4UohTosb/ |
+| 5 | «5 مهارات لـClaude Code» (claude-5-skills) | `published/claude-5-skills.md` | 2026-12-05 01:08 (يوتيوب، من فيد القناة) | https://youtube.com/shorts/oEF000OfS1I | https://www.instagram.com/reel/Dgi4UohTosb/ |
 
-## نزل من غير تسجيل كامل (معروف باللينك، ومش معروف إيه هو)
+## اللينكات القديمة اللي بقت ميتة (والنسخ الحيّة بدالها)
 
-الحالتين دول اتنشروا 2 ديسمبر 2026 والسجل ماكانش موجود لسه. اللينكات اتلقطت من المحادثة وقتها،
-لكن الفيديو والحزمة مش في الريبو ومش عارفين إيه هما بالظبط. **مش بيتحسبوا FAIL** لأنهم مسجلين هنا
-بشكل صريح — بس دول آخر حالتين مسموح بيهم بالشكل ده: أي نشر من 5 ديسمبر ورايح لازم يبقى له سطر كامل وحزمة.
+فيديوهين اتنشروا أكتر من مرة، والسجل كان فيه اللينك القديم. القراءة الحقيقية من المنصتين (5 ديسمبر 2026) بتقول:
 
-| # | الفيديو | اللينك | ملاحظة |
+| الفيديو | اللينك القديم (ميت) | اللينك الحي |
+|---|---|---|
+| ai-four | يوتيوب `f-TeQUJJM8I` · إنستجرام `DgYGv6XT0b8` | يوتيوب https://youtube.com/shorts/3gxksxs_Dvs · إنستجرام https://www.instagram.com/mesh3arf.official/reel/DgYkeelTUj2/ |
+| claude-5-skills | يوتيوب `IXVKiQb83vU` | يوتيوب https://youtube.com/shorts/oEF000OfS1I (نُشر 5 ديسمبر 01:08) |
+
+- **الدليل إن القديم ميت:** يوتيوب ما بترجّعش أي بيانات للفيديو القديم، والقناة فيها 5 شورتس بس (ستوديو: «1–5 من أصل 5»)، وإنستجرام فيه 5 ريلز بس في الشبكة — يعني النسخة الحيّة هي الوحيدة.
+- السجل كان بيقول ai-four نُشر 30 نوفمبر 21:00، والمنصة بتقول 1 ديسمبر 01:24 EET. الفرق مش متفسّر (نشر متأخر أو إعادة نشر) — الرقم المسجّل بقى اللي المنصة بتقوله.
+
+## الحالتين اللي كانوا «مش معروفين» (اتعرفوا 5 ديسمبر 2026)
+
+الحالتين دول اتنشروا 2 ديسمبر 2026 والسجل ماكانش موجود لسه، واتحذفوا في نفس اليوم. الاتنين اتعرّفوا من سجل المحادثة نفسه (واتساب، 2 ديسمبر): رسالة النشر بتبعت العنوان واللينكات، ورسالة 18:52 فيها طلب صاحب الحساب بالحذف.
+
+| # | الفيديو (اتعرف) | اللينك (ميت) | إيه اللي حصل |
 |---|---|---|---|
-| — | مش معروف | يوتيوب https://youtube.com/shorts/jSxSlsAb1Uw — إنستجرام https://www.instagram.com/mesh3arf.official/reel/DgcZeIbTd0f/ | نُشر 2 ديسمبر 2026 ~13:05. الشورت مش متاح دلوقتي (اتشال أو اتحوّل خاص). |
-| — | مش معروف | يوتيوب https://youtube.com/shorts/ZAqao0dKSHw — إنستجرام https://www.instagram.com/mesh3arf.official/reel/Dgc04CAT59Z/ | نُشر 2 ديسمبر 2026 ~17:05. الشورت مش متاح دلوقتي. |
+| — | **النسخة الأولى من فيديو Veo 3.1** («Veo 3.1 هيتشال يوم 5 ديسمبر») | يوتيوب https://youtube.com/shorts/jSxSlsAb1Uw — إنستجرام https://www.instagram.com/mesh3arf.official/reel/DgcZeIbTd0f/ | اتنشر 2 ديسمبر 13:00–13:05 (IG Share 13:00:34، YT Public بعدها). اتحذف مساء 2 ديسمبر 18:52 بطلب صريح من صاحب الحساب، واتعمل فيديو جديد من الصفر واتنشر 3 ديسمبر 00:29 (`4TcAqrWGuoo`). |
+| — | **النسخة الأولى من فيديو MCP** («الـAI شاطر في الكلام بس معزول عن شغلك، الحل: MCP») | يوتيوب https://youtube.com/shorts/ZAqao0dKSHw — إنستجرام https://www.instagram.com/mesh3arf.official/reel/Dgc04CAT59Z/ | اتنشر 2 ديسمبر 17:00–17:05 (IG Share 17:00:02، YT Public 17:02:55، أول كومنت 17:03:48). اتحذف مساء 2 ديسمبر 18:52، واتعمل من الصفر واتنشر 3 ديسمبر 21:00 (`HgJIDm-mecc`). |
+
+## خسارة تاريخية معروفة (مش بنحاول نرجّعها)
+
+- **اللي ضاع:** النسختين الأصليتين من فيديو Veo وفيديو MCP (2 ديسمبر) — الملفات نفسها مش في الريبو، وماكانش ليهم حزمة ولا سطر في السجل وقت النشر، فمفيش نسخة تانية منهم في أي مكان عندنا.
+- **القرار:** صاحب الحساب طلب الحذف صريحًا (2 ديسمبر 2026، 18:52) عشان الفيديوهين يتعملوا من جديد بمستوى أعلى. الحذف نفسه **قرار مش خطأ**؛ اللي ضاع هو الملفات الأصلية بس.
+- **القاعدة اللي طلعت منه:** مفيش نشر من غير حزمة في `published/` وسطر في السجل — عشان أي فيديو يتحذف في يوم يبقى ليه أثر موثّق.

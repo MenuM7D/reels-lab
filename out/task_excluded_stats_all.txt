@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'stats' (271)
+## belongs to task 'brief', this task is 'stats' (282)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -270,6 +270,17 @@ R-8f086383cb ideas/idea-bank.md: - Run 14 (2026-12-04 02:22): public glance only
 R-636269fc39 ideas/idea-bank.md: - Run 15 (2026-12-04 08:23): public glance: meftah.ai 4,120 followers no new video; abdall
 R-aca23e3f07 ideas/idea-bank.md: - 2026-12-04 14:10: per user request (14:00, relayed by parent) added ideas 53-59 from the
 R-cc41a57466 ideas/idea-bank.md: - 2026-12-04 (user, relayed by parent): idea 50 moved from Pending to Used; ideas 53-59 ad
+R-5d8fa2cebc ideas/idea-bank.md: - Concept: test: بنسأل ChatGPT وGemini أسئلة عن محافظتنا وشغلنا وأكلنا الشعبي، ونوري على ا
+R-888913f4e0 ideas/idea-bank.md: - Fit: فضول + فايدة عملية (خصوصية وإعدادات)، وتجربة على الشاشة من غير أي شراء.
+R-a8e468c816 ideas/idea-bank.md: - Added: 2026-12-05 (run 16، مسح `trends/2026-12-05.md`).
+R-e4ad04f391 ideas/idea-bank.md: - Concept: demo: نفتح Gemini 4 Live Translate في موقف يومي (فاتورة إنجليزي، فيديو شرح أجنب
+R-7b7e49447f ideas/idea-bank.md: - Fit: أداة جديدة ووظيفتها بلغة بسيطة، ونتيجة مرئية فورًا.
+R-aaf1ff7332 ideas/idea-bank.md: - Added: 2026-12-05 (run 16).
+R-fb1791fcdc ideas/idea-bank.md: - Concept: filtering: نعرض إطلاقات Google Workspace لشهر ديسمبر (AI Inbox في Gmail، فيديو 
+R-6a4e049e21 ideas/idea-bank.md: - Fit: تصحيح اعتقاد + توفير وقت: الناس بتشوف إعلانات حاجات مش متاحة لهم.
+R-a252195bc0 ideas/idea-bank.md: - Concept: تكرار الفورمات الأعلى تقييمًا على مجال جديد: 4 جمل تتنقل (الميزانية بالجنيه، عد
+R-caab4c9445 ideas/idea-bank.md: - Fit: نفس الفورمات اللي جاب أعلى حفظ (ai-four: 19 حفظ على إنستجرام)، ومفيد النهاردة.
+R-b5396c15f6 ideas/idea-bank.md: - Evidence: أرقامنا في `docs/video-stats.md` (ai-four هو أعلى ريل عندنا: 1,209 مشاهدة و19 
 ## belongs to task 'package', this task is 'stats' (211)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
@@ -648,7 +659,7 @@ R-7aa1f9b078 docs/video-queue-system.md: `published/` فيه `ai-four-4-lines` (
 R-a1fbc45a92 docs/video-ratings.md: | 2 | `ai-four-4-lines` — 4 جمل للـAI قبل ما يكتبلك كود | **9/10** | **معتمد** (منشور 30 ن
 R-e2086ea15d docs/video-ratings.md: **الحالة:** **معتمد** — منشور 30 نوفمبر 2026 (في `published/`).
 R-15b391f3c7 docs/publishing-rule.md: - **مراجعة بعد النشر:** بعد ما البوست ينزل مباشرة، نتأكد على النسخة الحيّة: الغلاف المصمّم
-## history / superseded text with no rule left in it (8)
+## history / superseded text with no rule left in it (11)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -657,3 +668,6 @@ R-8d0e78d9f2 docs/video-ratings.md: **اللي نتجنبه:** تسليم فيد
 R-22393a6375 plan/accounts-and-publishing.md: 3. مصير حسابه القديم على تيك توك.
 R-d210f6598c ideas/idea-bank.md: 8. [2026-12-01 run2] "Gemini Notebook (NotebookLM سابقا): ذاكر من ملفاتك ببلاش"
 R-2834faad3c docs/video-queue-system.md: - وقت ما فيديو يتمسح أو يتعاد بناؤه: ملفاته القديمة وحزمته بتتشال من `queue/` و`queue/uplo
+R-52a88b3f57 docs/video-stats.md: - **إيه اللي اتعلمناه:** أقوى فيديو على إنستجرام (1,209 مشاهدة، 19 حفظ، 13 لايك) وأضعف واح
+R-bee3b72a45 docs/video-stats.md: - **إيه اللي اتعلمناه:** أقوى فيديو على إنستجرام (1,209 مشاهدة، 19 حفظ، 13 لايك) وأضعف واح
+R-0b26a1c2c5 docs/video-stats.md: - **إيه اللي اتعلمناه:** أقوى فيديو على إنستجرام (1,209 مشاهدة، 19 حفظ، 13 لايك) وأضعف واح

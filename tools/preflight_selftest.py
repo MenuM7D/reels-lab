@@ -24,9 +24,14 @@ def gate(gid):
     return next(g for g in pf.GATES if g['id'] == gid)
 
 
+BACKUP = {}
+
+
 def write(rel, text):
     p = ROOT / rel
     p.parent.mkdir(parents=True, exist_ok=True)
+    if p not in BACKUP:  # مفيش حالة اختبار تمسح ملف حقيقي: بناخد نسخة ونرجّعها في الآخر
+        BACKUP[p] = p.read_text(encoding='utf-8') if p.exists() else None
     p.write_text(text, encoding='utf-8')
     TMP.append(p)
     return p
@@ -113,11 +118,11 @@ def main():
     expect('٣ كلمات بمعناها', 'WORD-MEANING', 'queue/_st-words.md', pf.PASS, '3 كلمة')
 
     print('== SCAN-DATE: الملف بتاريخه وجواه عناوين منصات')
-    write('trends/2026-12-05.md', '# مسح\n\nيوتيوب وإنستجرام فيهم ترندات كتير النهاردة.\n')
-    expect('كلام من غير عناوين ولا دليل', 'SCAN-DATE', 'trends/2026-12-05.md', pf.FAIL)
-    write('trends/2026-12-05.md', '# مسح 2026-12-05\n\n## يوتيوب\nترند: 120 ألف مشاهدة https://youtube.com/shorts/x\n\n'
+    write('trends/2099-01-01.md', '# مسح\n\nيوتيوب وإنستجرام فيهم ترندات كتير النهاردة.\n')
+    expect('كلام من غير عناوين ولا دليل', 'SCAN-DATE', 'trends/2099-01-01.md', pf.FAIL)
+    write('trends/2099-01-01.md', '# مسح 2099-01-01\n\n## يوتيوب\nترند: 120 ألف مشاهدة https://youtube.com/shorts/x\n\n'
           '## إنستجرام\nريل بـ 40 ألف لايك https://instagram.com/reel/y\n')
-    expect('عنوان لكل منصة ودليل', 'SCAN-DATE', 'trends/2026-12-05.md', pf.PASS, '2 منصة')
+    expect('عنوان لكل منصة ودليل', 'SCAN-DATE', 'trends/2099-01-01.md', pf.PASS, '2 منصة')
 
     print('== VARIETY-DIFF: مقارنة بآخر حزمتين منشورتين')
     same = 'الهوك: عدد | الفيجوال: كراكتر+قائمة | المسار: سكيلز AI | الطول: طويل | CTA: تعليق بكلمة | الصيغة: قائمة'
@@ -168,9 +173,12 @@ if __name__ == '__main__':
     try:
         rc = main()
     finally:
-        for p in TMP:
+        for p in set(TMP):
             try:
-                p.unlink()
+                if BACKUP.get(p) is None:
+                    p.unlink()
+                else:
+                    p.write_text(BACKUP[p], encoding='utf-8')
             except FileNotFoundError:
                 pass
         # الغلاف اللي اتغيّر اسمه في حالة الفشل

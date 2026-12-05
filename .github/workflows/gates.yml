@@ -1,5 +1,8 @@
 name: gates
 
+# تحديث 5 ديسمبر 2026: الإصدارات القديمة (checkout@v4 / setup-python@v5) كانت بتشغّل Node 20
+# وده بيدّي تحذير الإهمال. اتحدّثوا لـv7 (أحدث إصدار: checkout v7.0.1، setup-python v7.1.0).
+
 on:
   push:
   pull_request:
@@ -9,9 +12,9 @@ jobs:
   gates:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
 

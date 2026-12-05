@@ -379,6 +379,31 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
    Added: 2026-12-03 (run 13).
    Status: USED, marked by user 2026-12-04 (relayed by parent). Do not reuse.
 
+
+### 60. اسأل الـAI عن نفسك: هو عارف عنك إيه؟
+- Concept: test: بنسأل ChatGPT وGemini أسئلة عن محافظتنا وشغلنا وأكلنا الشعبي، ونوري على الشاشة اللي عرفه صح واللي لفّق فيه، وبعدها نقول إزاي نتحكم في اللي بيوصلهم.
+- Fit: فضول + فايدة عملية (خصوصية وإعدادات)، وتجربة على الشاشة من غير أي شراء.
+- Evidence: أعلى نتيجة في بحث يوتيوب «ذكاء اصطناعي مصر» كانت «سألنا الذكاء الاصطناعي عن رأيه في مصر والمصريين» بـ65 ألف مشاهدة (القاهرة والناس، 5 أشهر). البحث: https://www.youtube.com/results?search_query=%D8%B0%D9%83%D8%A7%D8%A1+%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A+%D9%85%D8%B5%D8%B1&sp=EgIYAQ%253D%253D . Rank: high.
+- Added: 2026-12-05 (run 16، مسح `trends/2026-12-05.md`).
+
+### 61. الترجمة الفورية: جرّبها في موقف مصري حقيقي
+- Concept: demo: نفتح Gemini 4 Live Translate في موقف يومي (فاتورة إنجليزي، فيديو شرح أجنبي، حد بيكلم إنجليزي) ونشوف الترجمة بتطلع في نفس الوقت ولا لأ.
+- Fit: أداة جديدة ووظيفتها بلغة بسيطة، ونتيجة مرئية فورًا.
+- Evidence: Google أعلنت Gemini 4 Live Translate في 2 ديسمبر 2026 (70+ لغة، زمن بدء ترجمة أقل بـالنص، دقة أعلى؛ في AI Studio و Live API). المصدر: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ . **NOT READY:** الإعلان مش بيقول إنها في تطبيق Gemini العادي ولا إنها متاحة في مصر — لازم فحص توفّر قبل السكريبت، وتتشال لو محتاجة اشتراك أو مش متاحة.
+- Added: 2026-12-05 (run 16).
+
+### 62. إيه اللي نزل في جوجل الشهر ده واللي تقدر تستخدمه فعلاً
+- Concept: filtering: نعرض إطلاقات Google Workspace لشهر ديسمبر (AI Inbox في Gmail، فيديو 15 ثانية في Vids، تعديل عرض كامل في Slides) ونقول بصراحة إيه اللي متاح لواحد عادي في مصر وإيه اللي محتاج باقة بزنس وأمريكا وإنجليزي.
+- Fit: تصحيح اعتقاد + توفير وقت: الناس بتشوف إعلانات حاجات مش متاحة لهم.
+- Evidence: Workspace Drops، 2 ديسمبر 2026: AI Inbox متاح لباقات Plus/Standard/Starter في أمريكا وبالإنجليزي بس. المصدر: https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more . Rank: medium (الجزء المتاح في مصر محدود، فلازم الفيديو يبقى عن الفلترة نفسها).
+- Added: 2026-12-05 (run 16).
+
+### 63. 4 جمل تقولها للـAI قبل ما تطلب منه خطة أو ميزانية
+- Concept: تكرار الفورمات الأعلى تقييمًا على مجال جديد: 4 جمل تتنقل (الميزانية بالجنيه، عدد الأفراد، المدة، الحد الأدنى المقبول) قبل ما تطلب خطة سفر أو ميزانية شهر.
+- Fit: نفس الفورمات اللي جاب أعلى حفظ (ai-four: 19 حفظ على إنستجرام)، ومفيد النهاردة.
+- Evidence: أرقامنا في `docs/video-stats.md` (ai-four هو أعلى ريل عندنا: 1,209 مشاهدة و19 حفظ) والتقييم 9/10 للفورمات في `docs/video-ratings.md`. Rank: high.
+- Added: 2026-12-05 (run 16).
+
 ## سجل المسحات (Run log)
 
 - Run 1 (2026-12-01 14:12): public web only (AI launch roundups, Google Trends Egypt sources). No signed-in browsing. 7 ideas.
