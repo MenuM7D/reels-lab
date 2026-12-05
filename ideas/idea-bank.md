@@ -210,6 +210,8 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 
 ## مقبول (Accepted)
 
+- سلسلة «جملة واحدة = نتيجة مبهرة»: موافَق عليها 2026-12-05، ومش بادئة الآن. قراره 2026-12-05 05:35: الحلقات تتسجل هنا وتتنفذ بعدين (أفكار 60-62).
+
 1. [2026-12-01] [USE BY Dec 4, 2026] "جوجل Flow هتقفل Veo 3.1 يوم 5 ديسمبر، تعمل إيه قبل ما يتقفل؟"
    Concept: quick explainer of what is leaving Flow, what replaces it (Omni Flash 1.2), and what to save/export first.
    Fit: time-sensitive deadline (4 days), practical for people making AI video; he has Flow access himself.
@@ -326,6 +328,30 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
    Variant from reference channel (2026-12-03): his sales-table-to-phone-dashboard video got 121K, so a "sheet to dashboard" mini-demo can be an episode of this series.
    Evidence: an Arabic podcast episode titled "لماذا ينتهي راتبك قبل نهاية الشهر؟" was in his YouTube feed Dec 2; ties to the Claude Personal Finance launch: https://www.fintech.am/en/anthropic-rolls-out-personal-finance-feature-claude/
    Status: ACCEPTED by user 2026-12-03, for the future queue, not scheduled yet.
+
+60. [2026-12-05, from series «جملة واحدة = نتيجة مبهرة»] "تطبيق شغال من جملة"
+   Sentence: «اعمل لي حاسبة درجات: أكتب الدرجة ومن كام، وتطلعلي النسبة والتقدير، وخلي شكلها نضيف وتشتغل على الموبايل»
+   Concept: حلقة ديمو في السلسلة: جملة واحدة بالعربي، والنتيجة تطبيق حقيقي شغال جوه المحادثة نفسها. الأداة: Gemini المجاني (Canvas بيشغّل التطبيق جوه المحادثة)، والبديل Claude المجاني.
+   Screen: بنكتب 45 من 60 فيطلع 75% و«جيد جدًا»، وبعدها ضغطة زرار تانية قدام الكاميرا والتطبيق يرد.
+   Fit: أول ثانية مش شرح، ده تطبيق بيتضغط فعلًا ويرد — مش صورة تطبيق. ده اللي بيمسك 15 ثانية.
+   Evidence: Gemini web app متاح في مصر (لستة الدول الرسمية): https://support.google.com/gemini/answer/13575153 ; Claude متاح في مصر (Anthropic supported regions، نسخة 2026-11-12): https://www.anthropic.com/legal/supported-regions — الاتنين مجانيين بحساب وبدون كارت.
+   Status: DEFERRED by user 2026-12-05 05:35 — "نسيبها، هنعملها بعدين". مش مجدولة، مفيش سكريبت، والسلسلة مش بادئة الآن. متتكررش كمقترح جديد.
+
+61. [2026-12-05, from series «جملة واحدة = نتيجة مبهرة»] "بوستر عربي مكتوب صح"
+   Sentence: «صمّم بوستر لمحل عصير في بورسعيد مكتوب عليه: عصير طازة كل يوم — بخط عربي واضح، مقاس ريلز رأسي»
+   Concept: حلقة ديمو: جملة واحدة تطلع بوستر إعلاني رأسي، والكلام العربي مكتوب صح مش رموز. الأداة: Qwen Chat → وضع الصور (مجاني بحساب، مفيش اشتراك ولا كارت).
+   Screen: بوستر رأسي كامل، الكلام العربي مظبوط وواضح، ينفع ينزل لمحل حقيقي مش تجربة.
+   Fit: كل الناس متوقعة إن الـAI بيكسر العربي وبيطلع رموز؛ هنا الكلام صح، وده اللي بيوقف الناس في أول ثانيتين.
+   Evidence: Qwen Chat مجاني بحساب ومفيش خطة مدفوعة للمستخدم العادي: https://blog.paulbreit.com/how-to-use-qwen/ ; طرق مجانية لـQwen-Image (Qwen Chat / Hugging Face Space / ModelScope): https://apidog.com/blog/qwen-image-2-1-for-free/ — التحقق: مجاني بدون كارت ✅، والتوفر من اتصال مصري لسه محتاج فتح الموقع قبل التصوير.
+   Status: DEFERRED by user 2026-12-05 05:35 — "نسيبها، هنعملها بعدين". مش مجدولة، مفيش سكريبت، والسلسلة مش بادئة الآن. متتكررش كمقترح جديد.
+
+62. [2026-12-05, from series «جملة واحدة = نتيجة مبهرة»] "صورة ساكنة تبقى فيديو"
+   Sentence: «حوّل صورة العلبة دي لفيديو إعلان 6 ثواني، الكاميرا بتلف حوالين العلبة وإضاءة استوديو»
+   Concept: حلقة ديمو: صورة منتج ثابتة تتحول لكليب إعلان قصير. الأداة: Qwen Chat → وضع الفيديو (مجاني، كام كليب بسيط في اليوم)؛ البديل Dreamina (120 كريدت يوميًا بدون كارت).
+   Screen: صورة علبة ثابتة، وبعدها 6 ثواني كاميرا بتلف حوالين العلبة وإضاءة بتتغير.
+   Fit: تحويل صورة ساكنة لحركة كاميرا هو أكتر حاجة الناس مش متوقعينها من موقع مجاني.
+   Evidence: وضع الفيديو في Qwen Chat مجاني بعدد كليبات قليل في اليوم (تقارير مستخدمين، الحد الرسمي مش منشور): https://free-ai.today/t/qwen-chat-video/ ; Dreamina 120 كريدت يوميًا وبدون كارت: https://www.saastrials.com/guides/free-ai-video-generators — التحقق: مجاني بدون كارت ✅، والتوفر من اتصال مصري لسه محتاج فتح الموقع قبل التصوير.
+   Status: DEFERRED by user 2026-12-05 05:35 — "نسيبها، هنعملها بعدين". مش مجدولة، مفيش سكريبت، والسلسلة مش بادئة الآن. متتكررش كمقترح جديد.
 
 ## مرفوض (Rejected — ميتكررش تاني)
 
