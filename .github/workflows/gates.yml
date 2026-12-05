@@ -1,0 +1,33 @@
+name: gates
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: ffmpeg (البوابات بتقرا مقاسات وبت ريت من الملفات)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: rules index (مفيش UNREGISTERED/STALE/DANGLING)
+        run: python3 tools/rules_index_check.py --strict
+
+      - name: comprehension (الكويز + تزامن البنك مع ملفات القواعد)
+        run: python3 tools/rules_quiz.py --check
+
+      - name: gate selftest (كل بوابة اتقفلت بتفشل على الغياب وبتعدّي على الصح)
+        run: python3 tools/preflight_selftest.py
+
+      - name: repo check (الحالة ضد الواقع + المسارات + كل وحدة)
+        run: python3 tools/repo_check.py --units
