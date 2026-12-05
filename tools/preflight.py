@@ -486,6 +486,79 @@ def g_ig(c):
     return (PASS, f'الطلب: {ask[:3]}') if ask else (FAIL, 'مفيش طلب واضح في آخر الكابشن (احفظ/ابعت)')
 
 
+CAPTION_MAX_LINE = 45
+CAPTION_LATIN_ALLOW = ('SEO',)   # قائمة الاستثناءات المسماة: تتزود أو تتشال بموافقته هو بس
+CAPTION_ALLOW_LINE_MAX = 25      # سطر المصطلح المستثنى لازم يبقى قصير عشان مفيش لف يقطعه
+
+
+def caption_block(c, name):
+    """بلوك عنوان كابشن («## كابشن إنستجرام» / «## كابشن تيك توك») لحد أول عنوان بعده."""
+    m = re.search(r'(?m)^#{1,4}\s*' + re.escape(name) + r'\s*$', c.text)
+    if not m:
+        return ''
+    rest = c.text[m.end():]
+    nxt = re.search(r'(?m)^#{1,4}\s', rest)
+    return (rest[:nxt.start()] if nxt else rest).strip()
+
+
+def caption_lines(block):
+    """سطور الكابشن الحقيقية: من غير سور الكود، ومن غير سطر وسوم لوحده، ومن غير ملاحظات >."""
+    out = []
+    for ln in block.splitlines():
+        ln = ln.strip()
+        if not ln or ln.startswith('```') or ln.startswith('>'):
+            continue
+        toks = ln.split()
+        if toks and all(t.startswith('#') for t in toks):
+            continue
+        out.append(ln)
+    return out
+
+
+@gate('CAPTION-LINES', 1, 'الكابشن مقسوم سطور قصيرة بإيدينا (مفيش لف تلقائي ومفيش لاتيني ممكن يتقطع)', 'docs/publishing-rule.md (تقسيم سطور الكابشن، 5 ديسمبر 2026)', 'auto', 'pre_publish',
+      ('package',))
+def g_caption_lines(c):
+    """قرار صاحب الحساب 5 ديسمبر 2026: كابشن عربي+لاتيني في فقرة واحدة بيتلخبط على الموبايل لأن المنصة
+    بتلفّ السطور بنفسها. فالسطور بنقسمها بإيدينا وقصيرة، والكلام الإنجليزي بيتكتب بالعربي في الكابشن
+    («خلي الكلام الانجليزي عربي ف الكابشن عادي» — كلود، سكيل). الاستثناءات المسماة بس (دلوقتي SEO) بتفضل
+    لاتيني في سطر لوحده قصير ومكانه أول السطر أو آخره، والوسوم استثناء كمان وبتتشال قبل الفحص."""
+    if c.rel.startswith('published/'):
+        return PASS, f'{c.rel}: حزمة منشورة قبل القاعدة — الكابشن سجل اتنشر مش بيتعدل بأثر رجعي'
+    allow = '/'.join(CAPTION_LATIN_ALLOW)
+    blocks = [(n, caption_block(c, n)) for n in ('كابشن إنستجرام', 'كابشن تيك توك')]
+    blocks = [(n, b) for n, b in blocks if b]
+    if not blocks:
+        return PASS, 'مفيش بلوك كابشن بالعناوين — بوابات الكابشن التانية بتتأكد من وجوده'
+    errs, checked = [], 0
+    for name, b in blocks:
+        lines = caption_lines(b)
+        if not lines:
+            errs.append(f'{name}: فاضي')
+            continue
+        checked += len(lines)
+        if len(lines) < 2:
+            errs.append(f'{name}: سطر واحد بس — الكابشن لازم يتقسم سطور قصيرة بإيدينا مش فقرة واحدة')
+        for i, ln in enumerate(lines, 1):
+            if len(ln) > CAPTION_MAX_LINE:
+                errs.append(f'{name} سطر {i}: {len(ln)} حرف (الحد {CAPTION_MAX_LINE}) — هيتلف لوحده على الموبايل')
+            prose = re.sub(r'#[^\s#]+', '', ln).strip()  # الوسوم استثناء: بتتشال قبل الفحص
+            runs = re.findall(r'[A-Za-z][A-Za-z0-9\.\-_\+]*', prose)
+            if runs:
+                bad = [r for r in runs if r.upper() not in CAPTION_LATIN_ALLOW]
+                if bad:
+                    errs.append(f'{name} سطر {i}: فيه لاتيني «{bad[0]}» — الكلام الإنجليزي في الكابشن بيتكتب بالعربي (كلود، سكيل)، والاستثناءات المسماة بس ({allow}) والوسوم تفضل لاتيني')
+                else:
+                    core = re.sub(r'[^0-9A-Za-z\u0600-\u06FF]+', ' ', prose).strip()
+                    term = runs[0]
+                    if len(prose) > CAPTION_ALLOW_LINE_MAX:
+                        errs.append(f'{name} سطر {i}: «{term}» مسموح بس في سطر لوحده قصير (الحد {CAPTION_ALLOW_LINE_MAX} حرف) — السطر {len(prose)} حرف')
+                    elif not (core.startswith(term) or core.endswith(term)):
+                        errs.append(f'{name} سطر {i}: الاستثناء «{term}» لازم يبقى أول السطر أو آخره عشان مفيش لف يقطعه')
+    if errs:
+        return FAIL, ' | '.join(errs[:3]) + (f' (+{len(errs) - 3})' if len(errs) > 3 else '')
+    return PASS, f'{checked} سطر في {len(blocks)} بلوك: كله جوّه {CAPTION_MAX_LINE} حرف، ومفيش لاتيني في النص غير الاستثناءات المسماة ({allow}) والوسوم'
+
+
 @gate('HASHTAGS', 1, 'وسوم لكل منصة: إنستجرام لحد 5، ويوتيوب 3 + #Shorts', 'docs/hashtag-method.md، docs/publishing-rule.md (بند 6)', 'auto', 'pre_publish',
       ('package',))
 def g_tags(c):
@@ -674,39 +747,66 @@ def g_tt_cta(c):
 def g_voice(c):
     """الشكل إلزامي: قسم «بلوك الصوت» بسطور مشاهد بينها [long pause]، وجدول beats بعمود المود.
     قائمة سطور خام أو توجيه أداء أو أرقام بعلامة أو إيموجي = FAIL (أمر صاحب الحساب 5 ديسمبر 2026)."""
-    m = re.search(r'(?m)^#{1,4}\s*بلوك الصوت[^\n]*$', c.text)
+    m = re.search(r'(?m)^#{1,4}\s*(?:بلوك|نص)\s*الصوت[^\n]*$', c.text)
     if not m:
-        return FAIL, 'قسم «## بلوك الصوت (جاهز للـTTS)» مش موجود — السكريبت مش بصيغة المشروع'
+        return FAIL, 'قسم «## بلوك الصوت (جاهز للـTTS)» أو «## نص الصوت (انسخه زي ما هو)» مش موجود — السكريبت مش بصيغة المشروع'
     rest = c.text[m.end():]
     nxt = re.search(r'(?m)^#{1,4}\s', rest)
     blk = rest[:nxt.start()] if nxt else rest
-    lines = [l.strip() for l in blk.splitlines() if l.strip()]
+    # أسوار الكود وملاحظات الاقتباس مش سطور مشاهد (الأرتيفاكتس القديمة كانت بتحط النص جوه ```text)
+    lines = []
+    for l in blk.splitlines():
+        s = l.strip()
+        if s.startswith('|'):
+            break          # أول جدول = نهاية النص، حتى لو مفيش عنوان بعده
+        if s and not s.startswith(('```', '>')):
+            lines.append(s)
     spoken = [l for l in lines if l != '[long pause]']
+    body = '\n'.join(lines)   # البلوك من غير أسوار الكود وملاحظات الاقتباس
     e = []
     if len(spoken) < 3:
         e.append(f'بلوك الصوت فيه {len(spoken)} سطر منطوق — ده مش سكريبت مشاهد')
-    if blk.count('[long pause]') < 2:
+    if body.count('[long pause]') < 2:
         e.append('مفيش فواصل [long pause] بين المشاهد — دي علامة الشكل بتاعنا')
-    stray = [x for x in re.findall(r'\[[^\]]+\]', blk) if x != '[long pause]']
+    stray = [x for x in re.findall(r'\[[^\]]+\]', body) if x != '[long pause]']
     if stray:
         e.append('إشارات مش مسموحة جوه بلوك الصوت: ' + ' '.join(sorted(set(stray))[:3]))
-    if re.search(r'\d', blk):
+    if re.search(r'\d', body):
         e.append('أرقام بعلامات جوه بلوك الصوت — الأرقام بتتكتب بالكلمات')
-    if re.search(r'[\U0001F300-\U0001FAFF\u2600-\u27BF]', blk):
+    if re.search(r'[\U0001F300-\U0001FAFF\u2600-\u27BF]', body):
         e.append('إيموجي جوه بلوك الصوت')
-    if re.search(r'(?m)^\s*[\(\（].*[\)\）]\s*$', blk):
+    if re.search(r'(?m)^\s*[\(\（].*[\)\）]\s*$', body):
         e.append('سطر توجيه أداء بين قوسين جوه بلوك الصوت')
-    if not re.search(r'(?m)^\|\s*السطر\s*\|', c.text):
-        e.append('جدول الـbeats مش موجود (الأعمدة: السطر / ملاحظة الصورة / المود)')
+    # قاعدة 29 نوفمبر 2026: النص متصل، مش مقسوم لمشاهد (التقسيم داخلي للسكريبت البصري بس)
+    scene_markers = [l for l in spoken
+                     if re.match(r'^\s*(?:[-*•]|[\d\u0660-\u0669]+[.)-])\s', l)
+                     or re.search(r'^\s*(?:مشهد|Scene)\s*[\d\u0660-\u0669:：-]', l)]
+    if scene_markers:
+        e.append('البلوك مقسوم مشاهد أو لستة («' + scene_markers[0][:30] + '») — النص لازم يكون متصل، والتقسيم داخلي بس')
+    # قاعدة 29 نوفمبر 2026: مفيش تشكيل كامل (بيخلي ElevenLabs يقرا فصحى)
+    ar = len(re.findall(r'[\u0621-\u064A]', body))
+    dia = len(re.findall(r'[\u064B-\u0652\u0670]', body))
+    if ar and dia / ar > 0.2:
+        e.append(f'تشكيل كامل ({dia} حركة على {ar} حرف) — التشكيل بس على الكلمات اللي محتاجة نطق')
+    all_lines = c.text.splitlines()
+    hi = next((i for i, l in enumerate(all_lines)
+               if l.strip().startswith('|') and ('المود' in l or 'موود' in l)), None)
+    if hi is None:
+        e.append('جدول المشاهد/الـbeats مش موجود (الأعمدة: # / نص الصوت / ملاحظة بصرية / المود)')
     else:
-        rows = [l for l in c.text.splitlines() if l.strip().startswith('|') and 'السطر' not in l and not re.match(r'^\|[-\s|]+\|$', l.strip())]
+        rows = []
+        for l in all_lines[hi + 1:]:
+            s = l.strip()
+            if not s.startswith('|'):
+                break
+            if re.match(r'^\|[-\s|]+\|$', s):
+                continue
+            rows.append(s)
         if len(rows) < 3:
-            e.append(f'جدول الـbeats فيه {len(rows)} صف — لازم صف لكل مشهد (3 على الأقل)')
-        if 'المود' not in c.text:
-            e.append('جدول الـbeats من غير عمود «المود»')
+            e.append(f'جدول المشاهد فيه {len(rows)} صف — لازم صف لكل مشهد (3 على الأقل)')
     if e:
         return FAIL, ' | '.join(e)
-    return PASS, f'{len(spoken)} سطر مشهد، {blk.count("[long pause]")} فاصل، وجدول beats'
+    return PASS, f'{len(spoken)} سطر مشهد، {body.count("[long pause]")} فاصل، وجدول beats'
 
 
 VARIETY_AXES = ['الهوك', 'الفيجوال', 'المسار', 'الطول', 'CTA', 'الصيغة']
@@ -857,6 +957,68 @@ def g_post(c):
     if d and d < GATE_EPOCH:
         return NA, f'اتنشر {d} قبل ما البوابة دي تتولد ({GATE_EPOCH}) — الأرشيف مايتحاكمش على بوابة أحدث منه، ودليل مش مسجل مش هنختلقه'
     return review(c, 'POST-PUBLISH-CHECKS')
+
+
+LIVE_QUALITY_KEYS = ('حدة', 'صوت', 'غلاف', 'أول فريم')
+
+
+@gate('LIVE-QUALITY', 2, 'جودة النشر على كل منصة بعتبات أرقام (1080×1920 و60fps، SSIM ≥ 0.95، مفيش قمة عند 0 dBFS، غلاف مش مقصوص، أول فريم مش أسود) — وأي FAIL تحذير لصاحب الحساب والنشر مستني كلمته', 'docs/export-and-post-publish-checks.md §2 (جدول العتبات)، docs/publishing-quality-per-platform.md', 'auto', 'post_publish',
+      ('package',))
+def g_live_quality(c):
+    """أمره 5 ديسمبر 2026: «اهم حاجه الجوده بتاعت النشر تبقا مرضيه ف كل المنصات» + «نتيجة الفشل دي تبقا
+    معقوله ويديني تحذير قبل ما يوقف نشرها خالص» + «ظبطها انت باحترافيه».
+    FAIL هنا معناه عيب بيتشاف بعينه، وبيرجع WARN (تحذير + استنى قراره) مش FAIL بيوقف لوحده.
+    الـFAIL في البوابة محجوز لنقص التسجيل: سطر ناقص أو منصة أو بند مش مسجل."""
+    d = pub_date(c)
+    if d and d < GATE_EPOCH:
+        return NA, f'اتنشر {d} قبل ما البوابة دي تتولد ({GATE_EPOCH}) — الأرشيف مايتحاكمش على بوابة أحدث منه'
+    line = field(c.text, 'فحص الجودة على المنصات')
+    if not line:
+        return FAIL, 'سطر «**فحص الجودة على المنصات:**» مش موجود — لازم نتيجة لكل منصة بعد النشر (حدة/صوت/غلاف/أول فريم)'
+    plats = [p for p in ('يوتيوب', 'إنستجرام', 'تيك توك') if p in field(c.text, 'المنصات')]
+    if not plats:
+        plats = [p for p in ('يوتيوب', 'إنستجرام', 'تيك توك') if p in line]
+    if not plats:
+        return FAIL, 'مش عارف منصات الحزمة — سطر «**المنصات:**» لازم يتكتب'
+    marks = list(re.finditer(r'(يوتيوب|إنستجرام|تيك توك)\s*:', line))
+    segs = {}
+    for i, m in enumerate(marks):
+        end_i = marks[i + 1].start() if i + 1 < len(marks) else len(line)
+        segs[m.group(1)] = line[m.end():end_i]
+    missing, warns = [], []
+    for p in plats:
+        seg = segs.get(p)
+        if seg is None:
+            missing.append(f'{p}: مفيش نتيجة مسجلة')
+            continue
+        for k in LIVE_QUALITY_KEYS:
+            m = re.search(re.escape(k) + r'[^|]*?(PASS|NOTE|FAIL)', seg)
+            if not m:
+                missing.append(f'{p}: {k} مش مسجل (PASS/NOTE/FAIL)')
+            elif m.group(1) == 'FAIL':
+                why = re.search(re.escape(k) + r'[^|]*?FAIL\s*\(([^)]*)\)', seg)
+                warns.append(f'{p} — {k}' + (f' ({why.group(1)})' if why else ''))
+    if missing:
+        return FAIL, ' | '.join(missing)[:400] + ' — التسجيل ناقص، والحزمة مش بتتسجل خلصت من غير نتيجة لكل منصة'
+    if warns:
+        ev = field(c.text, 'دليل الفشل')
+        if not ev:
+            return FAIL, 'تحذير FAIL من غير دليل: لازم سطر «**دليل الفشل:**» فيه فريم العيب من البوست الحيّ + نسخة الملف اللي هينزل (ممنوع تحذير بالكلام لوحده)'
+        frames = [x for x in re.findall(r'[\w./-]+\.png', ev) if (ROOT / x).exists()]
+        files = [x for x in re.findall(r'[\w./-]+\.mp4', ev) if (ROOT / x).exists()]
+        if not frames:
+            return FAIL, f'دليل الفشل مفيهوش فريم موجود (.png): «{ev[:120]}»'
+        if not files:
+            return FAIL, f'دليل الفشل مفيهوش نسخة موجودة من الملف اللي هينزل (.mp4): «{ev[:120]}»'
+        rest = c.text.replace(ev, '')
+        if files[0] not in rest:
+            return FAIL, f'نسخة الملف في الدليل («{files[0]}») مش هي الملف اللي في الحزمة — الدليل لازم يكون نفس الملف اللي هينزل'
+        dec = field(c.text, 'قرار صاحب الحساب على الفشل')
+        if not dec:
+            return WARN, ('تحذير لصاحب الحساب قبل أي وقف للنشر: ' + '؛ '.join(warns)[:260] +
+                          f' — الدليل: {frames[0]} + {files[0]} — النشر مستني كلمته (كمّل / وقف)، ومفيش وقف من عندنا')
+        return PASS, f'FAIL مسجل مع دليله ({frames[0]} + {files[0]}) وقراره: ' + dec[:120]
+    return PASS, 'كل المنصات عدّت العتبات: ' + '، '.join(plats)
 
 
 @gate('STATS-SECTION', 2, 'قسم للفيديو في docs/video-stats.md فيه يوم وساعة النشر', 'docs/stats-tracking.md §3 (تعلّم المواعيد)', 'auto', 'post_publish',

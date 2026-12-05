@@ -7609,11 +7609,12 @@
    "file": "docs/hooks-and-algorithm-2026-11-30.md",
    "heading": "6. السكريبتات الستة",
    "anchor": "**إعدادات الصوت (ElevenLabs):** صوت Haytham - Energetic, Warm and Cheerful، الموديل الافتر",
-   "hash": "d55af53713",
+   "hash": "e30095ec58",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -10312,12 +10313,13 @@
    "kind": "rule",
    "file": "docs/production-rules-for-character-repo.md",
    "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
-   "anchor": "- بلوك صوت عربي نضيف جاهز للـTTS: سطر واحد لكل مشهد، و`[long pause]` بين المشاهد.",
-   "hash": "5bde14cd64",
+   "anchor": "[long pause]",
+   "hash": "2a92375cd2",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -10333,7 +10335,8 @@
     "candidates": [],
     "basis": "seeded, not assigned"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-c44b8fed63",
@@ -11469,8 +11472,8 @@
    "kind": "rule",
    "file": "docs/publishing-rule.md",
    "heading": "حزمة النشر الكاملة (خطوة ثابتة)",
-   "anchor": "5. **كابشن إنستجرام** (أول سطرين هما الهوك، وفي آخره طلب واضح: احفظ / ابعت).",
-   "hash": "680a740dd4",
+   "anchor": "5. **كابشن إنستجرام** (أول سطرين هما الهوك، وفي آخره طلب واضح: احفظ / ابعت) — **ومقسوم سطو",
+   "hash": "f886a9c408",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -11481,7 +11484,8 @@
      "IG-CAPTION",
      "HASHTAGS"
     ],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -15335,8 +15339,8 @@
    "kind": "rule",
    "file": "docs/video-queue-system.md",
    "heading": "2. ملف البيانات (شكل موحد)",
-   "anchor": "<نص جاهز للنسخ>",
-   "hash": "9d6f12f10e",
+   "anchor": "<نص جاهز للنسخ + المصادر>",
+   "hash": "9f9f86d73a",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -15347,7 +15351,8 @@
      "PACKAGE-STATE",
      "MEASURE-HYPOTHESIS"
     ],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -19719,13 +19724,14 @@
    "file": "docs/RUNBOOK.md",
    "heading": "7. البوابات اللي كانت بتتخطى — اتقفلت 5 ديسمبر 2026",
    "anchor": "**قاعدة التاريخ:** بوابات ما بعد النشر اللي بتطلب دليل من موبايل حقيقي (`POST-PUBLISH-CHEC",
-   "hash": "a183458635",
+   "hash": "0a1e5bba11",
    "coverage": {
     "kind": "triage",
     "candidates": [
      "RUNBOOK-SYNC"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -31309,7 +31315,7 @@
    "file": "docs/video-queue-system.md",
    "heading": "2. ملف البيانات (شكل موحد)",
    "anchor": "<سطر هوك أقل من 60 حرف + جملة أو جملتين بكلمات البحث + 5 هاشتاجات جوّه الكابشن، الإجمالي 1",
-   "hash": "463585f5de",
+   "hash": "e792f19de4",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -31696,14 +31702,15 @@
    "kind": "rule",
    "file": "docs/production-rules-for-character-repo.md",
    "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
-   "anchor": "## بلوك الصوت (جاهز للـTTS)",
-   "hash": "4a5ecc4362",
+   "anchor": "- **التسليم رسالة واحدة فيها السطور والفواصل بس (أمره 5 ديسمبر 2026، 13:00، واتأكد منه بنف",
+   "hash": "be15c35330",
    "coverage": {
     "kind": "triage",
     "candidates": [
      "VOICE-SCRIPT"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -31721,7 +31728,8 @@
     ],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-7fd537a126",
@@ -31751,7 +31759,8 @@
     ],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-d99f96357e",
@@ -31767,21 +31776,23 @@
     ],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-49e148fda2",
    "kind": "rule",
    "file": "docs/production-rules-for-character-repo.md",
    "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
-   "anchor": "| السطر | ملاحظة الصورة | المود |",
-   "hash": "002d8314c2",
+   "anchor": "| # | نص الصوت | ملاحظة بصرية | المود |",
+   "hash": "a9c58295d9",
    "coverage": {
     "kind": "triage",
     "candidates": [
      "VOICE-SCRIPT"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -31790,14 +31801,15 @@
    "kind": "rule",
    "file": "docs/production-rules-for-character-repo.md",
    "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
-   "anchor": "| <السطر> | <إيه اللي على الشاشة> | <المود> |",
-   "hash": "54cb2c8311",
+   "anchor": "| 1 | <الجزء من النص> | <إيه اللي على الشاشة> | <المود> |",
+   "hash": "0e16b09956",
    "coverage": {
     "kind": "triage",
     "candidates": [
      "VOICE-SCRIPT"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -31806,14 +31818,15 @@
    "kind": "rule",
    "file": "docs/production-rules-for-character-repo.md",
    "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
-   "anchor": "- **ممنوع** قائمة سطور خام من غير قسم «بلوك الصوت» ومن غير جدول الـbeats.",
-   "hash": "309dc55323",
+   "anchor": "- **ممنوع** قائمة سطور خام من غير قسم «بلوك الصوت»/«نص الصوت» ومن غير جدول المشاهد.",
+   "hash": "ac26b5f636",
    "coverage": {
     "kind": "triage",
     "candidates": [
      "VOICE-SCRIPT"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -31884,15 +31897,16 @@
     ],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-ae2dcbac99",
    "kind": "rule",
    "file": "docs/video-queue-system.md",
    "heading": "2. ملف البيانات (شكل موحد)",
-   "anchor": "<سطر واحد لكل مشهد، [long pause] بين المشاهد، أرقام بالكلمات، مفيش إيموجي ولا توجيه أداء —",
-   "hash": "c91e6bdc16",
+   "anchor": "[long pause]",
+   "hash": "2a92375cd2",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -31903,7 +31917,8 @@
      "RATING",
      "PACKAGE-STATE"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -31926,15 +31941,16 @@
     ],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-319274abf3",
    "kind": "rule",
    "file": "docs/video-queue-system.md",
    "heading": "2. ملف البيانات (شكل موحد)",
-   "anchor": "| السطر | ملاحظة الصورة | المود |",
-   "hash": "002d8314c2",
+   "anchor": "| # | نص الصوت | ملاحظة بصرية | المود |",
+   "hash": "a9c58295d9",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -31945,7 +31961,8 @@
      "RATING",
      "PACKAGE-STATE"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -31954,8 +31971,8 @@
    "kind": "rule",
    "file": "docs/video-queue-system.md",
    "heading": "2. ملف البيانات (شكل موحد)",
-   "anchor": "| <السطر> | <إيه اللي على الشاشة> | <المود> |",
-   "hash": "54cb2c8311",
+   "anchor": "| 1 | <السطر> | <إيه اللي على الشاشة> | <المود> |",
+   "hash": "208f13364c",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -31966,7 +31983,8 @@
      "RATING",
      "PACKAGE-STATE"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -32992,14 +33010,15 @@
    "kind": "rule",
    "file": "docs/RUNBOOK.md",
    "heading": "2. الحزمة (لما الـmp4 يرجع من m7d-character)",
-   "anchor": "| 15 | **شكل السكريبت الصوتي إلزامي (أمر صاحب الحساب 5 ديسمبر 2026):** قسم «## بلوك الصوت»",
-   "hash": "b8e7a971f8",
+   "anchor": "| 15 | **شكل السكريبت الصوتي إلزامي (أمر صاحب الحساب 5 ديسمبر 2026):** قسم «## نص الصوت» و",
+   "hash": "532a4f11a9",
    "coverage": {
     "kind": "triage",
     "candidates": [
      "RUNBOOK-SYNC"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -33250,13 +33269,14 @@
    "file": "docs/RUNBOOK.md",
    "heading": "2. الحزمة (لما الـmp4 يرجع من m7d-character)",
    "anchor": "| 16 | **تسليم السكريبت الصوتي (أمر صاحب الحساب 5 ديسمبر 2026، 12:55):** مفيش نص خام بيتسل",
-   "hash": "6b3cf5ecf6",
+   "hash": "5e778ef852",
    "coverage": {
     "kind": "triage",
     "candidates": [
      "RUNBOOK-SYNC"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -33313,14 +33333,15 @@
    "kind": "rule",
    "file": "docs/production-rules-for-character-repo.md",
    "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
-   "anchor": "- **الطريقة الوحيدة المسموحة للتسليم:** `python3 tools/script_handoff.py <الملف>`. لو المل",
-   "hash": "0ce4238e4c",
+   "anchor": "- **الطريقة الوحيدة المسموحة للتسليم:** `python3 tools/script_handoff.py <الملف>` بيطبع **",
+   "hash": "b1cdadecda",
    "coverage": {
     "kind": "triage",
     "candidates": [
      "VOICE-SCRIPT"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -33346,7 +33367,7 @@
    "file": "docs/video-brief-template.md",
    "heading": "قالب الـVideo Brief",
    "anchor": "**تسليم السكريبت الصوتي (إجباري، مفيش استثناء):** أي سكريبت بيتسلم للتحويل لصوت لازم يكون ",
-   "hash": "b2f578d1bf",
+   "hash": "fdd615bcb8",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -33356,7 +33377,8 @@
      "BRIEF-SOURCES",
      "BRIEF-HOOK"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -33370,6 +33392,1915 @@
    "coverage": {
     "kind": "triage",
     "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d2513d1eaa",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "[long pause]",
+   "hash": "2a92375cd2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5af970edd5",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "- **التسليم = البلوك كامل بالفواصل:** `[long pause]` بتفضل في النص (تاج ElevenLabs v3)، وم",
+   "hash": "1587348728",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-513583464d",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "**التعريف النهائي لشكل السكريبت الصوتي — بيجمع قاعدتين مع بعض (5 ديسمبر 2026):**",
+   "hash": "fa8d2fb666",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c098feb864",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "1. **النص متصل في فقرة واحدة** بالعامية المصرية، **مش مقسوم لمشاهد**. تقسيم المشاهد داخلي ",
+   "hash": "c45523b107",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-06c0347aa4",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "2. **`[long pause]` تاجات جوه النص المتصل** — تاج تنسيق في ElevenLabs v3، مش كلام بيتقال و",
+   "hash": "cd4ec4265c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d2d53958aa",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "3. **جدول المشاهد (الـbeats) بعده** — `#` / `نص الصوت` / `ملاحظة بصرية` / `المود`: للصورة ",
+   "hash": "e22363c9fe",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3783600e62",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "4. **بدون تشكيل كامل** — التشكيل الكامل بيخلي ElevenLabs يقرا فصحى (قاعدته 29 نوفمبر). الت",
+   "hash": "c6ad577bcc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-69cfa5c395",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "5. **إعدادات الصوت في رسالة التسليم** (Haytham، Stability 0.40، Similarity 0.75، الموديل) ",
+   "hash": "e64430162c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9ccefa7e25",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "6. **قبل النص الكامل، سطر تجربة واحد** يتولّد ويتشاف (قاعدته 29 نوفمبر).",
+   "hash": "7c347cdc49",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6018201b0e",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "بوابة `VOICE-SCRIPT` بتتحقق من 1–4 ميكانيكيًا: تقسيم مشاهد أو لستة = FAIL، تشكيل كامل = FA",
+   "hash": "a25631e1d1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-feb9c8b86d",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "- بعده الكابشن لكل منصة، والمصادر، وحدود الصدق (إيه اللي ما اتجرّبش).",
+   "hash": "bb1271ab7e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fd0005ff94",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "## نص الصوت (انسخه زي ما هو)",
+   "hash": "74cb32dd20",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f85be04244",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "## المشاهد",
+   "hash": "110ff860e5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a155c25f8e",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "**الشكل اللي الأرتيفاكتس الحقيقية استخدمته — تحقيق 5 ديسمبر 2026 من الملفات نفسها:**",
+   "hash": "5e97d242e3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-79363989a1",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "- **الدليل:** `scripts/launch-01-five-stages-ai.md` لـ`scripts/launch-06-grandma-ai.md` (آ",
+   "hash": "6cbfb7dd0a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-60ef69747a",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "- **النص بيتحط جوه بلوك كود** تحت عنوان «## نص الصوت (انسخه زي ما هو)» — عشان اللي بيحوّل ",
+   "hash": "614f76f612",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f00a8f90a0",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "- نفس النص المتصل، و`[long pause]` بين أجزائه (تاج ElevenLabs v3، بيفضل في النص). الأرتيفا",
+   "hash": "dc1ef2f117",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-62b1435dbd",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "- **ملاحظة مع البلوك:** «لو هتولّد مشهد مشهد، كل سطر لوحده في توليدة».",
+   "hash": "500c77c685",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-51493e259d",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "- **بعده جدول المشاهد بأربع أعمدة:** `#` / `نص الصوت` / `ملاحظة بصرية` / `موود`. (نفس جدول",
+   "hash": "2c075fa0f7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0a075c61e5",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "- **المود:** الأرتيفاكتس استخدمت تاجات لاتينية قصيرة — `q`، `sweat`، `dizzy`، `anger`، `sp",
+   "hash": "ce28a9a167",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-13f25079e7",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح",
+   "anchor": "- **إعدادات الصوت مش جوه السكريبت:** الأرتيفاكتس كانت بتقول «الصوت: Haytham. الإعدادات بتت",
+   "hash": "b13ed800ca",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0b3f67e986",
+   "kind": "rule",
+   "file": "docs/video-queue-system.md",
+   "heading": "2. ملف البيانات (شكل موحد)",
+   "anchor": "## نص الصوت (انسخه زي ما هو)",
+   "hash": "74cb32dd20",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "UNIT-TYPE",
+     "STATUS-FIELD",
+     "QUEUE-CONSISTENCY",
+     "FILE-FACTS",
+     "RATING",
+     "PACKAGE-STATE"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-aa87db7d35",
+   "kind": "rule",
+   "file": "docs/video-queue-system.md",
+   "heading": "2. ملف البيانات (شكل موحد)",
+   "anchor": "> النص متصل، مش مقسوم لمشاهد (قاعدة 29 نوفمبر). `[long pause]` تاج ElevenLabs v3 بيتفضل في",
+   "hash": "e3e2e3fe94",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "UNIT-TYPE",
+     "STATUS-FIELD",
+     "QUEUE-CONSISTENCY",
+     "FILE-FACTS",
+     "RATING",
+     "PACKAGE-STATE"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4c7c0860d9",
+   "kind": "rule",
+   "file": "docs/video-queue-system.md",
+   "heading": "2. ملف البيانات (شكل موحد)",
+   "anchor": "## المشاهد",
+   "hash": "110ff860e5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "UNIT-TYPE",
+     "STATUS-FIELD",
+     "QUEUE-CONSISTENCY",
+     "FILE-FACTS",
+     "RATING",
+     "PACKAGE-STATE"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-26e3c9f083",
+   "kind": "rule",
+   "file": "docs/video-queue-system.md",
+   "heading": "2. ملف البيانات (شكل موحد)",
+   "anchor": "**إعدادات الصوت (Haytham: Stability 0.40، Similarity 0.75، من غير Speed أو Style) بتروح في",
+   "hash": "fc94cbc11f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "UNIT-TYPE",
+     "STATUS-FIELD",
+     "QUEUE-CONSISTENCY",
+     "FILE-FACTS",
+     "RATING",
+     "PACKAGE-STATE"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-094348cb9e",
+   "kind": "rule",
+   "file": "scripts/README.md",
+   "heading": "scripts/ (أرشيف)",
+   "anchor": "**ملاحظة على صياغة الملفات القديمة (5 ديسمبر 2026):** السكريبتات اللي جوه الفولدر ده بتقول",
+   "hash": "7bb0131fd0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-03e68049ba",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "73. أدينا 3 AI شركة و1000 دولار و3 أيام: ولا واحد كسب",
+   "anchor": "- Concept: تجربة Andon Labs (MMM-Bench) بالأرقام: 15 شركة حقيقية، 1000 دولار لكل واحدة، 77",
+   "hash": "2d12cf87c3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-b733740a01",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "73. أدينا 3 AI شركة و1000 دولار و3 أيام: ولا واحد كسب",
+   "anchor": "- Fit: فضول + أرقام حقيقية + تحذير عملي، ومش محتاج فلوس مننا ولا حساب مدفوع.",
+   "hash": "af00593abc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-55fce89f29",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "73. أدينا 3 AI شركة و1000 دولار و3 أيام: ولا واحد كسب",
+   "anchor": "- Evidence: MMM-Bench من Andon Labs (اتعرض 5 ديسمبر 2026): 15 شركة (5 لكل موديل)، 1000 دول",
+   "hash": "bd540aada6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-294681afd6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "72. autoclip: بديل OpusClip مفتوح المصدر بيقص الفيديو الطويل",
+   "anchor": "- To verify before committing: Arabic caption quality (Whisper Arabic, Egyptian dialect), ",
+   "hash": "70e566760c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3f385b63f1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "44. سألت 3 AI يختاروا رقم من 1 لـ 100: كلهم اختاروا نفس الرق",
+   "anchor": "- Added: 2026-12-03 (run 12).",
+   "hash": "e8f13b21e5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e4c30f49ab",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "74. الـAI حل مسألة رياضيات عمرها عشرات السنين: مين يقدر يشرح",
+   "anchor": "- Concept: OpenAI نشرت 6 أوراق (177 صفحة) وإثبات مكتوب بـLean بيدّعي وجود «كرة رباعية الأب",
+   "hash": "e8dd4c87c3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-5eb0c81730",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "74. الـAI حل مسألة رياضيات عمرها عشرات السنين: مين يقدر يشرح",
+   "anchor": "- Fit: خبر علمي كبير بلغة بسيطة، وتيست بيوري الفرق بين شرح حقيقي وشرح بيتبالك.",
+   "hash": "dfe5ada6de",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-2d15459c59",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "74. الـAI حل مسألة رياضيات عمرها عشرات السنين: مين يقدر يشرح",
+   "anchor": "- Evidence: https://github.com/openai/math/pull/7 (6 مخطوطات + Lean formalization) وتغطية ",
+   "hash": "e24a0bb3da",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-7157c8f35d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "74. الـAI حل مسألة رياضيات عمرها عشرات السنين: مين يقدر يشرح",
+   "anchor": "- To verify: مفيش حساب مدفوع مطلوب؛ التيست على النسخ المجانية. USE BY 2026-12-12. Rank: hi",
+   "hash": "7b2030a8e6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-28bb477b77",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "75. جوجل بيعمل لك فيديو من فيديوهاتك القديمة: وصف واحد وبس",
+   "anchor": "- Concept: ديمو على الموبايل: Create tab في Google Photos ← «video maker» ← تكتب وصف الفيد",
+   "hash": "ec07b72595",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-e9e1c21684",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "75. جوجل بيعمل لك فيديو من فيديوهاتك القديمة: وصف واحد وبس",
+   "anchor": "- Fit: أداة مجانية على حاجة كلنا معانا (صور وفيديوهات الموبايل)، ونتيجتها مرئية على الشاشة",
+   "hash": "84c5a24de1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-f5c62bdbdd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "قيد المراجعة (Pending, ranked)",
+   "anchor": "Evidence: https://blog.google/security/new-android-security-features-dec-2026/ , https://b",
+   "hash": "5dc12030b9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f7b8fff5ad",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "72. autoclip: بديل OpusClip مفتوح المصدر بيقص الفيديو الطويل",
+   "anchor": "- To verify before committing: Arabic caption quality (Whisper Arabic, Egyptian dialect), ",
+   "hash": "70e566760c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c5515309c3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "76. (Format) العملية الكاملة: من مجلد فاضي لنتيجة جاهزة في 6",
+   "anchor": "- Concept: فيديو واحد يمشي المشاهد من الصفر لنتيجة ظاهرة في 6 خطوات مرقّمة على الشاشة (مثا",
+   "hash": "b5a5432a49",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-0ecd37f9bb",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "76. (Format) العملية الكاملة: من مجلد فاضي لنتيجة جاهزة في 6",
+   "anchor": "- Fit: ده اللي بيكسب على القنوات المرجعية دلوقتي: العملية الكاملة بتجيب أرقام، والحركة الو",
+   "hash": "bbb044d9ca",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-26bc28c1f5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "76. (Format) العملية الكاملة: من مجلد فاضي لنتيجة جاهزة في 6",
+   "anchor": "- Evidence: ريل khaam.hq «من مجلد فاضي لفيديو جاهز بـ6 خطوات» (3 نوفمبر 2026، DfT-OWPMotA)",
+   "hash": "0b6482c3bb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-cfc740e892",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "76. (Format) العملية الكاملة: من مجلد فاضي لنتيجة جاهزة في 6",
+   "anchor": "- Note: مش محتاج CTA بكلمة ولا هدية؛ لو حب CTA لازم هدية حقيقية (فكرة 48). Rank: high.",
+   "hash": "c534914b46",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-3be06fb564",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 20 (2026-12-05 14:22, DEEP pass على القنوات المرجعية): قراءة عامة بس، من غير تسجيل د",
+   "hash": "71e63935d5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-69eb157f79",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "2. الحزمة (لما الـmp4 يرجع من m7d-character)",
+   "anchor": "| 8ب | **الكابشن مقسوم سطور قصيرة بإيدينا:** سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، وأول",
+   "hash": "f8fdc73304",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c75d2eb5d5",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "3ب. **الكابشن على الموبايل زي ما كتبناه:** كل سطر زي ما هو، مفيش سطر اتلفّ لوحده، مفيش مصط",
+   "hash": "918f77e90c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5f5082c68d",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "ز) تقسيم سطور الكابشن (منقولة من docs/publishing-rule.md، 5 ",
+   "anchor": "**القاعدة:** الكابشن بيتقسم سطور قصيرة بإيدينا — سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، ",
+   "hash": "c40293eee9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1c73c9a963",
+   "kind": "rule",
+   "file": "docs/production-rules-for-character-repo.md",
+   "heading": "ز) تقسيم سطور الكابشن (منقولة من docs/publishing-rule.md، 5 ",
+   "anchor": "**السبب:** صاحب الحساب شاف كابشن متلخبط على موبايله (5 ديسمبر 2026) ورفضه، وبعدها حدد الحل",
+   "hash": "820a8f8d3e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VOICE-SCRIPT"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-eb0bfbe5aa",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "حقول النص",
+   "anchor": "- **سطور الكابشن بإيدينا (5 ديسمبر 2026):** سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، وأول ",
+   "hash": "3b53e6f392",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-18a134e0af",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "حقول النص",
+   "anchor": "- **سطور الكابشن بإيدينا (5 ديسمبر 2026):** سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، وأول ",
+   "hash": "3b53e6f392",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bccd171d94",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "> **المصدر:** صاحب الحساب، 5 ديسمبر 2026 (relayed by Main): صوّر كابشن على موبايله وقراه م",
+   "hash": "f8bb73575c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-96d94025ee",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "**القاعدة:** الكابشن بيتقسم **سطور قصيرة بإيدينا**، ومابيتسابش فقرة طويلة للّف التلقائي. ك",
+   "hash": "9d62a63c4e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b8a6132646",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "1. سطر واحد = فكرة واحدة. الكابشن من 2 لـ6 سطور قبل سطر الوسوم، مش فقرة واحدة.",
+   "hash": "2ccc3e54fc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0bd8d994a8",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "2. **أقصى طول للسطر 45 حرف** (بوابة `CAPTION-LINES` بتفشل لو زاد). أول سطر هوك قصير (25 حر",
+   "hash": "f2684ea4f6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-80df02680e",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "3. **السطر اللي فيه عربي + لاتيني مع بعض ميعديش 30 حرف**، والمصطلح اللاتيني الطويل يتكتب ف",
+   "hash": "cc1060d2a8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-f7c6885d49",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "6. علامات الترقيم زي ما هي: مفيش نقط ولا فواصل ولا تعجب ولا استفهام (قراره 5 ديسمبر).",
+   "hash": "7dc29c8daa",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b3e830154c",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "7. أي تعديل في الكابشن بعد كده يعدّي على البوابة تاني — الشكل جزء من الحزمة، مش زينة.",
+   "hash": "760d99e4f9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-40fd6e4ec2",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "8. بعد النشر: نتأكد على موبايل حقيقي إن كل سطر زي ما كتبناه (`docs/export-and-post-publish",
+   "hash": "6d5fa70154",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a4a97e2137",
+   "kind": "rule",
+   "file": "docs/video-queue-system.md",
+   "heading": "2. ملف البيانات (شكل موحد)",
+   "anchor": "<نص جاهز للنسخ — سطور قصيرة بإيدينا: سطر واحد لفكرة واحدة، 45 حرف كحد أقصى للسطر، مفيش لات",
+   "hash": "2745cb0f17",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "UNIT-TYPE",
+     "STATUS-FIELD",
+     "QUEUE-CONSISTENCY",
+     "FILE-FACTS",
+     "RATING",
+     "PACKAGE-STATE"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8217fb0ff8",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "حقول النص",
+   "anchor": "- **سطور الكابشن بإيدينا (5 ديسمبر 2026):** سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، وأول ",
+   "hash": "3b53e6f392",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8abea38c94",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "3. **مفيش لاتيني في نص الكابشن** — كل كلمة إنجليزي أو مصطلح تقني بيتكتب بالحرف العربي زي م",
+   "hash": "b730426c48",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2cf5ddfed1",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "**الاستثناء الوحيد: الوسوم** — بتفضل لاتيني للوصول (`#ai`، `#Claude`)، ولو الوسم في آخر سط",
+   "hash": "05e5713503",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-1342f7599a",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "حقول النص",
+   "anchor": "- **سطور الكابشن بإيدينا (5 ديسمبر 2026):** نفس قاعدة إنستجرام — سطر واحد لفكرة واحدة، أقص",
+   "hash": "30b71cbccc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fcc586b214",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "**الشكل المعتمد (اقتباس بالحرف من الكابشن اللي وافق عليه):**",
+   "hash": "ee6a6fd2f5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-651185a793",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "11 سكيل مجانية في كلود",
+   "hash": "0a5c482571",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-da1ffd8553",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "بتظبط فيديو اليوتيوب من السكريبت",
+   "hash": "782132599e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4a1352ee98",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "لحد SEO 👀",
+   "hash": "d6776744bd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-634e792b05",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "#claude #ai #youtubetips #ذكاء_اصطناعي #صناعة_المحتوى",
+   "hash": "888a5126d1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fbf35479ba",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "4. **قائمة استثناءات مسماة** — المصطلح اللي هو بيختار يسيبه لاتيني بيفضل لاتيني، دلوقتي **",
+   "hash": "df93312d02",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-65cd504fef",
+   "kind": "rule",
+   "file": "docs/publishing-rule.md",
+   "heading": "تقسيم سطور الكابشن (خطوة ثابتة)",
+   "anchor": "5. **الوسوم استثناء تاني** — بتفضل لاتيني للوصول (`#ai`، `#claude`)، ولو الوسم في آخر سطر ",
+   "hash": "ce49f95bbf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "PUBLISH-SESSION",
+     "PUBLISH-FILE",
+     "PUBLISH-HANDOFF",
+     "COVER-TWO",
+     "FIRST-FRAME"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9816f77c6f",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "4. بعد النشر",
+   "anchor": "| 4ب | **جودة النشر على كل منصة** — على البوست الحيّ من موبايل، بعتبات أرقام: 1080×1920 و6",
+   "hash": "637f2a6921",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5893b85250",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "**أهم حاجة (تعليماته، 5 ديسمبر 2026): «اهم حاجه الجوده بتاعت النشر تبقا مرضيه ف كل المنصات",
+   "hash": "e0dba06497",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0e2bba9c11",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "- **حدة الفيديو على الشاشة الكاملة** — مش ناعم ولا مبكسّل من إعادة الترميز.",
+   "hash": "aea23654ca",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-77643f3a3f",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "- **الصوت** — متزامن مع الصورة، مش مقصوص (clipping) ولا واطي.",
+   "hash": "47f52f50d6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-b187485acd",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "- **الغلاف** — حاد ومش مقصوص على المنصة.",
+   "hash": "3cb90955f6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-86b276f648",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "- **أول فريم** — مش أسود ولا مبلور.",
+   "hash": "6d0e9567e6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-6ae42d074d",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "**السطر الإجباري في ملف الحزمة بعد النشر** (بين كل بند واخد `|`، والمنصات بترتيب سطر «**ال",
+   "hash": "da8ab59588",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-84761c9fb4",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "أي منصة فيها FAIL تتكتب FAIL بسببها، والحزمة بتتسجل **فاشلة على المنصة دي مش منشورة**، وال",
+   "hash": "8025e95ff6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-9e344c9214",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`)",
+   "anchor": "**القاعدة (تعليماته، 5 ديسمبر 2026): «اهم حاجه الجوده بتاعت النشر تبقا مرضيه ف كل المنصات»",
+   "hash": "06c17d18f2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2afc375827",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`)",
+   "anchor": "1. **حدة الفيديو على الشاشة الكاملة** — SSIM أقل من 0.95 مقابل فريم المصدر = FAIL، وبين 0.",
+   "hash": "d110da60fa",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-dabd418747",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT",
+   "anchor": "2. **الصوت** — متزامن مع الصورة، مش مقصوص ولا واطي.",
+   "hash": "5bb9ceb269",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-31b56879a6",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT",
+   "anchor": "3. **الغلاف** — حاد ومش مقصوص.",
+   "hash": "e9c5bf7b6a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-cb6e0c2830",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT",
+   "anchor": "4. **أول فريم** — مش أسود ولا مبلور.",
+   "hash": "89eb1c0ea1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-f76a809e38",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT",
+   "anchor": "النتيجة بتتسجل لكل منصة في سطر واحد في ملف الحزمة:",
+   "hash": "6f4cfe8d34",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-260fe68584",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT",
+   "anchor": "منصة فيها FAIL بتتسجل **فاشلة مش منشورة**، وبنقولها لصاحب الحساب بسببها، والعلاج قبل أي كل",
+   "hash": "7ce729c685",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-58d32fc196",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "**العتبات أرقام مش انطباعات** (قال «ظبطها انت باحترافيه»، 5 ديسمبر 2026):",
+   "hash": "24fbb00ab8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b5aadbacb7",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "| البند | PASS | ملاحظة (`NOTE`، مفيش تحذير) | FAIL (تحذير لصاحب الحساب) | الرقم جاي منين ",
+   "hash": "eb69944278",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0c0233dedc",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "| المقاس والفريم ريت | 1080×1920 و60fps زي التسليم بالظبط | فرق مش باين في العرض العادي | ",
+   "hash": "f19fa69be7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7b5ccaba5b",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "| الحدة | SSIM = 1.00 مقابل فريم المصدر في نفس التوقيت | SSIM بين 0.95 و1 (فرق بالقياس بس)",
+   "hash": "73f663c5ab",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-18878da860",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "| الصوت | مفيش قمة عند 0 dBFS، مفيش عينات مسطحة متكررة، والتزامن سليم على المصدر | فرق تزا",
+   "hash": "2b0c1bd954",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-652024f65a",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "| الغلاف | نفس مقاس المنصة، مش مقصوص، حاد، والكراكتر مش متقطع | نعومة بسيطة بالزوم | مقصوص",
+   "hash": "c4f70a43ab",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-800ee4605a",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "| أول فريم | فريم كامل واضح من أول لحظة | — | أسود، مبلور، أو في نص انتقال | قاعدتنا: أول ",
+   "hash": "408c6da5d2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-75fef16f4c",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "**أي حاجة تانية = ملاحظة، مش تحذير.** ممنوع FAIL على انطباع شخصي: FAIL معناه عيب بيتشاف بع",
+   "hash": "5120897e61",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-34ef10f121",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "**التحذير مش وقف:** أي FAIL بيطلع **تحذير لصاحب الحساب** فيه البند والسبب، **والنشر بيستنى",
+   "hash": "6178c142cf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-72dc64248f",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "**اللي بيفضل FAIL في البوابة** هو نقص التسجيل مش حكم على الجودة: السطر مش موجود، أو منصة م",
+   "hash": "3cfc1f18ec",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-51b9ff8632",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`)",
+   "anchor": "2. **الصوت** — قمة عند 0 dBFS أو عينات مسطحة متكررة = FAIL، أو المنصة بدّلت المسار الصوتي ",
+   "hash": "c3b04ff471",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-208342261d",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`)",
+   "anchor": "3. **الغلاف** — مقاس المنصة، مش مقصوص، حاد، والكراكتر مش متقطع: مقصوص أو ناعم = FAIL.",
+   "hash": "cbdeb91e56",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-48f8f9c2d6",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`)",
+   "anchor": "4. **أول فريم** — أسود أو مبلور أو في نص انتقال = FAIL.",
+   "hash": "e4b6caefa9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3ad9ed042e",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`)",
+   "anchor": "أي حاجة تانية ملاحظة (`NOTE`) ومش تحذير. الأرقام ومصدرها في جدول العتبات في `docs/export-a",
+   "hash": "874bf2af3c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3c5f3b8302",
+   "kind": "rule",
+   "file": "docs/publishing-quality-per-platform.md",
+   "heading": "فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`)",
+   "anchor": "**FAIL = تحذير لصاحب الحساب بالبند والقياس، ومعاه الدليل:** فريم العيب من البوست الحيّ + ن",
+   "hash": "f091866e48",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "TIKTOK-TIME",
+     "TIKTOK-TAGS",
+     "TIKTOK-CAPTION",
+     "TIKTOK-COVER",
+     "TIKTOK-AI",
+     "TIKTOK-SOUND"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-320de07346",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "**والتحذير مش كلام لوحده (أمره، 5 ديسمبر 2026): «ولو مثلا حاجه مبتتبعش المتطلبات وتبعتلي ا",
+   "hash": "eb4ad462c5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ee4cee93f5",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "1. **فريم العيب** — صورة من البوست الحيّ على الشاشة الكاملة في اللحظة اللي فيها العيب (`pu",
+   "hash": "fdc6f47071",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1fc5514697",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "2. **نسخة الملف اللي هينزل** — نفس الملف اللي في سطر «**الملف:**» بالظبط (نفس الـsha256)، ",
+   "hash": "777f9367bb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a755e311aa",
+   "kind": "rule",
+   "file": "docs/export-and-post-publish-checks.md",
+   "heading": "2. بعد النشر (من موبايل حقيقي، على كل منصة)",
+   "anchor": "البوابة بتفشل لو التحذير مفيش معاه فريم موجود ولا نسخة الملف اللي هينزل: **ممنوع تحذير من ",
+   "hash": "1bc5b7066b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "FPS-60-PUBLISH",
+     "POST-PUBLISH-CHECKS",
+     "LIVE-QUALITY"
+    ],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
@@ -34172,6 +36103,54 @@
    "file": "docs/tiktok-study-2026-12-05.md",
    "hash": "d44540d61b",
    "text": "مصادر: Creator Academy (نوعين الحساب) <https://www.tiktok.com/creator-",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/production-rules-for-character-repo.md",
+   "hash": "b46792fe11",
+   "text": "<النص المتصل بالعامية — و[long pause] جوه النص في مكان السكتة>",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/production-rules-for-character-repo.md",
+   "hash": "ac272acf59",
+   "text": "<باقي النص المتصل>",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/video-queue-system.md",
+   "hash": "b46792fe11",
+   "text": "<النص المتصل بالعامية — و[long pause] جوه النص في مكان السكتة>",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/video-queue-system.md",
+   "hash": "ac272acf59",
+   "text": "<باقي النص المتصل>",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/export-and-post-publish-checks.md",
+   "hash": "d782ca2cfb",
+   "text": "`**فحص الجودة على المنصات:** يوتيوب: حدة PASS | صوت PASS | غلاف PASS |",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/publishing-quality-per-platform.md",
+   "hash": "8a048656d4",
+   "text": "السطر في ملف الحزمة: `**فحص الجودة على المنصات:** يوتيوب: حدة PASS | ص",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/export-and-post-publish-checks.md",
+   "hash": "354f2593d2",
+   "text": "بيتسجلوا في سطرين في ملف الحزمة:",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/export-and-post-publish-checks.md",
+   "hash": "a23b523a20",
+   "text": "`**دليل الفشل:** published/<slug>-fail-إنستجرام-حدة.png — published/<s",
    "reason": "added 5 Dec 2026: no rule marker on the line"
   }
  ]

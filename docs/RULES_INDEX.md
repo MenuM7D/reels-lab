@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2159 rows: gate 3, quiz 6, triage 2150; prose_allow 133
+2263 rows: gate 3, quiz 6, triage 2254; prose_allow 141
 
 
 ## OWNERSHIP.md
@@ -755,7 +755,7 @@
 | R-a40749db5e | ب) قواعد لكل فيديو (من docs/content-strategy.md) | 4. نهاية بسؤال أو مفاجأة تخلّي الناس تعلّق. | triage () |
 | R-2ed5723309 | ب) قواعد لكل فيديو (من docs/content-strategy.md) | 5. ماستر واحد نضيف، وكابشن مختلف لكل منصة. | triage () |
 | R-7ea6ece7e4 | ج) سكريبت: ما كان مكتوب في README (قواعد الشغل) | - أي سكريبت جديد يتحط في `scripts/` بترقيم متسلسل، وفيه: الهوك، المشاهد بالثواني، الكلام،  | triage () |
-| R-c45c82ce5e | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - بلوك صوت عربي نضيف جاهز للـTTS: سطر واحد لكل مشهد، و`[long pause]` بين المشاهد. | triage () |
+| R-c45c82ce5e | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | [long pause] | triage () |
 | R-5453202b6d | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - بعده جدول الـbeats (السطر / ملاحظة الصورة / المود)، وبعدها الكابشن لكل منصة، والمصادر، و | triage () |
 | R-c44b8fed63 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - جملة اليوزر الثابتة «مش عارف؟ تعالى نعرّفك في ثواني.» **كليب منفصل ومابتدخلش نص الصوت أب | triage () |
 | R-8a1e8c665e | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - المصطلحات التقنية بتفضل لاتينية في نص الصوت (AI، ChatGPT، prompt، index، select)، والأرق | triage () |
@@ -841,7 +841,7 @@
 | R-57de38398a | حزمة النشر الكاملة (خطوة ثابتة) | 2. **نص الفريم الأول** — اللي بيظهر في أول 0.15 ثانية جوه الفيديو نفسه. | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
 | R-8c512ba725 | حزمة النشر الكاملة (خطوة ثابتة) | 3. **عنوان يوتيوب** + بديلين. | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
 | R-2cee425d48 | حزمة النشر الكاملة (خطوة ثابتة) | 4. **وصف يوتيوب** (فيه المصادر لو الفيديو فيه ادعاءات). | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
-| R-c60d08ec61 | حزمة النشر الكاملة (خطوة ثابتة) | 5. **كابشن إنستجرام** (أول سطرين هما الهوك، وفي آخره طلب واضح: احفظ / ابعت). | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
+| R-c60d08ec61 | حزمة النشر الكاملة (خطوة ثابتة) | 5. **كابشن إنستجرام** (أول سطرين هما الهوك، وفي آخره طلب واضح: احفظ / ابعت) — **ومقسوم سطو | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
 | R-24abef7f07 | حزمة النشر الكاملة (خطوة ثابتة) | 6. **الوسوم** لكل منصة. | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
 | R-0aa2ebaa51 | حزمة النشر الكاملة (خطوة ثابتة) | 7. **تعليق مثبّت** مقترح (سؤال بيحرّك الكومنتات). | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
 | R-9f7d3f5658 | حزمة النشر الكاملة (خطوة ثابتة) | 8. **مراجعة معاني الكلمات** — كل كلمة أو مصطلح في الفيديو أو الغلاف أو العنوان أو الكابشن  | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
@@ -1093,7 +1093,7 @@
 | R-af4e955d12 | 2. ملف البيانات (شكل موحد) | ## الفريم الأول / الغلاف | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-8f5781e9ef | 2. ملف البيانات (شكل موحد) | <وصف> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-8eb4448574 | 2. ملف البيانات (شكل موحد) | ## كابشن إنستجرام | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
-| R-cbc3f9e826 | 2. ملف البيانات (شكل موحد) | <نص جاهز للنسخ> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
+| R-cbc3f9e826 | 2. ملف البيانات (شكل موحد) | <نص جاهز للنسخ + المصادر> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-8ba22507df | 2. ملف البيانات (شكل موحد) | ## كابشن يوتيوب (الوصف) | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-f6099b7645 | 2. ملف البيانات (شكل موحد) | <نص جاهز للنسخ + المصادر> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-377068f5df | 2. ملف البيانات (شكل موحد) | ## الوسوم (نظام الخانات — `docs/hashtag-method.md` قسم 1.5) | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
@@ -2462,14 +2462,14 @@
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
 | R-3495af4548 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | **شكل السكريبت إلزامي — مفيش سكريبت صوت بره الشكل ده (5 ديسمبر 2026):** | triage (VOICE-SCRIPT) |
-| R-44430eb9b0 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | ## بلوك الصوت (جاهز للـTTS) | triage (VOICE-SCRIPT) |
+| R-44430eb9b0 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **التسليم رسالة واحدة فيها السطور والفواصل بس (أمره 5 ديسمبر 2026، 13:00، واتأكد منه بنف | triage (VOICE-SCRIPT) |
 | R-5fc943e96f | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | <سطر واحد لكل مشهد> | triage (VOICE-SCRIPT) |
 | R-7fd537a126 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | [long pause] | quiz:T4 |
 | R-be8d787378 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | <سطر المشهد اللي بعده> | triage (VOICE-SCRIPT) |
 | R-d99f96357e | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | ## الـbeats | triage (VOICE-SCRIPT) |
-| R-49e148fda2 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | / السطر / ملاحظة الصورة / المود / | triage (VOICE-SCRIPT) |
-| R-5d08def609 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | / <السطر> / <إيه اللي على الشاشة> / <المود> / | triage (VOICE-SCRIPT) |
-| R-5840629344 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **ممنوع** قائمة سطور خام من غير قسم «بلوك الصوت» ومن غير جدول الـbeats. | triage (VOICE-SCRIPT) |
+| R-49e148fda2 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | / # / نص الصوت / ملاحظة بصرية / المود / | triage (VOICE-SCRIPT) |
+| R-5d08def609 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | / 1 / <الجزء من النص> / <إيه اللي على الشاشة> / <المود> / | triage (VOICE-SCRIPT) |
+| R-5840629344 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **ممنوع** قائمة سطور خام من غير قسم «بلوك الصوت»/«نص الصوت» ومن غير جدول المشاهد. | triage (VOICE-SCRIPT) |
 | R-d2bbaa764a | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **ممنوع** جوه بلوك الصوت: أي قوس غير `[long pause]` (توجيه أداء أو موسيقى)، أو أي رقم بع | triage (VOICE-SCRIPT) |
 | R-648eab859f | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - الإنترو والأوتر الثابتين كليبين منفصلين ومابيدخلوش بلوك الصوت. | triage (VOICE-SCRIPT) |
 | R-e7795ed894 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - البوابة `VOICE-SCRIPT` في `tools/preflight.py` بتفشل على أي واحدة من دول، و`tools/prefli | triage (VOICE-SCRIPT) |
@@ -2479,10 +2479,10 @@
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
 | R-4eb7e9e885 | 2. ملف البيانات (شكل موحد) | ## بلوك الصوت (جاهز للـTTS) | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
-| R-ae2dcbac99 | 2. ملف البيانات (شكل موحد) | <سطر واحد لكل مشهد، [long pause] بين المشاهد، أرقام بالكلمات، مفيش إيموجي ولا توجيه أداء — | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-ae2dcbac99 | 2. ملف البيانات (شكل موحد) | [long pause] | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
 | R-656708411b | 2. ملف البيانات (شكل موحد) | ## الـbeats | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
-| R-319274abf3 | 2. ملف البيانات (شكل موحد) | / السطر / ملاحظة الصورة / المود / | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
-| R-79b5e1dbcf | 2. ملف البيانات (شكل موحد) | / <السطر> / <إيه اللي على الشاشة> / <المود> / | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-319274abf3 | 2. ملف البيانات (شكل موحد) | / # / نص الصوت / ملاحظة بصرية / المود / | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-79b5e1dbcf | 2. ملف البيانات (شكل موحد) | / 1 / <السطر> / <إيه اللي على الشاشة> / <المود> / | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
 
 ## docs/production-rules-for-character-repo.md
 
@@ -2585,7 +2585,7 @@
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
 | R-22f38cc42b | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 14 / **تيك توك (قرارات صاحب الحساب 5 ديسمبر 2026):** سطر «**موعد تيك توك:** 21:00 القاهر | triage (RUNBOOK-SYNC) |
-| R-26c8432b6c | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 15 / **شكل السكريبت الصوتي إلزامي (أمر صاحب الحساب 5 ديسمبر 2026):** قسم «## بلوك الصوت» | triage (RUNBOOK-SYNC) |
+| R-26c8432b6c | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 15 / **شكل السكريبت الصوتي إلزامي (أمر صاحب الحساب 5 ديسمبر 2026):** قسم «## نص الصوت» و | triage (RUNBOOK-SYNC) |
 
 ## docs/export-and-post-publish-checks.md
 
@@ -2637,7 +2637,7 @@
 | R-7c09f1c72b | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | **تسليم أي سكريبت صوتي للتحويل — الشكل إجباري، مفيش استثناء (أمر صاحب الحساب 5 ديسمبر 2026 | triage (VOICE-SCRIPT) |
 | R-8d1dad59d4 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - أي سكريبت بيتسلم لحد يتحوّل لصوت (تسجيل بصوته، TTS، أي أداة) **لازم** يكون بالشكل اللي ف | triage (VOICE-SCRIPT) |
 | R-b6370d8c4f | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **السبب في سطر:** النص الخام بيتوه منه ترتيب المشاهد والفواصل وجدول الـbeats، واللي بيست | triage (VOICE-SCRIPT) |
-| R-556d282bea | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **الطريقة الوحيدة المسموحة للتسليم:** `python3 tools/script_handoff.py <الملف>`. لو المل | triage (VOICE-SCRIPT) |
+| R-556d282bea | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **الطريقة الوحيدة المسموحة للتسليم:** `python3 tools/script_handoff.py <الملف>` بيطبع ** | triage (VOICE-SCRIPT) |
 | R-4f18141ac4 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - الأداة بتستخدم نفس تشيك بوابة `VOICE-SCRIPT` (نسخة واحدة من القاعدة)، و`tools/preflight_ | triage (VOICE-SCRIPT) |
 
 ## docs/video-brief-template.md
@@ -2651,3 +2651,207 @@
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
 | R-9dc6fd2e97 | scripts/ (أرشيف) | **الشكل إجباري على أي سكريبت بيتحول لصوت (5 ديسمبر 2026):** لو اتكتب سكريبت جديد في أي مكا | triage () |
+
+## docs/production-rules-for-character-repo.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-d2513d1eaa | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | [long pause] | triage (VOICE-SCRIPT) |
+| R-5af970edd5 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **التسليم = البلوك كامل بالفواصل:** `[long pause]` بتفضل في النص (تاج ElevenLabs v3)، وم | triage (VOICE-SCRIPT) |
+| R-513583464d | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | **التعريف النهائي لشكل السكريبت الصوتي — بيجمع قاعدتين مع بعض (5 ديسمبر 2026):** | triage (VOICE-SCRIPT) |
+| R-c098feb864 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | 1. **النص متصل في فقرة واحدة** بالعامية المصرية، **مش مقسوم لمشاهد**. تقسيم المشاهد داخلي  | triage (VOICE-SCRIPT) |
+| R-06c0347aa4 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | 2. **`[long pause]` تاجات جوه النص المتصل** — تاج تنسيق في ElevenLabs v3، مش كلام بيتقال و | triage (VOICE-SCRIPT) |
+| R-d2d53958aa | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | 3. **جدول المشاهد (الـbeats) بعده** — `#` / `نص الصوت` / `ملاحظة بصرية` / `المود`: للصورة  | triage (VOICE-SCRIPT) |
+| R-3783600e62 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | 4. **بدون تشكيل كامل** — التشكيل الكامل بيخلي ElevenLabs يقرا فصحى (قاعدته 29 نوفمبر). الت | triage (VOICE-SCRIPT) |
+| R-69cfa5c395 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | 5. **إعدادات الصوت في رسالة التسليم** (Haytham، Stability 0.40، Similarity 0.75، الموديل)  | triage (VOICE-SCRIPT) |
+| R-9ccefa7e25 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | 6. **قبل النص الكامل، سطر تجربة واحد** يتولّد ويتشاف (قاعدته 29 نوفمبر). | triage (VOICE-SCRIPT) |
+| R-6018201b0e | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | بوابة `VOICE-SCRIPT` بتتحقق من 1–4 ميكانيكيًا: تقسيم مشاهد أو لستة = FAIL، تشكيل كامل = FA | triage (VOICE-SCRIPT) |
+| R-feb9c8b86d | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - بعده الكابشن لكل منصة، والمصادر، وحدود الصدق (إيه اللي ما اتجرّبش). | triage (VOICE-SCRIPT) |
+| R-fd0005ff94 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | ## نص الصوت (انسخه زي ما هو) | triage (VOICE-SCRIPT) |
+| R-f85be04244 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | ## المشاهد | triage (VOICE-SCRIPT) |
+| R-a155c25f8e | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | **الشكل اللي الأرتيفاكتس الحقيقية استخدمته — تحقيق 5 ديسمبر 2026 من الملفات نفسها:** | triage (VOICE-SCRIPT) |
+| R-79363989a1 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **الدليل:** `scripts/launch-01-five-stages-ai.md` لـ`scripts/launch-06-grandma-ai.md` (آ | triage (VOICE-SCRIPT) |
+| R-60ef69747a | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **النص بيتحط جوه بلوك كود** تحت عنوان «## نص الصوت (انسخه زي ما هو)» — عشان اللي بيحوّل  | triage (VOICE-SCRIPT) |
+| R-f00a8f90a0 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - نفس النص المتصل، و`[long pause]` بين أجزائه (تاج ElevenLabs v3، بيفضل في النص). الأرتيفا | triage (VOICE-SCRIPT) |
+| R-62b1435dbd | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **ملاحظة مع البلوك:** «لو هتولّد مشهد مشهد، كل سطر لوحده في توليدة». | triage (VOICE-SCRIPT) |
+| R-51493e259d | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **بعده جدول المشاهد بأربع أعمدة:** `#` / `نص الصوت` / `ملاحظة بصرية` / `موود`. (نفس جدول | triage (VOICE-SCRIPT) |
+| R-0a075c61e5 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **المود:** الأرتيفاكتس استخدمت تاجات لاتينية قصيرة — `q`، `sweat`، `dizzy`، `anger`، `sp | triage (VOICE-SCRIPT) |
+| R-13f25079e7 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **إعدادات الصوت مش جوه السكريبت:** الأرتيفاكتس كانت بتقول «الصوت: Haytham. الإعدادات بتت | triage (VOICE-SCRIPT) |
+
+## docs/video-queue-system.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-0b3f67e986 | 2. ملف البيانات (شكل موحد) | ## نص الصوت (انسخه زي ما هو) | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-aa87db7d35 | 2. ملف البيانات (شكل موحد) | > النص متصل، مش مقسوم لمشاهد (قاعدة 29 نوفمبر). `[long pause]` تاج ElevenLabs v3 بيتفضل في | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-4c7c0860d9 | 2. ملف البيانات (شكل موحد) | ## المشاهد | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-26e3c9f083 | 2. ملف البيانات (شكل موحد) | **إعدادات الصوت (Haytham: Stability 0.40، Similarity 0.75، من غير Speed أو Style) بتروح في | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+
+## scripts/README.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-094348cb9e | scripts/ (أرشيف) | **ملاحظة على صياغة الملفات القديمة (5 ديسمبر 2026):** السكريبتات اللي جوه الفولدر ده بتقول | triage () |
+
+## ideas/idea-bank.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-03e68049ba | 73. أدينا 3 AI شركة و1000 دولار و3 أيام: ولا واحد كسب | - Concept: تجربة Andon Labs (MMM-Bench) بالأرقام: 15 شركة حقيقية، 1000 دولار لكل واحدة، 77 | triage () |
+| R-b733740a01 | 73. أدينا 3 AI شركة و1000 دولار و3 أيام: ولا واحد كسب | - Fit: فضول + أرقام حقيقية + تحذير عملي، ومش محتاج فلوس مننا ولا حساب مدفوع. | triage () |
+| R-55fce89f29 | 73. أدينا 3 AI شركة و1000 دولار و3 أيام: ولا واحد كسب | - Evidence: MMM-Bench من Andon Labs (اتعرض 5 ديسمبر 2026): 15 شركة (5 لكل موديل)، 1000 دول | triage () |
+| R-294681afd6 | 72. autoclip: بديل OpusClip مفتوح المصدر بيقص الفيديو الطويل | - To verify before committing: Arabic caption quality (Whisper Arabic, Egyptian dialect),  | triage () |
+| R-3f385b63f1 | 44. سألت 3 AI يختاروا رقم من 1 لـ 100: كلهم اختاروا نفس الرق | - Added: 2026-12-03 (run 12). | triage () |
+| R-e4c30f49ab | 74. الـAI حل مسألة رياضيات عمرها عشرات السنين: مين يقدر يشرح | - Concept: OpenAI نشرت 6 أوراق (177 صفحة) وإثبات مكتوب بـLean بيدّعي وجود «كرة رباعية الأب | triage () |
+| R-5eb0c81730 | 74. الـAI حل مسألة رياضيات عمرها عشرات السنين: مين يقدر يشرح | - Fit: خبر علمي كبير بلغة بسيطة، وتيست بيوري الفرق بين شرح حقيقي وشرح بيتبالك. | triage () |
+| R-2d15459c59 | 74. الـAI حل مسألة رياضيات عمرها عشرات السنين: مين يقدر يشرح | - Evidence: https://github.com/openai/math/pull/7 (6 مخطوطات + Lean formalization) وتغطية  | triage () |
+| R-7157c8f35d | 74. الـAI حل مسألة رياضيات عمرها عشرات السنين: مين يقدر يشرح | - To verify: مفيش حساب مدفوع مطلوب؛ التيست على النسخ المجانية. USE BY 2026-12-12. Rank: hi | triage () |
+| R-28bb477b77 | 75. جوجل بيعمل لك فيديو من فيديوهاتك القديمة: وصف واحد وبس | - Concept: ديمو على الموبايل: Create tab في Google Photos ← «video maker» ← تكتب وصف الفيد | triage () |
+| R-e9e1c21684 | 75. جوجل بيعمل لك فيديو من فيديوهاتك القديمة: وصف واحد وبس | - Fit: أداة مجانية على حاجة كلنا معانا (صور وفيديوهات الموبايل)، ونتيجتها مرئية على الشاشة | triage () |
+| R-f5c62bdbdd | قيد المراجعة (Pending, ranked) | Evidence: https://blog.google/security/new-android-security-features-dec-2026/ , https://b | triage () |
+| R-f7b8fff5ad | 72. autoclip: بديل OpusClip مفتوح المصدر بيقص الفيديو الطويل | - To verify before committing: Arabic caption quality (Whisper Arabic, Egyptian dialect),  | triage () |
+| R-c5515309c3 | 76. (Format) العملية الكاملة: من مجلد فاضي لنتيجة جاهزة في 6 | - Concept: فيديو واحد يمشي المشاهد من الصفر لنتيجة ظاهرة في 6 خطوات مرقّمة على الشاشة (مثا | triage () |
+| R-0ecd37f9bb | 76. (Format) العملية الكاملة: من مجلد فاضي لنتيجة جاهزة في 6 | - Fit: ده اللي بيكسب على القنوات المرجعية دلوقتي: العملية الكاملة بتجيب أرقام، والحركة الو | triage () |
+| R-26bc28c1f5 | 76. (Format) العملية الكاملة: من مجلد فاضي لنتيجة جاهزة في 6 | - Evidence: ريل khaam.hq «من مجلد فاضي لفيديو جاهز بـ6 خطوات» (3 نوفمبر 2026، DfT-OWPMotA) | triage () |
+| R-cfc740e892 | 76. (Format) العملية الكاملة: من مجلد فاضي لنتيجة جاهزة في 6 | - Note: مش محتاج CTA بكلمة ولا هدية؛ لو حب CTA لازم هدية حقيقية (فكرة 48). Rank: high. | triage () |
+| R-3be06fb564 | سجل المسحات (Run log) | - Run 20 (2026-12-05 14:22, DEEP pass على القنوات المرجعية): قراءة عامة بس، من غير تسجيل د | triage () |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-69eb157f79 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 8ب / **الكابشن مقسوم سطور قصيرة بإيدينا:** سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، وأول | triage (RUNBOOK-SYNC) |
+
+## docs/export-and-post-publish-checks.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-c75d2eb5d5 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | 3ب. **الكابشن على الموبايل زي ما كتبناه:** كل سطر زي ما هو، مفيش سطر اتلفّ لوحده، مفيش مصط | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS) |
+
+## docs/production-rules-for-character-repo.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-5f5082c68d | ز) تقسيم سطور الكابشن (منقولة من docs/publishing-rule.md، 5  | **القاعدة:** الكابشن بيتقسم سطور قصيرة بإيدينا — سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر،  | triage (VOICE-SCRIPT) |
+| R-1c73c9a963 | ز) تقسيم سطور الكابشن (منقولة من docs/publishing-rule.md، 5  | **السبب:** صاحب الحساب شاف كابشن متلخبط على موبايله (5 ديسمبر 2026) ورفضه، وبعدها حدد الحل | triage (VOICE-SCRIPT) |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-eb0bfbe5aa | حقول النص | - **سطور الكابشن بإيدينا (5 ديسمبر 2026):** سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، وأول  | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-18a134e0af | حقول النص | - **سطور الكابشن بإيدينا (5 ديسمبر 2026):** سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، وأول  | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-bccd171d94 | تقسيم سطور الكابشن (خطوة ثابتة) | > **المصدر:** صاحب الحساب، 5 ديسمبر 2026 (relayed by Main): صوّر كابشن على موبايله وقراه م | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-96d94025ee | تقسيم سطور الكابشن (خطوة ثابتة) | **القاعدة:** الكابشن بيتقسم **سطور قصيرة بإيدينا**، ومابيتسابش فقرة طويلة للّف التلقائي. ك | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-b8a6132646 | تقسيم سطور الكابشن (خطوة ثابتة) | 1. سطر واحد = فكرة واحدة. الكابشن من 2 لـ6 سطور قبل سطر الوسوم، مش فقرة واحدة. | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-0bd8d994a8 | تقسيم سطور الكابشن (خطوة ثابتة) | 2. **أقصى طول للسطر 45 حرف** (بوابة `CAPTION-LINES` بتفشل لو زاد). أول سطر هوك قصير (25 حر | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-80df02680e | تقسيم سطور الكابشن (خطوة ثابتة) | 3. **السطر اللي فيه عربي + لاتيني مع بعض ميعديش 30 حرف**، والمصطلح اللاتيني الطويل يتكتب ف | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-f7c6885d49 | تقسيم سطور الكابشن (خطوة ثابتة) | 6. علامات الترقيم زي ما هي: مفيش نقط ولا فواصل ولا تعجب ولا استفهام (قراره 5 ديسمبر). | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-b3e830154c | تقسيم سطور الكابشن (خطوة ثابتة) | 7. أي تعديل في الكابشن بعد كده يعدّي على البوابة تاني — الشكل جزء من الحزمة، مش زينة. | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-40fd6e4ec2 | تقسيم سطور الكابشن (خطوة ثابتة) | 8. بعد النشر: نتأكد على موبايل حقيقي إن كل سطر زي ما كتبناه (`docs/export-and-post-publish | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+
+## docs/video-queue-system.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-a4a97e2137 | 2. ملف البيانات (شكل موحد) | <نص جاهز للنسخ — سطور قصيرة بإيدينا: سطر واحد لفكرة واحدة، 45 حرف كحد أقصى للسطر، مفيش لات | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-8217fb0ff8 | حقول النص | - **سطور الكابشن بإيدينا (5 ديسمبر 2026):** سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، وأول  | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-8abea38c94 | تقسيم سطور الكابشن (خطوة ثابتة) | 3. **مفيش لاتيني في نص الكابشن** — كل كلمة إنجليزي أو مصطلح تقني بيتكتب بالحرف العربي زي م | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-2cf5ddfed1 | تقسيم سطور الكابشن (خطوة ثابتة) | **الاستثناء الوحيد: الوسوم** — بتفضل لاتيني للوصول (`#ai`، `#Claude`)، ولو الوسم في آخر سط | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-1342f7599a | حقول النص | - **سطور الكابشن بإيدينا (5 ديسمبر 2026):** نفس قاعدة إنستجرام — سطر واحد لفكرة واحدة، أقص | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-fcc586b214 | تقسيم سطور الكابشن (خطوة ثابتة) | **الشكل المعتمد (اقتباس بالحرف من الكابشن اللي وافق عليه):** | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-651185a793 | تقسيم سطور الكابشن (خطوة ثابتة) | 11 سكيل مجانية في كلود | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-da1ffd8553 | تقسيم سطور الكابشن (خطوة ثابتة) | بتظبط فيديو اليوتيوب من السكريبت | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-4a1352ee98 | تقسيم سطور الكابشن (خطوة ثابتة) | لحد SEO 👀 | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-634e792b05 | تقسيم سطور الكابشن (خطوة ثابتة) | #claude #ai #youtubetips #ذكاء_اصطناعي #صناعة_المحتوى | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-fbf35479ba | تقسيم سطور الكابشن (خطوة ثابتة) | 4. **قائمة استثناءات مسماة** — المصطلح اللي هو بيختار يسيبه لاتيني بيفضل لاتيني، دلوقتي ** | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-65cd504fef | تقسيم سطور الكابشن (خطوة ثابتة) | 5. **الوسوم استثناء تاني** — بتفضل لاتيني للوصول (`#ai`، `#claude`)، ولو الوسم في آخر سطر  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-9816f77c6f | 4. بعد النشر | / 4ب / **جودة النشر على كل منصة** — على البوست الحيّ من موبايل، بعتبات أرقام: 1080×1920 و6 | triage (RUNBOOK-SYNC) |
+
+## docs/export-and-post-publish-checks.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-5893b85250 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **أهم حاجة (تعليماته، 5 ديسمبر 2026): «اهم حاجه الجوده بتاعت النشر تبقا مرضيه ف كل المنصات | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-0e2bba9c11 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | - **حدة الفيديو على الشاشة الكاملة** — مش ناعم ولا مبكسّل من إعادة الترميز. | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-77643f3a3f | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | - **الصوت** — متزامن مع الصورة، مش مقصوص (clipping) ولا واطي. | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-b187485acd | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | - **الغلاف** — حاد ومش مقصوص على المنصة. | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-86b276f648 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | - **أول فريم** — مش أسود ولا مبلور. | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-6ae42d074d | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **السطر الإجباري في ملف الحزمة بعد النشر** (بين كل بند واخد `/`، والمنصات بترتيب سطر «**ال | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-84761c9fb4 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | أي منصة فيها FAIL تتكتب FAIL بسببها، والحزمة بتتسجل **فاشلة على المنصة دي مش منشورة**، وال | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-9e344c9214 | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | **القاعدة (تعليماته، 5 ديسمبر 2026): «اهم حاجه الجوده بتاعت النشر تبقا مرضيه ف كل المنصات» | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-2afc375827 | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | 1. **حدة الفيديو على الشاشة الكاملة** — SSIM أقل من 0.95 مقابل فريم المصدر = FAIL، وبين 0. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-dabd418747 | فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT | 2. **الصوت** — متزامن مع الصورة، مش مقصوص ولا واطي. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-31b56879a6 | فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT | 3. **الغلاف** — حاد ومش مقصوص. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-cb6e0c2830 | فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT | 4. **أول فريم** — مش أسود ولا مبلور. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-f76a809e38 | فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT | النتيجة بتتسجل لكل منصة في سطر واحد في ملف الحزمة: | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-260fe68584 | فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT | منصة فيها FAIL بتتسجل **فاشلة مش منشورة**، وبنقولها لصاحب الحساب بسببها، والعلاج قبل أي كل | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+
+## docs/export-and-post-publish-checks.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-58d32fc196 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **العتبات أرقام مش انطباعات** (قال «ظبطها انت باحترافيه»، 5 ديسمبر 2026): | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-b5aadbacb7 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | / البند / PASS / ملاحظة (`NOTE`، مفيش تحذير) / FAIL (تحذير لصاحب الحساب) / الرقم جاي منين  | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-0c0233dedc | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | / المقاس والفريم ريت / 1080×1920 و60fps زي التسليم بالظبط / فرق مش باين في العرض العادي /  | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-7b5ccaba5b | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | / الحدة / SSIM = 1.00 مقابل فريم المصدر في نفس التوقيت / SSIM بين 0.95 و1 (فرق بالقياس بس) | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-18878da860 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | / الصوت / مفيش قمة عند 0 dBFS، مفيش عينات مسطحة متكررة، والتزامن سليم على المصدر / فرق تزا | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-652024f65a | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | / الغلاف / نفس مقاس المنصة، مش مقصوص، حاد، والكراكتر مش متقطع / نعومة بسيطة بالزوم / مقصوص | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-800ee4605a | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | / أول فريم / فريم كامل واضح من أول لحظة / — / أسود، مبلور، أو في نص انتقال / قاعدتنا: أول  | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-75fef16f4c | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **أي حاجة تانية = ملاحظة، مش تحذير.** ممنوع FAIL على انطباع شخصي: FAIL معناه عيب بيتشاف بع | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-34ef10f121 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **التحذير مش وقف:** أي FAIL بيطلع **تحذير لصاحب الحساب** فيه البند والسبب، **والنشر بيستنى | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-72dc64248f | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **اللي بيفضل FAIL في البوابة** هو نقص التسجيل مش حكم على الجودة: السطر مش موجود، أو منصة م | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-51b9ff8632 | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | 2. **الصوت** — قمة عند 0 dBFS أو عينات مسطحة متكررة = FAIL، أو المنصة بدّلت المسار الصوتي  | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-208342261d | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | 3. **الغلاف** — مقاس المنصة، مش مقصوص، حاد، والكراكتر مش متقطع: مقصوص أو ناعم = FAIL. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-48f8f9c2d6 | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | 4. **أول فريم** — أسود أو مبلور أو في نص انتقال = FAIL. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-3ad9ed042e | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | أي حاجة تانية ملاحظة (`NOTE`) ومش تحذير. الأرقام ومصدرها في جدول العتبات في `docs/export-a | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-3c5f3b8302 | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | **FAIL = تحذير لصاحب الحساب بالبند والقياس، ومعاه الدليل:** فريم العيب من البوست الحيّ + ن | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+
+## docs/export-and-post-publish-checks.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-320de07346 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **والتحذير مش كلام لوحده (أمره، 5 ديسمبر 2026): «ولو مثلا حاجه مبتتبعش المتطلبات وتبعتلي ا | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-ee4cee93f5 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | 1. **فريم العيب** — صورة من البوست الحيّ على الشاشة الكاملة في اللحظة اللي فيها العيب (`pu | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-1fc5514697 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | 2. **نسخة الملف اللي هينزل** — نفس الملف اللي في سطر «**الملف:**» بالظبط (نفس الـsha256)،  | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-a755e311aa | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | البوابة بتفشل لو التحذير مفيش معاه فريم موجود ولا نسخة الملف اللي هينزل: **ممنوع تحذير من  | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |

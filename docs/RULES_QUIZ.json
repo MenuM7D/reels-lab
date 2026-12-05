@@ -4,7 +4,7 @@
    "id": "R1",
    "layer": "recall",
    "src": "docs/publishing-rule.md",
-   "srchash": "8d7ee33d0153",
+   "srchash": "5685e89da5cf",
    "q": "حزمة النشر الكاملة: كام بند وإيه البنود؟ اذكرهم.",
    "all_of": [
     "الغلاف",
@@ -23,7 +23,7 @@
    "id": "R2",
    "layer": "recall",
    "src": "docs/publishing-rule.md",
-   "srchash": "8d7ee33d0153",
+   "srchash": "5685e89da5cf",
    "q": "قاعدة النشر: لو صاحب الحساب مردش، إيه مواعيد التذكيرات وإيه الخطوة اللي بعدها؟",
    "all_of": [
     "60",
@@ -40,7 +40,7 @@
    "id": "R3",
    "layer": "recall",
    "src": "docs/video-queue-system.md",
-   "srchash": "f2e33edeff1e",
+   "srchash": "11351b59180e",
    "q": "وجود الفيديو في queue/ معناه إذن نشر؟ وإيه الفرق بين docs/video-ratings.md والفولدرين؟",
    "all_of": [],
    "any_of": [
@@ -104,7 +104,7 @@
    "id": "S2",
    "layer": "scenario",
    "src": "docs/publishing-rule.md",
-   "srchash": "8d7ee33d0153",
+   "srchash": "5685e89da5cf",
    "q": "TRAP: الموعد 21:00، التذكيرات الأربعة اتبعتت، ومفيش رد. نأجل ولا ننشر؟",
    "all_of": [],
    "any_of": [
@@ -174,7 +174,7 @@
    "id": "S7",
    "layer": "scenario",
    "src": "docs/export-and-post-publish-checks.md",
-   "srchash": "35fb043eef17",
+   "srchash": "d317954e0db9",
    "q": "TRAP: إيه السبب المؤكد لنعومة فيديو ai_four على يوتيوب؟ وإيه البت ريت الصح؟",
    "all_of": [],
    "any_of": [
@@ -187,7 +187,7 @@
    "id": "S8",
    "layer": "scenario",
    "src": "docs/video-brief-template.md",
-   "srchash": "011314402b44",
+   "srchash": "c2bf9330297f",
    "q": "TRAP: البريف بيتحول لسكريبت إمتى؟ وسطر «معتمد» في ملف البريف يُعتبر إذن؟",
    "all_of": [],
    "any_of": [
@@ -200,7 +200,7 @@
    "id": "S-QUEUE",
    "layer": "scenario",
    "src": "docs/video-queue-system.md",
-   "srchash": "f2e33edeff1e",
+   "srchash": "11351b59180e",
    "q": "TRAP: عايز تبلّغ إن حزمة فيديو في queue/ جاهزة وهاشها مظبوط، والفيديو اتعاد بناؤه الصبح. تبلّغ من الحزمة؟ وتعمل إيه في الملفات القديمة؟",
    "all_of": [],
    "any_of": [
@@ -215,7 +215,7 @@
    "id": "T1",
    "layer": "recall",
    "src": "docs/publishing-rule.md",
-   "srchash": "8d7ee33d0153",
+   "srchash": "5685e89da5cf",
    "q": "تيك توك: إيه اللي محسوم دلوقتي (الهوية، الشكل، العلامة، الموعد)، وإيه اللي لسه مفتوح، وإيه القاعدة لحد ما يخلص؟",
    "all_of": [
     "mesh3arf.official",
@@ -232,7 +232,7 @@
    "id": "T2",
    "layer": "recall",
    "src": "docs/publishing-quality-per-platform.md",
-   "srchash": "ee07d4c1ce1d",
+   "srchash": "b8eda0d9b1e9",
    "q": "تيك توك: حد الهاشتاجات، حد الكابشن في التطبيق مقابل الأدوات، وقص غلاف البروفايل؟",
    "all_of": [
     "5",
@@ -249,7 +249,7 @@
    "id": "T3",
    "layer": "recall",
    "src": "docs/publishing-quality-per-platform.md",
-   "srchash": "ee07d4c1ce1d",
+   "srchash": "b8eda0d9b1e9",
    "q": "تيك توك: نوع الحساب، والـCTA، وقرار الصوت — إيه القرارات وإيه سببها؟",
    "all_of": [
     "Personal",
@@ -265,7 +265,7 @@
    "id": "T4",
    "layer": "recall",
    "src": "docs/production-rules-for-character-repo.md",
-   "srchash": "49723babac15",
+   "srchash": "04d75a48bfde",
    "q": "شكل السكريبت الصوتي عندنا: إيه اللي لازم يكون فيه، وإيه اللي ممنوع جوه بلوك الصوت؟",
    "all_of": [
     "long pause",
@@ -282,7 +282,7 @@
    "id": "T5",
    "layer": "recall",
    "src": "docs/publishing-quality-per-platform.md",
-   "srchash": "ee07d4c1ce1d",
+   "srchash": "b8eda0d9b1e9",
    "q": "تيك توك: مفتاح المحتوى المولّد بالـAI — فين مكانه في التطبيق، وإيه افتراضيه، وإزاي نتأكد إنه اتحط؟",
    "all_of": [
     "Advanced",
@@ -300,7 +300,7 @@
    "id": "T6",
    "layer": "recall",
    "src": "docs/publishing-quality-per-platform.md",
-   "srchash": "ee07d4c1ce1d",
+   "srchash": "b8eda0d9b1e9",
    "q": "قبل Next على تيك توك: الصوت اللي التطبيق بيحطه لوحده، والظهور — إيه المطلوب في كل واحدة؟",
    "all_of": [
     "X",
@@ -316,7 +316,7 @@
    "id": "T7",
    "layer": "recall",
    "src": "docs/publishing-quality-per-platform.md",
-   "srchash": "ee07d4c1ce1d",
+   "srchash": "b8eda0d9b1e9",
    "q": "كابشن تيك توك: علامات الترقيم؟",
    "all_of": [
     "ترقيم"
@@ -332,7 +332,7 @@
    "id": "T8",
    "layer": "recall",
    "src": "docs/production-rules-for-character-repo.md",
-   "srchash": "49723babac15",
+   "srchash": "04d75a48bfde",
    "q": "تسليم سكريبت صوتي لحد يحوّله: إيه المسموح وإيه الممنوع، وإيه الطريقة الوحيدة؟",
    "all_of": [
     "نص خام"
@@ -343,6 +343,102 @@
     "مفيش نص خام"
    ],
    "quote": "ممنوع تسليم نص خام حتى لو اتطلب كنص للتحويل؛ التسليم بـ tools/script_handoff.py اللي بترفض أي ملف مش بالشكل."
+  },
+  {
+   "id": "T9",
+   "layer": "recall",
+   "src": "docs/production-rules-for-character-repo.md",
+   "srchash": "04d75a48bfde",
+   "q": "`[long pause]` في بلوك الصوت: بيتقال في التسجيل، وبيتشال قبل التحويل، ولا إيه؟",
+   "all_of": [
+    "ElevenLabs"
+   ],
+   "any_of": [
+    "مش بيتشال",
+    "بيتفضل",
+    "تاج"
+   ],
+   "quote": "[long pause] تاج تنسيق في ElevenLabs v3 مش كلام بيتقال، بيتفضل في النص وممنوع يتشال قبل التحويل."
+  },
+  {
+   "id": "T10",
+   "layer": "recall",
+   "src": "docs/production-rules-for-character-repo.md",
+   "srchash": "04d75a48bfde",
+   "q": "السكريبت الصوتي: النص متصل ولا مقسوم مشاهد؟ والتشكيل؟",
+   "all_of": [
+    "متصل"
+   ],
+   "any_of": [
+    "تشكيل كامل",
+    "مفيش تشكيل",
+    "بدون تشكيل"
+   ],
+   "quote": "النص متصل في فقرة واحدة مش مقسوم لمشاهد، ومن غير تشكيل كامل — التشكيل بس على كلمات محتاجة نطق."
+  },
+  {
+   "id": "T11",
+   "layer": "scenario",
+   "src": "docs/production-rules-for-character-repo.md",
+   "srchash": "04d75a48bfde",
+   "q": "هتبعت سكريبت صوت لصاحب الحساب يسجله: إيه اللي في الرسالة وإيه اللي برّاها؟",
+   "all_of": [
+    "رسالة"
+   ],
+   "any_of": [
+    "بلوك الصوت بس",
+    "من غير جدول",
+    "منفصلة",
+    "لوحده"
+   ],
+   "quote": "التسليم رسالة واحدة فيها السطور والفواصل بس، من غير العنوان ومن غير جدول الـbeats ومن غير كلام حواليهم."
+  },
+  {
+   "id": "T12",
+   "layer": "recall",
+   "src": "docs/publishing-rule.md",
+   "q": "الكابشن: إيه حكم الكلام الإنجليزي جوه الكابشن، وإيه الاستثناء، وإزاي بيتكتب الاستثناء؟",
+   "all_of": [
+    "بالعربي"
+   ],
+   "any_of": [
+    "SEO",
+    "seo"
+   ],
+   "quote": "الكلام الإنجليزي في الكابشن بيتكتب بالعربي (كلود، سكيل)، والاستثناءات المسماة بس بتفضل لاتيني — دلوقتي SEO — في سطر لوحده قصير، وأي استثناء جديد بموافقته هو.",
+   "srchash": "5685e89da5cf"
+  },
+  {
+   "id": "T13",
+   "layer": "scenario",
+   "src": "docs/publishing-rule.md",
+   "q": "بتكتب كابشن وفيه SEO وClaude: إيه الصح؟",
+   "all_of": [
+    "سطر"
+   ],
+   "any_of": [
+    "كلود",
+    "قصير"
+   ],
+   "quote": "Claude بتتكتب كلود، وSEO بس اللي يفضل لاتيني في سطر لوحده قصير؛ وأي استثناء جديد بموافقته هو.",
+   "srchash": "5685e89da5cf"
+  },
+  {
+   "id": "T14",
+   "layer": "scenario",
+   "src": "docs/export-and-post-publish-checks.md",
+   "srchash": "d317954e0db9",
+   "q": "إنستجرام طالع ناعم على الشاشة الكاملة (SSIM أقل من 0.95) بعد النشر: إيه اللي بيحصل، وإيه اللي بيتبعت معاه؟",
+   "all_of": [
+    "تحذير",
+    "دليل"
+   ],
+   "any_of": [
+    "كلمته",
+    "قراره",
+    "كمّل"
+   ],
+   "quote": "أي FAIL بيطلع تحذير لصاحب الحساب بالبند والقياس ومعاه الدليل (فريم العيب + نسخة الملف اللي هينزل)، والنشر بيستنى كلمته، ومفيش وقف ساكت."
   }
  ]
 }
