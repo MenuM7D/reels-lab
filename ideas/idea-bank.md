@@ -2,6 +2,7 @@
 
 كل فكرة هنا جاهزة تتحول لسكريبت. الترتيب مش أولوية — الأولوية بتتحدد من مسح الترندات ورد فعل الجمهور.
 **الحالة:** فكرة / سكريبت / متنفذ / منشور / مقفول.
+**الأفكار المؤجلة والمقفولة** (اللي قال عليها «مش دلوقت» أو «لأ») في `ideas/deferred.md` — متترشحش تاني من نفسنا.
 
 ## سير عمل أفكار مسح الترندات (قرار صاحب الحساب 1 ديسمبر 2026، 13:28)
 - مسح الترندات (كل 6 ساعات، `docs/ROUTINES.md` قسم 2) بيضيف أفكار جديدة تحت «قيد المراجعة» — **أفكار بس من غير سكريبتات** — وهو يراجع: مقبول يتجدول، مرفوض ميتكررش ولا يتقترح تاني.
@@ -381,6 +382,7 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - Run 15 (2026-12-04 08:23): public glance: meftah.ai 4,120 followers no new video; abdallah.khraisat 87.4K no new since Dec 3; khaam.hq no new reel (Dec 3 reel still to read at 14:10). Signed-in YouTube home read on config-b (one page, no challenge) returned no titles this time, nothing usable; IG signed-in skipped (gave nothing last time). Next signed-in read: run 17 (20:10). Ideas 51-52. Skipped: Flint/Forma/Jev dev-niche, Kai meeting tool, Yovid (no proof it is free or good).
 - 2026-12-04 14:10: per user request (14:00, relayed by parent) added ideas 53-59 from the Dec 3 trend-scan and motion-study reports: 53 Play, 54 last30days, 55 Skills over MCP, 56 antialgorithm/skill-distill, 57 /watch + book-to-skill, 58 Blossom opening change (needs his decision), 59 paper-reel. Sources re-checked on the web today; repos not opened.
 - 2026-12-04 (user, relayed by parent): idea 50 moved from Pending to Used; ideas 53-59 added to Pending.
+- 2026-12-05 05:31: قراره في التلات مقترحات (أصلها 2 ديسمبر): «جملة واحدة = نتيجة مبهرة» مقبولة وشغالة، «جاهز للريلز» في dfast مقفولة، «7 أيام = 7 أشكال» مؤجلة. الاتنين الأخيرين اتسجلوا في `ideas/deferred.md`.
 
 ## عمود "ليه؟"
 | # | الفكرة | الهوك المقترح | الحالة |
