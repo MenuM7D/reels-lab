@@ -25,6 +25,7 @@ The owner gives us channels whose reels we watch and study one by one. The point
 | @abdallah.khraisat | TikTok, https://www.tiktok.com/@abdallah.khraisat | 2026-12-03 | owner (WhatsApp 00:38) | to study (owner: "very good channel") |
 | @meftah.ai | TikTok, https://www.tiktok.com/@meftah.ai | 2026-12-03 | owner (WhatsApp, via main) | learning channel - to study |
 | khaam.hq | Instagram, https://www.instagram.com/khaam.hq/ | 2026-12-03 | owner (WhatsApp, via main) | learning channel - to study |
+| contentlab.cc | Instagram, https://www.instagram.com/contentlab.cc | 2026-12-05 | owner (via main, 4:25 AM) | learning channel - to study (owner called it "excellent", his words 2026-12-05 04:25) |
 
 Learning channels (the owner's own label, Dec 3): @meftah.ai and khaam.hq are added to learn from - hooks, structure, format - exactly like the other entries, with our own ideas and no copying. Links are as the owner supplied them; neither page could be opened from the agent side when added (TikTok timed out, Instagram refused the fetch), so the handles are recorded unverified and the first study pass confirms them.
 
