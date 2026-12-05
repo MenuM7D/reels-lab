@@ -1,19 +1,19 @@
 {
- "when": "2026-12-05 07:05:37",
+ "when": "2026-12-05 08:25:14",
  "task": "docs",
  "stage": null,
  "project": null,
- "index_sha": "5d0b6ff084d9",
+ "index_sha": "171adaf62f00",
  "relevant": 75,
- "always_on": 976,
+ "always_on": 990,
  "not_relevant": {
-  "history / superseded text with no rule left in it": 11,
-  "belongs to task 'brief', this task is 'docs'": 282,
+  "history / superseded text with no rule left in it": 12,
+  "belongs to task 'brief', this task is 'docs'": 341,
   "belongs to task 'post_publish', this task is 'docs'": 27,
   "belongs to task 'package', this task is 'docs'": 211,
   "belongs to task 'stats', this task is 'docs'": 79,
   "belongs to task 'scan', this task is 'docs'": 61
  },
- "relevant_set": "cb448d7d13d2",
- "declaration": "مهمة docs لـreels-lab يوم 5 ديسمبر 2026: قريت القواعد، والمجموعات المستبعدة فوق مش محتاجة للمهمة دي."
+ "relevant_set": "203f838ec6ea",
+ "declaration": "مهمة docs لـreels-lab بعد توحيد الترقيم: قريت القواعد، والمجموعات المستبعدة مش محتاجة."
 }

@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (282)
+## belongs to task 'brief', this task is 'post_publish' (341)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -281,6 +281,65 @@ R-6a4e049e21 ideas/idea-bank.md: - Fit: تصحيح اعتقاد + توفير و�
 R-a252195bc0 ideas/idea-bank.md: - Concept: تكرار الفورمات الأعلى تقييمًا على مجال جديد: 4 جمل تتنقل (الميزانية بالجنيه، عد
 R-caab4c9445 ideas/idea-bank.md: - Fit: نفس الفورمات اللي جاب أعلى حفظ (ai-four: 19 حفظ على إنستجرام)، ومفيد النهاردة.
 R-b5396c15f6 ideas/idea-bank.md: - Evidence: أرقامنا في `docs/video-stats.md` (ai-four هو أعلى ريل عندنا: 1,209 مشاهدة و19 
+R-f70058e23e ideas/idea-bank.md: - Fit: AI fail بنتيجة مرئية + درس يتنقل.
+R-5aae569d80 ideas/idea-bank.md: - Evidence: TechRadar 2 ديسمبر 2026، حالة على Reddit بماكينة نشافة: https://www.techradar.
+R-0a8209fdeb ideas/idea-bank.md: - Added: 2026-12-05 (run 19، مسح 08:10).
+R-294783cd7d ideas/idea-bank.md: - Concept: test: offlaneai.com في المتصفح — إزالة خلفية وتصغير فيديو على كرت شاشة الجهاز، 
+R-f30a481a18 ideas/idea-bank.md: - Evidence: Show HN 4 ديسمبر 2026 (31 نقطة)، 50 أداة، تحميل موديل مرة واحدة، مش كل الأدوات
+R-4393cd7738 ideas/idea-bank.md: - Added: 2026-12-05 (run 19).
+R-c8c5adf393 ideas/idea-bank.md: - Concept: comparison: «اديني سؤال محدش سألك عليه» على Gemini وChatGPT وClaude، ومقارنة مي
+R-2f92c0cc1e ideas/idea-bank.md: - Verified today from the real repo (https://github.com/Jakeschincariol/youtube-agent-skil
+R-ab76c654d7 ideas/idea-bank.md: - What it is (README): eleven Claude skills for running a YouTube channel. Free, MIT, "no 
+R-608efa1d7c ideas/idea-bank.md: - Install (README): paste the repo link into Claude Code and ask it to install; or git clo
+R-6f035fa75b ideas/idea-bank.md: - Needs: Claude Code for the full version (paid Claude plan, obvious, no script time). Git
+R-1ae005a4e2 ideas/idea-bank.md: - Honest note worth keeping (from the README itself, non-obvious): hookscore is a heuristi
+R-629a3b2843 ideas/idea-bank.md: - Structure, about 37 s (outline, not a final script; Egyptian Arabic with English tech wo
+R-52576fdcba ideas/idea-bank.md: 1. 0-3 s hook (above), mascot in frame one.
+R-00f84bbbc7 ideas/idea-bank.md: 2. 3-6 s fixed intro: "مش عارف؟ تعالى نعرفك في ثواني."
+R-0431ca4981 ideas/idea-bank.md: 4. 12-19 s hook scoring: "تديها فكرتك، تكتب لك ٥ بدايات من ٢١ صيغة، وتحط لكل واحدة درجة." 
+R-4c55adfc71 ideas/idea-bank.md: 5. 19-25 s retention: "وتديها ملف الـ retention من يوتيوب، تقولك في أنهي ثانية الناس مشيت،
+R-fd61ecef6b ideas/idea-bank.md: 6. 25-30 s Shorts: "وتدوّر جوه فيديوك الطويل على الشورتس المخبية، وتكتب لكل واحد أول جملة 
+R-d875cc3275 ideas/idea-bank.md: 7. 30-34 s the one caveat (hook score is a guide, from the README): "الدرجة بتقولك راجع، م
+R-f8201a940f ideas/idea-bank.md: 8. 34-37 s fixed outro: "كده بقيت عارف، تابعنا عشان تفضل عارف."
+R-cab5ee8b10 ideas/idea-bank.md: - Real screenshots needed (named things only): the repo header and the commands table from
+R-0574039378 ideas/idea-bank.md: - Open choices for him (do not block the plan): the comment-word CTA (idea 48 needs a real
+R-0abca87c7c ideas/idea-bank.md: - Rank: 1 (user-chosen next video).
+R-bf15960e6a ideas/idea-bank.md: - Added: 2026-12-04, plan written 14:25. Status: NEXT, plan APPROVED by user 2026-12-04 14
+R-b1f97b82e4 ideas/idea-bank.md: - Provenance: اتنقلت من الملف المسودة mesh3arf-ideas-scripts.md (ملف مسودة برة الريبو) يوم
+R-c355cb8a3b ideas/idea-bank.md: - Reference studied: the 38 s video the user sent on 2026-12-04 14:13 (576x1024, Arabic ca
+R-78246ea48f ideas/idea-bank.md: - Is it real? The parts exist separately. Claude Code can write a static site (needs a pai
+R-6cff6c654c ideas/idea-bank.md: - Egypt/free-tier verdict: NOT fully free. Claude Code needs a paid plan (check whether th
+R-9302d20937 ideas/idea-bank.md: - REBUILT 2026-12-04 14:20 (user feedback relayed 14:18): build around what the reference 
+R-784b805657 ideas/idea-bank.md: - Our angle: "إزاي ال AI يبيع لك موقع قبل ما تطلبه؟" the trick is the ORDER: build first, 
+R-d83f6104e4 ideas/idea-bank.md: - Hook (frame 1, mascot on screen): "بدل ما تقول لصاحب المحل 'ممكن أعملك موقع'، يبعتله الم
+R-4cca1e21e0 ideas/idea-bank.md: - Structure, about 35 s (outline, not a final script; Egyptian Arabic, English tech words;
+R-f3bcba2f34 ideas/idea-bank.md: 1. 0-3 s hook (above). Mascot in frame one.
+R-7dab9ad19c ideas/idea-bank.md: 4. 12-18 s step 2, build: "ولكل واحد منهم يبني موقع جديد، بتصميم أحسن، وينشره على لينك." V
+R-3524a04671 ideas/idea-bank.md: 5. 18-24 s step 3, reach out: "وبعدين يبعتله إيميل فيه اللينك، فصاحب المحل يشوف موقعه الجد
+R-22b9eda430 ideas/idea-bank.md: 6. 24-30 s step 4, the loop: "ولو عجبه، يملا فورم التواصل ويوصل لإيميله، كأنه موقعه من زما
+R-4ca3732b62 ideas/idea-bank.md: 7. 30-34 s (removed: no "we have not tried it" line, user 2026-12-04 14:19) extend step 4 
+R-8b8e444caa ideas/idea-bank.md: - Assets: mascot art; 4 illustrations of ours (map with pins, old to new site, email with 
+R-1986c66ca3 ideas/idea-bank.md: - STATUS: SUSPENDED (user 2026-12-04 14:21), kept in Pending; idea 67 is executed first. S
+R-5f9fbd4c53 ideas/idea-bank.md: - Open questions still pending with him: the comment-word CTA (idea 48, needs a real freeb
+R-0b254a7fd7 ideas/idea-bank.md: - Risks: implying results (the one honest line covers it), copying the reference (we use t
+R-7b5f53c4c6 ideas/idea-bank.md: - Rank: high (the user asked for it), time-sensitive as the same topic is already on TikTo
+R-17f16fc800 ideas/idea-bank.md: - Added: 2026-12-04 (on user request relayed 14:13), plan rebuilt 14:20 around the flow, e
+R-7fa5769b8b ideas/idea-bank.md: - Concept: demo/test: نسجّل 5-10 ثواني بصوت واحد (صوتنا أو صوت مصرح به)، نكتب جملة، ونسمع 
+R-351722a0cb ideas/idea-bank.md: - Evidence: index-tts/index-tts repo: 25,398 stars, 2,967 forks (fetched 2026-12-05, https
+R-a08c797d28 ideas/idea-bank.md: - NOT READY: the Arabic claim comes from one blog, and Egyptian dialect quality is unverif
+R-8b5332fb58 ideas/idea-bank.md: - Added: 2026-12-05 (run 18).
+R-484835a643 ideas/idea-bank.md: - Concept: demo قبل/بعد: صورة واحدة، نرسم قناع على جزء (لون قميص، لافتة، الجو)، ونكتب التغ
+R-e4136d54be ideas/idea-bank.md: - Fit: نتيجة مرئية بدون شرح تقني، تعديل الصور مشكلة معروفة.
+R-a9e48d02b8 ideas/idea-bank.md: - Evidence: Black Forest Labs announced FLUX 3.1 Image on Dec 3 2026 (mask editing, up to 
+R-c36f5023e4 ideas/idea-bank.md: - NOT READY: it looks pay-per-image with no free tier named, and I did not check the BFL p
+R-8f164aa5e4 ideas/idea-bank.md: - Fit: protects the audience, a "wait before you click" angle that cuts through the instal
+R-82c8d1a377 ideas/idea-bank.md: - Evidence: Claude Code 2.1.337 released Dec 4 2026 adds /plugin install from a git addres
+R-014c95b90b ideas/idea-bank.md: - Paid flag: Claude Code needs a paid Claude plan (the free claude.ai tier does not includ
+R-ef3f8499c0 ideas/idea-bank.md: - Source path: Claude skills research run, relayed by parent 2026-12-05 05:26. Added: 2026
+R-601afe06a5 ideas/idea-bank.md: - Fit: مناسب لصناع Shorts، ونتيجته مرئية (كليب بكابشن وغلاف ونص بوست).
+R-b7df4a6b9e ideas/idea-bank.md: - Evidence: zhouxiaoka/autoclip, MIT, 22,123 stars and 3,073 forks (fetched 2026-12-05, ht
+R-42aec6ab76 ideas/idea-bank.md: - Facts to keep honest: clip picking needs an LLM, either your own API key or a local mode
+R-cf90e20cff ideas/idea-bank.md: - To verify before committing: Arabic caption quality (Whisper Arabic, Egyptian dialect), 
 ## belongs to task 'package', this task is 'post_publish' (211)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
@@ -711,7 +770,7 @@ R-c543a2fa5c docs/trend-study-2026-11-30.md: 2. المقارنات تتكتب ب
 R-38e7ecd34e docs/trend-study-2026-11-30.md: 3. عمود الـ AI ياخد فورمات ترند جاهز (5 مراحل / expectation vs reality) بدل شرح.
 R-5481cb1037 docs/trend-study-2026-11-30.md: 4. الطول تحت 30 ثانية.
 R-82530b4a13 docs/trend-study-2026-11-30.md: 5. أي معلومة تتحول لسكتش أو مقارنة، مش درس.
-## history / superseded text with no rule left in it (11)
+## history / superseded text with no rule left in it (12)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -723,3 +782,4 @@ R-2834faad3c docs/video-queue-system.md: - وقت ما فيديو يتمسح أ�
 R-52a88b3f57 docs/video-stats.md: - **إيه اللي اتعلمناه:** أقوى فيديو على إنستجرام (1,209 مشاهدة، 19 حفظ، 13 لايك) وأضعف واح
 R-bee3b72a45 docs/video-stats.md: - **إيه اللي اتعلمناه:** أقوى فيديو على إنستجرام (1,209 مشاهدة، 19 حفظ، 13 لايك) وأضعف واح
 R-0b26a1c2c5 docs/video-stats.md: - **إيه اللي اتعلمناه:** أقوى فيديو على إنستجرام (1,209 مشاهدة، 19 حفظ، 13 لايك) وأضعف واح
+R-39662134a6 ideas/idea-bank.md: 3. 6-12 s step 1, find: "بيدوّر على محلات في Google Maps، ويشوف مين موقعه قديم." Visual: o

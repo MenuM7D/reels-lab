@@ -27,6 +27,31 @@
 - بعده جدول الـbeats (السطر / ملاحظة الصورة / المود)، وبعدها الكابشن لكل منصة، والمصادر، وحدود الصدق (إيه اللي ما اتجرّبش).
 - جملة اليوزر الثابتة **كليب منفصل ومابتدخلش نص الصوت أبدًا**. نص الجملة نفسه وصياغته مصدره الوحيد `docs/mesh3arf-voice.md` (مش هنا) — الملف ده بيحكم الإنتاج بس.
 - المصطلحات التقنية بتفضل لاتينية في نص الصوت (AI، ChatGPT، prompt، index، select)، والأرقام بالكلمات، ومفيش إيموجي في بلوك الصوت.
+
+**شكل السكريبت إلزامي — مفيش سكريبت صوت بره الشكل ده (5 ديسمبر 2026):**
+```
+## بلوك الصوت (جاهز للـTTS)
+<سطر واحد لكل مشهد>
+
+[long pause]
+
+<سطر المشهد اللي بعده>
+
+## الـbeats
+| السطر | ملاحظة الصورة | المود |
+|---|---|---|
+| <السطر> | <إيه اللي على الشاشة> | <المود> |
+```
+- **ممنوع** قائمة سطور خام من غير قسم «بلوك الصوت» ومن غير جدول الـbeats.
+- **ممنوع** جوه بلوك الصوت: أي قوس غير `[long pause]` (توجيه أداء أو موسيقى)، أو أي رقم بعلامة (الأرقام بالكلمات)، أو إيموجي، أو سطر توجيه بين قوسين.
+- الإنترو والأوتر الثابتين كليبين منفصلين ومابيدخلوش بلوك الصوت.
+- البوابة `VOICE-SCRIPT` في `tools/preflight.py` بتفشل على أي واحدة من دول، و`tools/preflight_selftest.py` بيثبت الحالات.
+
+**تسليم أي سكريبت صوتي للتحويل — الشكل إجباري، مفيش استثناء (أمر صاحب الحساب 5 ديسمبر 2026، 12:55):**
+- أي سكريبت بيتسلم لحد يتحوّل لصوت (تسجيل بصوته، TTS، أي أداة) **لازم** يكون بالشكل اللي فوق: بلوك صوت + `[long pause]` بين المشاهد + جدول beats بعمود المود. **ممنوع تسليم نص خام**، حتى لو اللي طلبه قال «ابعتلي النص بس عشان ألزقه في الأداة».
+- **السبب في سطر:** النص الخام بيتوه منه ترتيب المشاهد والفواصل وجدول الـbeats، واللي بيستلمه بيسجّل ترتيب تاني غير اللي اتعتمد.
+- **الطريقة الوحيدة المسموحة للتسليم:** `python3 tools/script_handoff.py <الملف>`. لو الملف مش بالشكل، الأداة **بترفض** وبتطبع أسباب الرفض، ومش بتطبع ولا سطر من السكريبت — يعني مفيش نص خام بيخرج منها. مفيش فلاج بيتخطى التشيك.
+- الأداة بتستخدم نفس تشيك بوابة `VOICE-SCRIPT` (نسخة واحدة من القاعدة)، و`tools/preflight_selftest.py` بيثبت حالتين: خام مرفوض، وشكل صح بيعدّي.
 - كل ادعاء بمصدر، ولو الفكرة محتاجة تجربة فعلية نقول إن التجربة ما اتعملتش.
 
 ## هـ) مراجعة معاني الكلمات (للسكريبت والكلمات على الشاشة)
@@ -82,3 +107,32 @@ Before queueing a video here, confirm those gates passed in m7d-character prefli
 - motion_check fix: edge frames and masked slide samples no longer leak into the pulse measure; real pulses still fail.
 - Large upload files go to the publisher as split parts (`split -b 12700000`, `.part1.bin` / `.part2.bin`) with the full-file sha256 and the reassembly command `cat part1 part2 > file.mp4`.
 - New preflight gates in m7d-character: REFERENCE-INSPIRATION and CONTENT-COVERAGE (report mode first).
+
+## Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab (commit e14c68a)
+
+The owner asked for TikTok in the publishing set, studied to the same depth as YouTube and Instagram. Five things are settled and apply from now; four stay open until the study and the emulator test land. Nothing in the open list may be filled in by guesswork in either repo.
+
+**Settled five:**
+1. **TikTok is an official publishing platform** for the project, alongside YouTube Shorts and Instagram Reels. Every new package counts all three.
+2. **Account identity:** `@mesh3arf.official` (same brand name as `docs/mesh3arf-voice.md`).
+3. **Format:** 9:16 vertical, 1080×1920, from the same clean master with no watermark. A file carrying another platform's watermark is never used.
+4. **The AI-generated-content label is a required step on TikTok**, the way it already is on Meta. It is recorded in the package as a step that was done, not just written down.
+5. **Slot:** the same slot as the other platforms, one video a day at 21:00 Cairo. TikTok gets no separate slot.
+
+**Now settled from the TikTok study (5 Dec 2026, `docs/tiktok-study-2026-12-05.md`; full detail in `docs/publishing-quality-per-platform.md` section 3):**
+- **Caption:** 4,000 characters in the app, 2,200 if any tool or API touches it. Hook in the first line (under 60 characters), then a sentence or two carrying the search words, 150-400 characters total. Hashtags sit inside the caption and count against the 4,000.
+- **Hashtags:** exactly 5; a sixth turns into plain text. Five slots, one job each: topic anchor, Arabic niche, Arabic broad, today's verified trend, our series tag. `#fyp`, `#foryou` and `#viral` are banned. Verify each tag inside the app on publish day.
+- **Cover:** the same 9:16 cover, title 3-5 big words in the middle, nothing below 400px and nothing on the right 150px (the feed covers them); the profile grid crops 3:4, about 240px off the top and bottom, the same number as Instagram, so one design serves both.
+- **AI label:** mandatory here (our voice is generated and realistic), from the publish flow itself: app Next - More options - AI-generated content; web See more - the option. TikTok says it does not affect distribution, and an automatic label cannot be removed.
+- **Audio:** a Business account only sees the Commercial Music Library, and that licence lives inside TikTok and CapCut only, so the shared master is never built on a CML track. Never lay a trending sound over our voiceover.
+- **Scheduling:** TikTok Studio on the web, up to 10 days ahead, videos only. Slot stays 21:00 Cairo, provisional until Studio's follower-activity tab gives real numbers.
+- **Account type: Personal, the owner's decision 5 Dec 2026** (Business needs verification documents and he wants that later). There is no bio link before 1,000 followers, so **the TikTok call to action is a comment word, never a bio link**. That reverses once the account passes 1,000 followers and a link exists.
+- **Audio: the default is still no trending sound on TikTok; one trial is open** (the owner, 5 Dec 2026: "if something helps the climb through engagement, try it"). The video goes out as the master. The trial: the first video uploaded to TikTok gets one trending sound added in the app, once, and the package records the sound name and states that the TikTok copy is not the master. We judge it afterwards on TikTok views against the same video on YouTube and Instagram, completion in TikTok analytics, traffic sources (For You, sound page, search, profile), and saves/shares/comments. Why it stays a trial and not a rule: the master has one sha256 that gets verified, an in-app sound breaks that match, the sound is not recorded in the package and cannot be checked after publishing, and a trending sound sits over a voiceover. One video cannot settle it; it only tells us whether the trial is worth repeating.
+
+**Open, kept open on purpose:**
+- **Transport:** whether a video can be published from the TikTok app inside the cloud emulator. It is under test right now. No method is written and no route is proven.
+- The study's own honest gaps stay visible: no official TikTok cover spec and no grid-crop number from TikTok (3:4 and 240px are secondary sources), no published app upload size limit, 60fps in the app is undocumented, the five-hashtag cap was applied without a formal announcement, and the 4,000 caption limit dates from an August 2023 change with no current help page repeating it.
+
+**Rule until then:** nothing gets published on TikTok, and no package may be marked ready for TikTok.
+
+**What to copy into `m7d-character`:** these five facts and the open list, into the same places the YouTube and Instagram publishing rules already live (the platform list wherever platforms are enumerated, and the AI-label step wherever the publish checklist is written). Keep the open list visible there too, so no agent fills the transport in on its own.

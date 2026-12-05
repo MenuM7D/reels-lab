@@ -81,6 +81,8 @@ class Ctx:
             return 'scan'
         if parts and parts[0] in ('queue', 'published'):
             return 'package'
+        if parts and parts[0] == 'scripts':
+            return 'archive'   # scripts/ أرشيف رسمي بقرار 1 ديسمبر 2026 — ملفاته مش بتتحاكم على بوابات النهارده
         if '## 1. الموضوع والمشاهد' in s.text or s.text.lstrip().startswith('# Brief:'):
             return 'brief'
         return 'unknown'
@@ -492,11 +494,11 @@ def g_tags(c):
     line = field(c.text, 'الوسوم لكل منصة')
     if not line:
         return FAIL, 'سطر «**الوسوم لكل منصة:**» مش موجود — مطلوب سطر واحد صريح: يوتيوب: #a #b #c #Shorts — إنستجرام: #a #b #c #d #e'
-    parts = re.split(r'إنستجرام\s*:', line, maxsplit=1)
-    if len(parts) != 2:
+    segs = platform_tags(line)
+    if 'يوتيوب' not in segs or 'إنستجرام' not in segs:
         return FAIL, 'السطر لازم يفصل بين وسوم «يوتيوب:» ووسوم «إنستجرام:»'
-    yt = re.findall(r'#[\w\u0600-\u06FF_]+', parts[0])
-    ig = re.findall(r'#[\w\u0600-\u06FF_]+', parts[1])
+    yt = segs['يوتيوب']
+    ig = segs['إنستجرام']
     yt_tags = [t for t in yt if t.lower() != '#shorts']
     e = []
     if '#Shorts' not in yt:
@@ -512,6 +514,199 @@ def g_tags(c):
     if e:
         return FAIL, ' | '.join(e)
     return PASS, f'يوتيوب {len(yt_tags)} + #Shorts، إنستجرام {len(ig)}'
+
+
+TIKTOK_BANNED = ('#fyp', '#foryou', '#viral')
+BIO_PHRASES = ('الرابط في البايو', 'اللينك في البايو', 'في البايو', 'bio link')
+
+
+def platform_tags(line):
+    """أجزاء سطر الوسوم لكل منصة على حدة: {'يوتيوب': [...], 'إنستجرام': [...], 'تيك توك': [...]}
+    (الفصل بالعناوين، عشان وسوم منصة ما تتعدّش على منصة تانية)."""
+    out = {}
+    marks = list(re.finditer(r'(يوتيوب|إنستجرام|تيك توك)\s*:', line))
+    for i, m in enumerate(marks):
+        end = marks[i + 1].start() if i + 1 < len(marks) else len(line)
+        out[m.group(1)] = re.findall(r'#[\w\u0600-\u06FF_]+', line[m.end():end])
+    return out
+
+
+def tiktok_caption(c):
+    """بلوك «## كابشن تيك توك» لحد أول عنوان بعده."""
+    m = re.search(r'(?m)^#{1,4}\s*كابشن تيك توك\s*$', c.text)
+    if not m:
+        return ''
+    rest = c.text[m.end():]
+    nxt = re.search(r'(?m)^#{1,4}\s', rest)
+    return (rest[:nxt.start()] if nxt else rest).strip()
+
+
+@gate('TIKTOK-TIME', 1, 'موعد تيك توك اليومي مكتوب في الحزمة (21:00 القاهرة مبدئي)', 'docs/publishing-quality-per-platform.md §3، docs/publishing-rule.md (تيك توك)', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_time(c):
+    line = field(c.text, 'موعد تيك توك')
+    if not line:
+        return FAIL, 'سطر «**موعد تيك توك:**» مش موجود — مطلوب «21:00 القاهرة (مبدئي)»'
+    if '21:00' not in line:
+        return FAIL, f'موعد تيك توك «{line[:40]}» مش 21:00 القاهرة'
+    if 'مبدئي' not in line:
+        return FAIL, 'الموعد مش مكتوب إنه مبدئي — بيتأكد من نشاط المتابعين في TikTok Studio'
+    return PASS, '21:00 القاهرة، مبدئي'
+
+
+@gate('TIKTOK-TAGS', 1, 'وسوم تيك توك: 5 كحد أقصى ومفيش #fyp/#foryou/#viral', 'docs/hashtag-method.md (تيك توك)، docs/publishing-quality-per-platform.md §3', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_tags(c):
+    line = field(c.text, 'الوسوم لكل منصة')
+    if not line:
+        return FAIL, 'سطر «**الوسوم لكل منصة:**» مش موجود'
+    seg = platform_tags(line).get('تيك توك')
+    if seg is None:
+        return FAIL, 'جزء وسوم «تيك توك:» مش موجود في سطر الوسوم'
+    e = []
+    bad = [t for t in seg if t.lower() in TIKTOK_BANNED]
+    if bad:
+        e.append('وسوم ممنوعة على تيك توك: ' + ' '.join(bad))
+    if len(seg) > 5:
+        e.append(f'تيك توك {len(seg)} وسم — الحد 5 (السادس بيطلع نص عادي)')
+    if len(seg) < 3:
+        e.append(f'تيك توك {len(seg)} وسم — المطلوب 3 على الأقل')
+    if e:
+        return FAIL, ' | '.join(e)
+    return PASS, f'تيك توك {len(seg)} وسم'
+
+
+@gate('TIKTOK-CAPTION', 1, 'كابشن تيك توك جوّه حد التطبيق (4,000) والـAPI (2,200)، والوسوم جوّاه', 'docs/publishing-quality-per-platform.md §3 (الكابشن)', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_cap(c):
+    cap = tiktok_caption(c)
+    if not cap:
+        return FAIL, 'قسم «## كابشن تيك توك» مش موجود'
+    if re.search(r'<[^>]*>', cap):
+        return FAIL, 'الكابشن لسه فيه نص القالب (<...>) — لازم يتكتب فعلًا'
+    n = len(cap)
+    if n > 2200:
+        return FAIL, f'كابشن تيك توك {n} حرف — الحد 2,200 لأي مسار أدوات (و4,000 في التطبيق بس)، فبنكتبه في حدود 2,200 عشان يعدّي الاتنين'
+    if '#' not in cap:
+        return FAIL, 'كابشن تيك توك من غير هاشتاجات — على تيك توك الوسوم جوّه الكابشن نفسه'
+    return PASS, f'{n} حرف'
+
+
+@gate('TIKTOK-COVER', 1, 'كفر تيك توك اتراجع على قص 3:4 والمناطق الممنوعة (400px تحت، 150px يمين)', 'docs/publishing-quality-per-platform.md §3 (الكفر)', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_cover(c):
+    line = field(c.text, 'كفر تيك توك')
+    if not line:
+        return FAIL, 'سطر «**كفر تيك توك:**» مش موجود — لازم يوثّق مراجعة قص 3:4 والمناطق الممنوعة'
+    miss = []
+    if '3:4' not in line:
+        miss.append('قص البروفايل 3:4')
+    if '400' not in line:
+        miss.append('الحد 400px تحت')
+    if '150' not in line:
+        miss.append('الحد 150px يمين')
+    if miss:
+        return FAIL, 'سطر كفر تيك توك ناقص: ' + '، '.join(miss)
+    return PASS, 'قص 3:4 والمناطق الممنوعة مسجلين'
+
+
+@gate('TIKTOK-AI', 1, 'مفتاح المحتوى المولّد بالـAI على تيك توك مفعّل ومتأكد على الشاشة (More > Advanced settings، مقفول افتراضيًا)', 'docs/publishing-quality-per-platform.md §3 (التسمية)، README بند 8', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_ai(c):
+    line = field(c.text, 'علامة الـAI على تيك توك')
+    if not line:
+        return FAIL, 'سطر «**علامة الـAI على تيك توك:**» مش موجود'
+    if re.search(r'لسه|مش اتحطت|مش متأكد|مش مفعّل|مش مفعل', line):
+        return FAIL, f'السطر بيقول إن العلامة مش مفعّلة: «{line[:50]}»'
+    if not re.search(r'Advanced|إعدادات متقدمة', line):
+        return FAIL, 'مفيش مسار الخيار (More > Advanced settings، تحت «Content disclosure and ads») — الخيار مقفول افتراضيًا فلازم يتفتح كل مرة'
+    if not re.search(r'\bON\b|اتفعّل|اتفعل|مفعّل|مفعل', line):
+        return FAIL, f'مفيش إن المفتاح اتحوّل ON: «{line[:50]}»'
+    if not re.search(r'الشاشة|اتأكد|اتشافت|شوفت', line):
+        return FAIL, 'مفيش تأكيد على الشاشة — العلامة بتتشاف قبل Post، مش بتفترض'
+    return PASS, 'المفتاح ON من More > Advanced settings ومتأكد على الشاشة'
+
+
+@gate('TIKTOK-SOUND', 1, 'صوت تيك توك: الصوت اللي التطبيق حطه لوحده اتشال بـ X على شريحة الصوت قبل Next (إلا فيديو تجربة صوت الترند)', 'docs/publishing-quality-per-platform.md §3 (الصوت)', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_sound(c):
+    line = field(c.text, 'صوت تيك توك')
+    if not line:
+        return FAIL, 'سطر «**صوت تيك توك:**» مش موجود — مطلوب: الصوت التلقائي اتشال، أو إنه فيديو تجربة صوت الترند'
+    if re.search(r'لسه|مش متأكد|مش عارف|ما اتشالش|مش اتشال', line):
+        return FAIL, f'السطر مش قاطع: «{line[:60]}»'
+    removed = bool(re.search(r'اتشال|اتشالش|شيلت', line)) and bool(re.search(r'\bX\b|شريحة|chip', line))
+    trial = ('ترند' in line) and bool(re.search(r'تجربة|استثناء', line))
+    if not (removed or trial):
+        return FAIL, 'مفيش دليل إن الصوت التلقائي اتشال (X على شريحة الصوت قبل Next)، ومفيش تسجيل لصوت ترند كتجربة'
+    return (PASS, 'الصوت التلقائي اتشال بـ X على شريحة الصوت') if removed else (PASS, 'فيديو تجربة صوت ترند متسجل')
+
+
+@gate('TIKTOK-VISIBILITY', 1, 'ظهور تيك توك Everyone، ومتأكد على الشاشة مش مسكوت عنه', 'docs/publishing-quality-per-platform.md §3 (الظهور)', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_vis(c):
+    line = field(c.text, 'ظهور تيك توك')
+    if not line:
+        return FAIL, 'سطر «**ظهور تيك توك:**» مش موجود'
+    if not re.search(r'Everyone|الجميع', line):
+        return FAIL, f'الظهور مش Everyone: «{line[:50]}»'
+    if not re.search(r'الشاشة|اتأكد|اتشافت|شوفت', line):
+        return FAIL, 'مفيش تأكيد على الشاشة — الظهور بيقرأ قبل Post'
+    return PASS, 'الظهور Everyone ومتأكد على الشاشة'
+
+
+@gate('TIKTOK-CTA', 1, 'CTA تيك توك كلمة في الكومنتات، مش لينك في البايو', 'docs/publishing-quality-per-platform.md §3 (الـCTA)', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_cta(c):
+    cap = tiktok_caption(c)
+    if not cap:
+        return FAIL, 'قسم «## كابشن تيك توك» مش موجود'
+    bio = [p for p in BIO_PHRASES if p in cap]
+    if bio:
+        return FAIL, f'كابشن تيك توك فيه إحالة للبايو («{bio[0]}») — الحساب Personal ومفيش لينك قبل 1,000 متابع'
+    if not (('اكتب' in cap or 'علّق' in cap or 'قولي' in cap) and '«' in cap):
+        return FAIL, 'مفيش كلمة كومنت في كابشن تيك توك — المطلوب زي: اكتب «ميزانية» وأنا أبعتهالك'
+    return PASS, 'كلمة كومنت موجودة ومفيش إحالة للبايو'
+
+
+@gate('VOICE-SCRIPT', 1, 'السكريبت بصيغة المشروع: بلوك صوت بفواصل [long pause] وجدول beats', 'docs/production-rules-for-character-repo.md (د) — شكل السكريبت وقواعد نص الصوت', 'auto', 'pre_publish',
+      ('package', 'brief'))
+def g_voice(c):
+    """الشكل إلزامي: قسم «بلوك الصوت» بسطور مشاهد بينها [long pause]، وجدول beats بعمود المود.
+    قائمة سطور خام أو توجيه أداء أو أرقام بعلامة أو إيموجي = FAIL (أمر صاحب الحساب 5 ديسمبر 2026)."""
+    m = re.search(r'(?m)^#{1,4}\s*بلوك الصوت[^\n]*$', c.text)
+    if not m:
+        return FAIL, 'قسم «## بلوك الصوت (جاهز للـTTS)» مش موجود — السكريبت مش بصيغة المشروع'
+    rest = c.text[m.end():]
+    nxt = re.search(r'(?m)^#{1,4}\s', rest)
+    blk = rest[:nxt.start()] if nxt else rest
+    lines = [l.strip() for l in blk.splitlines() if l.strip()]
+    spoken = [l for l in lines if l != '[long pause]']
+    e = []
+    if len(spoken) < 3:
+        e.append(f'بلوك الصوت فيه {len(spoken)} سطر منطوق — ده مش سكريبت مشاهد')
+    if blk.count('[long pause]') < 2:
+        e.append('مفيش فواصل [long pause] بين المشاهد — دي علامة الشكل بتاعنا')
+    stray = [x for x in re.findall(r'\[[^\]]+\]', blk) if x != '[long pause]']
+    if stray:
+        e.append('إشارات مش مسموحة جوه بلوك الصوت: ' + ' '.join(sorted(set(stray))[:3]))
+    if re.search(r'\d', blk):
+        e.append('أرقام بعلامات جوه بلوك الصوت — الأرقام بتتكتب بالكلمات')
+    if re.search(r'[\U0001F300-\U0001FAFF\u2600-\u27BF]', blk):
+        e.append('إيموجي جوه بلوك الصوت')
+    if re.search(r'(?m)^\s*[\(\（].*[\)\）]\s*$', blk):
+        e.append('سطر توجيه أداء بين قوسين جوه بلوك الصوت')
+    if not re.search(r'(?m)^\|\s*السطر\s*\|', c.text):
+        e.append('جدول الـbeats مش موجود (الأعمدة: السطر / ملاحظة الصورة / المود)')
+    else:
+        rows = [l for l in c.text.splitlines() if l.strip().startswith('|') and 'السطر' not in l and not re.match(r'^\|[-\s|]+\|$', l.strip())]
+        if len(rows) < 3:
+            e.append(f'جدول الـbeats فيه {len(rows)} صف — لازم صف لكل مشهد (3 على الأقل)')
+        if 'المود' not in c.text:
+            e.append('جدول الـbeats من غير عمود «المود»')
+    if e:
+        return FAIL, ' | '.join(e)
+    return PASS, f'{len(spoken)} سطر مشهد، {blk.count("[long pause]")} فاصل، وجدول beats'
 
 
 VARIETY_AXES = ['الهوك', 'الفيجوال', 'المسار', 'الطول', 'CTA', 'الصيغة']
@@ -565,7 +760,7 @@ def g_words(c):
     """مراجعة معاني الكلمات = جدول سطر لكل كلمة: الكلمة | المعنى المقصود | إزاي بتتقرأ عند الجمهور المصري.
     «قسم موجود» مش دليل؛ الدليل سطر لكل كلمة (اتقفل 5 ديسمبر 2026)."""
     seg = ''
-    for head in ('مراجعة معاني الكلمات', 'معاني الكلمات'):
+    for head in ('مراجعة معاني الكلمات', 'معاني الكلمات', 'مراجعة معنى الكلمات', 'معنى الكلمات'):
         if head in c.text:
             seg = c.text.split(head, 1)[1]
             break
