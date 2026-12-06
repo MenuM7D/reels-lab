@@ -35304,6 +35304,300 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-8b74d2a8df",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "73. 15 شركة كلها ماشية بـAI: كلها خسرت",
+   "anchor": "- Concept: نتيجة تجربة MMM-Bench من Andon Labs: 15 بيزنس كل واحد بـ1000 دولار و77 ساعة من ",
+   "hash": "b46ff3329d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3186cf6ab3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "73. 15 شركة كلها ماشية بـAI: كلها خسرت",
+   "anchor": "- Fit: «الـAI مش هيعملك بيزنس» بأرقام من التجربة نفسها مش كلام، وتجربة على الشاشة من غير أ",
+   "hash": "7dab98c05b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-509cb41462",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "73. 15 شركة كلها ماشية بـAI: كلها خسرت",
+   "anchor": "- Evidence: صفحة التجربة https://andonlabs.com/evals/mmm-bench (ديسمبر 2026)، وتغطية: aich",
+   "hash": "ebfc4c859f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4b50171e3e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "73. 15 شركة كلها ماشية بـAI: كلها خسرت",
+   "anchor": "- Added: 2026-12-05 (run 20، المسح العميق). اتعادت كتابتها في البنك 6 ديسمبر بعد ما النسخة",
+   "hash": "de25d289af",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d716d72143",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "74. USE BY 2026-12-12: OpenAI نزّلت 6 أوراق رياضيات وإثبات ل",
+   "anchor": "- Concept: شرح مبسّط: OpenAI نشرت 177 صفحة في 6 أوراق، واحدة فيهم بتقول إنها بتدحض تخمين ق",
+   "hash": "b293f34238",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5a6a729bd5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "74. USE BY 2026-12-12: OpenAI نزّلت 6 أوراق رياضيات وإثبات ل",
+   "anchor": "- Fit: خبر كبير وفيه زاوية «صح/لسه متحققش»، ومش محتاج أي أداة أو فلوس.",
+   "hash": "c20e6e7626",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f66c71d0e5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "74. USE BY 2026-12-12: OpenAI نزّلت 6 أوراق رياضيات وإثبات ل",
+   "anchor": "- Evidence: https://github.com/openai/math/pull/7 (ديسمبر 2026)، وتغطية i10x وgazette 5 دي",
+   "hash": "273c524717",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ad16a513de",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "74. USE BY 2026-12-12: OpenAI نزّلت 6 أوراق رياضيات وإثبات ل",
+   "anchor": "- Added: 2026-12-05 (run 20). اتعادت كتابتها 6 ديسمبر بعد ضياع النسخة المحلية.",
+   "hash": "202eb7379b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5e0200e4f6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "75. Google Photos بقى يعمل فيديو من صورك — نجرّبه في مصر الأ",
+   "anchor": "- Concept: تجربة: نفتح Google Photos ونجرب صانع الفيديوهات الجديد (1 ديسمبر) على صور من مو",
+   "hash": "0836492fa1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9d360079cf",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "75. Google Photos بقى يعمل فيديو من صورك — نجرّبه في مصر الأ",
+   "anchor": "- Fit: أداة على موبايل كل واحد فينا، والنتيجة مرئية في ثواني.",
+   "hash": "a528ddd03f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-394500cc48",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "75. Google Photos بقى يعمل فيديو من صورك — نجرّبه في مصر الأ",
+   "anchor": "- Evidence: إعلان Google الرسمي https://blog.google/products/photos/google-photos-video-ma",
+   "hash": "0c38798c01",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b6d2dafd5c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "76. (Format) العملية كاملة في 6 خطوات مرقّمة بدل حيلة واحدة",
+   "anchor": "- Concept: تغيير في الشكل مش فكرة موضوع: الفيديو يمشي على 6 خطوات مرقّمة على الشاشة من أول",
+   "hash": "60280bdaea",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-761c55f314",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "76. (Format) العملية كاملة في 6 خطوات مرقّمة بدل حيلة واحدة",
+   "anchor": "- Fit: بيوفر على المشاهد وقت ويخلي الفيديو مرجع يرجع له.",
+   "hash": "7b56421f59",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8979209a29",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "76. (Format) العملية كاملة في 6 خطوات مرقّمة بدل حيلة واحدة",
+   "anchor": "- Evidence: khaam.hq ريل 3 نوفمبر (6 خطوات) عمل 7,405 لايك و15 ألف كومنت، مقابل 16-52 لايك",
+   "hash": "369be2f919",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-79902f3d03",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "77. Ergo: بيقولوا عليه «موديل مجاني» — إيه اللي محتاجه فعلاً",
+   "anchor": "- Concept: reality check بالأرقام: Amazon نزّلت Ergo مفتوح الأوزان 1 ديسمبر، 1.1 تريليون ب",
+   "hash": "bd1d109af1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5deb8930ce",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "77. Ergo: بيقولوا عليه «موديل مجاني» — إيه اللي محتاجه فعلاً",
+   "anchor": "- Fit: تصحيح اعتقاد + أرقام + نتيجة عملية. نفس الموضوع عند meftah.ai عمل 246.6 ألف مشاهدة ",
+   "hash": "9e52d18662",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e396b009bd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "77. Ergo: بيقولوا عليه «موديل مجاني» — إيه اللي محتاجه فعلاً",
+   "anchor": "- Evidence: https://www.aboutamazon.com/amazon-ergo (1 ديسمبر 2026)، https://maple.ai/blog",
+   "hash": "5439cfdfc4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7ee0d11afb",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "77. Ergo: بيقولوا عليه «موديل مجاني» — إيه اللي محتاجه فعلاً",
+   "anchor": "- Added: 2026-12-06 (run 21).",
+   "hash": "033ea9a40c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-40e6093a84",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 20 (2026-12-05 14:10، المسح العميق): القنوات التلاتة اتقريت واحدة واحدة. khaam.hq: ا",
+   "hash": "ce8500c8b0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8387661d59",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 21 (2026-12-06 02:10، نظرة سريعة): meftah.ai 4,805 متابع و28.7 ألف لايك، فيديو واحد ",
+   "hash": "17d8cd1d37",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9b0fd280d2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- ملاحظة 2026-12-06 02:22: الساندبوكس اتصفّر (النسخة المحلية من الريبو والمسودة وملفات فكر",
+   "hash": "f17cc7c17a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

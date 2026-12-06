@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (345)
+## belongs to task 'brief', this task is 'post_publish' (359)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -344,6 +344,20 @@ R-294681afd6 ideas/idea-bank.md: - To verify before committing: Arabic caption q
 R-3f385b63f1 ideas/idea-bank.md: - Added: 2026-12-03 (run 12).
 R-f5c62bdbdd ideas/idea-bank.md: Evidence: https://blog.google/security/new-android-security-features-dec-2026/ , https://b
 R-f7b8fff5ad ideas/idea-bank.md: - To verify before committing: Arabic caption quality (Whisper Arabic, Egyptian dialect), 
+R-3186cf6ab3 ideas/idea-bank.md: - Fit: «الـAI مش هيعملك بيزنس» بأرقام من التجربة نفسها مش كلام، وتجربة على الشاشة من غير أ
+R-509cb41462 ideas/idea-bank.md: - Evidence: صفحة التجربة https://andonlabs.com/evals/mmm-bench (ديسمبر 2026)، وتغطية: aich
+R-4b50171e3e ideas/idea-bank.md: - Added: 2026-12-05 (run 20، المسح العميق). اتعادت كتابتها في البنك 6 ديسمبر بعد ما النسخة
+R-5a6a729bd5 ideas/idea-bank.md: - Fit: خبر كبير وفيه زاوية «صح/لسه متحققش»، ومش محتاج أي أداة أو فلوس.
+R-f66c71d0e5 ideas/idea-bank.md: - Evidence: https://github.com/openai/math/pull/7 (ديسمبر 2026)، وتغطية i10x وgazette 5 دي
+R-ad16a513de ideas/idea-bank.md: - Added: 2026-12-05 (run 20). اتعادت كتابتها 6 ديسمبر بعد ضياع النسخة المحلية.
+R-9d360079cf ideas/idea-bank.md: - Fit: أداة على موبايل كل واحد فينا، والنتيجة مرئية في ثواني.
+R-394500cc48 ideas/idea-bank.md: - Evidence: إعلان Google الرسمي https://blog.google/products/photos/google-photos-video-ma
+R-b6d2dafd5c ideas/idea-bank.md: - Concept: تغيير في الشكل مش فكرة موضوع: الفيديو يمشي على 6 خطوات مرقّمة على الشاشة من أول
+R-761c55f314 ideas/idea-bank.md: - Fit: بيوفر على المشاهد وقت ويخلي الفيديو مرجع يرجع له.
+R-8979209a29 ideas/idea-bank.md: - Evidence: khaam.hq ريل 3 نوفمبر (6 خطوات) عمل 7,405 لايك و15 ألف كومنت، مقابل 16-52 لايك
+R-e396b009bd ideas/idea-bank.md: - Evidence: https://www.aboutamazon.com/amazon-ergo (1 ديسمبر 2026)، https://maple.ai/blog
+R-7ee0d11afb ideas/idea-bank.md: - Added: 2026-12-06 (run 21).
+R-9b0fd280d2 ideas/idea-bank.md: - ملاحظة 2026-12-06 02:22: الساندبوكس اتصفّر (النسخة المحلية من الريبو والمسودة وملفات فكر
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
