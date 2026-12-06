@@ -5,13 +5,17 @@
 
 **الغرض:** أي agent أو أي حد يفتح المشروع يعرف في ثانية إيه اللي نزل، إمتى، وفين. من غير ما يدوّر في واتساب أو في الـgit log.
 
-| # | الفيديو | الحزمة | تاريخ النشر (EET) | يوتيوب | إنستجرام |
+| # | الفيديو | الحزمة | تاريخ النشر (EET) | يوتيوب | إنستجرام | تيك توك |
 |---|---|---|---|---|---|
-| 1 | «4 جمل للـAI قبل ما يكتبلك كود» (ai-four) | `published/ai-four-4-lines.md` | 2026-12-01 01:24 (يوتيوب، من فيد القناة) | https://youtube.com/shorts/3gxksxs_Dvs | https://www.instagram.com/mesh3arf.official/reel/DgYkeelTUj2/ |
-| 2 | «توقعت إن الـAI هيخلص شغلي» (ai-day1) | `published/ai-day1.md` | 2026-12-01 21:01 | https://youtube.com/shorts/mIfeu8iWiQY | https://www.instagram.com/mesh3arf.official/reel/Dgari9OTaLH/ |
-| 3 | «Veo 3.1 هيتشال يوم 5 ديسمبر» (veo_retire) | `published/veo_retire.md` | 2026-12-03 00:29 | https://youtube.com/shorts/4TcAqrWGuoo | https://www.instagram.com/mesh3arf.official/reel/DgdoEVaT-nZ/ |
-| 4 | «الـAI معزول عن شغلك — الحل MCP» (mcp-hub) | `published/mcp-hub.md` | 2026-12-03 21:03 | https://youtube.com/shorts/HgJIDm-mecc | https://www.instagram.com/mesh3arf.official/reel/Dgf0v1LTHnL/ |
-| 5 | «5 مهارات لـClaude Code» (claude-5-skills) | `published/claude-5-skills.md` | 2026-12-05 01:08 (يوتيوب، من فيد القناة) | https://youtube.com/shorts/oEF000OfS1I | https://www.instagram.com/reel/Dgi4UohTosb/ |
+| 1 | «4 جمل للـAI قبل ما يكتبلك كود» (ai-four) | `published/ai-four-4-lines.md` | 2026-12-01 01:24 (يوتيوب، من فيد القناة) | https://youtube.com/shorts/3gxksxs_Dvs | https://www.instagram.com/mesh3arf.official/reel/DgYkeelTUj2/ | — |
+| 2 | «توقعت إن الـAI هيخلص شغلي» (ai-day1) | `published/ai-day1.md` | 2026-12-01 21:01 | https://youtube.com/shorts/mIfeu8iWiQY | https://www.instagram.com/mesh3arf.official/reel/Dgari9OTaLH/ | — |
+| 3 | «Veo 3.1 هيتشال يوم 5 ديسمبر» (veo_retire) | `published/veo_retire.md` | 2026-12-03 00:29 | https://youtube.com/shorts/4TcAqrWGuoo | https://www.instagram.com/mesh3arf.official/reel/DgdoEVaT-nZ/ | — |
+| 4 | «الـAI معزول عن شغلك — الحل MCP» (mcp-hub) | `published/mcp-hub.md` | 2026-12-03 21:03 | https://youtube.com/shorts/HgJIDm-mecc | https://www.instagram.com/mesh3arf.official/reel/Dgf0v1LTHnL/ | — |
+| 5 | «5 مهارات لـClaude Code» (claude-5-skills) | `published/claude-5-skills.md` | 2026-12-05 01:08 (يوتيوب، من فيد القناة) | https://youtube.com/shorts/oEF000OfS1I | https://www.instagram.com/reel/Dgi4UohTosb/ | — |
+
+**تيك توك:** اتضاف كمنصة نشر رسمية 5 ديسمبر 2026 باسم `@mesh3arf.official`، ومفيش عليه أي نشر لحد دلوقتي — عشان كده العمود فاضي «—». أول بوست عليه بيتسجل هنا بلينكه زي باقي المنصات. قواعده مكتوبة (`docs/publishing-rule.md`، و`docs/publishing-quality-per-platform.md` قسم 3)، والمسار اتثبت من المحاكي السحابي لحد زرار Post يوم 5 ديسمبر 2026.
+
+**مفتوح على الحساب:** فيه **مسودة تجريبية من غير كابشن** على تيك توك من تجربة المسار — **تتشال في أول جلسة نشر حقيقية** قبل رفع أي فيديو (قرار 5 ديسمبر 2026، عن طريق Main).
 
 ## اللينكات القديمة اللي بقت ميتة (والنسخ الحيّة بدالها)
 

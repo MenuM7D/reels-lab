@@ -1,19 +1,19 @@
 {
- "when": "2026-12-05 07:05:36",
+ "when": "2026-12-06 02:25:33",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "5d0b6ff084d9",
+ "index_sha": "49f3d9af73b8",
  "relevant": 61,
- "always_on": 976,
+ "always_on": 1260,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 75,
-  "history / superseded text with no rule left in it": 11,
-  "belongs to task 'brief', this task is 'scan'": 282,
-  "belongs to task 'post_publish', this task is 'scan'": 27,
-  "belongs to task 'package', this task is 'scan'": 211,
-  "belongs to task 'stats', this task is 'scan'": 79
+  "history / superseded text with no rule left in it": 12,
+  "belongs to task 'brief', this task is 'scan'": 359,
+  "belongs to task 'post_publish', this task is 'scan'": 35,
+  "belongs to task 'package', this task is 'scan'": 257,
+  "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "77325249f725",
- "declaration": "مهمة scan لـreels-lab يوم 5 ديسمبر 2026: قريت القواعد، والمجموعات المستبعدة فوق مش محتاجة للمهمة دي."
+ "relevant_set": "cee2a2bd3b4b",
+ "declaration": "قرأت القواعد اللي تخص المهمة دي (فهرس القواعد الحالي) وطبقتها على الوحدة"
 }

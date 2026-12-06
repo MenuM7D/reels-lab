@@ -1,7 +1,7 @@
 {
- "when": "2026-12-05 06:48:26",
- "bank_sha": "61f1e98ef1cb",
- "total": 15,
+ "when": "2026-12-05 15:33:55",
+ "bank_sha": "f2acae1da3f2",
+ "total": 29,
  "misses": [],
  "pass": true,
  "note": "attestation: answers were given without opening the rule files; a miss blocks until re-read + retake"

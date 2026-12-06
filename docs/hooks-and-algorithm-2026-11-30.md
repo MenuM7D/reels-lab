@@ -178,7 +178,7 @@
 
 كل سكريبت: 6 أو 7 مشاهد، سطر صوت واحد لكل مشهد، ملاحظة بصرية قصيرة، موود، عنوان يوتيوب، كابشن لكل منصة، وفرضية برقم قرار.
 
-**إعدادات الصوت (ElevenLabs):** صوت Haytham - Energetic, Warm and Cheerful، الموديل الافتراضي v4، Stability 0.40، Similarity 0.75، من غير Speed أو Style، وفاصل المشاهد `[long pause]`. لو الموديل v2: Speed 1.0، Stability 0.40، Similarity 0.75، Style 0.29، Speaker boost ON، والفاصل `<break time="0.8s" />`.
+**إعدادات الصوت (ElevenLabs):** صوت Haytham - Energetic, Warm and Cheerful، الموديل الافتراضي v4، Stability 0.40، Similarity 0.75، من غير Speed أو Style، وفاصل المشاهد `[long pause]` — وده **تاج تنسيق في v3 مش كلام بيتقال**، فبيتفضل في النص وممنوع يتشال قبل التحويل. لو الموديل v2: Speed 1.0، Stability 0.40، Similarity 0.75، Style 0.29، Speaker boost ON، والفاصل `<break time="0.8s" />`.
 
 **ملاحظات تسليم:** النص في كل ملف نظيف من غير تعليمات أو أقواس أو إيموجي. المصطلحات التقنية بالإنجليزي (AI, ChatGPT, Gemini, prompt, inflation). الأرقام مكتوبة بالحروف. لو الأداة نطقت كلمة غلط، تتشكّل أو تتكتب صوتيًا في نسخة التوليد بس.
 

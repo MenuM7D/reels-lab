@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-1747 rows: gate 3, quiz 5, triage 1739; prose_allow 131
+2284 rows: gate 3, quiz 6, triage 2275; prose_allow 141
 
 
 ## OWNERSHIP.md
@@ -354,7 +354,7 @@
 | R-da25812b50 | 2. بعد النشر (من موبايل حقيقي، على المنصتين) | 4. **الكفر المخصص اترفع فعلًا وظاهر صح:** يوتيوب من Studio على الديسكتوب بعد الرفع (ثامبني | triage (POST-PUBLISH-CHECKS) |
 | R-5be32dd73f | 2. بعد النشر (من موبايل حقيقي، على المنصتين) | 5. **يوتيوب:** يعرض نسخة منخفضة الأول والـHD بييجي بعدين (مساعدة يوتيوب، بحسب تغطية vecosy | triage (POST-PUBLISH-CHECKS) |
 | R-66565e284b | 2. بعد النشر (من موبايل حقيقي، على المنصتين) | 6. **إنستجرام:** نتأكد إن الرفع كان بخيار Upload at highest quality (المصدر: vidova.ai). | triage (POST-PUBLISH-CHECKS) |
-| R-98ac739c9f | 2. بعد النشر (من موبايل حقيقي، على المنصتين) | 7. أي مشكلة بتتسجل في ملف بيانات الفيديو. | triage (POST-PUBLISH-CHECKS) |
+| R-98ac739c9f | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | 9. أي مشكلة بتتسجل في ملف بيانات الفيديو. | triage (POST-PUBLISH-CHECKS) |
 | R-6b8bb7a745 | 3. سجل | - **ai_four:** اتصدّر بحوالي **0.98 Mbps** (1080×1920، 60 fps، H.264 High، وسم لون bt470bg | triage (POST-PUBLISH-CHECKS) |
 | R-ca7ab2d28e | 4. السبب الجذري المؤكد لمشكلة ai_four (1 ديسمبر 2026، من Mai | - **إنستجرام:** رافع الويب اختار افتراضيًا قص 1:1، فاتخزن الفيديو 720×720 بدل رأسي. **الحل | triage (POST-PUBLISH-CHECKS) |
 | R-e212118447 | 4. السبب الجذري المؤكد لمشكلة ai_four (1 ديسمبر 2026، من Mai | - **يوتيوب:** المعالجة كانت سليمة. النعومة جت من التصدير بحوالي 1 Mbps. | triage (POST-PUBLISH-CHECKS) |
@@ -755,7 +755,7 @@
 | R-a40749db5e | ب) قواعد لكل فيديو (من docs/content-strategy.md) | 4. نهاية بسؤال أو مفاجأة تخلّي الناس تعلّق. | triage () |
 | R-2ed5723309 | ب) قواعد لكل فيديو (من docs/content-strategy.md) | 5. ماستر واحد نضيف، وكابشن مختلف لكل منصة. | triage () |
 | R-7ea6ece7e4 | ج) سكريبت: ما كان مكتوب في README (قواعد الشغل) | - أي سكريبت جديد يتحط في `scripts/` بترقيم متسلسل، وفيه: الهوك، المشاهد بالثواني، الكلام،  | triage () |
-| R-c45c82ce5e | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - بلوك صوت عربي نضيف جاهز للـTTS: سطر واحد لكل مشهد، و`[long pause]` بين المشاهد. | triage () |
+| R-c45c82ce5e | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | [long pause] | triage () |
 | R-5453202b6d | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - بعده جدول الـbeats (السطر / ملاحظة الصورة / المود)، وبعدها الكابشن لكل منصة، والمصادر، و | triage () |
 | R-c44b8fed63 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - جملة اليوزر الثابتة «مش عارف؟ تعالى نعرّفك في ثواني.» **كليب منفصل ومابتدخلش نص الصوت أب | triage () |
 | R-8a1e8c665e | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - المصطلحات التقنية بتفضل لاتينية في نص الصوت (AI، ChatGPT، prompt، index، select)، والأرق | triage () |
@@ -827,7 +827,7 @@
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
 | R-f98543da6c | قاعدة النشر: موافقة قبل كل بوست | **المصدر:** تعليمات صاحب الحساب، 30 نوفمبر 2026 (واتساب، 16:04)، وتعديل 16:07 على بند عدم  | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
-| R-8830ee796c | قاعدة النشر: موافقة قبل كل بوست | **تنطبق على:** كل نشر على يوتيوب وإنستجرام في مشروع السوشيال ميديا. | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
+| R-8830ee796c | قاعدة النشر: موافقة قبل كل بوست | **تنطبق على:** كل نشر على يوتيوب وإنستجرام وتيك توك في مشروع السوشيال ميديا. | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
 | R-3202042167 | القاعدة | 1. **النشر مش تلقائي بالكامل.** قبل كل موعد نشر مجدول، بساعة تقريبًا، بنسأل صاحب الحساب: « | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
 | R-85742e4903 | القاعدة | 2. **لو مردش، بنفكّره — مش مرة واحدة.** قبل الموعد بنبعت **تذكيرات متباعدة**: سؤال أول عند | quiz:R2 |
 | R-70a18f589a | القاعدة | 3. **لو لسه مردش وقت الموعد: بنفحص الفيديو الأول، وبعدين ننشر.** الشرطين لازم يتحققوا قبل  | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
@@ -841,7 +841,7 @@
 | R-57de38398a | حزمة النشر الكاملة (خطوة ثابتة) | 2. **نص الفريم الأول** — اللي بيظهر في أول 0.15 ثانية جوه الفيديو نفسه. | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
 | R-8c512ba725 | حزمة النشر الكاملة (خطوة ثابتة) | 3. **عنوان يوتيوب** + بديلين. | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
 | R-2cee425d48 | حزمة النشر الكاملة (خطوة ثابتة) | 4. **وصف يوتيوب** (فيه المصادر لو الفيديو فيه ادعاءات). | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
-| R-c60d08ec61 | حزمة النشر الكاملة (خطوة ثابتة) | 5. **كابشن إنستجرام** (أول سطرين هما الهوك، وفي آخره طلب واضح: احفظ / ابعت). | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
+| R-c60d08ec61 | حزمة النشر الكاملة (خطوة ثابتة) | 5. **كابشن إنستجرام** (أول سطرين هما الهوك، وفي آخره طلب واضح: احفظ / ابعت) — **ومقسوم سطو | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
 | R-24abef7f07 | حزمة النشر الكاملة (خطوة ثابتة) | 6. **الوسوم** لكل منصة. | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
 | R-0aa2ebaa51 | حزمة النشر الكاملة (خطوة ثابتة) | 7. **تعليق مثبّت** مقترح (سؤال بيحرّك الكومنتات). | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
 | R-9f7d3f5658 | حزمة النشر الكاملة (خطوة ثابتة) | 8. **مراجعة معاني الكلمات** — كل كلمة أو مصطلح في الفيديو أو الغلاف أو العنوان أو الكابشن  | triage (COVER-TWO, FIRST-FRAME, YT-TITLE, YT-DESC, IG-CAPTION, HASHTAGS) |
@@ -1079,7 +1079,7 @@
 | R-87f393d7ff | 2. ملف البيانات (شكل موحد) | # فيديو — <العنوان> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-198348f44a | 2. ملف البيانات (شكل موحد) | **الحالة:** جاهز / مجدول / منشور / متأجل | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-95c9a00fb4 | 2. ملف البيانات (شكل موحد) | **الملف:** queue/<slug>.mp4 — 1080×1920، 60fps، <المدة> ثانية، <الحجم> ميجا، sha256 <هاش> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
-| R-f6a53a6b38 | 2. ملف البيانات (شكل موحد) | **المنصات:** يوتيوب (Shorts) + إنستجرام (Reels) | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
+| R-f6a53a6b38 | 2. ملف البيانات (شكل موحد) | **المنصات:** يوتيوب (Shorts) + إنستجرام (Reels) + تيك توك (@mesh3arf.official، 9:16 — قواع | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-ec208b243a | 2. ملف البيانات (شكل موحد) | **الموعد المقترح:** <اليوم> <التاريخ> <الوقت> بتوقيت القاهرة (مؤكد / مش مؤكد) | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-71e91edc52 | 2. ملف البيانات (شكل موحد) | **السكريبت:** scripts/<ملف السكريبت>.md | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-f00c8f85f8 | 2. ملف البيانات (شكل موحد) | **تقييم صاحب الحساب:** <x>/10 (تاريخ) — أو «لسه» — التفاصيل في `docs/video-ratings.md` | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
@@ -1093,7 +1093,7 @@
 | R-af4e955d12 | 2. ملف البيانات (شكل موحد) | ## الفريم الأول / الغلاف | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-8f5781e9ef | 2. ملف البيانات (شكل موحد) | <وصف> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-8eb4448574 | 2. ملف البيانات (شكل موحد) | ## كابشن إنستجرام | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
-| R-cbc3f9e826 | 2. ملف البيانات (شكل موحد) | <نص جاهز للنسخ> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
+| R-cbc3f9e826 | 2. ملف البيانات (شكل موحد) | <نص جاهز للنسخ + المصادر> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-8ba22507df | 2. ملف البيانات (شكل موحد) | ## كابشن يوتيوب (الوصف) | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-f6099b7645 | 2. ملف البيانات (شكل موحد) | <نص جاهز للنسخ + المصادر> | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
 | R-377068f5df | 2. ملف البيانات (شكل موحد) | ## الوسوم (نظام الخانات — `docs/hashtag-method.md` قسم 1.5) | triage (UNIT-TYPE, STATUS-FIELD, FILE-FACTS, RATING, PACKAGE-STATE, MEASURE-HYPOTHESIS) |
@@ -1506,7 +1506,7 @@
 | R-62ce5d773c | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | **القاعدة:** كل فيديو اتنشر لازم يكون له سطر هنا **وحزمة في `published/`**. الاتنين بيتفحص | triage () |
 | R-7afe47128d | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | (`tools/repo_check.py`): سطر في السجل من غير حزمة = FAIL، وحزمة في `published/` مش في السج | triage () |
 | R-458e5d5cbd | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | **الغرض:** أي agent أو أي حد يفتح المشروع يعرف في ثانية إيه اللي نزل، إمتى، وفين. من غير م | triage () |
-| R-369555b0c5 | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | / # / الفيديو / الحزمة / تاريخ النشر (EET) / يوتيوب / إنستجرام / | triage () |
+| R-369555b0c5 | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | / # / الفيديو / الحزمة / تاريخ النشر (EET) / يوتيوب / إنستجرام / تيك توك / | triage () |
 | R-b3a82a6ecf | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | / 1 / «4 جمل للـAI قبل ما يكتبلك كود» (ai-four) / `published/ai-four-4-lines.md` / 2026-12 | triage () |
 | R-a6982a4aa5 | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | / 2 / «توقعت إن الـAI هيخلص شغلي» (ai-day1) / `published/ai-day1.md` / 2026-12-01 21:01 /  | triage () |
 | R-a506e9cfd6 | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | / 3 / «Veo 3.1 هيتشال يوم 5 ديسمبر» (veo_retire) / `published/veo_retire.md` / 2026-12-03  | triage () |
@@ -2059,3 +2059,825 @@
 | R-a252195bc0 | 63. 4 جمل تقولها للـAI قبل ما تطلب منه خطة أو ميزانية | - Concept: تكرار الفورمات الأعلى تقييمًا على مجال جديد: 4 جمل تتنقل (الميزانية بالجنيه، عد | triage () |
 | R-caab4c9445 | 63. 4 جمل تقولها للـAI قبل ما تطلب منه خطة أو ميزانية | - Fit: نفس الفورمات اللي جاب أعلى حفظ (ai-four: 19 حفظ على إنستجرام)، ومفيد النهاردة. | triage () |
 | R-b5396c15f6 | 63. 4 جمل تقولها للـAI قبل ما تطلب منه خطة أو ميزانية | - Evidence: أرقامنا في `docs/video-stats.md` (ai-four هو أعلى ريل عندنا: 1,209 مشاهدة و19  | triage () |
+| R-df06e318bc | 64. صوّر العيب اللي في الجهاز وخلي الـAI يدور عليه: هيخترع ع | - Concept: test: نصوّر جهاز بايظ ونطلب من Gemini يحدد العيب ويحط سهم، ونوري إنه بيرسم عيب  | triage () |
+| R-f70058e23e | 64. صوّر العيب اللي في الجهاز وخلي الـAI يدور عليه: هيخترع ع | - Fit: AI fail بنتيجة مرئية + درس يتنقل. | triage () |
+| R-5aae569d80 | 64. صوّر العيب اللي في الجهاز وخلي الـAI يدور عليه: هيخترع ع | - Evidence: TechRadar 2 ديسمبر 2026، حالة على Reddit بماكينة نشافة: https://www.techradar. | triage () |
+| R-0a8209fdeb | 64. صوّر العيب اللي في الجهاز وخلي الـAI يدور عليه: هيخترع ع | - Added: 2026-12-05 (run 19، مسح 08:10). | triage () |
+| R-294783cd7d | 65. 50 أداة AI بتشتغل على جهازك من غير ما ترفع ملف | - Concept: test: offlaneai.com في المتصفح — إزالة خلفية وتصغير فيديو على كرت شاشة الجهاز،  | triage () |
+| R-a430220822 | 65. 50 أداة AI بتشتغل على جهازك من غير ما ترفع ملف | - Fit: خصوصية + توفير نت، مجاني ومن غير حساب. | triage () |
+| R-f30a481a18 | 65. 50 أداة AI بتشتغل على جهازك من غير ما ترفع ملف | - Evidence: Show HN 4 ديسمبر 2026 (31 نقطة)، 50 أداة، تحميل موديل مرة واحدة، مش كل الأدوات | triage () |
+| R-4393cd7738 | 65. 50 أداة AI بتشتغل على جهازك من غير ما ترفع ملف | - Added: 2026-12-05 (run 19). | triage () |
+| R-c8c5adf393 | 66. سؤال واحد محدش سأله ليك: كل AI بيبان على حقيقته | - Concept: comparison: «اديني سؤال محدش سألك عليه» على Gemini وChatGPT وClaude، ومقارنة مي | triage () |
+| R-53833c098d | 66. سؤال واحد محدش سأله ليك: كل AI بيبان على حقيقته | - Fit: خفيف، مقارنة، وبيدفع تعليقات. | triage () |
+| R-b40594fdf7 | 66. سؤال واحد محدش سأله ليك: كل AI بيبان على حقيقته | - Evidence: TechRadar 4 ديسمبر 2026: https://www.techradar.com/ai-platforms-assistants/i-f | triage () |
+| R-de582c09a1 | بنك الأفكار | **الأرقام:** البنك ده هو المكان الوحيد اللي بيتحدد فيه رقم الفكرة. أي ملف تاني (زي المسودة | triage () |
+| R-2f92c0cc1e | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Verified today from the real repo (https://github.com/Jakeschincariol/youtube-agent-skil | triage () |
+| R-ab76c654d7 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - What it is (README): eleven Claude skills for running a YouTube channel. Free, MIT, "no  | triage () |
+| R-608efa1d7c | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Install (README): paste the repo link into Claude Code and ask it to install; or git clo | triage () |
+| R-6f035fa75b | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Needs: Claude Code for the full version (paid Claude plan, obvious, no script time). Git | triage () |
+| R-1ae005a4e2 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Honest note worth keeping (from the README itself, non-obvious): hookscore is a heuristi | triage () |
+| R-b2d42f9585 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Our angle (own identity, explainer only; we explain from the README, we do not claim we  | triage () |
+| R-9c4e172cc9 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Hook (frame 1, mascot on screen): "في أداة مجانية بتقولك إن بداية فيديوك ضعيفة، قبل ما ت | triage () |
+| R-629a3b2843 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Structure, about 37 s (outline, not a final script; Egyptian Arabic with English tech wo | triage () |
+| R-52576fdcba | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | 1. 0-3 s hook (above), mascot in frame one. | triage () |
+| R-00f84bbbc7 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | 2. 3-6 s fixed intro: "مش عارف؟ تعالى نعرفك في ثواني." | triage () |
+| R-492a45b8ab | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | 3. 6-12 s what it is: "اسمها youtube-agent-skill: ١١ skill مجانية لـ Claude تساعدك تشتغل ع | triage () |
+| R-0431ca4981 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | 4. 12-19 s hook scoring: "تديها فكرتك، تكتب لك ٥ بدايات من ٢١ صيغة، وتحط لكل واحدة درجة."  | triage () |
+| R-4c55adfc71 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | 5. 19-25 s retention: "وتديها ملف الـ retention من يوتيوب، تقولك في أنهي ثانية الناس مشيت، | triage () |
+| R-fd61ecef6b | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | 6. 25-30 s Shorts: "وتدوّر جوه فيديوك الطويل على الشورتس المخبية، وتكتب لكل واحد أول جملة  | triage () |
+| R-d875cc3275 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | 7. 30-34 s the one caveat (hook score is a guide, from the README): "الدرجة بتقولك راجع، م | triage () |
+| R-f8201a940f | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | 8. 34-37 s fixed outro: "كده بقيت عارف، تابعنا عشان تفضل عارف." | triage () |
+| R-cab5ee8b10 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Real screenshots needed (named things only): the repo header and the commands table from | triage () |
+| R-0574039378 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Open choices for him (do not block the plan): the comment-word CTA (idea 48 needs a real | triage () |
+| R-ba826aca30 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Risks: scores shown must stay clearly illustrative; do not say "we tried it" and do not  | triage () |
+| R-0abca87c7c | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Rank: 1 (user-chosen next video). | triage () |
+| R-bf15960e6a | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Added: 2026-12-04, plan written 14:25. Status: NEXT, plan APPROVED by user 2026-12-04 14 | triage () |
+| R-b1f97b82e4 | 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Clau | - Provenance: اتنقلت من الملف المسودة mesh3arf-ideas-scripts.md (ملف مسودة برة الريبو) يوم | triage () |
+| R-c355cb8a3b | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - Reference studied: the 38 s video the user sent on 2026-12-04 14:13 (576x1024, Arabic ca | triage () |
+| R-78246ea48f | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - Is it real? The parts exist separately. Claude Code can write a static site (needs a pai | triage () |
+| R-6cff6c654c | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - Egypt/free-tier verdict: NOT fully free. Claude Code needs a paid plan (check whether th | triage () |
+| R-2b00d21eb2 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - Ethics/legal: unsolicited cold email to real businesses is the risky part. Egypt's Perso | triage () |
+| R-def58591f0 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - REVISED 2026-12-04 14:16 (user answer, relayed by parent): pure EXPLAINER. We do not own | triage () |
+| R-9302d20937 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - REBUILT 2026-12-04 14:20 (user feedback relayed 14:18): build around what the reference  | triage () |
+| R-784b805657 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - Our angle: "إزاي ال AI يبيع لك موقع قبل ما تطلبه؟" the trick is the ORDER: build first,  | triage () |
+| R-d83f6104e4 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - Hook (frame 1, mascot on screen): "بدل ما تقول لصاحب المحل 'ممكن أعملك موقع'، يبعتله الم | triage () |
+| R-4cca1e21e0 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - Structure, about 35 s (outline, not a final script; Egyptian Arabic, English tech words; | triage () |
+| R-f3bcba2f34 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | 1. 0-3 s hook (above). Mascot in frame one. | triage () |
+| R-39662134a6 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | 3. 6-12 s step 1, find: "بيدوّر على محلات في Google Maps، ويشوف مين موقعه قديم." Visual: o | triage () |
+| R-7dab9ad19c | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | 4. 12-18 s step 2, build: "ولكل واحد منهم يبني موقع جديد، بتصميم أحسن، وينشره على لينك." V | triage () |
+| R-3524a04671 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | 5. 18-24 s step 3, reach out: "وبعدين يبعتله إيميل فيه اللينك، فصاحب المحل يشوف موقعه الجد | triage () |
+| R-22b9eda430 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | 6. 24-30 s step 4, the loop: "ولو عجبه، يملا فورم التواصل ويوصل لإيميله، كأنه موقعه من زما | triage () |
+| R-4ca3732b62 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | 7. 30-34 s (removed: no "we have not tried it" line, user 2026-12-04 14:19) extend step 4  | triage () |
+| R-8b8e444caa | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - Assets: mascot art; 4 illustrations of ours (map with pins, old to new site, email with  | triage () |
+| R-1986c66ca3 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - STATUS: SUSPENDED (user 2026-12-04 14:21), kept in Pending; idea 67 is executed first. S | triage () |
+| R-5f9fbd4c53 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - Open questions still pending with him: the comment-word CTA (idea 48, needs a real freeb | triage () |
+| R-0b254a7fd7 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - Risks: implying results (the one honest line covers it), copying the reference (we use t | triage () |
+| R-7b5f53c4c6 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - Rank: high (the user asked for it), time-sensitive as the same topic is already on TikTo | triage () |
+| R-17f16fc800 | 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبني | - Added: 2026-12-04 (on user request relayed 14:13), plan rebuilt 14:20 around the flow, e | triage () |
+| R-7fa5769b8b | 69. USE BY 2026-12-19: صوتك بيتكلم جملة مصري من تسجيل 5 ثوان | - Concept: demo/test: نسجّل 5-10 ثواني بصوت واحد (صوتنا أو صوت مصرح به)، نكتب جملة، ونسمع  | triage () |
+| R-89ff4afccb | 69. USE BY 2026-12-19: صوتك بيتكلم جملة مصري من تسجيل 5 ثوان | - Fit: demo صوتي مناسب لصناع المحتوى، متصل بـ Meftah-style content لكنه بزاوية أداة مجانية | triage () |
+| R-351722a0cb | 69. USE BY 2026-12-19: صوتك بيتكلم جملة مصري من تسجيل 5 ثوان | - Evidence: index-tts/index-tts repo: 25,398 stars, 2,967 forks (fetched 2026-12-05, https | triage () |
+| R-a08c797d28 | 69. USE BY 2026-12-19: صوتك بيتكلم جملة مصري من تسجيل 5 ثوان | - NOT READY: the Arabic claim comes from one blog, and Egyptian dialect quality is unverif | triage () |
+| R-8b5332fb58 | 69. USE BY 2026-12-19: صوتك بيتكلم جملة مصري من تسجيل 5 ثوان | - Added: 2026-12-05 (run 18). | triage () |
+| R-484835a643 | 70. USE BY 2026-12-17: ارسم دايرة على الصورة وغيّر حاجة واحد | - Concept: demo قبل/بعد: صورة واحدة، نرسم قناع على جزء (لون قميص، لافتة، الجو)، ونكتب التغ | triage () |
+| R-e4136d54be | 70. USE BY 2026-12-17: ارسم دايرة على الصورة وغيّر حاجة واحد | - Fit: نتيجة مرئية بدون شرح تقني، تعديل الصور مشكلة معروفة. | triage () |
+| R-a9e48d02b8 | 70. USE BY 2026-12-17: ارسم دايرة على الصورة وغيّر حاجة واحد | - Evidence: Black Forest Labs announced FLUX 3.1 Image on Dec 3 2026 (mask editing, up to  | triage () |
+| R-c36f5023e4 | 70. USE BY 2026-12-17: ارسم دايرة على الصورة وغيّر حاجة واحد | - NOT READY: it looks pay-per-image with no free tier named, and I did not check the BFL p | triage () |
+| R-588e4ca93b | 71. USE BY 2026-12-19: متنزّلش skill من أي لينك: الـ plugin  | - Concept: warning/explainer. Hook is the warning, not the command: Claude Code (v2.1.337, | triage () |
+| R-8f164aa5e4 | 71. USE BY 2026-12-19: متنزّلش skill من أي لينك: الـ plugin  | - Fit: protects the audience, a "wait before you click" angle that cuts through the instal | triage () |
+| R-82c8d1a377 | 71. USE BY 2026-12-19: متنزّلش skill من أي لينك: الـ plugin  | - Evidence: Claude Code 2.1.337 released Dec 4 2026 adds /plugin install from a git addres | triage () |
+| R-014c95b90b | 71. USE BY 2026-12-19: متنزّلش skill من أي لينك: الـ plugin  | - Paid flag: Claude Code needs a paid Claude plan (the free claude.ai tier does not includ | triage () |
+| R-ef3f8499c0 | 71. USE BY 2026-12-19: متنزّلش skill من أي لينك: الـ plugin  | - Source path: Claude skills research run, relayed by parent 2026-12-05 05:26. Added: 2026 | triage () |
+| R-fbad26e7f2 | 72. autoclip: بديل OpusClip مفتوح المصدر بيقص الفيديو الطويل | - Concept: test/demo: نشوف هل بيشتغل من غير اشتراك، وهل الكابشن العربي مقبول، على فيديو طو | triage () |
+| R-601afe06a5 | 72. autoclip: بديل OpusClip مفتوح المصدر بيقص الفيديو الطويل | - Fit: مناسب لصناع Shorts، ونتيجته مرئية (كليب بكابشن وغلاف ونص بوست). | triage () |
+| R-b7df4a6b9e | 72. autoclip: بديل OpusClip مفتوح المصدر بيقص الفيديو الطويل | - Evidence: zhouxiaoka/autoclip, MIT, 22,123 stars and 3,073 forks (fetched 2026-12-05, ht | triage () |
+| R-42aec6ab76 | 72. autoclip: بديل OpusClip مفتوح المصدر بيقص الفيديو الطويل | - Facts to keep honest: clip picking needs an LLM, either your own API key or a local mode | triage () |
+| R-cf90e20cff | 72. autoclip: بديل OpusClip مفتوح المصدر بيقص الفيديو الطويل | - To verify before committing: Arabic caption quality (Whisper Arabic, Egyptian dialect),  | triage () |
+
+## docs/hashtag-method.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-814461235f | تيك توك (مفتوح — 5 ديسمبر 2026) | تيك توك بقى منصة نشر رسمية، بس **مجموعة هاشتاجاته لسه مش متعرفة** وبتتكتب هنا لما دراسة تي | triage (HASHTAGS) |
+
+## docs/publication-register.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-a16b8af1fe | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | **تيك توك:** اتضاف كمنصة نشر رسمية 5 ديسمبر 2026 باسم `@mesh3arf.official`، ومفيش عليه أي  | triage () |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-7953ac9c5e | 3. تيك توك — مفتوح، الدراسة شغالة (5 ديسمبر 2026) | تيك توك بقى منصة نشر رسمية للمشروع، وقواعده التفصيلية **لسه مش مكتوبة** وبتتكتب هنا زي ما  | triage () |
+| R-f39386ed33 | 3. تيك توك — مفتوح، الدراسة شغالة (5 ديسمبر 2026) | **المحسوم دلوقتي:** | triage () |
+| R-6523128cf6 | 3. تيك توك — مفتوح، الدراسة شغالة (5 ديسمبر 2026) | - **الحساب:** `@mesh3arf.official`. | triage () |
+| R-f8736727f3 | 3. تيك توك — مفتوح، الدراسة شغالة (5 ديسمبر 2026) | - **الشكل:** 9:16 رأسي (1080×1920)، من الماستر النضيف بدون ووترمارك. | triage () |
+| R-dac11eb1e0 | 3. تيك توك — مفتوح، الدراسة شغالة (5 ديسمبر 2026) | - **علامة المحتوى المولّد بالـAI:** خطوة إجبارية على تيك توك زي ميتا (README بند 8). | triage () |
+| R-d15a6e841e | 3. تيك توك — مفتوح، الدراسة شغالة (5 ديسمبر 2026) | - **الموعد:** نفس موعد باقي المنصات — فيديو واحد في اليوم، 21:00 القاهرة. | triage () |
+| R-f41a454b42 | 3. تيك توك — مفتوح، الدراسة شغالة (5 ديسمبر 2026) | **المفتوح (مفيش رقم ولا قاعدة هنا لحد ما الدراسة تخلص):** حدود الكابشن وشكله · مجموعة الها | triage () |
+| R-d2e6a5c43b | 3. تيك توك — مفتوح، الدراسة شغالة (5 ديسمبر 2026) | **القاعدة:** مفيش نشر على تيك توك، ومفيش حزمة تتعلّم جاهزة لتيك توك، لحد ما القسم ده يتكمل | triage () |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-faa4e8364b | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | **المصدر:** طلب صاحب الحساب، 5 ديسمبر 2026 (واتساب 12:28): تيك توك يبقى من ضمن منصات النشر | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-4d0acfcd3f | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | **اللي محسوم وبيتطبق من دلوقتي:** | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-791d7d7e7e | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | 1. **تيك توك منصة نشر رسمية** زي يوتيوب وإنستجرام — أي حزمة نشر جديدة بتتحسب على المنصات ا | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-f466353d49 | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | 2. **هوية الحساب:** `@mesh3arf.official` (نفس اسم البراند في `docs/mesh3arf-voice.md`). | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-ed8109622e | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | 3. **الشكل:** 9:16 رأسي (1080×1920)، من نفس الماستر النضيف بدون ووترمارك (README بند 9). م | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-291d8f4ae2 | تيك توك: داخل مجموعة المنصات، وقواعده مكتوبة (5 ديسمبر 2026) | 4. **علامة المحتوى المولّد بالـAI خطوة إجبارية** على تيك توك زي ميتا (README بند 8)، وبتتس | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-574c6c2ece | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | 5. **الموعد:** نفس موعد باقي المنصات — فيديو واحد في اليوم، 21:00 القاهرة. مفيش موعد مخصوص | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-942916766c | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | **اللي لسه مفتوح (مكتوب هنا كمان عشان محدش يخترع طريقة):** | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-a77e6e0d2f | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **كابشن تيك توك** وشكل الكلام فيه وحدود الحروف. | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-64fdbcaf8a | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **مجموعة هاشتاجات تيك توك** (نظام الخانات الحالي ليوتيوب وإنستجرام بس). | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-049c1857e5 | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **غلاف تيك توك** ومقاساته. | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-4db9b8e0d2 | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **مسار النشر (transport):** هل الفيديو يترفع من تطبيق تيك توك جوه المحاكي السحابي ولا لأ | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-abff6172b3 | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | **مصدر البنود دي:** دراسة تيك توك شغالة دلوقتي بنفس عمق دراسة يوتيوب وإنستجرام (مهمة «soci | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-c9332b8108 | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | **القاعدة لحد ساعتها:** مفيش نشر على تيك توك، ومفيش كابشن ولا وسوم ولا غلاف ولا مسار نشر ي | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-66aeadf7c7 | سجل التغييرات | - **5 ديسمبر 2026، 12:28:** اتضاف تيك توك لمجموعة المنصات: `@mesh3arf.official`، 9:16، علا | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+
+## docs/video-queue-system.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-dbc0f2e520 | 2. ملف البيانات (شكل موحد) | - **علامة المحتوى المولّد بالـAI:** خطوة إجبارية على كل منصة (يوتيوب «altered content»، مي | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+
+## docs/video-stats.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-85795a3d81 | تيك توك (منصة جديدة — مفيش قراءة) | **مش متاح** — مفيش نشر على تيك توك لحد 5 ديسمبر 2026. المنصة اتضافت لمجموعة النشر في التار | triage () |
+
+## docs/export-and-post-publish-checks.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-2ff93747e0 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | 7. **علامة المحتوى المولّد بالـAI ظاهرة على كل منصة:** يوتيوب «altered content»، ميتا، وتي | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS) |
+
+## docs/production-rules-for-character-repo.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-afb822c11a | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | The owner asked for TikTok in the publishing set, studied to the same depth as YouTube and | triage () |
+| R-a9ca735757 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | **Settled five:** | triage () |
+| R-dc0fd11702 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | 1. **TikTok is an official publishing platform** for the project, alongside YouTube Shorts | triage () |
+| R-be1a73a0f1 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | 2. **Account identity:** `@mesh3arf.official` (same brand name as `docs/mesh3arf-voice.md` | triage () |
+| R-38d1170c33 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | 3. **Format:** 9:16 vertical, 1080×1920, from the same clean master with no watermark. A f | triage () |
+| R-f040825321 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | 4. **The AI-generated-content label is a required step on TikTok**, the way it already is  | triage () |
+| R-127f10f10b | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | 5. **Slot:** the same slot as the other platforms, one video a day at 21:00 Cairo. TikTok  | triage () |
+| R-6c621b6f9f | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | **Open, kept open on purpose:** | triage () |
+| R-816593e9f9 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - TikTok caption and its length limits. | triage () |
+| R-6f609ed0d8 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - The TikTok hashtag set. | triage () |
+| R-708efe5888 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - The TikTok cover and its sizes. | triage () |
+| R-4a79ddd2b3 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - **Transport:** whether a video can be published from the TikTok app inside the cloud emu | triage () |
+| R-873ac189b7 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | **Where the open items come from:** the TikTok platform study (task "social publishing stu | triage () |
+| R-f53a8e6b96 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | **Rule until then:** nothing gets published on TikTok, and no package may be marked ready  | triage () |
+| R-a4f24b4cde | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | **What to copy into `m7d-character`:** these five facts and the open list, into the same p | triage () |
+
+## docs/hashtag-method.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-9e8d537283 | تيك توك — نظام الخانات الخمس (دراسة 5 ديسمبر 2026) | **السقف 5 بالظبط:** تيك توك بقت تحدّ الهاشتاجات عند 5 من أغسطس 2025، والسادس وطالعه بيطلع  | triage (HASHTAGS) |
+| R-76fc858d83 | تيك توك — نظام الخانات الخمس (دراسة 5 ديسمبر 2026) | **الدليل الرقمي:** Buffer حلّلت 9.5 مليون بوست من 73,512 حساب (1 ديسمبر 2026): البوستات ال | triage (HASHTAGS) |
+| R-bf1fe12ec0 | تيك توك — نظام الخانات الخمس (دراسة 5 ديسمبر 2026) | **الخانات الخمس، واحدة لكل شغلانة:** | triage (HASHTAGS) |
+| R-5cd6869e05 | تيك توك — نظام الخانات الخمس (دراسة 5 ديسمبر 2026) | 1. **مرساة الموضوع:** اسم الأداة/التقنية بالإنجليزي (`#claude`، `#chatgpt`). | triage (HASHTAGS) |
+| R-3ec80b2913 | تيك توك — نظام الخانات الخمس (دراسة 5 ديسمبر 2026) | 2. **نيش عربي:** `#ذكاء_اصطناعي`. | triage (HASHTAGS) |
+| R-090ffb897f | تيك توك — نظام الخانات الخمس (دراسة 5 ديسمبر 2026) | 3. **برود عربي:** `#تكنولوجيا` أو `#تقنية`. | triage (HASHTAGS) |
+| R-07b14b0925 | تيك توك — نظام الخانات الخمس (دراسة 5 ديسمبر 2026) | 4. **مجتمع/ترند اليوم:** هاشتاج متحقق يوم النشر إنه شغال. | triage (HASHTAGS) |
+| R-e487b16b62 | تيك توك — نظام الخانات الخمس (دراسة 5 ديسمبر 2026) | 5. **سلسلة/براند:** هاشتاج بتاعنا يبني سلسلة. | triage (HASHTAGS) |
+| R-759b1bd406 | تيك توك — نظام الخانات الخمس (دراسة 5 ديسمبر 2026) | **ممنوع:** `#fyp` و`#foryou` و`#viral` — مفيش إشارة موضوع، ومفيش أثر مقاس. | triage (HASHTAGS) |
+| R-7c130c1943 | تيك توك — نظام الخانات الخمس (دراسة 5 ديسمبر 2026) | **الأحجام:** تيك توك مش بتعرض أعداد البوستات في صفحة الهاشتاج على الويب بشكل مقروء، وأرقام | triage (HASHTAGS) |
+| R-c6c302ce9d | تيك توك — نظام الخانات الخمس (دراسة 5 ديسمبر 2026) | **الكابشن:** الهاشتاجات جوّه الكابشن نفسه (مفيش حقل منفصل) وبتتحسب من حد 4,000 في التطبيق  | triage (HASHTAGS) |
+
+## docs/production-rules-for-character-repo.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-a31af9ca0a | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | **Now settled from the TikTok study (5 Dec 2026, `docs/tiktok-study-2026-12-05.md`; full d | triage () |
+| R-70c3e0c3cd | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - **Caption:** 4,000 characters in the app, 2,200 if any tool or API touches it. Hook in t | triage () |
+| R-41ebcd2f96 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - **Hashtags:** exactly 5; a sixth turns into plain text. Five slots, one job each: topic  | triage () |
+| R-e761acf231 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - **Cover:** the same 9:16 cover, title 3-5 big words in the middle, nothing below 400px a | triage () |
+| R-5eeb660e4b | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - **AI label:** mandatory here (our voice is generated and realistic), from the publish fl | triage () |
+| R-7f7694cf93 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - **Audio:** a Business account only sees the Commercial Music Library, and that licence l | triage () |
+| R-e5bff7f365 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - **Scheduling:** TikTok Studio on the web, up to 10 days ahead, videos only. Slot stays 2 | triage () |
+| R-9645b051bb | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - The study's own honest gaps stay visible: no official TikTok cover spec and no grid-crop | triage () |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-d8b18e5c92 | 3. تيك توك | **الحالة:** مكتوب من دراسة تيك توك (`docs/tiktok-study-2026-12-05.md`، 5 ديسمبر 2026). نفس | triage () |
+| R-77b389e421 | الرفع | - **كل باب ليه سقفه:** التطبيق لحد 60 دقيقة رفع (تسجيل الكاميرا 10 دقايق) والحجم **مش معلن | triage () |
+| R-31992017a9 | الرفع | - **النسبة:** تيك توك **مش بتشترط نسبة** في أي توثيق رسمي؛ 9:16 توصية تسويقية على بلوج تيك | triage () |
+| R-25948fe238 | الرفع | - **الـ60fps:** الـAPI بيقبل 23–60؛ مفيش توثيق إن التطبيق بيعرض 60. ماسترنا 60fps ومقبول — | triage () |
+| R-dce3c678f5 | الرفع | - **حد يومي:** معلن للـAPI بس (حوالي 15 بوست/حساب). مفيش حد معلن للنشر اليدوي من التطبيق. | triage () |
+| R-17225cbd1f | الكفر | - **الحجم:** 1080×1920 زي الفيديو نفسه. الكفر جزء من الفيديو، بيتحط وقت النشر (Edit cover: | triage () |
+| R-15a68651ae | الكفر | - **البروفايل بيعرض قص 3:4 من نص الكفر (1080×1440)** — حوالي 240px بتختفي من فوق ومن تحت.  | triage () |
+| R-6a09e2d269 | الكفر | - **الفيد بيغطي:** الكابشن واسم الحساب تحت (~400px) وأزرار اللايك/الكومنت/الشير على اليمين | triage () |
+| R-65b85d57ef | الكفر | - **قاعدتنا:** نفس كفر 9:16، عنوان 3–5 كلمات كبار في النص، مفيش حاجة تحت الـ400px ولا على  | triage () |
+| R-c2b4a7bf2e | الكفر | - **تحفّظ:** تيك توك **مش ناشرة** مواصفة كفر رسمية ولا رقم قص شبكة. 3:4 و240px من مصادر ثا | triage () |
+| R-304a147076 | حقول النص | - **الكابشن:** **4,000 حرف** في التطبيق، و**2,200** لو الكابشن عدّى على أي أداة/API. اللي  | triage () |
+| R-dc3b16ffb0 | حقول النص | - **الهاشتاجات جوّه الكابشن نفسه** (مفيش حقل منفصل) وبتتحسب من الـ4,000. | triage () |
+| R-5d6875a8d3 | حقول النص | - **تيك توك محرك بحث:** الكابشن والكلام المفهوم بيتقرأوا ككلمات بحث، فالكابشن مش زينة. | triage () |
+| R-af2765e240 | حقول النص | - **قالبنا:** سطر هوك (أقل من 60 حرف) + جملة أو جملتين بكلمات البحث + 5 هاشتاجات، والإجمال | triage () |
+| R-fe72dc83a9 | التسمية والصوت والإعدادات | - **AI-generated content إجباري عندنا** (صوتنا مولّد وواقعي). **في التطبيق (اتأكدنا عليه م | triage () |
+| R-ec245a3d23 | التسمية والصوت والإعدادات | - **الصوت:** الحساب Business بيشوف Commercial Music Library بس؛ رخصة CML جوه تيك توك وCapC | triage () |
+| R-f1ac73de21 | التسمية والصوت والإعدادات | - **إعدادات الحساب:** Business (لينك في البايو)، Public، Duet/Stitch/Comments مفتوحة، Crea | triage () |
+| R-48ba2cb4fb | التسمية والصوت والإعدادات | - **الجدولة:** TikTok Studio على الويب، لحد **10 أيام** لقدام، فيديوهات بس. **الموعد اليوم | triage () |
+| R-355629fad9 | مسار النشر — مفتوح | - **هل الفيديو يترفع من تطبيق تيك توك جوه المحاكي السحابي؟** تحت التجربة («revyl cloud emu | triage () |
+| R-086569dbbb | اللي مش معروف (من الدراسة، بصراحة) | - مواصفة كفر رسمية: مفيش، ورقم قص الشبكة 3:4 من مصادر ثانوية. | triage () |
+| R-5e597e457a | اللي مش معروف (من الدراسة، بصراحة) | - سقف حجم الرفع من التطبيق: مش معلن. | triage () |
+| R-30e69d54bf | اللي مش معروف (من الدراسة، بصراحة) | - الـ60fps في التطبيق: غير موثّق (الـAPI بس اللي مكتوب). | triage () |
+| R-2793ba8663 | اللي مش معروف (من الدراسة، بصراحة) | - حد الخمسة هاشتاجات: مطبّق من غير إعلان رسمي (إشعار داخل التطبيق)، والرقم مؤكد من مصادر م | triage () |
+| R-9fff8e9954 | اللي مش معروف (من الدراسة، بصراحة) | - الكابشن 4,000: من تغيير أغسطس 2023، ومفيش صفحة مساعدة حالية بتعيد الرقم. | triage () |
+| R-a3f42c6b4b | اللي مش معروف (من الدراسة، بصراحة) | - هل الجدولة بتأثر على الوصول؟ مفيش بيانات من الطرفين. | triage () |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-04164386ac | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | **قواعد النشر على تيك توك (من دراسة 5 ديسمبر 2026 — `docs/tiktok-study-2026-12-05.md`، وال | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-f8674b8f25 | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **الكابشن:** 4,000 حرف في التطبيق، و2,200 لو الكابشن عدّى على أي أداة/API. الهوك في أول  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-b46567075b | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **الهاشتاجات:** **5 بالظبط**، والسادس وطالعه بيطلع نص عادي مش هاشتاج. الخانات الخمس ونظا | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-6f60e5b59b | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **الغلاف:** نفس كفر 9:16، عنوان 3–5 كلمات كبار في النص، مفيش حاجة تحت 400px ولا على اليم | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-1faafafbcd | تيك توك: داخل مجموعة المنصات، وقواعده مكتوبة (5 ديسمبر 2026) | - **علامة الـAI إجبارية عندنا** (صوتنا مولّد وواقعي)، ومن فلو النشر نفسه: التطبيق Share →  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-773350cf7e | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **الصوت:** الحساب Business بيشوف Commercial Music Library بس، ورخصتها جوه تيك توك وCapCu | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-5d81914e37 | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **الجدولة:** TikTok Studio على الويب لحد 10 أيام، فيديوهات بس. الموعد 21:00 القاهرة زي ب | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-49a9945d7f | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | **اللي لسه مفتوح:** مسار النشر بس — هل الفيديو يترفع من تطبيق تيك توك جوه المحاكي السحابي  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-9676ff4aa0 | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | **اللي الدراسة نفسها سايبة مفتوح (وبيتقال بصراحة):** مفيش مواصفة كفر رسمية من تيك توك ولا  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-c90e71933e | سجل التغييرات | - **5 ديسمبر 2026 (بعد الدراسة):** دراسة تيك توك وصلت واتكتبت في `docs/tiktok-study-2026-1 | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+
+## docs/tiktok-study-2026-12-05.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-88069d347f | دراسة تيك توك — المنصة التالتة للنشر | **الحالة:** دراسة جاهزة، مبنية على مصادر متحقق منها 5 ديسمبر 2026. **نُسخت في الريبو زي ما | triage () |
+| R-5e5d45f8f4 | دراسة تيك توك — المنصة التالتة للنشر | **قبل ما ننشر:** نتأكد من نوع الحساب الحالي (Business ولا Personal) — ده بيحدد الصوت واللي | triage () |
+| R-67e5a92683 | دراسة تيك توك — المنصة التالتة للنشر | **الخلاصة:** تيك توك مش يوتيوب ولا إنستجرام بشكل مختلف شوية. الفروق اللي بتغيّر شغلنا فعلً | triage () |
+| R-3e3de8cbbd | 1. الفيديو والرفع | تيك توك مش باب واحد. كل باب ليه سقفه، وأي رقم بتشوفه في الجداول من غير اسم الباب بيبقى مضل | triage () |
+| R-47741245f1 | 1. الفيديو والرفع | / الباب / الطول / الحجم / الصيغة / | triage () |
+| R-da9d58c250 | 1. الفيديو والرفع | / رفع من التطبيق / لحد 60 دقيقة (وتسجيل من الكاميرا 10 دقايق) / مش معلن / مش معلن / | triage () |
+| R-92197b49a8 | 1. الفيديو والرفع | / TikTok Studio (ويب) / لحد 30 دقيقة / أقل من 10 جيجا / MP4 أو WebM، 720×1280 أو أعلى / | triage () |
+| R-1b7d3c2db9 | 1. الفيديو والرفع | / Content Posting API (أدوات الجدولة) / 3 دقايق للكل، 5 أو 10 لناس، وسقف الـendpoint 10 دق | triage () |
+| R-fced4a5f8a | 1. الفيديو والرفع | - **النسبة:** تيك توك **مش بتشترط نسبة** في أي توثيق رسمي. الـ9:16 توصية تسويقية على بلوج  | triage () |
+| R-517bf777a1 | 1. الفيديو والرفع | - **تصديرنا الحالي جوه كل الأبواب:** 1080×1920، H.264، MP4، 8–12Mbps، 60fps. الـ60fps مقبو | triage () |
+| R-5fea991de7 | 1. الفيديو والرفع | - **الـAPI مش مسارنا:** بيسقّف الكابشن عند 2,200 وبيحدد ~15 بوست في اليوم لكل حساب. إحنا ب | triage () |
+| R-0fd9bdd4a0 | 1. الفيديو والرفع | - **حد يومي:** تيك توك معلنة حد للـAPI بس. مفيش حد معلن للنشر اليدوي من التطبيق. | triage () |
+| R-b4855d3f2b | 1. الفيديو والرفع | **الفرق عن يوتيوب وإنستجرام:** يوتيوب بيقبل 256 جيجا/12 ساعة وبيشتغل بالثامبنيل المنفصل؛ إ | triage () |
+| R-00af6caa69 | 2. الكفر (صورة الفيديو) | - **الحجم:** 1080×1920 زي الفيديو نفسه. | triage () |
+| R-0ba43b0927 | 2. الكفر (صورة الفيديو) | - **قص الشبكة:** بروفايل تيك توك بيعرض **قص 3:4 من نص الكفر (1080×1440)** — يعني بيختفي حو | triage () |
+| R-1193ac642c | 2. الكفر (صورة الفيديو) | - **الفيد نفسه بيغطي أجزاء:** الكابشن واسم الحساب تحت (حوالي 400px من تحت)، وأزرار اللايك/ | triage () |
+| R-cbd694fbf2 | 2. الكفر (صورة الفيديو) | - **إزاي بيتحط:** وقت النشر → Edit cover → تختار فريم من الفيديو أو ترفع صورة من الألبوم.  | triage () |
+| R-6188698c3b | 2. الكفر (صورة الفيديو) | - **قاعدتنا:** نفس كفر 9:16 بتاعنا، عنوان 3–5 كلمات كبار في النص، مفيش حاجة تحت الـ400px أ | triage () |
+| R-e516654bd1 | 2. الكفر (صورة الفيديو) | **تحفّظ مهم:** تيك توك **مش ناشرة** أي مواصفة كفر رسمية ولا رقم لقص الشبكة. الرقم 3:4 جاي  | triage () |
+| R-f2a0245b2e | 2. الكفر (صورة الفيديو) | **الفرق:** يوتيوب الثامبنيل عنده صفحة رسمية بمواصفات (9:16، ومساحة آمنة 2:3 في النص عشان ق | triage () |
+| R-07d967969f | 3. الكابشن | - **الطول:** **4,000 حرف** في التطبيق (اترفع من 2,200 في أغسطس 2023 — <https://onlinemarke | triage () |
+| R-40432739dd | 3. الكابشن | - **اللي بيظهر:** سطر واحد تقريبًا قبل «المزيد»، فالهوك النصي في أول سطر — نفس قاعدة إنستج | triage () |
+| R-fd2c08a4df | 3. الكابشن | - **الهاشتاجات والمنشنز جوّه الكابشن نفسه** (مفيش حقل منفصل)، وبيتحسبوا من الـ4,000. | triage () |
+| R-50bbf7dc1a | 3. الكابشن | - **تيك توك محرك بحث:** الكابشن والكلام المتفهُوم بيتقرأوا ككلمات بحث. عشان كده الكابشن مش | triage () |
+| R-1be70d76d7 | 3. الكابشن | - **قالبنا:** سطر هوك (قصير، أقل من 60 حرف) + جملة أو جملتين بكلمات البحث + 5 هاشتاجات. ال | triage () |
+| R-ac85733cbf | 3. الكابشن | **الفرق:** يوتيوب عنوان 100 حرف + وصف 5,000؛ إنستجرام 2,200. تيك توك أطولهم في التطبيق، وأ | triage () |
+| R-c2ea463a93 | 4. الهاشتاجات | - **السقف 5 من أغسطس 2025** — السادس وطالع بيطلع **نص عادي مش هاشتاج**، فمفيش معنى لأي قائ | triage () |
+| R-733dae6429 | 4. الهاشتاجات | - **الدليل الرقمي (الأقوى عندنا):** Buffer حلّلت **9.5 مليون بوست من 73,512 حساب** (نُشر 1 | triage () |
+| R-827fd17d02 | 4. الهاشتاجات | / عدد الهاشتاجات / الوصول مقابل بدون / | triage () |
+| R-e189184ad6 | 4. الهاشتاجات | / 1 / +2.0% / | triage () |
+| R-53c9fb1d9c | 4. الهاشتاجات | / 2 / +6.1% / | triage () |
+| R-fcf656c4d7 | 4. الهاشتاجات | / 3 / +11.2% / | triage () |
+| R-cd62827a3f | 4. الهاشتاجات | / 4 / +14.0% / | triage () |
+| R-df1c5e2f26 | 4. الهاشتاجات | / 5 / +18.1% / | triage () |
+| R-2658866e87 | 4. الهاشتاجات | المصدر: <https://buffer.com/resources/tiktok-hashtags-data/> (الدراسة ارتباط مش سببية، و64 | triage () |
+| R-8400aacdc3 | 4. الهاشتاجات | - **الخلطة المصرية/العربية (5 خانات، واحدة لكل شغلانة):** | triage () |
+| R-ec1285f50e | 4. الهاشتاجات | 1. **مرساة الموضوع:** اسم الأداة/التقنية بالإنجليزي (`#claude`، `#chatgpt`). | triage () |
+| R-79d0e4c7e7 | 4. الهاشتاجات | 2. **نيش عربي:** `#ذكاء_اصطناعي`. | triage () |
+| R-01da5fb935 | 4. الهاشتاجات | 3. **برود عربي:** `#تكنولوجيا` أو `#تقنية`. | triage () |
+| R-7d8f3664d4 | 4. الهاشتاجات | 4. **مجتمع/ترند اليوم:** هاشتاج متحقق يوم النشر إنه شغال. | triage () |
+| R-9bd1655bc8 | 4. الهاشتاجات | 5. **سلسلة/براند:** هاشتاج بتاعنا يبني سلسلة. | triage () |
+| R-7e1407d5ca | 4. الهاشتاجات | - **ممنوع:** `#fyp` `#foryou` `#viral` — مفيش إشارة موضوع، ومفيش أثر مقاس. | triage () |
+| R-01fe81bcce | 4. الهاشتاجات | - **الأحجام:** تيك توك مش بتعرض أعداد البوستات في صفحة الهاشتاج على الويب بشكل مقروء، والأ | triage () |
+| R-efa362058d | 4. الهاشتاجات | **الفرق:** يوتيوب 3 فوق العنوان وبيتجاهل الكل لو عدّيت 60؛ إنستجرام سقف 5 برضه بس تيك توك  | triage () |
+| R-801a9de0f9 | 5. الوقت والجدولة | - **21:00 القاهرة جوه نافذة الذروة:** Buffer على 7.1 مليون بوست (سبتمبر 2026) لاقت إن التف | triage () |
+| R-15edce1f02 | 5. الوقت والجدولة | - 21:00 القاهرة = 22:00 الخليج، 21:00 الشام، 20:00 المغرب — يعني تغطية المساء العربي كله ف | triage () |
+| R-e80dff6e09 | 5. الوقت والجدولة | - **المصدر الحقيقي لأرقامنا:** TikTok Studio → Analytics → Followers → أوقات نشاط المتابعي | triage () |
+| R-3d34c519f4 | 5. الوقت والجدولة | - **أول ساعة بتفرق:** التفاعل المبكر هو اللي بيوسّع التوزيع — فالنشر في ساعة الجمهور صاحي  | triage () |
+| R-eae56ef2ef | 5. الوقت والجدولة | - **الجدولة:** TikTok Studio على الويب، لحد **10 أيام** لقدام، **فيديوهات بس** (مفيش كاروس | triage () |
+| R-dda43ff1f9 | 5. الوقت والجدولة | - **قاعدتنا:** نفضل على 21:00. لو أرقام نشاط المتابعين قالت حاجة تانية، نجرب 22:00 كمحاولة | triage () |
+| R-c789b5bbc0 | 5. الوقت والجدولة | **الفرق:** يوتيوب بتحتاج جدولة من Studio قبلها بساعتين وبتشتغل بالثامبنيل؛ إنستجرام لحد 30 | triage () |
+| R-f68400c969 | 6. تسمية المحتوى المولّد بالـAI | - **إلزامية للمحتوى الواقعي:** تيك توك بتطلب تسمية أي محتوى فيه **صور أو صوت أو فيديو واقع | triage () |
+| R-5b22b2c233 | 6. تسمية المحتوى المولّد بالـAI | - **مكانها في الفلو:** | triage () |
+| R-9e3a23fb37 | 6. تسمية المحتوى المولّد بالـAI | - التطبيق: Share/نشر → **Next** → **More options** → تفعيل **AI-generated content** → Post | triage () |
+| R-463b568a4d | 6. تسمية المحتوى المولّد بالـAI | - الويب: Upload → اختيار الفيديو → **See more** → تفعيل الخيار → Post. <https://www.tiktok | triage () |
+| R-185f505921 | 6. تسمية المحتوى المولّد بالـAI | - **التسمية التلقائية:** تيك توك بتحط «AI-generated» لوحدها لو الفيديو فيه Content Credent | triage () |
+| R-c0e5f2a509 | 6. تسمية المحتوى المولّد بالـAI | - **الأهم:** تيك توك بتقول بالنص إن تفعيل الخيار **مش بيأثر على التوزيع** لو المحتوى مش مخ | triage () |
+| R-138ef9898c | 6. تسمية المحتوى المولّد بالـAI | - **الفرق الجوهري:** إنستجرام من 2 ديسمبر 2026 بتستبعد الـAI الواقعي غير المعلَّم من التوص | triage () |
+| R-20df9b8d23 | 7. الصوت والموسيقى | - **الحساب Business بيشوف Commercial Sounds بس** — مكتبة مليون تراك متسجّلة تجاريًا، مسموح | triage () |
+| R-4d1f7ff984 | 7. الصوت والموسيقى | - **الحساب الشخصي** بيشوف المكتبة الكاملة بما فيها الأصوات الترند، بس مش مسموح له تجاريًا. | triage () |
+| R-02cd78916c | 7. الصوت والموسيقى | - **رخصة CML مش بتسافر:** مسموحة جوه تيك توك (وCapCut) بس، فلو الماستر واحد على المنصات ال | triage () |
+| R-3e4c6646af | 7. الصوت والموسيقى | - **صوتنا الأصلي:** التعليق الصوتي بتاعنا بيتسجل عند تيك توك كـ«original sound»، وده كويس  | triage () |
+| R-7571474b03 | 7. الصوت والموسيقى | - **ممنوع** نحط صوت ترند فوق التعليق الصوتي — بيدفن الكلام ومش متاح أصلًا للحساب التجاري. | triage () |
+| R-2dff091d38 | 7. الصوت والموسيقى | - **خطر الصوت الميوت:** استخدام صوت مش مرخّص ممكن يخلي الفيديو يشتغل صامت بعد النشر بأيام، | triage () |
+| R-67f80cbe2a | 7. الصوت والموسيقى | **الفرق:** الصوت على تيك توك مش خلفية، هو إشارة توزيع (الناس بتتبع الأصوات)، وعشان كده قيد | triage () |
+| R-6bb39ae8ab | 8. إعدادات الحساب اللي بتأثر على الوصول | / الإعداد / الوضع الموصى بيه / السبب / | triage () |
+| R-513c7abccb | 8. إعدادات الحساب اللي بتأثر على الوصول | / نوع الحساب / **Business** / لينك في البايو فورًا (من غير 1000 متابع) — محتاجينه لدليل ال | triage () |
+| R-44539ef145 | 8. إعدادات الحساب اللي بتأثر على الوصول | / Public / Private / Public / الحساب الخاص مش بيترشح أصلًا. / | triage () |
+| R-60bb4ff725 | 8. إعدادات الحساب اللي بتأثر على الوصول | / Suggest your account to others / سايبه شغال / بيسرّع المتابعين الأوائل من الكونتاكتس وال | triage () |
+| R-51e1580ad8 | 8. إعدادات الحساب اللي بتأثر على الوصول | / Duet / Stitch / Comments / مفتوحة / كل واحدة باب وصول وتفاعل إضافي. / | triage () |
+| R-0f9a846ec7 | 8. إعدادات الحساب اللي بتأثر على الوصول | / Creator Care Mode / شغّال / بيفلتر الكومنتات المسيئة تلقائيًا (مش بيقلل الوصول). / | triage () |
+| R-b4ff0007f6 | 8. إعدادات الحساب اللي بتأثر على الوصول | / Content Check Lite / نستخدمها قبل النشر لو ظاهرة / فحص مسبق في Studio: هل الفيديو مؤهل ل | triage () |
+| R-20cc32a8aa | 8. إعدادات الحساب اللي بتأثر على الوصول | / Region / مصر / تيك توك بيخدم جمهور المنطقة؛ حسابنا مصري = فيد عربي. / | triage () |
+| R-05987eeb73 | 8. إعدادات الحساب اللي بتأثر على الوصول | / Auto-captions / شغالة / نص على الشاشة = فهم من غير صوت + كلمات بحث. / | triage () |
+| R-9adfc2c060 | 9. الفروق في جدول واحد | / البند / تيك توك / يوتيوب شورتس / إنستجرام ريلز / | triage () |
+| R-219d0b8708 | 9. الفروق في جدول واحد | / الطول الأقصى / 60 دقيقة رفع من التطبيق (3 دقايق API) / 3 دقايق / 20 دقيقة رفع، 3 دقايق س | triage () |
+| R-d3b661da47 | 9. الفروق في جدول واحد | / الكفر / كفر الفيديو نفسه، قص 3:4 في البروفايل + تغطية تحت/يمين في الفيد / ثامبنيل منفصل  | triage () |
+| R-924af29293 | 9. الفروق في جدول واحد | / الكابشن / 4,000 تطبيق / 2,200 أدوات / عنوان 100 + وصف 5,000 / 2,200 / | triage () |
+| R-cb4cb64b59 | 9. الفروق في جدول واحد | / الهاشتاجات / **5 بالظبط**، السادس نص عادي / 3 فوق العنوان، تجاهل فوق 60 / 5 / | triage () |
+| R-0d9e0a8a56 | 9. الفروق في جدول واحد | / الجدولة / Studio ويب، 10 أيام، فيديو بس / Studio، قبلها بساعتين / 30 يوم (تطبيق/Business | triage () |
+| R-0ad60a24a2 | 9. الفروق في جدول واحد | / تسمية AI / خيار في الفلو، **مش بيأثر على التوزيع** / إفصاح altered content / **إلزامي لل | triage () |
+| R-376f232af8 | 9. الفروق في جدول واحد | / الصوت / إشارة توزيع؛ Business = CML بس / أغاني مرخّصة 60/90 ثانية / مكتبة موسيري/الصوت ا | triage () |
+| R-a6b016b081 | 9. الفروق في جدول واحد | / أقوى إشارة / إكمال + إعادة مشاهدة + شير + بحث / نسبة اللي فضلوا + متوسط المشاهدة / sends | triage () |
+| R-9dcb4fe348 | 10. تشيك ليست النشر على تيك توك | 1. الماستر 1080×1920، H.264، 60fps، MP4، تحت 10 جيجا (أي حاجة تحت 300 ميجا أسهل). | triage () |
+| R-2ebd6a1c98 | 10. تشيك ليست النشر على تيك توك | 2. الكفر 9:16، العنوان في النص، مفيش حاجة تحت الـ400px ولا على اليمين 150px. | triage () |
+| R-576890d082 | 10. تشيك ليست النشر على تيك توك | 3. الكابشن: هوك في أول سطر + جملة بحث + 5 هاشتاجات (مفيش سادس). | triage () |
+| R-01ef2f4b44 | 10. تشيك ليست النشر على تيك توك | 4. الهاشتاجات متحقق منها جوه التطبيق يوم النشر (أو مسجّل «الحجم غير متاح»). | triage () |
+| R-7ff2adafda | 10. تشيك ليست النشر على تيك توك | 5. تفعيل **AI-generated content** في More options (صوتنا واقعي → إلزامي). | triage () |
+| R-c2fafd4b7f | 10. تشيك ليست النشر على تيك توك | 6. Content Check Lite قبل النشر لو متاح في Studio. | triage () |
+| R-5cd32c5314 | 10. تشيك ليست النشر على تيك توك | 7. مفيش تراك CML في الماستر لو هينزل على إنستجرام/يوتيوب كمان. | triage () |
+| R-c7bfb94a95 | 10. تشيك ليست النشر على تيك توك | 8. النشر 21:00 القاهرة، أو جدولة من Studio (10 أيام). | triage () |
+| R-1e69db2a83 | 10. تشيك ليست النشر على تيك توك | 9. بعد النشر: نتأكد إن الكفر ظاهر صح في البروفايل، وإن الصوت شغال. | triage () |
+| R-808f4a32fd | 10. تشيك ليست النشر على تيك توك | 10. بعد 48 ساعة: نشاط المتابعين + المشاهدات + مصدر المشاهدة (For You / بحث / بروفايل). | triage () |
+| R-f1e8f2a423 | 11. اللي مش معروف (بصراحة) | - **مواصفة كفر رسمية:** تيك توك مش ناشرة أي مواصفة كفر ولا رقم قص الشبكة. 3:4 و240px من فو | triage () |
+| R-ab7a71d2e9 | 11. اللي مش معروف (بصراحة) | - **سقف حجم الرفع من التطبيق:** مش معلن. | triage () |
+| R-b4edbf7891 | 11. اللي مش معروف (بصراحة) | - **الـ60fps:** الـAPI بيقبل 23–60، بس مفيش توثيق لإن التطبيق بيعرض 60 ولا بيحوّلها. | triage () |
+| R-7c937127aa | 11. اللي مش معروف (بصراحة) | - **حد الهاشتاجات:** مطبّق من غير إعلان رسمي (إشعار داخل التطبيق). الرقم 5 مؤكد من مصادر م | triage () |
+| R-28fbb504b7 | 11. اللي مش معروف (بصراحة) | - **الكابشن 4,000:** من تغيير أغسطس 2023، ومفيش صفحة مساعدة حالية بتعيد الرقم. | triage () |
+| R-49a9b67a5e | 11. اللي مش معروف (بصراحة) | - **هل الجدولة بتأثر على الوصول؟** مفيش بيانات من الطرفين. بنفترض مفيش فرق. | triage () |
+| R-e28700e37b | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 1. SpeedRun Social — TikTok post limits (مجمّعة من تيك توك، 12 نوفمبر 2026): <https://www. | triage () |
+| R-f198eb7671 | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 2. TikTok for Developers — Media Transfer Guide (4 أغسطس 2026، عبر getthesend): <https://g | triage () |
+| R-1083afeffc | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 3. TikTok Support — About AI-generated content: <https://www.tiktok.com/support/faq_detail | triage () |
+| R-d25f206c37 | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 4. TikTok — AI-generated content (فلو التفعيل): <https://www.tiktok.com/tns-inapp/pages/ai | triage () |
+| R-eee263fba6 | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 5. TikTok Ads Help — Commercial Music Library (يوليو 2025): <https://ads.us.tiktok.com/res | triage () |
+| R-ee59be84f4 | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 6. ReelMusic — business accounts and trending audio (7 سبتمبر 2026): <https://reelmusic.ap | triage () |
+| R-51edab398e | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 7. TikTok Creator Academy — Business vs Personal: <https://www.tiktok.com/creator-academy/ | triage () |
+| R-0cd2173d3c | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 8. Hootsuite — TikTok Business vs Personal 2026 (19 مايو 2026): <https://blog.hootsuite.co | triage () |
+| R-5859cd7070 | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 9. TikTok Newsroom — Creator Care Mode + Content Check Lite (30 يوليو 2025): <https://news | triage () |
+| R-0f9d2aba54 | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 10. Search Engine Land — TikTok limits posts to five hashtags (18 أغسطس 2025): <https://se | triage () |
+| R-89afb523b9 | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 11. Buffer — TikTok hashtags, 9.5M posts (1 ديسمبر 2026): <https://buffer.com/resources/ti | triage () |
+| R-f5d5b12c2a | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 12. Buffer — Best time to post on TikTok, 7.1M posts (14 سبتمبر 2026): <https://buffer.com | triage () |
+| R-7c02062dc9 | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 13. Metricool — TikTok scheduling, 10-day window (2026): <https://metricool.com/schedule-t | triage () |
+| R-b5fd7080d6 | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 14. AImageResize — TikTok cover size and 3:4 grid crop (14 نوفمبر 2026): <https://aimagere | triage () |
+| R-38af8b93bd | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 15. GridStats — TikTok cover photo (21 نوفمبر 2026): <https://gridstats.io/guides/tiktok-c | triage () |
+| R-2e9dab7a50 | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 16. OnlineMarketing.de — TikTok captions 4,000 characters (4 أغسطس 2023): <https://onlinem | triage () |
+| R-4c02791f92 | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 17. Takipox — Suggest your account to others (24 نوفمبر 2026): <https://takipox.com/en/blo | triage () |
+| R-24bd5f08da | 12. المصادر (كلها متحقق منها 5 ديسمبر 2026) | 18. The Verge — Instagram unlabeled AI content (2 ديسمبر 2026): <https://www.theverge.com/ | triage () |
+
+## docs/video-queue-system.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-11cb8e646e | 2. ملف البيانات (شكل موحد) | ## كابشن تيك توك | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-e2331a9a99 | 2. ملف البيانات (شكل موحد) | <سطر هوك أقل من 60 حرف + جملة أو جملتين بكلمات البحث + 5 هاشتاجات جوّه الكابشن، الإجمالي 1 | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-b6768d8660 | 2. ملف البيانات (شكل موحد) | - **تيك توك (5 كحد أقصى، والسادس بيطلع نص عادي):** S1 مرساة #__ / S2 نيش عربي #__ / S3 برو | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+
+## docs/production-rules-for-character-repo.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-8a4a9cb4bf | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - **Account type: Personal, the owner's decision 5 Dec 2026** (Business needs verification | triage () |
+| R-7a218f8bc3 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - **Audio: no trending sound is added on TikTok** (decision 5 Dec 2026). The video goes ou | triage () |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-c19faddc54 | التسمية والصوت والإعدادات | - **قرار الصوت (5 ديسمبر 2026): مفيش صوت ترند بيتضاف على تيك توك.** الفيديو بينزل بالماستر | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-CTA) |
+| R-5a76d031cd | التسمية والصوت والإعدادات | - **نوع الحساب: Personal — قرار صاحب الحساب 5 ديسمبر 2026** (Business محتاج ورق توثيق، وهو | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-CTA) |
+| R-fadf14980c | التسمية والصوت والإعدادات | - **إعدادات تانية:** Public، Duet/Stitch/Comments مفتوحة، Creator Care Mode شغّال، Auto-ca | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-CTA) |
+| R-ebf3a7acb0 | الـCTA على تيك توك: كلمة في الكومنتات، مش لينك في البايو | - الحساب **Personal** (قراره 5 ديسمبر 2026)، ومفيش لينك في البايو قبل 1,000 متابع. فكل كاب | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-CTA) |
+| R-7f189ff66e | الـCTA على تيك توك: كلمة في الكومنتات، مش لينك في البايو | - **ممنوع** «الرابط في البايو» أو أي إحالة للبايو في كابشن تيك توك. **القاعدة دي بتنعكس**  | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-CTA) |
+| R-094b65bbc2 | الـCTA على تيك توك: كلمة في الكومنتات، مش لينك في البايو | - بوابة `TIKTOK-CTA` بتفشل لو الكابشن فيه إحالة للبايو أو مفيهوش كلمة كومنت. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-CTA) |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-94ca379eec | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **نوع الحساب: Personal (قراره 5 ديسمبر 2026).** Business محتاج ورق توثيق وهو عايزه بعدين | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-3acfac20de | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **الصوت: مفيش صوت ترند بيتضاف على تيك توك (قرار 5 ديسمبر 2026).** الفيديو بينزل بالماستر | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-e4fd94bca4 | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **بوابات تيك توك في `tools/preflight.py`:** `TIKTOK-TIME` (الموعد مكتوب)، `TIKTOK-TAGS`  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-7259736707 | سجل التغييرات | - **5 ديسمبر 2026 (قرارات صاحب الحساب):** الحساب **Personal** (Business محتاج ورق توثيق، ي | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+
+## docs/video-queue-system.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-7c0dc709ac | 2. ملف البيانات (شكل موحد) | **موعد تيك توك:** 21:00 القاهرة (مبدئي — يتأكد من نشاط المتابعين في Studio) | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-681cd15817 | 2. ملف البيانات (شكل موحد) | - **كفر تيك توك:** <اتراجع على قص البروفايل 3:4 (1080×1440) والمناطق الممنوعة: مفيش حاجة ت | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-82c81e9131 | 2. ملف البيانات (شكل موحد) | - **علامة الـAI على تيك توك:** اتحطت — More > Advanced settings → الخيار تحت «Content disc | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-6ecc62fee3 | 2. ملف البيانات (شكل موحد) | - **تيك توك:** الـCTA كلمة كومنت مش لينك في البايو (الحساب Personal ومفيش لينك قبل 1,000 م | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+
+## docs/production-rules-for-character-repo.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-3495af4548 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | **شكل السكريبت إلزامي — مفيش سكريبت صوت بره الشكل ده (5 ديسمبر 2026):** | triage (VOICE-SCRIPT) |
+| R-44430eb9b0 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **التسليم رسالة واحدة فيها السطور والفواصل بس (أمره 5 ديسمبر 2026، 13:00، واتأكد منه بنف | triage (VOICE-SCRIPT) |
+| R-5fc943e96f | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | <سطر واحد لكل مشهد> | triage (VOICE-SCRIPT) |
+| R-7fd537a126 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | [long pause] | quiz:T4 |
+| R-be8d787378 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | <سطر المشهد اللي بعده> | triage (VOICE-SCRIPT) |
+| R-d99f96357e | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | ## الـbeats | triage (VOICE-SCRIPT) |
+| R-49e148fda2 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | / # / نص الصوت / ملاحظة بصرية / المود / | triage (VOICE-SCRIPT) |
+| R-5d08def609 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | / 1 / <الجزء من النص> / <إيه اللي على الشاشة> / <المود> / | triage (VOICE-SCRIPT) |
+| R-5840629344 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **ممنوع** قائمة سطور خام من غير قسم «بلوك الصوت»/«نص الصوت» ومن غير جدول المشاهد. | triage (VOICE-SCRIPT) |
+| R-d2bbaa764a | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **ممنوع** جوه بلوك الصوت: أي قوس غير `[long pause]` (توجيه أداء أو موسيقى)، أو أي رقم بع | triage (VOICE-SCRIPT) |
+| R-648eab859f | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - الإنترو والأوتر الثابتين كليبين منفصلين ومابيدخلوش بلوك الصوت. | triage (VOICE-SCRIPT) |
+| R-e7795ed894 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - البوابة `VOICE-SCRIPT` في `tools/preflight.py` بتفشل على أي واحدة من دول، و`tools/prefli | triage (VOICE-SCRIPT) |
+
+## docs/video-queue-system.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-4eb7e9e885 | 2. ملف البيانات (شكل موحد) | ## بلوك الصوت (جاهز للـTTS) | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-ae2dcbac99 | 2. ملف البيانات (شكل موحد) | [long pause] | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-656708411b | 2. ملف البيانات (شكل موحد) | ## الـbeats | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-319274abf3 | 2. ملف البيانات (شكل موحد) | / # / نص الصوت / ملاحظة بصرية / المود / | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-79b5e1dbcf | 2. ملف البيانات (شكل موحد) | / 1 / <السطر> / <إيه اللي على الشاشة> / <المود> / | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+
+## docs/production-rules-for-character-repo.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-c7d05ec133 | Dec 5 12:28 owner rules for TikTok, mirrored from reels-lab  | - **Audio: the default is still no trending sound on TikTok; one trial is open** (the owne | triage (VOICE-SCRIPT) |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-de9154a848 | التسمية والصوت والإعدادات | - **الصوت: تجربة صوت ترند على فيديو واحد (قراره 5 ديسمبر 2026: «لو حاجة هتساعد الصعود بالت | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-CTA) |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-5a3886c63a | تيك توك: داخل مجموعة المنصات، وقواعده لسه تحت الدراسة (5 ديس | - **الصوت: القاعدة مفيش صوت ترند — وفيه تجربة واحدة مفتوحة (5 ديسمبر 2026).** الفيديو بينز | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+
+## brief-idea-63-budget.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-cd2ee8e642 | Brief: أربع جمل قبل ما تطلب ميزانية (فكرة 63) | - **الرقم/slug:** `idea-63-budget` (الفكرة 63 في `ideas/idea-bank.md` — الرقم من البنك، وم | triage () |
+| R-1ebdcb6878 | Brief: أربع جمل قبل ما تطلب ميزانية (فكرة 63) | - **التاريخ:** 5 ديسمبر 2026 | triage () |
+| R-4f68c65b5f | Brief: أربع جمل قبل ما تطلب ميزانية (فكرة 63) | - **المسار (lane):** AI في الشغل | triage () |
+| R-9aff094d33 | Brief: أربع جمل قبل ما تطلب ميزانية (فكرة 63) | - **حالة الموافقة على الفكرة:** وافق بتاريخ 5 ديسمبر 2026، 12:35 (رسالته عبر Main): «اديني | triage () |
+| R-755a12bba4 | 1. الموضوع والمشاهد | - **الموضوع في جملة:** لو طلبت من الـAI ميزانية من غير ما تقوله أرقامك، هيرد عليك بكلام عا | triage () |
+| R-a0ba5cea46 | 1. الموضوع والمشاهد | - **المشاهد:** أي حد بيصرف من غير خطة، وبيسأل الـAI عن الفلوس. **إيه اللي هيستعمله بكرة؟** | triage () |
+| R-ed8881907e | 2. الزاوية (original angle) | - الترند إشارة موضوع بس. الزاوية بتاعتنا: **الفرق بين رد عام ورد بأرقامك، بنفس السؤال على  | triage () |
+| R-8b9cba2795 | 2. الزاوية (original angle) | - **ما هو مختلف عن الموجود:** مش قائمة نصائح مالية، ومش «أفضل أداة». مقارنة ردّين حقيقيين  | triage () |
+| R-4231033e9d | 3. المصادر الرسمية | / الادعاء / المصدر (رابط) / تاريخ القراءة / ملاحظة / | triage () |
+| R-d0fa16077e | 3. المصادر الرسمية | / فورمات «4 جمل قبل ما تطلب من الـAI» هو أعلى فورمات عندنا / `docs/video-stats.md` — قراءة | triage () |
+| R-77cd3bf8bd | 3. المصادر الرسمية | / إن الرد العام مالوش فايدة / **اللقطتين الحقيقيتين** — لسه ما وصلوش / — / مفيش ادعاء عن ش | triage () |
+| R-e0d11372d7 | 3. المصادر الرسمية | - **اللي ما اتأكدش أو ما اتجرّبش:** الردّين نفسهم. السكريبت مبني إن بيت A وبيت B بيتكتبوا  | triage () |
+| R-8673f7069f | 4. الدليل من الترند والتقييمات | - **أرقامنا (قراءة الظهر 5 ديسمبر 2026، عن طريق Main):** ai-four على إنستجرام 1,209 مشاهدة | triage () |
+| R-6b85f548c9 | 4. الدليل من الترند والتقييمات | - **من `docs/video-ratings.md`:** فورمات «4 جمل» أخد أعلى تقييم (ai-four 9/10). بنكرر الفو | triage () |
+| R-e4d7e355fa | 4. الدليل من الترند والتقييمات | - **الحد:** فيديو واحد مش بيثبت إن الفورمات شغال في كل موضوع؛ ده تطبيق تاني عليه. | triage () |
+| R-c9ed9ef8a7 | 5. فكرة الهوك | - الهوك المعتمد (اتسجل بالفعل): «لو طلبت من الـAI ميزانية من غير الأربع جمل دول، هيرد عليك | triage () |
+| R-785245e800 | 5. فكرة الهوك | - بدايل: مفيش — الهوك متسجل ومش بيتغير. | triage () |
+| R-e1ca270dc4 | 6. مراجعة معنى الكلمات المهمة | / الكلمة/المصطلح / المعنى اللي قاصدينه (سطر) / القارئ العربي هيفهمها كده؟ / لو لأ، البديل  | triage () |
+| R-936dbe273a | 6. مراجعة معنى الكلمات المهمة | / ميزانية / خطة فلوس الشهر: بتدخل كام وبتتصرف فين / أيوه، كلمة مستخدمة يوميًا / — / | triage () |
+| R-8c8341f50c | 6. مراجعة معنى الكلمات المهمة | / طوارئ / فلوس محجوزة للحاجة المفاجئة (دوا، صيانة، مشوار) / أيوه / — / | triage () |
+| R-758b8464e0 | 6. مراجعة معنى الكلمات المهمة | / AI / الذكاء الاصطناعي (بنقولها AI زي ما الناس بتقولها) / أيوه / — / | triage () |
+| R-785b905e59 | 6. مراجعة معنى الكلمات المهمة | / خطة / ترتيب للمصاريف جوه حدود الفلوس / أيوه، ومش عكس «ميزانية» — الاتنين مش متقابلين / — | triage () |
+| R-57e0940c74 | 7. المنصات والموعد المقترح | - **المنصات:** يوتيوب Shorts + إنستجرام Reels + تيك توك (نفس الماستر؛ تيك توك لسه مفيش نشر | triage () |
+| R-98cfb08911 | 7. المنصات والموعد المقترح | - **الموعد المقترح:** 21:00 القاهرة، في اليوم اللي الفيديو يخلص فيه. **مش إذن نشر** — بيمر | triage () |
+| R-f652ae8e36 | 7. المنصات والموعد المقترح | - **الطول:** قصير (أقل من 40ث) — المتوقع 33–35 ثانية من الصوت الفعلي. مفيش قص سطر عشان رقم | triage () |
+| R-ed22407a42 | 8. قيود للإنتاج (تتبعت لـm7d-character) | - **لقطتين حقيقيتين** من مواقع AI مجانية (مفيش حساب مدفوع في أي خطوة): رد على «اعملي ميزان | triage () |
+| R-b63ca57665 | 8. قيود للإنتاج (تتبعت لـm7d-character) | - الماستر 1080×1920، 60fps، 8–12 Mbps، بدون ووترمارك. الكابشن محروق. | triage () |
+| R-fb21030fd9 | 8. قيود للإنتاج (تتبعت لـm7d-character) | - أرقام على الشاشة: لاتينية أو كلمات — ممنوع الأرقام العربية المشرقية. | triage () |
+| R-ab91635500 | 8. قيود للإنتاج (تتبعت لـm7d-character) | - مفيش موسيقى فوق التعليق الصوتي، ومفيش صوت ترند على النسخة المشتركة. | triage () |
+| R-f179d73a21 | 9. المطلوب إرجاعه | - mp4 نهائي + بياناته من `ffprobe` (أبعاد، fps، بت ريت، مدة، هاش). | triage () |
+| R-f3a972ddad | 9. المطلوب إرجاعه | - بعد الرجوع: حزمة النشر هنا (`docs/video-queue-system.md` قسم 2). | triage () |
+| R-53589cff92 | السكريبت | **الإنترو والأوتر:** الكليبين الثابتين منفصلين ومابيدخلوش بلوك الصوت (`docs/mesh3arf-voice | triage () |
+| R-76339b18cd | بلوك الصوت (جاهز للـTTS) | لو طلبت من الـAI ميزانية من غير الأربع جمل دول، هيرد عليك بكلام مفيش منه فايدة. | triage () |
+| R-c5625f1d86 | بلوك الصوت (جاهز للـTTS) | تالت جملة: عايز خطة لشهر واحد بس. | triage () |
+| R-5811022834 | بلوك الصوت (جاهز للـTTS) | رابع جملة: ومش هنزل تحت ألفين جنيه للطوارئ. | triage () |
+| R-1cff6c0c77 | الـbeats | / السطر / ملاحظة الصورة / المود / | triage () |
+| R-68a3c4dc2c | الـbeats | / الهوك / كراكتر للكاميرا، أربع صوابع مرفوعة، نص على الشاشة: «قبل ما تطلب ميزانية» / حماس  | triage () |
+| R-3abc7442a7 | الـbeats | / بيت A (معلّق) / لقطة A كامل الشاشة (البرومبت ظاهر فوق)، الكراكتر صغير تحت بيشاور على الر | triage () |
+| R-2bb7e641a2 | الـbeats | / الجملة 1 / كارت محفظة، نص: «1) الميزانية: عشرة آلاف جنيه» / شرح / | triage () |
+| R-606eaa9548 | الـbeats | / الجملة 2 / الكراكتر بيعدّ أربعة على صوابع، نص: «2) أربعة في البيت» / شرح / | triage () |
+| R-311a10aa35 | الـbeats | / الجملة 3 / تقويم وشهر واحد متحدد، نص: «3) شهر واحد» / شرح / | triage () |
+| R-a98c5844cf | الـbeats | / الجملة 4 / صندوق مكتوب عليه «طوارئ» بيتشال على جنب، نص: «4) مش أقل من ألفين للطوارئ» / ش | triage () |
+| R-4dd1ea929f | الـbeats | / بيت B (معلّق) / شاشة مقسومة: A يمين وB شمال، الاتنين مقروءين على الموبايل، الكراكتر بينه | triage () |
+| R-479707f7d1 | الـbeats | / CTA / كراكتر للكاميرا، نص: «اكتب «ميزانية»» / ودّي / | triage () |
+| R-3af1e707b2 | الـbeats | **محاور التنويع:** الهوك: وعد معاكس / الفيجوال: سكرين ريكورد / المسار: AI في الشغل / الطول | triage () |
+| R-1b3eb7282a | الكابشن لكل منصة (هيكل جاهز — الوسوم تتأكد جوه التطبيق يوم ا | **كابشن إنستجرام:** | triage () |
+| R-e5f5cdff5d | الكابشن لكل منصة (هيكل جاهز — الوسوم تتأكد جوه التطبيق يوم ا | **كابشن تيك توك:** | triage () |
+| R-f2da985e6b | الكابشن لكل منصة (هيكل جاهز — الوسوم تتأكد جوه التطبيق يوم ا | ⟨معلّق — هوك أقل من 60 حرف + جملة بكلمات البحث + 5 وسوم جوّه الكابشن + «اكتب «ميزانية»»، و | triage () |
+| R-4e4f1ef2a2 | الكابشن لكل منصة (هيكل جاهز — الوسوم تتأكد جوه التطبيق يوم ا | **عنوان يوتيوب:** | triage () |
+| R-ce3450358a | الكابشن لكل منصة (هيكل جاهز — الوسوم تتأكد جوه التطبيق يوم ا | ⟨معلّق — 60–70 حرف، فيه اسم الفورمات⟩ | triage () |
+| R-34a869f337 | الكابشن لكل منصة (هيكل جاهز — الوسوم تتأكد جوه التطبيق يوم ا | **الوسوم لكل منصة:** يوتيوب: #ai #ميزانية #ذكاء_اصطناعي #Shorts — إنستجرام: #ai #ميزانية # | triage () |
+| R-7fef346d56 | المصادر | - أرقامنا: `docs/video-stats.md`، قراءة الظهر 5 ديسمبر 2026 (عن طريق Main). | triage () |
+| R-1f2cdcdfef | المصادر | - الردّين: اللقطتين الحقيقيتين بتاريخهم (بتتضاف لما توصل). | triage () |
+| R-de7cac4aa9 | حدود الصدق | - الأرقام (عشرة آلاف، أربعة، شهر، ألفين) **مثال بنكتبه في البرومبت**، مش ادعاء عن دخل حد. | triage () |
+| R-edaf9402a1 | حدود الصدق | - مفيش رقم على الشاشة إلا اللي الرد الحقيقي قاله. | triage () |
+| R-45f60eee5f | حدود الصدق | - مفيش وعد بتوفير فلوس ولا نتيجة مالية. | triage () |
+| R-2d5328a926 | حدود الصدق | - لو رد A طلع كويس، الفيديو بيتغير شكله مش بنخلي الرد يبان وحش. | triage () |
+
+## docs/video-stats.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-1466c3c655 | قراءة تانية في نفس اليوم (ظهرًا، عن طريق Main) | **5 ديسمبر 2026، ظهرًا — المصدر: Main (قراءة من المنصات، مش من الذاكرة).** اللي اتحرك عن ق | triage () |
+| R-8a8236c63a | قراءة تانية في نفس اليوم (ظهرًا، عن طريق Main) | / الفيديو / المنصة / قراءة 06:59 / قراءة الظهر / ملاحظة / | triage () |
+| R-1576322053 | قراءة تانية في نفس اليوم (ظهرًا، عن طريق Main) | / claude-5-skills / يوتيوب / 7 / **11** / الفيديو نزل 01:08، فالعيّنة لسه صغيرة ومش حكم عل | triage () |
+| R-7b56dbb708 | قراءة تانية في نفس اليوم (ظهرًا، عن طريق Main) | **اللي ما اتحركش:** ai-four على إنستجرام 1,209 مشاهدة و19 حفظ و13 لايك (لسه أعلى ريل عندنا | triage () |
+| R-9441b00628 | قراءة تانية في نفس اليوم (ظهرًا، عن طريق Main) | **الحد:** القراءة دي وصلت عن طريق Main مش من لوحة المنصة عندنا، فأول قراءة جاية من الاستود | triage () |
+
+## brief-idea-63-budget.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-40c0a58100 | الـbeats | **سطرين لسه معلّقين ومش جوه البلوك** لحد ما اللقطتين توصل: بيت A (سطر واحد، بيوصف اللي رد  | triage () |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-22f38cc42b | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 14 / **تيك توك (قرارات صاحب الحساب 5 ديسمبر 2026):** سطر «**موعد تيك توك:** 21:00 القاهر | triage (RUNBOOK-SYNC) |
+| R-26c8432b6c | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 15 / **شكل السكريبت الصوتي إلزامي (أمر صاحب الحساب 5 ديسمبر 2026):** قسم «## نص الصوت» و | triage (RUNBOOK-SYNC) |
+
+## docs/export-and-post-publish-checks.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-08cf3b796c | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | 8. **تيك توك — الصوت والظهور:** الصوت اللي التطبيق بيحطه لوحده بيتشال بـ X على شريحة الصوت | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS) |
+
+## docs/publication-register.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-0c27b43775 | سجل المنشور — المصدر الوحيد لحقيقة «إيه اللي نزل» | **مفتوح على الحساب:** فيه **مسودة تجريبية من غير كابشن** على تيك توك من تجربة المسار — **ت | triage () |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-05f14f39b3 | التسمية والصوت والإعدادات | - **التأكيد على الشاشة مش افتراض:** نتأكد إن المفتاح باين ON على الشاشة قبل ما ندوس Post،  | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-d988384b51 | التسمية والصوت والإعدادات | - **الصوت اللي تيك توك بيحطه لوحده: بيتشال كل مرة.** التطبيق بيضيف تراك صوتي من عنده على ا | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-15e79af152 | التسمية والصوت والإعدادات | - **الظهور (Visibility) بيتأكد عليه كل نشر.** الافتراضي في التطبيق **Everyone**، وده الصح  | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-24d3b136d7 | التسمية والصوت والإعدادات | - **مسودة تجريبية على الحساب:** فيه درافت من غير كابشن على الحساب من تجربة المسار. **تتشال | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-6d8a9a7acc | الـCTA على تيك توك: كلمة في الكومنتات، مش لينك في البايو | - **بدون علامات ترقيم** (قراره 5 ديسمبر 2026، ونفس قاعدة الكابشن عندنا): مفيش نقط ولا فواص | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-732609d30d | تيك توك: داخل مجموعة المنصات، وقواعده مكتوبة (5 ديسمبر 2026) | - **الصوت اللي التطبيق بيحطه لوحده بيتشال:** تيك توك بيضيف تراك من عنده؛ على خطوة التعديل  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-813ab9f5a3 | تيك توك: داخل مجموعة المنصات، وقواعده مكتوبة (5 ديسمبر 2026) | - **الظهور:** الافتراضي **Everyone** وهو الصح لنا، وبيتأكد على الشاشة كل نشر. | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-39837a9300 | تيك توك: داخل مجموعة المنصات، وقواعده مكتوبة (5 ديسمبر 2026) | - **الكابشن بدون علامات ترقيم** (نفس قاعدة الكابشن عندنا): مفيش نقط ولا فواصل ولا تعجب ولا | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+
+## docs/video-queue-system.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-33e3dc5ce8 | 2. ملف البيانات (شكل موحد) | - **صوت تيك توك:** الصوت اللي التطبيق حطه لوحده اتشال بـ X على شريحة الصوت قبل Next — التا | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-ecee9c83d5 | 2. ملف البيانات (شكل موحد) | - **ظهور تيك توك:** Everyone، واتأكدت على الشاشة — التاريخ | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-46d5343fe2 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 16 / **تسليم السكريبت الصوتي (أمر صاحب الحساب 5 ديسمبر 2026، 12:55):** مفيش نص خام بيتسل | triage (RUNBOOK-SYNC) |
+
+## docs/production-rules-for-character-repo.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-7c09f1c72b | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | **تسليم أي سكريبت صوتي للتحويل — الشكل إجباري، مفيش استثناء (أمر صاحب الحساب 5 ديسمبر 2026 | triage (VOICE-SCRIPT) |
+| R-8d1dad59d4 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - أي سكريبت بيتسلم لحد يتحوّل لصوت (تسجيل بصوته، TTS، أي أداة) **لازم** يكون بالشكل اللي ف | triage (VOICE-SCRIPT) |
+| R-b6370d8c4f | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **السبب في سطر:** النص الخام بيتوه منه ترتيب المشاهد والفواصل وجدول الـbeats، واللي بيست | triage (VOICE-SCRIPT) |
+| R-556d282bea | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **الطريقة الوحيدة المسموحة للتسليم:** `python3 tools/script_handoff.py <الملف>` بيطبع ** | triage (VOICE-SCRIPT) |
+| R-4f18141ac4 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - الأداة بتستخدم نفس تشيك بوابة `VOICE-SCRIPT` (نسخة واحدة من القاعدة)، و`tools/preflight_ | triage (VOICE-SCRIPT) |
+
+## docs/video-brief-template.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-bdc808ed2e | قالب الـVideo Brief | **تسليم السكريبت الصوتي (إجباري، مفيش استثناء):** أي سكريبت بيتسلم للتحويل لصوت لازم يكون  | triage (UNIT-TYPE, BRIEF-HEAD, BRIEF-SECTIONS, BRIEF-SOURCES, BRIEF-HOOK) |
+
+## scripts/README.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-9dc6fd2e97 | scripts/ (أرشيف) | **الشكل إجباري على أي سكريبت بيتحول لصوت (5 ديسمبر 2026):** لو اتكتب سكريبت جديد في أي مكا | triage () |
+
+## docs/production-rules-for-character-repo.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-d2513d1eaa | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | [long pause] | triage (VOICE-SCRIPT) |
+| R-5af970edd5 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **التسليم = البلوك كامل بالفواصل:** `[long pause]` بتفضل في النص (تاج ElevenLabs v3)، وم | triage (VOICE-SCRIPT) |
+| R-513583464d | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | **التعريف النهائي لشكل السكريبت الصوتي — بيجمع قاعدتين مع بعض (5 ديسمبر 2026):** | triage (VOICE-SCRIPT) |
+| R-c098feb864 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | 1. **النص متصل في فقرة واحدة** بالعامية المصرية، **مش مقسوم لمشاهد**. تقسيم المشاهد داخلي  | triage (VOICE-SCRIPT) |
+| R-06c0347aa4 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | 2. **`[long pause]` تاجات جوه النص المتصل** — تاج تنسيق في ElevenLabs v3، مش كلام بيتقال و | triage (VOICE-SCRIPT) |
+| R-d2d53958aa | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | 3. **جدول المشاهد (الـbeats) بعده** — `#` / `نص الصوت` / `ملاحظة بصرية` / `المود`: للصورة  | triage (VOICE-SCRIPT) |
+| R-3783600e62 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | 4. **بدون تشكيل كامل** — التشكيل الكامل بيخلي ElevenLabs يقرا فصحى (قاعدته 29 نوفمبر). الت | triage (VOICE-SCRIPT) |
+| R-69cfa5c395 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | 5. **إعدادات الصوت في رسالة التسليم** (Haytham، Stability 0.40، Similarity 0.75، الموديل)  | triage (VOICE-SCRIPT) |
+| R-9ccefa7e25 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | 6. **قبل النص الكامل، سطر تجربة واحد** يتولّد ويتشاف (قاعدته 29 نوفمبر). | triage (VOICE-SCRIPT) |
+| R-6018201b0e | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | بوابة `VOICE-SCRIPT` بتتحقق من 1–4 ميكانيكيًا: تقسيم مشاهد أو لستة = FAIL، تشكيل كامل = FA | triage (VOICE-SCRIPT) |
+| R-feb9c8b86d | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - بعده الكابشن لكل منصة، والمصادر، وحدود الصدق (إيه اللي ما اتجرّبش). | triage (VOICE-SCRIPT) |
+| R-fd0005ff94 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | ## نص الصوت (انسخه زي ما هو) | triage (VOICE-SCRIPT) |
+| R-f85be04244 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | ## المشاهد | triage (VOICE-SCRIPT) |
+| R-a155c25f8e | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | **الشكل اللي الأرتيفاكتس الحقيقية استخدمته — تحقيق 5 ديسمبر 2026 من الملفات نفسها:** | triage (VOICE-SCRIPT) |
+| R-79363989a1 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **الدليل:** `scripts/launch-01-five-stages-ai.md` لـ`scripts/launch-06-grandma-ai.md` (آ | triage (VOICE-SCRIPT) |
+| R-60ef69747a | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **النص بيتحط جوه بلوك كود** تحت عنوان «## نص الصوت (انسخه زي ما هو)» — عشان اللي بيحوّل  | triage (VOICE-SCRIPT) |
+| R-f00a8f90a0 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - نفس النص المتصل، و`[long pause]` بين أجزائه (تاج ElevenLabs v3، بيفضل في النص). الأرتيفا | triage (VOICE-SCRIPT) |
+| R-62b1435dbd | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **ملاحظة مع البلوك:** «لو هتولّد مشهد مشهد، كل سطر لوحده في توليدة». | triage (VOICE-SCRIPT) |
+| R-51493e259d | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **بعده جدول المشاهد بأربع أعمدة:** `#` / `نص الصوت` / `ملاحظة بصرية` / `موود`. (نفس جدول | triage (VOICE-SCRIPT) |
+| R-0a075c61e5 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **المود:** الأرتيفاكتس استخدمت تاجات لاتينية قصيرة — `q`، `sweat`، `dizzy`، `anger`، `sp | triage (VOICE-SCRIPT) |
+| R-13f25079e7 | د) شكل السكريبت وقواعد نص الصوت (تعليمات صاحب الحساب في المح | - **إعدادات الصوت مش جوه السكريبت:** الأرتيفاكتس كانت بتقول «الصوت: Haytham. الإعدادات بتت | triage (VOICE-SCRIPT) |
+
+## docs/video-queue-system.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-0b3f67e986 | 2. ملف البيانات (شكل موحد) | ## نص الصوت (انسخه زي ما هو) | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-aa87db7d35 | 2. ملف البيانات (شكل موحد) | > النص متصل، مش مقسوم لمشاهد (قاعدة 29 نوفمبر). `[long pause]` تاج ElevenLabs v3 بيتفضل في | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-4c7c0860d9 | 2. ملف البيانات (شكل موحد) | ## المشاهد | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+| R-26e3c9f083 | 2. ملف البيانات (شكل موحد) | **إعدادات الصوت (Haytham: Stability 0.40، Similarity 0.75، من غير Speed أو Style) بتروح في | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+
+## scripts/README.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-094348cb9e | scripts/ (أرشيف) | **ملاحظة على صياغة الملفات القديمة (5 ديسمبر 2026):** السكريبتات اللي جوه الفولدر ده بتقول | triage () |
+
+## ideas/idea-bank.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-03e68049ba | 73. أدينا 3 AI شركة و1000 دولار و3 أيام: ولا واحد كسب | - Concept: تجربة Andon Labs (MMM-Bench) بالأرقام: 15 شركة حقيقية، 1000 دولار لكل واحدة، 77 | triage () |
+| R-b733740a01 | 73. أدينا 3 AI شركة و1000 دولار و3 أيام: ولا واحد كسب | - Fit: فضول + أرقام حقيقية + تحذير عملي، ومش محتاج فلوس مننا ولا حساب مدفوع. | triage () |
+| R-55fce89f29 | 73. أدينا 3 AI شركة و1000 دولار و3 أيام: ولا واحد كسب | - Evidence: MMM-Bench من Andon Labs (اتعرض 5 ديسمبر 2026): 15 شركة (5 لكل موديل)، 1000 دول | triage () |
+| R-294681afd6 | 72. autoclip: بديل OpusClip مفتوح المصدر بيقص الفيديو الطويل | - To verify before committing: Arabic caption quality (Whisper Arabic, Egyptian dialect),  | triage () |
+| R-3f385b63f1 | 44. سألت 3 AI يختاروا رقم من 1 لـ 100: كلهم اختاروا نفس الرق | - Added: 2026-12-03 (run 12). | triage () |
+| R-e4c30f49ab | 74. الـAI حل مسألة رياضيات عمرها عشرات السنين: مين يقدر يشرح | - Concept: OpenAI نشرت 6 أوراق (177 صفحة) وإثبات مكتوب بـLean بيدّعي وجود «كرة رباعية الأب | triage () |
+| R-5eb0c81730 | 74. الـAI حل مسألة رياضيات عمرها عشرات السنين: مين يقدر يشرح | - Fit: خبر علمي كبير بلغة بسيطة، وتيست بيوري الفرق بين شرح حقيقي وشرح بيتبالك. | triage () |
+| R-2d15459c59 | 74. الـAI حل مسألة رياضيات عمرها عشرات السنين: مين يقدر يشرح | - Evidence: https://github.com/openai/math/pull/7 (6 مخطوطات + Lean formalization) وتغطية  | triage () |
+| R-7157c8f35d | 74. الـAI حل مسألة رياضيات عمرها عشرات السنين: مين يقدر يشرح | - To verify: مفيش حساب مدفوع مطلوب؛ التيست على النسخ المجانية. USE BY 2026-12-12. Rank: hi | triage () |
+| R-28bb477b77 | 75. جوجل بيعمل لك فيديو من فيديوهاتك القديمة: وصف واحد وبس | - Concept: ديمو على الموبايل: Create tab في Google Photos ← «video maker» ← تكتب وصف الفيد | triage () |
+| R-e9e1c21684 | 75. جوجل بيعمل لك فيديو من فيديوهاتك القديمة: وصف واحد وبس | - Fit: أداة مجانية على حاجة كلنا معانا (صور وفيديوهات الموبايل)، ونتيجتها مرئية على الشاشة | triage () |
+| R-f5c62bdbdd | قيد المراجعة (Pending, ranked) | Evidence: https://blog.google/security/new-android-security-features-dec-2026/ , https://b | triage () |
+| R-f7b8fff5ad | 72. autoclip: بديل OpusClip مفتوح المصدر بيقص الفيديو الطويل | - To verify before committing: Arabic caption quality (Whisper Arabic, Egyptian dialect),  | triage () |
+| R-c5515309c3 | 76. (Format) العملية الكاملة: من مجلد فاضي لنتيجة جاهزة في 6 | - Concept: فيديو واحد يمشي المشاهد من الصفر لنتيجة ظاهرة في 6 خطوات مرقّمة على الشاشة (مثا | triage () |
+| R-0ecd37f9bb | 76. (Format) العملية الكاملة: من مجلد فاضي لنتيجة جاهزة في 6 | - Fit: ده اللي بيكسب على القنوات المرجعية دلوقتي: العملية الكاملة بتجيب أرقام، والحركة الو | triage () |
+| R-26bc28c1f5 | 76. (Format) العملية الكاملة: من مجلد فاضي لنتيجة جاهزة في 6 | - Evidence: ريل khaam.hq «من مجلد فاضي لفيديو جاهز بـ6 خطوات» (3 نوفمبر 2026، DfT-OWPMotA) | triage () |
+| R-cfc740e892 | 76. (Format) العملية الكاملة: من مجلد فاضي لنتيجة جاهزة في 6 | - Note: مش محتاج CTA بكلمة ولا هدية؛ لو حب CTA لازم هدية حقيقية (فكرة 48). Rank: high. | triage () |
+| R-3be06fb564 | سجل المسحات (Run log) | - Run 20 (2026-12-05 14:22, DEEP pass على القنوات المرجعية): قراءة عامة بس، من غير تسجيل د | triage () |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-69eb157f79 | 2. الحزمة (لما الـmp4 يرجع من m7d-character) | / 8ب / **الكابشن مقسوم سطور قصيرة بإيدينا:** سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، وأول | triage (RUNBOOK-SYNC) |
+
+## docs/export-and-post-publish-checks.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-c75d2eb5d5 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | 3ب. **الكابشن على الموبايل زي ما كتبناه:** كل سطر زي ما هو، مفيش سطر اتلفّ لوحده، مفيش مصط | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS) |
+
+## docs/production-rules-for-character-repo.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-5f5082c68d | ز) تقسيم سطور الكابشن (منقولة من docs/publishing-rule.md، 5  | **القاعدة:** الكابشن بيتقسم سطور قصيرة بإيدينا — سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر،  | triage (VOICE-SCRIPT) |
+| R-1c73c9a963 | ز) تقسيم سطور الكابشن (منقولة من docs/publishing-rule.md، 5  | **السبب:** صاحب الحساب شاف كابشن متلخبط على موبايله (5 ديسمبر 2026) ورفضه، وبعدها حدد الحل | triage (VOICE-SCRIPT) |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-eb0bfbe5aa | حقول النص | - **سطور الكابشن بإيدينا (5 ديسمبر 2026):** سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، وأول  | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-18a134e0af | حقول النص | - **سطور الكابشن بإيدينا (5 ديسمبر 2026):** سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، وأول  | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-bccd171d94 | تقسيم سطور الكابشن (خطوة ثابتة) | > **المصدر:** صاحب الحساب، 5 ديسمبر 2026 (relayed by Main): صوّر كابشن على موبايله وقراه م | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-96d94025ee | تقسيم سطور الكابشن (خطوة ثابتة) | **القاعدة:** الكابشن بيتقسم **سطور قصيرة بإيدينا**، ومابيتسابش فقرة طويلة للّف التلقائي. ك | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-b8a6132646 | تقسيم سطور الكابشن (خطوة ثابتة) | 1. سطر واحد = فكرة واحدة. الكابشن من 2 لـ6 سطور قبل سطر الوسوم، مش فقرة واحدة. | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-0bd8d994a8 | تقسيم سطور الكابشن (خطوة ثابتة) | 2. **أقصى طول للسطر 45 حرف** (بوابة `CAPTION-LINES` بتفشل لو زاد). أول سطر هوك قصير (25 حر | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-80df02680e | تقسيم سطور الكابشن (خطوة ثابتة) | 3. **السطر اللي فيه عربي + لاتيني مع بعض ميعديش 30 حرف**، والمصطلح اللاتيني الطويل يتكتب ف | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-f7c6885d49 | تقسيم سطور الكابشن (خطوة ثابتة) | 6. علامات الترقيم زي ما هي: مفيش نقط ولا فواصل ولا تعجب ولا استفهام (قراره 5 ديسمبر). | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-b3e830154c | تقسيم سطور الكابشن (خطوة ثابتة) | 7. أي تعديل في الكابشن بعد كده يعدّي على البوابة تاني — الشكل جزء من الحزمة، مش زينة. | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-40fd6e4ec2 | تقسيم سطور الكابشن (خطوة ثابتة) | 8. بعد النشر: نتأكد على موبايل حقيقي إن كل سطر زي ما كتبناه (`docs/export-and-post-publish | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+
+## docs/video-queue-system.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-a4a97e2137 | 2. ملف البيانات (شكل موحد) | <نص جاهز للنسخ — سطور قصيرة بإيدينا: سطر واحد لفكرة واحدة، 45 حرف كحد أقصى للسطر، مفيش لات | triage (UNIT-TYPE, STATUS-FIELD, QUEUE-CONSISTENCY, FILE-FACTS, RATING, PACKAGE-STATE) |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-8217fb0ff8 | حقول النص | - **سطور الكابشن بإيدينا (5 ديسمبر 2026):** سطر واحد لفكرة واحدة، أقصى 45 حرف للسطر، وأول  | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-8abea38c94 | تقسيم سطور الكابشن (خطوة ثابتة) | 3. **مفيش لاتيني في نص الكابشن** — كل كلمة إنجليزي أو مصطلح تقني بيتكتب بالحرف العربي زي م | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-2cf5ddfed1 | تقسيم سطور الكابشن (خطوة ثابتة) | **الاستثناء الوحيد: الوسوم** — بتفضل لاتيني للوصول (`#ai`، `#Claude`)، ولو الوسم في آخر سط | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-1342f7599a | حقول النص | - **سطور الكابشن بإيدينا (5 ديسمبر 2026):** نفس قاعدة إنستجرام — سطر واحد لفكرة واحدة، أقص | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+
+## docs/publishing-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-fcc586b214 | تقسيم سطور الكابشن (خطوة ثابتة) | **الشكل المعتمد (اقتباس بالحرف من الكابشن اللي وافق عليه):** | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-651185a793 | تقسيم سطور الكابشن (خطوة ثابتة) | 11 سكيل مجانية في كلود | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-da1ffd8553 | تقسيم سطور الكابشن (خطوة ثابتة) | بتظبط فيديو اليوتيوب من السكريبت | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-4a1352ee98 | تقسيم سطور الكابشن (خطوة ثابتة) | لحد SEO 👀 | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-634e792b05 | تقسيم سطور الكابشن (خطوة ثابتة) | #claude #ai #youtubetips #ذكاء_اصطناعي #صناعة_المحتوى | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-fbf35479ba | تقسيم سطور الكابشن (خطوة ثابتة) | 4. **قائمة استثناءات مسماة** — المصطلح اللي هو بيختار يسيبه لاتيني بيفضل لاتيني، دلوقتي ** | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+| R-65cd504fef | تقسيم سطور الكابشن (خطوة ثابتة) | 5. **الوسوم استثناء تاني** — بتفضل لاتيني للوصول (`#ai`، `#claude`)، ولو الوسم في آخر سطر  | triage (FPS-60-PUBLISH, PUBLISH-SESSION, PUBLISH-FILE, PUBLISH-HANDOFF, COVER-TWO, FIRST-FRAME) |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-9816f77c6f | 4. بعد النشر | / 4ب / **جودة النشر على كل منصة** — على البوست الحيّ من موبايل، بعتبات أرقام: 1080×1920 و6 | triage (RUNBOOK-SYNC) |
+
+## docs/export-and-post-publish-checks.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-5893b85250 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **أهم حاجة (تعليماته، 5 ديسمبر 2026): «اهم حاجه الجوده بتاعت النشر تبقا مرضيه ف كل المنصات | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-0e2bba9c11 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | - **حدة الفيديو على الشاشة الكاملة** — مش ناعم ولا مبكسّل من إعادة الترميز. | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-77643f3a3f | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | - **الصوت** — متزامن مع الصورة، مش مقصوص (clipping) ولا واطي. | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-b187485acd | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | - **الغلاف** — حاد ومش مقصوص على المنصة. | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-86b276f648 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | - **أول فريم** — مش أسود ولا مبلور. | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-6ae42d074d | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **السطر الإجباري في ملف الحزمة بعد النشر** (بين كل بند واخد `/`، والمنصات بترتيب سطر «**ال | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-84761c9fb4 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | أي منصة فيها FAIL تتكتب FAIL بسببها، والحزمة بتتسجل **فاشلة على المنصة دي مش منشورة**، وال | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-9e344c9214 | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | **القاعدة (تعليماته، 5 ديسمبر 2026): «اهم حاجه الجوده بتاعت النشر تبقا مرضيه ف كل المنصات» | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-2afc375827 | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | 1. **حدة الفيديو على الشاشة الكاملة** — SSIM أقل من 0.95 مقابل فريم المصدر = FAIL، وبين 0. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-dabd418747 | فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT | 2. **الصوت** — متزامن مع الصورة، مش مقصوص ولا واطي. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-31b56879a6 | فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT | 3. **الغلاف** — حاد ومش مقصوص. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-cb6e0c2830 | فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT | 4. **أول فريم** — مش أسود ولا مبلور. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-f76a809e38 | فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT | النتيجة بتتسجل لكل منصة في سطر واحد في ملف الحزمة: | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-260fe68584 | فحص الجودة بعد النشر على كل منصة (إجباري، بوابة `LIVE-QUALIT | منصة فيها FAIL بتتسجل **فاشلة مش منشورة**، وبنقولها لصاحب الحساب بسببها، والعلاج قبل أي كل | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+
+## docs/export-and-post-publish-checks.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-58d32fc196 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **العتبات أرقام مش انطباعات** (قال «ظبطها انت باحترافيه»، 5 ديسمبر 2026): | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-b5aadbacb7 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | / البند / PASS / ملاحظة (`NOTE`، مفيش تحذير) / FAIL (تحذير لصاحب الحساب) / الرقم جاي منين  | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-0c0233dedc | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | / المقاس والفريم ريت / 1080×1920 و60fps زي التسليم بالظبط / فرق مش باين في العرض العادي /  | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-7b5ccaba5b | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | / الحدة / SSIM = 1.00 مقابل فريم المصدر في نفس التوقيت / SSIM بين 0.95 و1 (فرق بالقياس بس) | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-18878da860 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | / الصوت / مفيش قمة عند 0 dBFS، مفيش عينات مسطحة متكررة، والتزامن سليم على المصدر / فرق تزا | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-652024f65a | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | / الغلاف / نفس مقاس المنصة، مش مقصوص، حاد، والكراكتر مش متقطع / نعومة بسيطة بالزوم / مقصوص | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-800ee4605a | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | / أول فريم / فريم كامل واضح من أول لحظة / — / أسود، مبلور، أو في نص انتقال / قاعدتنا: أول  | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-75fef16f4c | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **أي حاجة تانية = ملاحظة، مش تحذير.** ممنوع FAIL على انطباع شخصي: FAIL معناه عيب بيتشاف بع | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-34ef10f121 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **التحذير مش وقف:** أي FAIL بيطلع **تحذير لصاحب الحساب** فيه البند والسبب، **والنشر بيستنى | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-72dc64248f | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **اللي بيفضل FAIL في البوابة** هو نقص التسجيل مش حكم على الجودة: السطر مش موجود، أو منصة م | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+
+## docs/publishing-quality-per-platform.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-51b9ff8632 | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | 2. **الصوت** — قمة عند 0 dBFS أو عينات مسطحة متكررة = FAIL، أو المنصة بدّلت المسار الصوتي  | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-208342261d | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | 3. **الغلاف** — مقاس المنصة، مش مقصوص، حاد، والكراكتر مش متقطع: مقصوص أو ناعم = FAIL. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-48f8f9c2d6 | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | 4. **أول فريم** — أسود أو مبلور أو في نص انتقال = FAIL. | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-3ad9ed042e | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | أي حاجة تانية ملاحظة (`NOTE`) ومش تحذير. الأرقام ومصدرها في جدول العتبات في `docs/export-a | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+| R-3c5f3b8302 | فحص الجودة بعد النشر على كل منصة (بوابة `LIVE-QUALITY`) | **FAIL = تحذير لصاحب الحساب بالبند والقياس، ومعاه الدليل:** فريم العيب من البوست الحيّ + ن | triage (TIKTOK-TIME, TIKTOK-TAGS, TIKTOK-CAPTION, TIKTOK-COVER, TIKTOK-AI, TIKTOK-SOUND) |
+
+## docs/export-and-post-publish-checks.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-320de07346 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | **والتحذير مش كلام لوحده (أمره، 5 ديسمبر 2026): «ولو مثلا حاجه مبتتبعش المتطلبات وتبعتلي ا | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-ee4cee93f5 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | 1. **فريم العيب** — صورة من البوست الحيّ على الشاشة الكاملة في اللحظة اللي فيها العيب (`pu | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-1fc5514697 | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | 2. **نسخة الملف اللي هينزل** — نفس الملف اللي في سطر «**الملف:**» بالظبط (نفس الـsha256)،  | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+| R-a755e311aa | 2. بعد النشر (من موبايل حقيقي، على كل منصة) | البوابة بتفشل لو التحذير مفيش معاه فريم موجود ولا نسخة الملف اللي هينزل: **ممنوع تحذير من  | triage (FPS-60-PUBLISH, POST-PUBLISH-CHECKS, LIVE-QUALITY) |
+
+## ideas/idea-bank.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-8b74d2a8df | 73. 15 شركة كلها ماشية بـAI: كلها خسرت | - Concept: نتيجة تجربة MMM-Bench من Andon Labs: 15 بيزنس كل واحد بـ1000 دولار و77 ساعة من  | triage () |
+| R-3186cf6ab3 | 73. 15 شركة كلها ماشية بـAI: كلها خسرت | - Fit: «الـAI مش هيعملك بيزنس» بأرقام من التجربة نفسها مش كلام، وتجربة على الشاشة من غير أ | triage () |
+| R-509cb41462 | 73. 15 شركة كلها ماشية بـAI: كلها خسرت | - Evidence: صفحة التجربة https://andonlabs.com/evals/mmm-bench (ديسمبر 2026)، وتغطية: aich | triage () |
+| R-4b50171e3e | 73. 15 شركة كلها ماشية بـAI: كلها خسرت | - Added: 2026-12-05 (run 20، المسح العميق). اتعادت كتابتها في البنك 6 ديسمبر بعد ما النسخة | triage () |
+| R-d716d72143 | 74. USE BY 2026-12-12: OpenAI نزّلت 6 أوراق رياضيات وإثبات ل | - Concept: شرح مبسّط: OpenAI نشرت 177 صفحة في 6 أوراق، واحدة فيهم بتقول إنها بتدحض تخمين ق | triage () |
+| R-5a6a729bd5 | 74. USE BY 2026-12-12: OpenAI نزّلت 6 أوراق رياضيات وإثبات ل | - Fit: خبر كبير وفيه زاوية «صح/لسه متحققش»، ومش محتاج أي أداة أو فلوس. | triage () |
+| R-f66c71d0e5 | 74. USE BY 2026-12-12: OpenAI نزّلت 6 أوراق رياضيات وإثبات ل | - Evidence: https://github.com/openai/math/pull/7 (ديسمبر 2026)، وتغطية i10x وgazette 5 دي | triage () |
+| R-ad16a513de | 74. USE BY 2026-12-12: OpenAI نزّلت 6 أوراق رياضيات وإثبات ل | - Added: 2026-12-05 (run 20). اتعادت كتابتها 6 ديسمبر بعد ضياع النسخة المحلية. | triage () |
+| R-5e0200e4f6 | 75. Google Photos بقى يعمل فيديو من صورك — نجرّبه في مصر الأ | - Concept: تجربة: نفتح Google Photos ونجرب صانع الفيديوهات الجديد (1 ديسمبر) على صور من مو | triage () |
+| R-9d360079cf | 75. Google Photos بقى يعمل فيديو من صورك — نجرّبه في مصر الأ | - Fit: أداة على موبايل كل واحد فينا، والنتيجة مرئية في ثواني. | triage () |
+| R-394500cc48 | 75. Google Photos بقى يعمل فيديو من صورك — نجرّبه في مصر الأ | - Evidence: إعلان Google الرسمي https://blog.google/products/photos/google-photos-video-ma | triage () |
+| R-b6d2dafd5c | 76. (Format) العملية كاملة في 6 خطوات مرقّمة بدل حيلة واحدة | - Concept: تغيير في الشكل مش فكرة موضوع: الفيديو يمشي على 6 خطوات مرقّمة على الشاشة من أول | triage () |
+| R-761c55f314 | 76. (Format) العملية كاملة في 6 خطوات مرقّمة بدل حيلة واحدة | - Fit: بيوفر على المشاهد وقت ويخلي الفيديو مرجع يرجع له. | triage () |
+| R-8979209a29 | 76. (Format) العملية كاملة في 6 خطوات مرقّمة بدل حيلة واحدة | - Evidence: khaam.hq ريل 3 نوفمبر (6 خطوات) عمل 7,405 لايك و15 ألف كومنت، مقابل 16-52 لايك | triage () |
+| R-79902f3d03 | 77. Ergo: بيقولوا عليه «موديل مجاني» — إيه اللي محتاجه فعلاً | - Concept: reality check بالأرقام: Amazon نزّلت Ergo مفتوح الأوزان 1 ديسمبر، 1.1 تريليون ب | triage () |
+| R-5deb8930ce | 77. Ergo: بيقولوا عليه «موديل مجاني» — إيه اللي محتاجه فعلاً | - Fit: تصحيح اعتقاد + أرقام + نتيجة عملية. نفس الموضوع عند meftah.ai عمل 246.6 ألف مشاهدة  | triage () |
+| R-e396b009bd | 77. Ergo: بيقولوا عليه «موديل مجاني» — إيه اللي محتاجه فعلاً | - Evidence: https://www.aboutamazon.com/amazon-ergo (1 ديسمبر 2026)، https://maple.ai/blog | triage () |
+| R-7ee0d11afb | 77. Ergo: بيقولوا عليه «موديل مجاني» — إيه اللي محتاجه فعلاً | - Added: 2026-12-06 (run 21). | triage () |
+| R-40e6093a84 | سجل المسحات (Run log) | - Run 20 (2026-12-05 14:10، المسح العميق): القنوات التلاتة اتقريت واحدة واحدة. khaam.hq: ا | triage () |
+| R-8387661d59 | سجل المسحات (Run log) | - Run 21 (2026-12-06 02:10، نظرة سريعة): meftah.ai 4,805 متابع و28.7 ألف لايك، فيديو واحد  | triage () |
+| R-9b0fd280d2 | سجل المسحات (Run log) | - ملاحظة 2026-12-06 02:22: الساندبوكس اتصفّر (النسخة المحلية من الريبو والمسودة وملفات فكر | triage () |

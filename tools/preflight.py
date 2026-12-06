@@ -81,6 +81,8 @@ class Ctx:
             return 'scan'
         if parts and parts[0] in ('queue', 'published'):
             return 'package'
+        if parts and parts[0] == 'scripts':
+            return 'archive'   # scripts/ أرشيف رسمي بقرار 1 ديسمبر 2026 — ملفاته مش بتتحاكم على بوابات النهارده
         if '## 1. الموضوع والمشاهد' in s.text or s.text.lstrip().startswith('# Brief:'):
             return 'brief'
         return 'unknown'
@@ -484,6 +486,79 @@ def g_ig(c):
     return (PASS, f'الطلب: {ask[:3]}') if ask else (FAIL, 'مفيش طلب واضح في آخر الكابشن (احفظ/ابعت)')
 
 
+CAPTION_MAX_LINE = 45
+CAPTION_LATIN_ALLOW = ('SEO',)   # قائمة الاستثناءات المسماة: تتزود أو تتشال بموافقته هو بس
+CAPTION_ALLOW_LINE_MAX = 25      # سطر المصطلح المستثنى لازم يبقى قصير عشان مفيش لف يقطعه
+
+
+def caption_block(c, name):
+    """بلوك عنوان كابشن («## كابشن إنستجرام» / «## كابشن تيك توك») لحد أول عنوان بعده."""
+    m = re.search(r'(?m)^#{1,4}\s*' + re.escape(name) + r'\s*$', c.text)
+    if not m:
+        return ''
+    rest = c.text[m.end():]
+    nxt = re.search(r'(?m)^#{1,4}\s', rest)
+    return (rest[:nxt.start()] if nxt else rest).strip()
+
+
+def caption_lines(block):
+    """سطور الكابشن الحقيقية: من غير سور الكود، ومن غير سطر وسوم لوحده، ومن غير ملاحظات >."""
+    out = []
+    for ln in block.splitlines():
+        ln = ln.strip()
+        if not ln or ln.startswith('```') or ln.startswith('>'):
+            continue
+        toks = ln.split()
+        if toks and all(t.startswith('#') for t in toks):
+            continue
+        out.append(ln)
+    return out
+
+
+@gate('CAPTION-LINES', 1, 'الكابشن مقسوم سطور قصيرة بإيدينا (مفيش لف تلقائي ومفيش لاتيني ممكن يتقطع)', 'docs/publishing-rule.md (تقسيم سطور الكابشن، 5 ديسمبر 2026)', 'auto', 'pre_publish',
+      ('package',))
+def g_caption_lines(c):
+    """قرار صاحب الحساب 5 ديسمبر 2026: كابشن عربي+لاتيني في فقرة واحدة بيتلخبط على الموبايل لأن المنصة
+    بتلفّ السطور بنفسها. فالسطور بنقسمها بإيدينا وقصيرة، والكلام الإنجليزي بيتكتب بالعربي في الكابشن
+    («خلي الكلام الانجليزي عربي ف الكابشن عادي» — كلود، سكيل). الاستثناءات المسماة بس (دلوقتي SEO) بتفضل
+    لاتيني في سطر لوحده قصير ومكانه أول السطر أو آخره، والوسوم استثناء كمان وبتتشال قبل الفحص."""
+    if c.rel.startswith('published/'):
+        return PASS, f'{c.rel}: حزمة منشورة قبل القاعدة — الكابشن سجل اتنشر مش بيتعدل بأثر رجعي'
+    allow = '/'.join(CAPTION_LATIN_ALLOW)
+    blocks = [(n, caption_block(c, n)) for n in ('كابشن إنستجرام', 'كابشن تيك توك')]
+    blocks = [(n, b) for n, b in blocks if b]
+    if not blocks:
+        return PASS, 'مفيش بلوك كابشن بالعناوين — بوابات الكابشن التانية بتتأكد من وجوده'
+    errs, checked = [], 0
+    for name, b in blocks:
+        lines = caption_lines(b)
+        if not lines:
+            errs.append(f'{name}: فاضي')
+            continue
+        checked += len(lines)
+        if len(lines) < 2:
+            errs.append(f'{name}: سطر واحد بس — الكابشن لازم يتقسم سطور قصيرة بإيدينا مش فقرة واحدة')
+        for i, ln in enumerate(lines, 1):
+            if len(ln) > CAPTION_MAX_LINE:
+                errs.append(f'{name} سطر {i}: {len(ln)} حرف (الحد {CAPTION_MAX_LINE}) — هيتلف لوحده على الموبايل')
+            prose = re.sub(r'#[^\s#]+', '', ln).strip()  # الوسوم استثناء: بتتشال قبل الفحص
+            runs = re.findall(r'[A-Za-z][A-Za-z0-9\.\-_\+]*', prose)
+            if runs:
+                bad = [r for r in runs if r.upper() not in CAPTION_LATIN_ALLOW]
+                if bad:
+                    errs.append(f'{name} سطر {i}: فيه لاتيني «{bad[0]}» — الكلام الإنجليزي في الكابشن بيتكتب بالعربي (كلود، سكيل)، والاستثناءات المسماة بس ({allow}) والوسوم تفضل لاتيني')
+                else:
+                    core = re.sub(r'[^0-9A-Za-z\u0600-\u06FF]+', ' ', prose).strip()
+                    term = runs[0]
+                    if len(prose) > CAPTION_ALLOW_LINE_MAX:
+                        errs.append(f'{name} سطر {i}: «{term}» مسموح بس في سطر لوحده قصير (الحد {CAPTION_ALLOW_LINE_MAX} حرف) — السطر {len(prose)} حرف')
+                    elif not (core.startswith(term) or core.endswith(term)):
+                        errs.append(f'{name} سطر {i}: الاستثناء «{term}» لازم يبقى أول السطر أو آخره عشان مفيش لف يقطعه')
+    if errs:
+        return FAIL, ' | '.join(errs[:3]) + (f' (+{len(errs) - 3})' if len(errs) > 3 else '')
+    return PASS, f'{checked} سطر في {len(blocks)} بلوك: كله جوّه {CAPTION_MAX_LINE} حرف، ومفيش لاتيني في النص غير الاستثناءات المسماة ({allow}) والوسوم'
+
+
 @gate('HASHTAGS', 1, 'وسوم لكل منصة: إنستجرام لحد 5، ويوتيوب 3 + #Shorts', 'docs/hashtag-method.md، docs/publishing-rule.md (بند 6)', 'auto', 'pre_publish',
       ('package',))
 def g_tags(c):
@@ -492,11 +567,11 @@ def g_tags(c):
     line = field(c.text, 'الوسوم لكل منصة')
     if not line:
         return FAIL, 'سطر «**الوسوم لكل منصة:**» مش موجود — مطلوب سطر واحد صريح: يوتيوب: #a #b #c #Shorts — إنستجرام: #a #b #c #d #e'
-    parts = re.split(r'إنستجرام\s*:', line, maxsplit=1)
-    if len(parts) != 2:
+    segs = platform_tags(line)
+    if 'يوتيوب' not in segs or 'إنستجرام' not in segs:
         return FAIL, 'السطر لازم يفصل بين وسوم «يوتيوب:» ووسوم «إنستجرام:»'
-    yt = re.findall(r'#[\w\u0600-\u06FF_]+', parts[0])
-    ig = re.findall(r'#[\w\u0600-\u06FF_]+', parts[1])
+    yt = segs['يوتيوب']
+    ig = segs['إنستجرام']
     yt_tags = [t for t in yt if t.lower() != '#shorts']
     e = []
     if '#Shorts' not in yt:
@@ -512,6 +587,226 @@ def g_tags(c):
     if e:
         return FAIL, ' | '.join(e)
     return PASS, f'يوتيوب {len(yt_tags)} + #Shorts، إنستجرام {len(ig)}'
+
+
+TIKTOK_BANNED = ('#fyp', '#foryou', '#viral')
+BIO_PHRASES = ('الرابط في البايو', 'اللينك في البايو', 'في البايو', 'bio link')
+
+
+def platform_tags(line):
+    """أجزاء سطر الوسوم لكل منصة على حدة: {'يوتيوب': [...], 'إنستجرام': [...], 'تيك توك': [...]}
+    (الفصل بالعناوين، عشان وسوم منصة ما تتعدّش على منصة تانية)."""
+    out = {}
+    marks = list(re.finditer(r'(يوتيوب|إنستجرام|تيك توك)\s*:', line))
+    for i, m in enumerate(marks):
+        end = marks[i + 1].start() if i + 1 < len(marks) else len(line)
+        out[m.group(1)] = re.findall(r'#[\w\u0600-\u06FF_]+', line[m.end():end])
+    return out
+
+
+def tiktok_caption(c):
+    """بلوك «## كابشن تيك توك» لحد أول عنوان بعده."""
+    m = re.search(r'(?m)^#{1,4}\s*كابشن تيك توك\s*$', c.text)
+    if not m:
+        return ''
+    rest = c.text[m.end():]
+    nxt = re.search(r'(?m)^#{1,4}\s', rest)
+    return (rest[:nxt.start()] if nxt else rest).strip()
+
+
+@gate('TIKTOK-TIME', 1, 'موعد تيك توك اليومي مكتوب في الحزمة (21:00 القاهرة مبدئي)', 'docs/publishing-quality-per-platform.md §3، docs/publishing-rule.md (تيك توك)', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_time(c):
+    line = field(c.text, 'موعد تيك توك')
+    if not line:
+        return FAIL, 'سطر «**موعد تيك توك:**» مش موجود — مطلوب «21:00 القاهرة (مبدئي)»'
+    if '21:00' not in line:
+        return FAIL, f'موعد تيك توك «{line[:40]}» مش 21:00 القاهرة'
+    if 'مبدئي' not in line:
+        return FAIL, 'الموعد مش مكتوب إنه مبدئي — بيتأكد من نشاط المتابعين في TikTok Studio'
+    return PASS, '21:00 القاهرة، مبدئي'
+
+
+@gate('TIKTOK-TAGS', 1, 'وسوم تيك توك: 5 كحد أقصى ومفيش #fyp/#foryou/#viral', 'docs/hashtag-method.md (تيك توك)، docs/publishing-quality-per-platform.md §3', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_tags(c):
+    line = field(c.text, 'الوسوم لكل منصة')
+    if not line:
+        return FAIL, 'سطر «**الوسوم لكل منصة:**» مش موجود'
+    seg = platform_tags(line).get('تيك توك')
+    if seg is None:
+        return FAIL, 'جزء وسوم «تيك توك:» مش موجود في سطر الوسوم'
+    e = []
+    bad = [t for t in seg if t.lower() in TIKTOK_BANNED]
+    if bad:
+        e.append('وسوم ممنوعة على تيك توك: ' + ' '.join(bad))
+    if len(seg) > 5:
+        e.append(f'تيك توك {len(seg)} وسم — الحد 5 (السادس بيطلع نص عادي)')
+    if len(seg) < 3:
+        e.append(f'تيك توك {len(seg)} وسم — المطلوب 3 على الأقل')
+    if e:
+        return FAIL, ' | '.join(e)
+    return PASS, f'تيك توك {len(seg)} وسم'
+
+
+@gate('TIKTOK-CAPTION', 1, 'كابشن تيك توك جوّه حد التطبيق (4,000) والـAPI (2,200)، والوسوم جوّاه', 'docs/publishing-quality-per-platform.md §3 (الكابشن)', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_cap(c):
+    cap = tiktok_caption(c)
+    if not cap:
+        return FAIL, 'قسم «## كابشن تيك توك» مش موجود'
+    if re.search(r'<[^>]*>', cap):
+        return FAIL, 'الكابشن لسه فيه نص القالب (<...>) — لازم يتكتب فعلًا'
+    n = len(cap)
+    if n > 2200:
+        return FAIL, f'كابشن تيك توك {n} حرف — الحد 2,200 لأي مسار أدوات (و4,000 في التطبيق بس)، فبنكتبه في حدود 2,200 عشان يعدّي الاتنين'
+    if '#' not in cap:
+        return FAIL, 'كابشن تيك توك من غير هاشتاجات — على تيك توك الوسوم جوّه الكابشن نفسه'
+    return PASS, f'{n} حرف'
+
+
+@gate('TIKTOK-COVER', 1, 'كفر تيك توك اتراجع على قص 3:4 والمناطق الممنوعة (400px تحت، 150px يمين)', 'docs/publishing-quality-per-platform.md §3 (الكفر)', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_cover(c):
+    line = field(c.text, 'كفر تيك توك')
+    if not line:
+        return FAIL, 'سطر «**كفر تيك توك:**» مش موجود — لازم يوثّق مراجعة قص 3:4 والمناطق الممنوعة'
+    miss = []
+    if '3:4' not in line:
+        miss.append('قص البروفايل 3:4')
+    if '400' not in line:
+        miss.append('الحد 400px تحت')
+    if '150' not in line:
+        miss.append('الحد 150px يمين')
+    if miss:
+        return FAIL, 'سطر كفر تيك توك ناقص: ' + '، '.join(miss)
+    return PASS, 'قص 3:4 والمناطق الممنوعة مسجلين'
+
+
+@gate('TIKTOK-AI', 1, 'مفتاح المحتوى المولّد بالـAI على تيك توك مفعّل ومتأكد على الشاشة (More > Advanced settings، مقفول افتراضيًا)', 'docs/publishing-quality-per-platform.md §3 (التسمية)، README بند 8', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_ai(c):
+    line = field(c.text, 'علامة الـAI على تيك توك')
+    if not line:
+        return FAIL, 'سطر «**علامة الـAI على تيك توك:**» مش موجود'
+    if re.search(r'لسه|مش اتحطت|مش متأكد|مش مفعّل|مش مفعل', line):
+        return FAIL, f'السطر بيقول إن العلامة مش مفعّلة: «{line[:50]}»'
+    if not re.search(r'Advanced|إعدادات متقدمة', line):
+        return FAIL, 'مفيش مسار الخيار (More > Advanced settings، تحت «Content disclosure and ads») — الخيار مقفول افتراضيًا فلازم يتفتح كل مرة'
+    if not re.search(r'\bON\b|اتفعّل|اتفعل|مفعّل|مفعل', line):
+        return FAIL, f'مفيش إن المفتاح اتحوّل ON: «{line[:50]}»'
+    if not re.search(r'الشاشة|اتأكد|اتشافت|شوفت', line):
+        return FAIL, 'مفيش تأكيد على الشاشة — العلامة بتتشاف قبل Post، مش بتفترض'
+    return PASS, 'المفتاح ON من More > Advanced settings ومتأكد على الشاشة'
+
+
+@gate('TIKTOK-SOUND', 1, 'صوت تيك توك: الصوت اللي التطبيق حطه لوحده اتشال بـ X على شريحة الصوت قبل Next (إلا فيديو تجربة صوت الترند)', 'docs/publishing-quality-per-platform.md §3 (الصوت)', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_sound(c):
+    line = field(c.text, 'صوت تيك توك')
+    if not line:
+        return FAIL, 'سطر «**صوت تيك توك:**» مش موجود — مطلوب: الصوت التلقائي اتشال، أو إنه فيديو تجربة صوت الترند'
+    if re.search(r'لسه|مش متأكد|مش عارف|ما اتشالش|مش اتشال', line):
+        return FAIL, f'السطر مش قاطع: «{line[:60]}»'
+    removed = bool(re.search(r'اتشال|اتشالش|شيلت', line)) and bool(re.search(r'\bX\b|شريحة|chip', line))
+    trial = ('ترند' in line) and bool(re.search(r'تجربة|استثناء', line))
+    if not (removed or trial):
+        return FAIL, 'مفيش دليل إن الصوت التلقائي اتشال (X على شريحة الصوت قبل Next)، ومفيش تسجيل لصوت ترند كتجربة'
+    return (PASS, 'الصوت التلقائي اتشال بـ X على شريحة الصوت') if removed else (PASS, 'فيديو تجربة صوت ترند متسجل')
+
+
+@gate('TIKTOK-VISIBILITY', 1, 'ظهور تيك توك Everyone، ومتأكد على الشاشة مش مسكوت عنه', 'docs/publishing-quality-per-platform.md §3 (الظهور)', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_vis(c):
+    line = field(c.text, 'ظهور تيك توك')
+    if not line:
+        return FAIL, 'سطر «**ظهور تيك توك:**» مش موجود'
+    if not re.search(r'Everyone|الجميع', line):
+        return FAIL, f'الظهور مش Everyone: «{line[:50]}»'
+    if not re.search(r'الشاشة|اتأكد|اتشافت|شوفت', line):
+        return FAIL, 'مفيش تأكيد على الشاشة — الظهور بيقرأ قبل Post'
+    return PASS, 'الظهور Everyone ومتأكد على الشاشة'
+
+
+@gate('TIKTOK-CTA', 1, 'CTA تيك توك كلمة في الكومنتات، مش لينك في البايو', 'docs/publishing-quality-per-platform.md §3 (الـCTA)', 'auto', 'pre_publish',
+      ('package',))
+def g_tt_cta(c):
+    cap = tiktok_caption(c)
+    if not cap:
+        return FAIL, 'قسم «## كابشن تيك توك» مش موجود'
+    bio = [p for p in BIO_PHRASES if p in cap]
+    if bio:
+        return FAIL, f'كابشن تيك توك فيه إحالة للبايو («{bio[0]}») — الحساب Personal ومفيش لينك قبل 1,000 متابع'
+    if not (('اكتب' in cap or 'علّق' in cap or 'قولي' in cap) and '«' in cap):
+        return FAIL, 'مفيش كلمة كومنت في كابشن تيك توك — المطلوب زي: اكتب «ميزانية» وأنا أبعتهالك'
+    return PASS, 'كلمة كومنت موجودة ومفيش إحالة للبايو'
+
+
+@gate('VOICE-SCRIPT', 1, 'السكريبت بصيغة المشروع: بلوك صوت بفواصل [long pause] وجدول beats', 'docs/production-rules-for-character-repo.md (د) — شكل السكريبت وقواعد نص الصوت', 'auto', 'pre_publish',
+      ('package', 'brief'))
+def g_voice(c):
+    """الشكل إلزامي: قسم «بلوك الصوت» بسطور مشاهد بينها [long pause]، وجدول beats بعمود المود.
+    قائمة سطور خام أو توجيه أداء أو أرقام بعلامة أو إيموجي = FAIL (أمر صاحب الحساب 5 ديسمبر 2026)."""
+    m = re.search(r'(?m)^#{1,4}\s*(?:بلوك|نص)\s*الصوت[^\n]*$', c.text)
+    if not m:
+        return FAIL, 'قسم «## بلوك الصوت (جاهز للـTTS)» أو «## نص الصوت (انسخه زي ما هو)» مش موجود — السكريبت مش بصيغة المشروع'
+    rest = c.text[m.end():]
+    nxt = re.search(r'(?m)^#{1,4}\s', rest)
+    blk = rest[:nxt.start()] if nxt else rest
+    # أسوار الكود وملاحظات الاقتباس مش سطور مشاهد (الأرتيفاكتس القديمة كانت بتحط النص جوه ```text)
+    lines = []
+    for l in blk.splitlines():
+        s = l.strip()
+        if s.startswith('|'):
+            break          # أول جدول = نهاية النص، حتى لو مفيش عنوان بعده
+        if s and not s.startswith(('```', '>')):
+            lines.append(s)
+    spoken = [l for l in lines if l != '[long pause]']
+    body = '\n'.join(lines)   # البلوك من غير أسوار الكود وملاحظات الاقتباس
+    e = []
+    if len(spoken) < 3:
+        e.append(f'بلوك الصوت فيه {len(spoken)} سطر منطوق — ده مش سكريبت مشاهد')
+    if body.count('[long pause]') < 2:
+        e.append('مفيش فواصل [long pause] بين المشاهد — دي علامة الشكل بتاعنا')
+    stray = [x for x in re.findall(r'\[[^\]]+\]', body) if x != '[long pause]']
+    if stray:
+        e.append('إشارات مش مسموحة جوه بلوك الصوت: ' + ' '.join(sorted(set(stray))[:3]))
+    if re.search(r'\d', body):
+        e.append('أرقام بعلامات جوه بلوك الصوت — الأرقام بتتكتب بالكلمات')
+    if re.search(r'[\U0001F300-\U0001FAFF\u2600-\u27BF]', body):
+        e.append('إيموجي جوه بلوك الصوت')
+    if re.search(r'(?m)^\s*[\(\（].*[\)\）]\s*$', body):
+        e.append('سطر توجيه أداء بين قوسين جوه بلوك الصوت')
+    # قاعدة 29 نوفمبر 2026: النص متصل، مش مقسوم لمشاهد (التقسيم داخلي للسكريبت البصري بس)
+    scene_markers = [l for l in spoken
+                     if re.match(r'^\s*(?:[-*•]|[\d\u0660-\u0669]+[.)-])\s', l)
+                     or re.search(r'^\s*(?:مشهد|Scene)\s*[\d\u0660-\u0669:：-]', l)]
+    if scene_markers:
+        e.append('البلوك مقسوم مشاهد أو لستة («' + scene_markers[0][:30] + '») — النص لازم يكون متصل، والتقسيم داخلي بس')
+    # قاعدة 29 نوفمبر 2026: مفيش تشكيل كامل (بيخلي ElevenLabs يقرا فصحى)
+    ar = len(re.findall(r'[\u0621-\u064A]', body))
+    dia = len(re.findall(r'[\u064B-\u0652\u0670]', body))
+    if ar and dia / ar > 0.2:
+        e.append(f'تشكيل كامل ({dia} حركة على {ar} حرف) — التشكيل بس على الكلمات اللي محتاجة نطق')
+    all_lines = c.text.splitlines()
+    hi = next((i for i, l in enumerate(all_lines)
+               if l.strip().startswith('|') and ('المود' in l or 'موود' in l)), None)
+    if hi is None:
+        e.append('جدول المشاهد/الـbeats مش موجود (الأعمدة: # / نص الصوت / ملاحظة بصرية / المود)')
+    else:
+        rows = []
+        for l in all_lines[hi + 1:]:
+            s = l.strip()
+            if not s.startswith('|'):
+                break
+            if re.match(r'^\|[-\s|]+\|$', s):
+                continue
+            rows.append(s)
+        if len(rows) < 3:
+            e.append(f'جدول المشاهد فيه {len(rows)} صف — لازم صف لكل مشهد (3 على الأقل)')
+    if e:
+        return FAIL, ' | '.join(e)
+    return PASS, f'{len(spoken)} سطر مشهد، {body.count("[long pause]")} فاصل، وجدول beats'
 
 
 VARIETY_AXES = ['الهوك', 'الفيجوال', 'المسار', 'الطول', 'CTA', 'الصيغة']
@@ -565,7 +860,7 @@ def g_words(c):
     """مراجعة معاني الكلمات = جدول سطر لكل كلمة: الكلمة | المعنى المقصود | إزاي بتتقرأ عند الجمهور المصري.
     «قسم موجود» مش دليل؛ الدليل سطر لكل كلمة (اتقفل 5 ديسمبر 2026)."""
     seg = ''
-    for head in ('مراجعة معاني الكلمات', 'معاني الكلمات'):
+    for head in ('مراجعة معاني الكلمات', 'معاني الكلمات', 'مراجعة معنى الكلمات', 'معنى الكلمات'):
         if head in c.text:
             seg = c.text.split(head, 1)[1]
             break
@@ -662,6 +957,68 @@ def g_post(c):
     if d and d < GATE_EPOCH:
         return NA, f'اتنشر {d} قبل ما البوابة دي تتولد ({GATE_EPOCH}) — الأرشيف مايتحاكمش على بوابة أحدث منه، ودليل مش مسجل مش هنختلقه'
     return review(c, 'POST-PUBLISH-CHECKS')
+
+
+LIVE_QUALITY_KEYS = ('حدة', 'صوت', 'غلاف', 'أول فريم')
+
+
+@gate('LIVE-QUALITY', 2, 'جودة النشر على كل منصة بعتبات أرقام (1080×1920 و60fps، SSIM ≥ 0.95، مفيش قمة عند 0 dBFS، غلاف مش مقصوص، أول فريم مش أسود) — وأي FAIL تحذير لصاحب الحساب والنشر مستني كلمته', 'docs/export-and-post-publish-checks.md §2 (جدول العتبات)، docs/publishing-quality-per-platform.md', 'auto', 'post_publish',
+      ('package',))
+def g_live_quality(c):
+    """أمره 5 ديسمبر 2026: «اهم حاجه الجوده بتاعت النشر تبقا مرضيه ف كل المنصات» + «نتيجة الفشل دي تبقا
+    معقوله ويديني تحذير قبل ما يوقف نشرها خالص» + «ظبطها انت باحترافيه».
+    FAIL هنا معناه عيب بيتشاف بعينه، وبيرجع WARN (تحذير + استنى قراره) مش FAIL بيوقف لوحده.
+    الـFAIL في البوابة محجوز لنقص التسجيل: سطر ناقص أو منصة أو بند مش مسجل."""
+    d = pub_date(c)
+    if d and d < GATE_EPOCH:
+        return NA, f'اتنشر {d} قبل ما البوابة دي تتولد ({GATE_EPOCH}) — الأرشيف مايتحاكمش على بوابة أحدث منه'
+    line = field(c.text, 'فحص الجودة على المنصات')
+    if not line:
+        return FAIL, 'سطر «**فحص الجودة على المنصات:**» مش موجود — لازم نتيجة لكل منصة بعد النشر (حدة/صوت/غلاف/أول فريم)'
+    plats = [p for p in ('يوتيوب', 'إنستجرام', 'تيك توك') if p in field(c.text, 'المنصات')]
+    if not plats:
+        plats = [p for p in ('يوتيوب', 'إنستجرام', 'تيك توك') if p in line]
+    if not plats:
+        return FAIL, 'مش عارف منصات الحزمة — سطر «**المنصات:**» لازم يتكتب'
+    marks = list(re.finditer(r'(يوتيوب|إنستجرام|تيك توك)\s*:', line))
+    segs = {}
+    for i, m in enumerate(marks):
+        end_i = marks[i + 1].start() if i + 1 < len(marks) else len(line)
+        segs[m.group(1)] = line[m.end():end_i]
+    missing, warns = [], []
+    for p in plats:
+        seg = segs.get(p)
+        if seg is None:
+            missing.append(f'{p}: مفيش نتيجة مسجلة')
+            continue
+        for k in LIVE_QUALITY_KEYS:
+            m = re.search(re.escape(k) + r'[^|]*?(PASS|NOTE|FAIL)', seg)
+            if not m:
+                missing.append(f'{p}: {k} مش مسجل (PASS/NOTE/FAIL)')
+            elif m.group(1) == 'FAIL':
+                why = re.search(re.escape(k) + r'[^|]*?FAIL\s*\(([^)]*)\)', seg)
+                warns.append(f'{p} — {k}' + (f' ({why.group(1)})' if why else ''))
+    if missing:
+        return FAIL, ' | '.join(missing)[:400] + ' — التسجيل ناقص، والحزمة مش بتتسجل خلصت من غير نتيجة لكل منصة'
+    if warns:
+        ev = field(c.text, 'دليل الفشل')
+        if not ev:
+            return FAIL, 'تحذير FAIL من غير دليل: لازم سطر «**دليل الفشل:**» فيه فريم العيب من البوست الحيّ + نسخة الملف اللي هينزل (ممنوع تحذير بالكلام لوحده)'
+        frames = [x for x in re.findall(r'[\w./-]+\.png', ev) if (ROOT / x).exists()]
+        files = [x for x in re.findall(r'[\w./-]+\.mp4', ev) if (ROOT / x).exists()]
+        if not frames:
+            return FAIL, f'دليل الفشل مفيهوش فريم موجود (.png): «{ev[:120]}»'
+        if not files:
+            return FAIL, f'دليل الفشل مفيهوش نسخة موجودة من الملف اللي هينزل (.mp4): «{ev[:120]}»'
+        rest = c.text.replace(ev, '')
+        if files[0] not in rest:
+            return FAIL, f'نسخة الملف في الدليل («{files[0]}») مش هي الملف اللي في الحزمة — الدليل لازم يكون نفس الملف اللي هينزل'
+        dec = field(c.text, 'قرار صاحب الحساب على الفشل')
+        if not dec:
+            return WARN, ('تحذير لصاحب الحساب قبل أي وقف للنشر: ' + '؛ '.join(warns)[:260] +
+                          f' — الدليل: {frames[0]} + {files[0]} — النشر مستني كلمته (كمّل / وقف)، ومفيش وقف من عندنا')
+        return PASS, f'FAIL مسجل مع دليله ({frames[0]} + {files[0]}) وقراره: ' + dec[:120]
+    return PASS, 'كل المنصات عدّت العتبات: ' + '، '.join(plats)
 
 
 @gate('STATS-SECTION', 2, 'قسم للفيديو في docs/video-stats.md فيه يوم وساعة النشر', 'docs/stats-tracking.md §3 (تعلّم المواعيد)', 'auto', 'post_publish',

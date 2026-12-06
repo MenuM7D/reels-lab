@@ -1,6 +1,7 @@
 # بنك الأفكار
 
 كل فكرة هنا جاهزة تتحول لسكريبت. الترتيب مش أولوية — الأولوية بتتحدد من مسح الترندات ورد فعل الجمهور.
+**الأرقام:** البنك ده هو المكان الوحيد اللي بيتحدد فيه رقم الفكرة. أي ملف تاني (زي المسودة mesh3arf-ideas-scripts.md (ملف مسودة برة الريبو)) بيتكلم بالفكرة بالعنوان، مش برقم — ومفيش ملف تاني بيبدأ ترقيم من نفسه (قرار 5 ديسمبر 2026، 08:30).
 **الحالة:** فكرة / سكريبت / متنفذ / منشور / مقفول.
 **الأفكار المؤجلة والمقفولة** (اللي قال عليها «مش دلوقت» أو «لأ») في `ideas/deferred.md` — متترشحش تاني من نفسنا.
 
@@ -404,6 +405,138 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - Evidence: أرقامنا في `docs/video-stats.md` (ai-four هو أعلى ريل عندنا: 1,209 مشاهدة و19 حفظ) والتقييم 9/10 للفورمات في `docs/video-ratings.md`. Rank: high.
 - Added: 2026-12-05 (run 16).
 
+### 64. صوّر العيب اللي في الجهاز وخلي الـAI يدور عليه: هيخترع عيب
+- Concept: test: نصوّر جهاز بايظ ونطلب من Gemini يحدد العيب ويحط سهم، ونوري إنه بيرسم عيب مش موجود لأنه بيعيد توليد الصورة؛ والقاعدة: سؤال مفتوح بدل «العيب فين».
+- Fit: AI fail بنتيجة مرئية + درس يتنقل.
+- Evidence: TechRadar 2 ديسمبر 2026، حالة على Reddit بماكينة نشافة: https://www.techradar.com/ai-platforms-assistants/i-dont-understand-how-this-happens-gemini-couldnt-find-a-fault-in-a-photo-of-a-broken-dryer-so-it-made-one-up . نكررها بنفسنا على الشاشة. Rank: high.
+- Added: 2026-12-05 (run 19، مسح 08:10).
+
+### 65. 50 أداة AI بتشتغل على جهازك من غير ما ترفع ملف
+- Concept: test: offlaneai.com في المتصفح — إزالة خلفية وتصغير فيديو على كرت شاشة الجهاز، والملف ما بيتطلبش على سيرفر.
+- Fit: خصوصية + توفير نت، مجاني ومن غير حساب.
+- Evidence: Show HN 4 ديسمبر 2026 (31 نقطة)، 50 أداة، تحميل موديل مرة واحدة، مش كل الأدوات على الموبايل، الكود مش مفتوح: https://news.ycombinator.com/item?id=50766754 . فحص مطلوب: يفتح في مصر، وقت تحميل على موبايل متوسط، وأداة أو اتنين يخلصوا فعلًا. Rank: medium-high.
+- Added: 2026-12-05 (run 19).
+
+### 66. سؤال واحد محدش سأله ليك: كل AI بيبان على حقيقته
+- Concept: comparison: «اديني سؤال محدش سألك عليه» على Gemini وChatGPT وClaude، ومقارنة مين بيبهور ومين بيجاوب بجد. (مختلف عن 60: هناك بنسأل هو عارف عننا إيه.)
+- Fit: خفيف، مقارنة، وبيدفع تعليقات.
+- Evidence: TechRadar 4 ديسمبر 2026: https://www.techradar.com/ai-platforms-assistants/i-found-one-prompt-that-can-make-gemini-chatgpt-and-claude-think-differently-and-sometimes-about-furbies . مجاني على التلاتة، ونتأكد من إجاباتنا على الشاشة. Rank: medium.
+- Added: 2026-12-05 (run 19).
+
+### 67. NEXT VIDEO (user 2026-12-04 14:19): ١١ أمر مجاني من Claude لصاحب قناة يوتيوب: youtube-agent-skill (PLAN ONLY, nothing built)
+- Verified today from the real repo (https://github.com/Jakeschincariol/youtube-agent-skill, fetched 2026-12-04 14:19): 8,675 stars, 2,343 forks, MIT License, Python, created 2026-09-16, single author. Stars were about 4,600 on Nov 7 (https://synon.co.jp/article/news/2026-11-07-kw-youtube-agent-skill), so it roughly doubled in a month; a newsletter covered it again Dec 3 (https://krafai.beehiiv.com/p/let-claude-run-your-youtube-channel-the-free-11-skill-youtube-agent-for-free).
+- What it is (README): eleven Claude skills for running a YouTube channel. Free, MIT, "no signup, no API key, nothing to connect". Commands: /yt-script (one idea to a script, 5 hooks from 21 formulas, each hook scored), /yt-package (title and thumbnail linted as one pair), /yt-edit (transcript to edit decision list: dead air, filler, retakes), /yt-comment (comments in 4 piles, replies in your voice), /yt-plan (a week that fits your hours), /yt-viral (what works in a niche, ranked by multiple over each channel's own median), /yt-retention (reads your retention export: where viewers left and what you were saying), /yt-shorts (finds the Shorts hiding inside a long video, new first line each), /yt-seo, /yt-chapters, /yt-audit (whole channel, ends in ONE fix). Six Python tools with no dependencies (hookscore, title linter, deadair, chapters, retention, swipe).
+- Install (README): paste the repo link into Claude Code and ask it to install; or git clone and copy skills/yt-* into ~/.claude/skills/; or /plugin marketplace add Jakeschincariol/youtube-agent-skill then /plugin install youtube-agent. Without Claude Code, any single SKILL.md pasted at the top of a chat runs as a mode, but the Python tools are lost. Recommended first step: fill templates/voice.md (your speaking style).
+- Needs: Claude Code for the full version (paid Claude plan, obvious, no script time). GitHub and the repo are reachable; I did not test Egypt access from Egypt. It writes only: "Nothing gets published until you do it."
+- Honest note worth keeping (from the README itself, non-obvious): hookscore is a heuristic calibrated on 74 hooks; it separates bad hooks from real ones but barely tells a creator's hits from their own misses. A low score means look again, a high score is not a promise of views.
+- Our angle (own identity, explainer only; we explain from the README, we do not claim we ran it): "قبل ما تصوّر: أداة مجانية بتقولك الهوك ضعيف". Focus on 3 commands that matter to Shorts makers: hook scoring, retention reader, Shorts finder. Not a list of 11.
+- Hook (frame 1, mascot on screen): "في أداة مجانية بتقولك إن بداية فيديوك ضعيفة، قبل ما تصوّره."
+- Structure, about 37 s (outline, not a final script; Egyptian Arabic with English tech words; fixed intro and outro kept):
+  1. 0-3 s hook (above), mascot in frame one.
+  2. 3-6 s fixed intro: "مش عارف؟ تعالى نعرفك في ثواني."
+  3. 6-12 s what it is: "اسمها youtube-agent-skill: ١١ skill مجانية لـ Claude تساعدك تشتغل على قناتك." Visual: real screenshot of the GitHub repo header (name, MIT, stars), captured today.
+  4. 12-19 s hook scoring: "تديها فكرتك، تكتب لك ٥ بدايات من ٢١ صيغة، وتحط لكل واحدة درجة." Visual: our illustration of 5 hook cards with scores (illustrative numbers, labeled رسم توضيحي).
+  5. 19-25 s retention: "وتديها ملف الـ retention من يوتيوب، تقولك في أنهي ثانية الناس مشيت، وكنت بتقول إيه وقتها." Visual: our drawn retention curve with one drop.
+  6. 25-30 s Shorts: "وتدوّر جوه فيديوك الطويل على الشورتس المخبية، وتكتب لكل واحد أول جملة جديدة."
+  7. 30-34 s the one caveat (hook score is a guide, from the README): "الدرجة بتقولك راجع، مش بتضمن مشاهدات، ده كلام صاحب الأداة نفسه."
+  8. 34-37 s fixed outro: "كده بقيت عارف، تابعنا عشان تفضل عارف."
+- Real screenshots needed (named things only): the repo header and the commands table from github.com/Jakeschincariol/youtube-agent-skill (public page, take on filming day so the star count is current). Everything else is our own illustrations (hook cards, retention curve, Shorts clips), labeled illustrative, with no invented results.
+- Open choices for him (do not block the plan): the comment-word CTA (idea 48 needs a real freebie), spoken intro versus the Blossom opening (idea 58). The plan keeps the fixed intro after a 3 s hook.
+- Risks: scores shown must stay clearly illustrative; do not say "we tried it" and do not add a "we have not tried it" line either; star count changes, recheck on filming day. Competition: Arabic coverage not searched yet (I can check before filming if asked).
+- Rank: 1 (user-chosen next video).
+- Added: 2026-12-04, plan written 14:25. Status: NEXT, plan APPROVED by user 2026-12-04 14:22 (relayed); voice script sent to parent 14:23 (8 lines). Idea 66 stays Pending (suspended).
+
+- Provenance: اتنقلت من الملف المسودة mesh3arf-ideas-scripts.md (ملف مسودة برة الريبو) يوم 5 ديسمبر 2026، والرقم ده هو الرقم الرسمي.
+### 68. USE BY 2026-12-14: Claude بيلاقي محلات موقعها وحش وبيبنيلها موقع جديد: حقيقي ولا فيلم؟ (PLAN ONLY, nothing built)
+- Reference studied: the 38 s video the user sent on 2026-12-04 14:13 (576x1024, Arabic captions, a presenter plus screen inserts; no audio transcript available to me, so this is from the on-screen captions and frames only). What it shows, in order: a "Claude Outreach / Cold ..." title card, a business phone call, a map search for local companies, "Claude" finding local businesses with "bad" websites (a deliberately ugly sample shop site), an email "Do you need a website?", a new modern sample site "fully hosted", a link to the new site, a contact form ("Contact Us") that shows "Submitted", an inbox filling with "Website Inquiry" mails, "SETUP / the code" at the end. The inbox shows generic English names (Mark T., Jessica L.) and the sample sites look illustrative: no real business, reply or result is shown. It is the same concept as abdallah.khraisat's Dec 3 TikTok (a Claude Code preview of a local company site to send with an offer, with a SETUP guide). We do not copy footage, wording or the sample sites.
+- Is it real? The parts exist separately. Claude Code can write a static site (needs a paid Claude plan: Pro $20/mo and up; the free plan does not include Claude Code: https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan , https://ethanplus.ai/guides/how-to-install-claude-code). Finding businesses on Google Maps: the Places API gives 1,000 free Text Search requests a month for the tier that returns website and phone, then $35 per 1,000 (https://heyperai.com/blog/scrape-google-maps-leads , https://bizcollect.dev/blog/google-places-api-pricing); a billing account is usually needed (not verified); by hand on Maps costs nothing. Hosting: Cloudflare Pages free plan serves static files with no bandwidth limit, 500 builds a month (https://formsubmit.app/blog/cloudflare-pages-free-plan-limits). A contact form needs a free form service (option, unverified). The unproven part is the promise: nobody shows a real business replying, so no earnings or "clients will come" claim.
+- Egypt/free-tier verdict: NOT fully free. Claude Code needs a paid plan (check whether the user already has one), the rest can be free (manual Maps, Cloudflare Pages, a free form tool). So make the video about "what is real", and show only what we can run for free or already own.
+- Ethics/legal: unsolicited cold email to real businesses is the risky part. Egypt's Personal Data Protection Law 151 of 2020, chapter on direct electronic marketing, requires consent, an identified sender and an opt-out for electronic marketing (https://www.legal500.com/intelligence/egypt/privacy/egypts-personal-data-protection-law-(pdpl)-english-translation ; check an official or lawyer source before saying anything legal on camera; this is not legal advice). So we never email real businesses on camera, never show a real business name, and we say "اطلب إذن الأول".
+- REVISED 2026-12-04 14:16 (user answer, relayed by parent): pure EXPLAINER. We do not own a Claude Code plan and will not run it. No own recording, no test on a made-up business. We explain what the feature is, how the flow works and its honest limits, and the script says clearly "ده شرح، مش تجربتنا". Visuals: our own illustrative drawings and mascot for the flow; real public screenshots or official pages only for named things (Claude Code pricing page, Cloudflare Pages page, Google Maps with names blurred, the Egyptian law text if the legal line stays). Never show a made-up result as real.
+- REBUILT 2026-12-04 14:20 (user feedback relayed 14:18): build around what the reference actually shows (the idea and the flow), explained in our identity. No filler disclaimers for obvious things: no paid-plan card, no free-hosting card, no legal line. No self-disclaimer lines either (user 14:19). The script simply explains the flow.
+- Our angle: "إزاي ال AI يبيع لك موقع قبل ما تطلبه؟" the trick is the ORDER: build first, then contact. Instead of "ممكن أعملك موقع"، الإيميل فيه لينك لموقع جاهز.
+- Hook (frame 1, mascot on screen): "بدل ما تقول لصاحب المحل 'ممكن أعملك موقع'، يبعتله الموقع جاهز... ده اللي بيتقال إن Claude بيعمله."
+- Structure, about 35 s (outline, not a final script; Egyptian Arabic, English tech words; fixed intro and outro kept):
+  1. 0-3 s hook (above). Mascot in frame one.
+  2. 3-6 s fixed intro: "مش عارف؟ تعالى نعرفك في ثواني."
+  3. 6-12 s step 1, find: "بيدوّر على محلات في Google Maps، ويشوف مين موقعه قديم." Visual: our illustration of a map with pins and one old-looking site card.
+  4. 12-18 s step 2, build: "ولكل واحد منهم يبني موقع جديد، بتصميم أحسن، وينشره على لينك." Visual: old site card turns into a clean new one (our drawing).
+  5. 18-24 s step 3, reach out: "وبعدين يبعتله إيميل فيه اللينك، فصاحب المحل يشوف موقعه الجديد بنفسه." Visual: email card with a link.
+  6. 24-30 s step 4, the loop: "ولو عجبه، يملا فورم التواصل ويوصل لإيميله، كأنه موقعه من زمان." Visual: form, "Submitted", inbox with a new message (our illustration, labeled رسم توضيحي).
+  7. 30-34 s (removed: no "we have not tried it" line, user 2026-12-04 14:19) extend step 4 or end on the form-to-inbox visual.
+  8. 34-37 s fixed outro: "كده بقيت عارف، تابعنا عشان تفضل عارف."
+- Assets: mascot art; 4 illustrations of ours (map with pins, old to new site, email with link, form to inbox); no real business names, no reference footage, no their sample sites. Real screenshots only if we name a product on screen (e.g. the Claude logo/name card), nothing else needed.
+- STATUS: SUSPENDED (user 2026-12-04 14:21), kept in Pending; idea 67 is executed first. Standing CTA note (applies to this and any CTA video): the CTA word comes only after we have studied the feature and know how to use it, with a prepared guide file and one link for Instagram and one link for YouTube (same pattern as the Skills guide).
+- Open questions still pending with him: the comment-word CTA (idea 48, needs a real freebie), and spoken intro versus the Blossom opening (idea 58).
+- Risks: implying results (the one honest line covers it), copying the reference (we use the generic flow in our own drawings and own order of words).
+- Rank: high (the user asked for it), time-sensitive as the same topic is already on TikTok.
+- Added: 2026-12-04 (on user request relayed 14:13), plan rebuilt 14:20 around the flow, explainer-only. Status: Pending, plan awaiting his approval.
+
+- Provenance: اتنقلت من الملف المسودة mesh3arf-ideas-scripts.md (ملف مسودة برة الريبو) يوم 5 ديسمبر 2026، والرقم ده هو الرقم الرسمي.
+### 69. USE BY 2026-12-19: صوتك بيتكلم جملة مصري من تسجيل 5 ثواني: IndexTTS 2.5 مجانًا
+- Concept: demo/test: نسجّل 5-10 ثواني بصوت واحد (صوتنا أو صوت مصرح به)، نكتب جملة، ونسمع الصوت المستنسخ، ونجرب نفس الجملة بمشاعر مختلفة وبمدة محددة. نقارن بصوت جاهز مدفوع زي ElevenLabs. النتيجة المسموعة هي الهوك.
+- Fit: demo صوتي مناسب لصناع المحتوى، متصل بـ Meftah-style content لكنه بزاوية أداة مجانية. الصوت في الفيديو هو الدليل.
+- Evidence: index-tts/index-tts repo: 25,398 stars, 2,967 forks (fetched 2026-12-05, https://github.com/index-tts/index-tts); a Dec 4 2026 guide says IndexTTS 2.5 (released Aug 10 2026) clones a voice from one short clip, controls emotion and exact duration, supports Chinese, English, Japanese, Spanish and Arabic, and has a free browser demo on Hugging Face with a daily quota (https://aigamechangerpro.blogspot.com/2026/12/indextts-25-clone-any-voice-for-free.html ; demo page exists: https://huggingface.co/spaces/IndexTeam/IndexTTS-2.5-Demo). Meftah.ai's Dec 5 ElevenLabs Egyptian voices video shows audience interest in Egyptian voice quality (https://www.tiktok.com/@meftah.ai).
+- NOT READY: the Arabic claim comes from one blog, and Egyptian dialect quality is unverified (test before filming; if the Egyptian result is poor, the idea becomes an honest "how close does it get" comparison). The repo license is listed as "Other", not plain MIT, so do not call it plain open source on screen. Use only a voice we own or have permission for. Rank: medium-high.
+- Added: 2026-12-05 (run 18).
+
+- Provenance: اتنقلت من الملف المسودة mesh3arf-ideas-scripts.md (ملف مسودة برة الريبو) يوم 5 ديسمبر 2026، والرقم ده هو الرقم الرسمي.
+### 70. USE BY 2026-12-17: ارسم دايرة على الصورة وغيّر حاجة واحدة بس: FLUX 3.1
+- Concept: demo قبل/بعد: صورة واحدة، نرسم قناع على جزء (لون قميص، لافتة، الجو)، ونكتب التغيير، وباقي الصورة بيفضل زي ما هو بكسل ببكسل. مقارنة سريعة مع تعديل الصورة بالطريقة العادية اللي بتبوّظ باقي الصورة.
+- Fit: نتيجة مرئية بدون شرح تقني، تعديل الصور مشكلة معروفة.
+- Evidence: Black Forest Labs announced FLUX 3.1 Image on Dec 3 2026 (mask editing, up to 10 reference images for consistency, hex-code recolor, 4K output, 3 s per 1 MP image); per the aggregator's reading of the BFL pricing page it costs from $0.015 per 1 MP image via Image Studio/API, with 50% off until Dec 17. Source (secondary Arabic aggregator, not the BFL page): https://globalfeed.ai/ar/flux-3-1-image-rsm-lqnaa-wln-ythrk-bksl-whd-khrjh/ .
+- NOT READY: it looks pay-per-image with no free tier named, and I did not check the BFL page itself. Needs a free route (a free trial or a free host) or it is dropped. Rank: medium.
+- Added: 2026-12-05 (run 18).
+
+- Provenance: اتنقلت من الملف المسودة mesh3arf-ideas-scripts.md (ملف مسودة برة الريبو) يوم 5 ديسمبر 2026، والرقم ده هو الرقم الرسمي.
+### 71. USE BY 2026-12-19: متنزّلش skill من أي لينك: الـ plugin مش مجرد تعليمات
+- Concept: warning/explainer. Hook is the warning, not the command: Claude Code (v2.1.337, Dec 4 2026) now installs a plugin from a GitHub address in one command, but a plugin can ship hooks (shell commands that run at points in a session), mcp servers and bin files that execute programs with your permissions. Close on three things to check before installing (hooks/hooks.json, .mcp.json, bin/). Hook wording, scenes and any script come later and must be fresh, not templated.
+- Fit: protects the audience, a "wait before you click" angle that cuts through the install-everything feeds.
+- Evidence: Claude Code 2.1.337 released Dec 4 2026 adds /plugin install from a git address (https://pasqualepillitteri.it/en/news/39259/claude-code-2-1-337-plugin-install-from-github ; also https://inscraper.com/story/4627/claude-code-v2-1-337-plugin-install-from-a-git-address-background-skills-and ). Review advice: check hooks/hooks.json, server commands in .mcp.json and executables in bin/ before installing an unfamiliar repo (https://claudecodereview.ai/a/claude-code-installs-plugins-its-add-on-packages-from-a-code-repository-538bfd/). A guide quotes Anthropic that a plugin can execute arbitrary code with your user privileges (https://omniscio.com/guides/claude-code-plugin-security). Anthropic's own plugin security page and the official release notes are named in the research report; I did not open them: verify each claim (especially "outside the sandbox" and "can read environment variables/API keys") against the official pages before filming.
+- Paid flag: Claude Code needs a paid Claude plan (the free claude.ai tier does not include it), and we have no paid account. So this runs as a general explainer from official sources, not a run of the command, or it waits. Decision for the user.
+- Source path: Claude skills research run, relayed by parent 2026-12-05 05:26. Added: 2026-12-05. Pending, nothing built.
+
+- Provenance: اتنقلت من الملف المسودة mesh3arf-ideas-scripts.md (ملف مسودة برة الريبو) يوم 5 ديسمبر 2026، والرقم ده هو الرقم الرسمي.
+### 72. autoclip: بديل OpusClip مفتوح المصدر بيقص الفيديو الطويل لـ Shorts على جهازك
+- Concept: test/demo: نشوف هل بيشتغل من غير اشتراك، وهل الكابشن العربي مقبول، على فيديو طويل واحد. زاوية "بديل مجاني لأداة مدفوعة".
+- Fit: مناسب لصناع Shorts، ونتيجته مرئية (كليب بكابشن وغلاف ونص بوست).
+- Evidence: zhouxiaoka/autoclip, MIT, 22,123 stars and 3,073 forks (fetched 2026-12-05, https://github.com/zhouxiaoka/autoclip); about 4,876 new stars in the week to Dec 3 per a review (https://andrew.ooo/posts/autoclip-review-open-source-opusclip-alternative/). Desktop builds: Apple Silicon macOS and Windows 10/11 x64 (installer .exe with Python and FFmpeg bundled; Windows shows a SmartScreen warning because it is unsigned); Linux and Intel Macs use Docker (https://www.chatpicture.com/en/blog/autoclip-is-the-open-source-opusclip-that-cuts-on-your-own-machine). 20 interface languages including Arabic right-to-left. Captions via local Whisper or SenseVoice, or a cloud key.
+- Facts to keep honest: clip picking needs an LLM, either your own API key or a local model through Ollama / LM Studio, so "no account" is true only on the local-model path; a third-party Linux container test on Dec 3 passed 4 of 7 steps (the render step failed on a font bug; Whisper and clip picking were not tested), so do not promise it works out of the box.
+- To verify before committing: Arabic caption quality (Whisper Arabic, Egyptian dialect), model download size, and whether a local model is practical without a GPU. Rank: medium. Not ready until Arabic captions are checked.
+- Source path: Claude skills research run, relayed by parent 2026-12-05 05:26. Added: 2026-12-05. Pending, nothing built.
+
+- Provenance: اتنقلت من الملف المسودة mesh3arf-ideas-scripts.md (ملف مسودة برة الريبو) يوم 5 ديسمبر 2026، والرقم ده هو الرقم الرسمي.
+
+### 73. 15 شركة كلها ماشية بـAI: كلها خسرت
+- Concept: نتيجة تجربة MMM-Bench من Andon Labs: 15 بيزنس كل واحد بـ1000 دولار و77 ساعة من غير تدخل بشري. النتيجة: 12 بيعة بس في كل التجربة، إجمالي إيراد حوالي 826 دولار، ومفيش شركة كسبت. وبعدها أخطاء كل موديل بعينها: Astra مدخلش ولا بيعة وطلب مساعدة 21 مرة، Gemini 4 Neon كان بيعرض إنه AI وساعات يخبي، Claude Fable 5.2 باع 11 من 12 بس صرف أكتر مما دخل.
+- Fit: «الـAI مش هيعملك بيزنس» بأرقام من التجربة نفسها مش كلام، وتجربة على الشاشة من غير أي شراء.
+- Evidence: صفحة التجربة https://andonlabs.com/evals/mmm-bench (ديسمبر 2026)، وتغطية: aichatdaily وgazette 5 ديسمبر 2026. Rank: high.
+- Added: 2026-12-05 (run 20، المسح العميق). اتعادت كتابتها في البنك 6 ديسمبر بعد ما النسخة المحلية ضاعت في تصفير الساندبوكس.
+
+### 74. USE BY 2026-12-12: OpenAI نزّلت 6 أوراق رياضيات وإثبات لمسألة «الكرية الرباعية»
+- Concept: شرح مبسّط: OpenAI نشرت 177 صفحة في 6 أوراق، واحدة فيهم بتقول إنها بتدحض تخمين قديم عن الكريات الرباعية (الشكل الواحد الأملس)، والإثبات متحقق منه بـLean. الجزء المهم للمشاهد: إيه اللي لسه محدش راجعه من بره، وإيه اللي بيتغير في حياتنا (لسه مفيش).
+- Fit: خبر كبير وفيه زاوية «صح/لسه متحققش»، ومش محتاج أي أداة أو فلوس.
+- Evidence: https://github.com/openai/math/pull/7 (ديسمبر 2026)، وتغطية i10x وgazette 5 ديسمبر 2026: https://ravilution.ai/gazette/2026-12-05 . USE BY 2026-12-12 (الخبر بيموت بسرعة). Rank: high.
+- Added: 2026-12-05 (run 20). اتعادت كتابتها 6 ديسمبر بعد ضياع النسخة المحلية.
+
+### 75. Google Photos بقى يعمل فيديو من صورك — نجرّبه في مصر الأول
+- Concept: تجربة: نفتح Google Photos ونجرب صانع الفيديوهات الجديد (1 ديسمبر) على صور من موبايلنا، ونقول بصراحة: بيشتغل في مصر ولا لأ، مجاني ولا محتاج باقة، ونتيجته تنفع تنشر ولا لأ.
+- Fit: أداة على موبايل كل واحد فينا، والنتيجة مرئية في ثواني.
+- Evidence: إعلان Google الرسمي https://blog.google/products/photos/google-photos-video-maker/ وتغطية 9to5google (1 ديسمبر 2026). **NOT READY** لحد ما نفحص التوفّر في مصر — لو مقفول أو مدفوع تتشال. Rank: medium.
+- Added: 2026-12-05 (run 20). اتعادت كتابتها 6 ديسمبر بعد ضياع النسخة المحلية.
+
+### 76. (Format) العملية كاملة في 6 خطوات مرقّمة بدل حيلة واحدة
+- Concept: تغيير في الشكل مش فكرة موضوع: الفيديو يمشي على 6 خطوات مرقّمة على الشاشة من أول فريم لآخره، والمشاهد يقدر يوقف عند أي خطوة ويعملها. الحيلة الواحدة بتجيب تفاعل قليل، والعملية الكاملة بتتجاب وتتحفظ.
+- Fit: بيوفر على المشاهد وقت ويخلي الفيديو مرجع يرجع له.
+- Evidence: khaam.hq ريل 3 نوفمبر (6 خطوات) عمل 7,405 لايك و15 ألف كومنت، مقابل 16-52 لايك لفيديوهات الحيلة الواحدة. وعند abdallah.khraisat: معاينة موقع عميل 227.6 ألف و«عدّل فيديوهاتك بأوامر» 208.8 ألف، مقابل 8-45 ألف لشرح ميزة لوحدها. Rank: high (شكل، يتطبق على أي فكرة).
+- Added: 2026-12-05 (run 20). اتعادت كتابتها 6 ديسمبر بعد ضياع النسخة المحلية.
+
+### 77. Ergo: بيقولوا عليه «موديل مجاني» — إيه اللي محتاجه فعلاً
+- Concept: reality check بالأرقام: Amazon نزّلت Ergo مفتوح الأوزان 1 ديسمبر، 1.1 تريليون باراميتر (55 مليار شغالين مع كل توكن)، الأوزان 626 جيجا، ومحتاج 4 كروت GB300 أو نود بـ8 كروت H200 — يعني «مجاني» معناها إن التحميل مجاني بس. وبعدها الجزء اللي يهم المشاهد: أصغر موديل يقدر يشتغل على لابتوب عادي، وإيه اللي يستخدمه من غير ما ينزّل أي حاجة.
+- Fit: تصحيح اعتقاد + أرقام + نتيجة عملية. نفس الموضوع عند meftah.ai عمل 246.6 ألف مشاهدة بزاوية المصاريف بالمصري؛ إحنا نعملها بزاوية «إيه اللي تقدر تشغّله فعلاً» ومن غير ما ناخد نفس التقسيم بتاعه.
+- Evidence: https://www.aboutamazon.com/amazon-ergo (1 ديسمبر 2026)، https://maple.ai/blog/amazon-ergo-guide (626 جيجا MXFP4 و4×GB300 أو 8×H200، 2 ديسمبر)، https://computingforgeeks.com/run-amazon-ergo-locally/ (قياسات على 8 كروت H200، 2 ديسمبر)، https://huggingface.co/Amazon-FMR/Ergo . Rank: high.
+- Added: 2026-12-06 (run 21).
+
 ## سجل المسحات (Run log)
 
 - Run 1 (2026-12-01 14:12): public web only (AI launch roundups, Google Trends Egypt sources). No signed-in browsing. 7 ideas.
@@ -434,6 +567,10 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - 2026-12-04 14:10: per user request (14:00, relayed by parent) added ideas 53-59 from the Dec 3 trend-scan and motion-study reports: 53 Play, 54 last30days, 55 Skills over MCP, 56 antialgorithm/skill-distill, 57 /watch + book-to-skill, 58 Blossom opening change (needs his decision), 59 paper-reel. Sources re-checked on the web today; repos not opened.
 - 2026-12-04 (user, relayed by parent): idea 50 moved from Pending to Used; ideas 53-59 added to Pending.
 - 2026-12-05 05:31: قراره في التلات مقترحات (أصلها 2 ديسمبر): «جملة واحدة = نتيجة مبهرة» مقبولة وشغالة، «جاهز للريلز» في dfast مقفولة، «7 أيام = 7 أشكال» مؤجلة. الاتنين الأخيرين اتسجلوا في `ideas/deferred.md`.
+
+- Run 20 (2026-12-05 14:10، المسح العميق): القنوات التلاتة اتقريت واحدة واحدة. khaam.hq: الريل اللي كنا شفناه قبل كده (DfT-OWPMotA) هو نفسه ريل 3 نوفمبر 6 خطوات؛ الجديد فعلًا ريل 4 ديسمبر Dghg1gRx3Ab (إعلان كورس، 16 لايك/14 كومنت). abdallah.khraisat: 88.1 ألف، مفيش جديد بعد 4 ديسمبر. meftah.ai: 4,650، مفيش جديد بعد فيديو ElevenLabs (41.8 ألف)؛ الأعلى لسه ترجمة السعر 238.4 ألف و«GTA 6 نص صح ونص كدب» 178.2 ألف. أفكار 73-76.
+- Run 21 (2026-12-06 02:10، نظرة سريعة): meftah.ai 4,805 متابع و28.7 ألف لايك، فيديو واحد جديد 7715946837663960340 (MiniMax M4 بيعمل ألعاب كاملة — موديل 3 ديسمبر) هيتدرس في مسح 14:10. abdallah.khraisat 88.2 ألف و678.1 ألف لايك، مفيش رفع جديد بعد 7715494757119921416. khaam.hq ماتقريتش المرة دي: من غير تسجيل دخول الصفحة بترجع البايو بس من غير الـgrid. فكرة 77 (Ergo). اتشيك واتساب: Cursor بقى Grok Build (مصدر رسمي https://grok.com/news/cursor-is-now-grok-build ، 30 نوفمبر 2026) — نيش مبرمجين مش جمهورنا؛ InkoAI (مدفوع/كريديته)؛ أداة اختراق CIA/FBI (أمني ومش لينا)؛ Cognition بجمع 3 مليار (خبر شركات).
+- ملاحظة 2026-12-06 02:22: الساندبوكس اتصفّر (النسخة المحلية من الريبو والمسودة وملفات فكرة 63 ضاعت). الريبو اتعمل له clone تاني من GitHub على 154bb44، وأفكار 73-76 اتعادت كتابتها من ملاحظات run 20.
 
 ## عمود "ليه؟"
 | # | الفكرة | الهوك المقترح | الحالة |
