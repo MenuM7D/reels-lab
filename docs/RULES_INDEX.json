@@ -312,14 +312,15 @@
    "kind": "rule",
    "file": "OWNERSHIP.md",
    "heading": "قرارات صاحب الحساب في 1 ديسمبر 2026 (01:21 لـ01:23، عبر Main",
-   "anchor": "- **الإنترو:** **الإنترو الثابت بيفضل على كل فيديو.** قاعدة «هوك أول ثانية من غير مقدمة» ب",
-   "hash": "a8f5a1e1df",
+   "anchor": "- **الإنترو:** **الإنترو الثابت بيفضل على كل فيديو، بس مش أول حاجة.** الترتيب الحالي (تعلي",
+   "hash": "2d12245c52",
    "coverage": {
     "kind": "triage",
     "candidates": [
      "RULES-READ"
     ],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -20115,12 +20116,13 @@
    "kind": "rule",
    "file": "docs/mesh3arf-voice.md",
    "heading": "How it talks",
-   "anchor": "- The hook comes right after the fixed intro: first second, no welcome, no \"النهارده هنشرح",
-   "hash": "f4b53afac1",
+   "anchor": "- **The hook comes before the fixed intro**, in the first second, no welcome, no «النهارده",
+   "hash": "bce68bfffa",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -25759,14 +25761,15 @@
    "kind": "rule",
    "file": "docs/variety-rule.md",
    "heading": "المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد)",
-   "anchor": "| الهوك | عدد · وعد معاكس · خبر عاجل · مشكلة-حل · سؤال | أول حاجة بتشد في أول ثانية بعد ال",
-   "hash": "682727b7ba",
+   "anchor": "| الهوك | عدد · وعد معاكس · خبر عاجل · مشكلة-حل · سؤال | أول حاجة بتشد في أول ثانية، **قبل",
+   "hash": "032547a147",
    "coverage": {
     "kind": "triage",
     "candidates": [
      "VARIETY-DIFF"
     ],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -35595,6 +35598,82 @@
    "coverage": {
     "kind": "triage",
     "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-adae04c0cb",
+   "kind": "rule",
+   "file": "OWNERSHIP.md",
+   "heading": "قرارات صاحب الحساب في 1 ديسمبر 2026 (01:21 لـ01:23، عبر Main",
+   "anchor": "- **التاريخ:** كانت القاعدة هنا «قاعدة «هوك أول ثانية من غير مقدمة» بتتفسّر كده: الهوك بعد",
+   "hash": "ba317c2076",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RULES-READ"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-772a2875db",
+   "kind": "rule",
+   "file": "docs/content-strategy.md",
+   "heading": "قواعد لكل فيديو",
+   "anchor": "> **متجاوَز (7 ديسمبر 2026):** صاحب الحساب قال «الهوك قبل الإنترو، مش بعده»، فترتيب الهوك ",
+   "hash": "c75158f64c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5c827d688c",
+   "kind": "rule",
+   "file": "docs/mesh3arf-voice.md",
+   "heading": "How it talks",
+   "anchor": "- **سجل التغيير (متسجّل مش متشال):** القاعدة هنا كانت «The hook comes right after the fixe",
+   "hash": "d627269bd0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c022570f22",
+   "kind": "rule",
+   "file": "docs/variety-rule.md",
+   "heading": "المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد)",
+   "anchor": "> **ترتيب الهوك (تعليمات صاحب الحساب، 7 ديسمبر 2026): «الهوك قبل الإنترو، مش بعده»** — هوك",
+   "hash": "cb25d2c72c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VARIETY-DIFF"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-902e66348e",
+   "kind": "rule",
+   "file": "docs/variety-rule.md",
+   "heading": "المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد)",
+   "anchor": "> **التاريخ:** خلية الهوك كانت بتقول «بعد الإنترو» لحد 7 ديسمبر 2026 (متسقة مع قرار 1 ديسم",
+   "hash": "ac9fd938e3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "VARIETY-DIFF"
+    ],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null

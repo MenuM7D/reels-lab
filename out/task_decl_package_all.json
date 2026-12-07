@@ -1,11 +1,11 @@
 {
- "when": "2026-12-06 02:25:33",
+ "when": "2026-12-07 23:15:42",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "49f3d9af73b8",
+ "index_sha": "c7dadb888a91",
  "relevant": 257,
- "always_on": 1260,
+ "always_on": 1265,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 75,
   "history / superseded text with no rule left in it": 12,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "ba071a2879f9",
+ "relevant_set": "9fabd5839c47",
  "declaration": "قرأت القواعد اللي تخص المهمة دي (فهرس القواعد الحالي) وطبقتها على الوحدة"
 }

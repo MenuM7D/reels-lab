@@ -11,7 +11,8 @@ The brand is **mesh3arf official**. This file is the voice for anything written 
 
 ## How it talks
 - Egyptian colloquial Arabic. Tech words stay in Latin letters, the way people actually say them.
-- The hook comes right after the fixed intro: first second, no welcome, no "النهارده هنشرح".
+- **The hook comes before the fixed intro**, in the first second, no welcome, no «النهارده هنشرح». **Source:** صاحب الحساب، 7 ديسمبر 2026: «الهوك قبل الإنترو، مش بعده» — والترتيب بقى: هوك ← إنترو ثابت ← جسم ← أوتر ثابت.
+  - **سجل التغيير (متسجّل مش متشال):** القاعدة هنا كانت «The hook comes right after the fixed intro» لحد 7 ديسمبر 2026، وده كان متسق مع قراره 1 ديسمبر 2026 اللي قال إن الإنترو الثابت بيفضل على كل فيديو والهوك بعده. اللي اتغيّر هو **الترتيب** بس: الإنترو الثابت **بيفضل على كل فيديو** زي ما هو، إنما مش أول حاجة.
 - One idea per sentence, short sentences, spoken not written. Captions are burned in and carry the same words.
 - Talk to one person. Direct, warm, no lecture tone, no corporate phrasing.
 - Explain the "why" with something concrete: a comparison, a before/after, a thing that happened.

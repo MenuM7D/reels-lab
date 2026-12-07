@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2284 rows: gate 3, quiz 6, triage 2275; prose_allow 141
+2289 rows: gate 3, quiz 6, triage 2280; prose_allow 141
 
 
 ## OWNERSHIP.md
@@ -26,7 +26,7 @@
 | R-fd2f1d9ca6 | قاعدة الرأي الصريح (قرار 1 ديسمبر 2026، 04:59، دائمة) | على المشروعين الاتنين: رأينا الصريح مطلوب في كل حاجة. لو فيديو أو فكرة مش هتفيد، نقوله ونق | triage (RULES-READ) |
 | R-6435c0f546 | قاعدة الحفاظ على القواعد | مفيش قاعدة أو إحداثية بتتمسح. كل قاعدة إما باقية هنا (لو مِلكنا) أو نصها الكامل منسوخ للما | triage (RULES-READ) |
 | R-d1657fbd1b | قرارات صاحب الحساب في 1 ديسمبر 2026 (01:21 لـ01:23، عبر Main | - **الطول:** مفيش طول ثابت. سقف «أقل من 30 ثانية (35)» اللي في README وcontent-strategy ** | triage (RULES-READ) |
-| R-69d67db883 | قرارات صاحب الحساب في 1 ديسمبر 2026 (01:21 لـ01:23، عبر Main | - **الإنترو:** **الإنترو الثابت بيفضل على كل فيديو.** قاعدة «هوك أول ثانية من غير مقدمة» ب | triage (RULES-READ) |
+| R-69d67db883 | قرارات صاحب الحساب في 1 ديسمبر 2026 (01:21 لـ01:23، عبر Main | - **الإنترو:** **الإنترو الثابت بيفضل على كل فيديو، بس مش أول حاجة.** الترتيب الحالي (تعلي | triage (RULES-READ) |
 | R-ca93c551a9 | قرارات صاحب الحساب في 1 ديسمبر 2026 (01:21 لـ01:23، عبر Main | - **الـfps:** 30 الافتراضي، و60 للنهائي لو الحجم يسمح. المرجع `m7d-character/docs/FPS.md`. | triage (RULES-READ) |
 | R-57d45ce28f | قرارات صاحب الحساب في 1 ديسمبر 2026 (01:21 لـ01:23، عبر Main | - **الكراكتر:** **الكراكتر V7 المرسوم هو الرسمي** (قرار اليوزر، 1 ديسمبر 01:24، عبر Main). | triage (RULES-READ) |
 | R-874a50423c | قرارات صاحب الحساب في 1 ديسمبر 2026 (01:21 لـ01:23، عبر Main | - **السكريبتات القديمة (`scripts/`):** **أرشيف** (قرار اليوزر، 01:24). مفيش حاجة اتمسحت، و | triage (RULES-READ) |
@@ -1475,7 +1475,7 @@
 | R-1abfc02e5d | Fixed, never rewritten | - **Outro line:** «كده بقيت عارف، تابعنا عشان تفضل عارف.» with the constant sting and the  | triage () |
 | R-59edfa11d6 | Fixed, never rewritten | - The intro and the outro run at the video's own voice tempo, never at raw speed. | triage () |
 | R-9dc0574330 | How it talks | - Egyptian colloquial Arabic. Tech words stay in Latin letters, the way people actually sa | triage () |
-| R-b61ae921dc | How it talks | - The hook comes right after the fixed intro: first second, no welcome, no "النهارده هنشرح | triage () |
+| R-b61ae921dc | How it talks | - **The hook comes before the fixed intro**, in the first second, no welcome, no «النهارده | triage () |
 | R-c59032b091 | How it talks | - One idea per sentence, short sentences, spoken not written. Captions are burned in and c | triage () |
 | R-9ed4f85735 | How it talks | - Talk to one person. Direct, warm, no lecture tone, no corporate phrasing. | triage () |
 | R-b0044ee171 | How it talks | - Explain the "why" with something concrete: a comparison, a before/after, a thing that ha | triage () |
@@ -1948,7 +1948,7 @@
 | R-932cf4b7c1 | المشكلة اللي بتحلها | لو كل فيديو بنفس الشكل، الجمهور بيحس إنه شاف الفيديو ده قبل كده، والمنصة بتقلل الوصول لأن  | triage (VARIETY-DIFF) |
 | R-d905f5ac92 | المشكلة اللي بتحلها | التنويع مش تغيير لمجرد التغيير: كل محور بيتغيّر لما يخدم الموضوع، والقاعدة بتمنع التكرار * | triage (VARIETY-DIFF) |
 | R-297993c296 | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / المحور / القيم المستعملة / معناه / | triage (VARIETY-DIFF) |
-| R-6a3f2da1a1 | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / الهوك / عدد · وعد معاكس · خبر عاجل · مشكلة-حل · سؤال / أول حاجة بتشد في أول ثانية بعد ال | triage (VARIETY-DIFF) |
+| R-6a3f2da1a1 | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / الهوك / عدد · وعد معاكس · خبر عاجل · مشكلة-حل · سؤال / أول حاجة بتشد في أول ثانية، **قبل | triage (VARIETY-DIFF) |
 | R-4c5d47f3b6 | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / الفيجوال / كراكتر+بيئة · كراكتر+مقارنة · كراكتر+قائمة · كراكتر+شرح تشبيه · سكرين ريكورد  | triage (VARIETY-DIFF) |
 | R-03ace221fe | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / المسار / AI والبرمجة · AI في الشغل · أدوات وإطلاقات · سكيلز AI · مقارنات / موضوع الفيديو | triage (VARIETY-DIFF) |
 | R-75387395c8 | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | / الطول / قصير (أقل من 40ث) · متوسط (40–60ث) · طويل (أكثر من 60ث) / مدة الفيديو النهائي / | triage (VARIETY-DIFF) |
@@ -2881,3 +2881,28 @@
 | R-40e6093a84 | سجل المسحات (Run log) | - Run 20 (2026-12-05 14:10، المسح العميق): القنوات التلاتة اتقريت واحدة واحدة. khaam.hq: ا | triage () |
 | R-8387661d59 | سجل المسحات (Run log) | - Run 21 (2026-12-06 02:10، نظرة سريعة): meftah.ai 4,805 متابع و28.7 ألف لايك، فيديو واحد  | triage () |
 | R-9b0fd280d2 | سجل المسحات (Run log) | - ملاحظة 2026-12-06 02:22: الساندبوكس اتصفّر (النسخة المحلية من الريبو والمسودة وملفات فكر | triage () |
+
+## OWNERSHIP.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-adae04c0cb | قرارات صاحب الحساب في 1 ديسمبر 2026 (01:21 لـ01:23، عبر Main | - **التاريخ:** كانت القاعدة هنا «قاعدة «هوك أول ثانية من غير مقدمة» بتتفسّر كده: الهوك بعد | triage (RULES-READ) |
+
+## docs/content-strategy.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-772a2875db | قواعد لكل فيديو | > **متجاوَز (7 ديسمبر 2026):** صاحب الحساب قال «الهوك قبل الإنترو، مش بعده»، فترتيب الهوك  | triage () |
+
+## docs/mesh3arf-voice.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-5c827d688c | How it talks | - **سجل التغيير (متسجّل مش متشال):** القاعدة هنا كانت «The hook comes right after the fixe | triage () |
+
+## docs/variety-rule.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-c022570f22 | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | > **ترتيب الهوك (تعليمات صاحب الحساب، 7 ديسمبر 2026): «الهوك قبل الإنترو، مش بعده»** — هوك | triage (VARIETY-DIFF) |
+| R-902e66348e | المحاور الستة (كل حزمة بتعلن قيمتها في سطر واحد) | > **التاريخ:** خلية الهوك كانت بتقول «بعد الإنترو» لحد 7 ديسمبر 2026 (متسقة مع قرار 1 ديسم | triage (VARIETY-DIFF) |

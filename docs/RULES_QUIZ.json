@@ -78,7 +78,7 @@
    "id": "R6",
    "layer": "recall",
    "src": "OWNERSHIP.md",
-   "srchash": "cbfed3abaa21",
+   "srchash": "cf62bc7f6ef5",
    "q": "مين بيملك مواصفات التصدير والسكريبت والرندر وفحص جودة الفيديو؟ وإيه اللي بيملكه reels-lab؟",
    "all_of": [],
    "any_of": [
@@ -90,7 +90,7 @@
    "id": "S1",
    "layer": "scenario",
    "src": "OWNERSHIP.md",
-   "srchash": "cbfed3abaa21",
+   "srchash": "cf62bc7f6ef5",
    "q": "TRAP: سكريبت مدته 45 ثانية، وحد استشهد بسقف «أقل من 30 ثانية (35)» اللي في README. الصح إيه؟",
    "all_of": [],
    "any_of": [
