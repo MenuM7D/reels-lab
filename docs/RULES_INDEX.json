@@ -36683,6 +36683,22 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-05400eedd3",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "5. الروتين اليومي (مش مربوط بفيديو واحد)",
+   "anchor": "**«مفهوش ضرر» بتتقرأ كده (7 ديسمبر 2026):** اللي بيفضل يرجعله قبل أي رفعة: نشر على حساباته",
+   "hash": "f6550fc677",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

@@ -636,7 +636,7 @@ R-4a1352ee98 docs/publishing-rule.md: لحد SEO 👀
 R-634e792b05 docs/publishing-rule.md: #claude #ai #youtubetips #ذكاء_اصطناعي #صناعة_المحتوى
 R-208342261d docs/publishing-quality-per-platform.md: 3. **الغلاف** — مقاس المنصة، مش مقصوص، حاد، والكراكتر مش متقطع: مقصوص أو ناعم = FAIL.
 R-48f8f9c2d6 docs/publishing-quality-per-platform.md: 4. **أول فريم** — أسود أو مبلور أو في نص انتقال = FAIL.
-## belongs to task 'docs', this task is 'stats' (76)
+## belongs to task 'docs', this task is 'stats' (77)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
 R-0fcf85b21c docs/COMPREHENSION.md: python3 tools/rules_quiz.py --grade answers.json # التصحيح (بيكتب out/rules_quiz_evidence.
@@ -713,6 +713,7 @@ R-beea031a57 docs/RUNBOOK.md: **نوع رابع للوحدة: «أرشيف».** 
 R-4749ddb90f docs/RUNBOOK.md: **فحص المشروع كله (5 ديسمبر 2026):** `python3 tools/repo_check.py --units` — بيقارن الحالة
 R-fc04bb5070 docs/RUNBOOK.md: وفهرس القواعد نضيف، وكل وحدة بتعدّي بواباتها). بيطبع كمان عمر آخر مسح ترند.
 R-17c7bcf9b4 docs/RUNBOOK.md: - **الرفع:** أي تعديل هو طالبه ومفهوش ضرر بيترفع من غير سؤال، ولينك الكوميت بيتبعتله (`doc
+R-05400eedd3 docs/RUNBOOK.md: **«مفهوش ضرر» بتتقرأ كده (7 ديسمبر 2026):** اللي بيفضل يرجعله قبل أي رفعة: نشر على حساباته
 ## belongs to task 'scan', this task is 'stats' (61)
 R-a07c02d11d docs/trend-scan-method.md: **معيار الفكرة:** لو الفيديو خلص والمشاهد ما خدش حاجة يستعملها بكرة، الفكرة برة الخط.
 R-037719afa8 docs/trend-scan-method.md: **التنوع المسموح جوه الخط** (في الشكل والموضوع، مش في الخط نفسه):

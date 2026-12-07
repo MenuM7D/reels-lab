@@ -720,7 +720,7 @@ R-8a8236c63a docs/video-stats.md: | الفيديو | المنصة | قراءة 0
 R-1576322053 docs/video-stats.md: | claude-5-skills | يوتيوب | 7 | **11** | الفيديو نزل 01:08، فالعيّنة لسه صغيرة ومش حكم عل
 R-7b56dbb708 docs/video-stats.md: **اللي ما اتحركش:** ai-four على إنستجرام 1,209 مشاهدة و19 حفظ و13 لايك (لسه أعلى ريل عندنا
 R-9441b00628 docs/video-stats.md: **الحد:** القراءة دي وصلت عن طريق Main مش من لوحة المنصة عندنا، فأول قراءة جاية من الاستود
-## belongs to task 'docs', this task is 'scan' (76)
+## belongs to task 'docs', this task is 'scan' (77)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
 R-0fcf85b21c docs/COMPREHENSION.md: python3 tools/rules_quiz.py --grade answers.json # التصحيح (بيكتب out/rules_quiz_evidence.
@@ -797,6 +797,7 @@ R-beea031a57 docs/RUNBOOK.md: **نوع رابع للوحدة: «أرشيف».** 
 R-4749ddb90f docs/RUNBOOK.md: **فحص المشروع كله (5 ديسمبر 2026):** `python3 tools/repo_check.py --units` — بيقارن الحالة
 R-fc04bb5070 docs/RUNBOOK.md: وفهرس القواعد نضيف، وكل وحدة بتعدّي بواباتها). بيطبع كمان عمر آخر مسح ترند.
 R-17c7bcf9b4 docs/RUNBOOK.md: - **الرفع:** أي تعديل هو طالبه ومفهوش ضرر بيترفع من غير سؤال، ولينك الكوميت بيتبعتله (`doc
+R-05400eedd3 docs/RUNBOOK.md: **«مفهوش ضرر» بتتقرأ كده (7 ديسمبر 2026):** اللي بيفضل يرجعله قبل أي رفعة: نشر على حساباته
 ## belongs to task 'post_publish', this task is 'scan' (35)
 R-a84346fcce docs/export-and-post-publish-checks.md: - **اللون:** BT.709 صريح (وسم الملف يتأكد بـffprobe). يوتيوب بيفترض 709 لو غير محدد، لكن a
 R-46234d25bd docs/export-and-post-publish-checks.md: - **الصوت:** AAC-LC، 128 kbps mono (توصية يوتيوب).

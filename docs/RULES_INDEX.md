@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2359 rows: gate 3, quiz 7, triage 2349; prose_allow 141
+2360 rows: gate 3, quiz 7, triage 2350; prose_allow 141
 
 
 ## OWNERSHIP.md
@@ -2996,3 +2996,9 @@
 | R-7e5ce97138 | سجل المسحات (Run log) | - Run 25 (2026-12-07 02:10، نظرة سريعة): meftah.ai 5,153 متابع و31.4K لايك، أحدث فيديو لسه | triage () |
 | R-38d0c00dd4 | سجل المسحات (Run log) | - Run 26 (2026-12-07 08:10، نظرة سريعة): meftah.ai 5,182 متابع و31.6K لايك، أحدث فيديو لسه | triage () |
 | R-c327666b67 | سجل المسحات (Run log) | - Run 27 (2026-12-07 20:10، نظرة سريعة): meftah.ai 5,293 متابع و32.4K لايك، أحدث فيديو لسه | triage () |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-05400eedd3 | 5. الروتين اليومي (مش مربوط بفيديو واحد) | **«مفهوش ضرر» بتتقرأ كده (7 ديسمبر 2026):** اللي بيفضل يرجعله قبل أي رفعة: نشر على حساباته | triage (RUNBOOK-SYNC) |
