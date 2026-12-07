@@ -1,19 +1,19 @@
 {
- "when": "2026-12-07 23:18:14",
+ "when": "2026-12-07 23:18:30",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "3f6e5dc21cf6",
+ "index_sha": "018132edde7b",
  "relevant": 61,
- "always_on": 1268,
+ "always_on": 1309,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 76,
-  "history / superseded text with no rule left in it": 12,
-  "belongs to task 'brief', this task is 'scan'": 359,
+  "history / superseded text with no rule left in it": 13,
+  "belongs to task 'brief', this task is 'scan'": 379,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "4e146599b74a",
+ "relevant_set": "91ff69851107",
  "declaration": "قرأت القواعد اللي تخص المهمة دي (فهرس القواعد الحالي) وطبقتها على الوحدة"
 }

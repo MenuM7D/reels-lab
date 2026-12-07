@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'docs' (359)
+## belongs to task 'brief', this task is 'docs' (379)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -358,6 +358,26 @@ R-8979209a29 ideas/idea-bank.md: - Evidence: khaam.hq ريل 3 نوفمبر (6 �
 R-e396b009bd ideas/idea-bank.md: - Evidence: https://www.aboutamazon.com/amazon-ergo (1 ديسمبر 2026)، https://maple.ai/blog
 R-7ee0d11afb ideas/idea-bank.md: - Added: 2026-12-06 (run 21).
 R-9b0fd280d2 ideas/idea-bank.md: - ملاحظة 2026-12-06 02:22: الساندبوكس اتصفّر (النسخة المحلية من الريبو والمسودة وملفات فكر
+R-21e480f264 ideas/idea-bank.md: - Evidence إضافي (2026-12-06، المسح العميق): meftah.ai عمل نفس الموضوع بزاويتين: «أكبر تهد
+R-939bfea903 ideas/idea-bank.md: - Added: 2026-12-06 (run 22).
+R-86a19fbcbd ideas/idea-bank.md: - Evidence: https://openai.com/index/joint-statement-recent-advances-cryptography/ و https
+R-1afda5d42f ideas/idea-bank.md: - Concept: شكل مش موضوع: نفس المشهد بيتولّد مرتين — مرة بطلب قصير، ومرة بطلب قصير + أربع ج
+R-52c43aae61 ideas/idea-bank.md: - Fit: الفرق مرئي في ثانية، ومش محتاج شرح نظري للـprompting، وبيتكرر كل مرة بنفس البنية.
+R-c7a4300d04 ideas/idea-bank.md: - Evidence: khaam.hq ريل 6 ديسمبر DgmvS5FBukd («ليش يعدون فيديوك بثانية؟ نفس المشهد، وأربع
+R-6d3f9281e1 ideas/idea-bank.md: - Added: 2026-12-06 (run 23، المسح العميق).
+R-5195b18122 ideas/idea-bank.md: - Concept: خبر واحد على الشاشة، ومقسوم نصين: الجزء المتحقق والجزء اللي لسه محدش يعرفه، وبط
+R-22f9faf7c9 ideas/idea-bank.md: - Fit: بيبني ثقة وهيبة للقناة، ومش محتاج أي أداة أو فلوس.
+R-0932a4f00c ideas/idea-bank.md: - Fit: وجع حقيقي لجمهورنا، ورقم واحد بيحكي القصة من غير مونتاج.
+R-ae6e5bca6f ideas/idea-bank.md: - Fit: خبر طازة بيمس أي حد بيعمل محتوى على يوتيوب (وقناتنا منهم)، ومش محتاج أداة ولا فلوس.
+R-b1d1df8cab ideas/idea-bank.md: - Added: 2026-12-06 (run 24).
+R-54f9a6f5f7 ideas/idea-bank.md: - Added: 2026-12-06 (run 25).
+R-6ad4d8d789 ideas/idea-bank.md: - Evidence: منهجية جاهزة للاختبار (24 سؤال، 3 درجات ضغط، شرطين: المستخدم غلط والمستخدم صح)
+R-45080f1e10 ideas/idea-bank.md: - Rank: high.
+R-ed002d4ea7 ideas/idea-bank.md: - Added: 2026-12-07 (run 26).
+R-b627e52590 ideas/idea-bank.md: - Fit: سهل نعمله، رقم واضح، ودرس عملي («متاخدش جواب AI كأنه مضمون، خصوصًا في الحسابات»). و
+R-8b376d0060 ideas/idea-bank.md: - Evidence: https://gcn.com/reliability-test-scored-one-chatbot-over/23747/ (4 ديسمبر 2026
+R-ef1fd1f8fc ideas/idea-bank.md: - Added: 2026-12-07 (run 27).
+R-27b5882c18 ideas/idea-bank.md: - Concept: مقارنة على الشاشة: نفس السؤال الصعب (حسابات متعددة الخطوات أو خطة بميزانية) مرة
 ## belongs to task 'package', this task is 'docs' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
@@ -798,7 +818,7 @@ R-652024f65a docs/export-and-post-publish-checks.md: | الغلاف | نفس م�
 R-72dc64248f docs/export-and-post-publish-checks.md: **اللي بيفضل FAIL في البوابة** هو نقص التسجيل مش حكم على الجودة: السطر مش موجود، أو منصة م
 R-320de07346 docs/export-and-post-publish-checks.md: **والتحذير مش كلام لوحده (أمره، 5 ديسمبر 2026): «ولو مثلا حاجه مبتتبعش المتطلبات وتبعتلي ا
 R-ee4cee93f5 docs/export-and-post-publish-checks.md: 1. **فريم العيب** — صورة من البوست الحيّ على الشاشة الكاملة في اللحظة اللي فيها العيب (`pu
-## history / superseded text with no rule left in it (12)
+## history / superseded text with no rule left in it (13)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -811,3 +831,4 @@ R-52a88b3f57 docs/video-stats.md: - **إيه اللي اتعلمناه:** أقو
 R-bee3b72a45 docs/video-stats.md: - **إيه اللي اتعلمناه:** أقوى فيديو على إنستجرام (1,209 مشاهدة، 19 حفظ، 13 لايك) وأضعف واح
 R-0b26a1c2c5 docs/video-stats.md: - **إيه اللي اتعلمناه:** أقوى فيديو على إنستجرام (1,209 مشاهدة، 19 حفظ، 13 لايك) وأضعف واح
 R-39662134a6 ideas/idea-bank.md: 3. 6-12 s step 1, find: "بيدوّر على محلات في Google Maps، ويشوف مين موقعه قديم." Visual: o
+R-1aba15d086 ideas/idea-bank.md: - Concept: تجربة حقيقية: 100 تقديم شغل، كل واحد متظبط بالـAI، وعدّ الردود. الرقم على الشاش

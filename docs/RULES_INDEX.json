@@ -35815,6 +35815,874 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-21e480f264",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "77. Ergo: بيقولوا عليه «موديل مجاني» — إيه اللي محتاجه فعلاً",
+   "anchor": "- Evidence إضافي (2026-12-06، المسح العميق): meftah.ai عمل نفس الموضوع بزاويتين: «أكبر تهد",
+   "hash": "22a4db01e3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-db19076ce3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "78. USE BY 2026-12-12: Tasks in Gemini بقى مجاني في مصر — سي",
+   "anchor": "- Concept: تجربة على الشاشة: نفتح Gemini، نبدّل من Chat لـTask، ونديله مهمة متعددة الخطوات",
+   "hash": "7aa86d9491",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6f0f43fce4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "78. USE BY 2026-12-12: Tasks in Gemini بقى مجاني في مصر — سي",
+   "anchor": "- Fit: مجاني في مصر بتأكيد جوجل نفسها، والنتيجة على الشاشة في دقيقة، وده أول فيديو عربي بي",
+   "hash": "7ccd559fa9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-272aebc855",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "78. USE BY 2026-12-12: Tasks in Gemini بقى مجاني في مصر — سي",
+   "anchor": "- Evidence: مدونة جوجل الشرق الأوسط https://blog.google/intl/en-mena/product-updates/explo",
+   "hash": "e57c7eac9e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-39ae0ef88f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "78. USE BY 2026-12-12: Tasks in Gemini بقى مجاني في مصر — سي",
+   "anchor": "- To verify before calling ready: نتأكد على حساب مصري إن زرار Task ظاهر فعلاً، لأن تقرير 3",
+   "hash": "ed12d9efda",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-939bfea903",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "78. USE BY 2026-12-12: Tasks in Gemini بقى مجاني في مصر — سي",
+   "anchor": "- Added: 2026-12-06 (run 22).",
+   "hash": "ba972ef8cc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-198aa5265c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "79. الموديلات لقيت ثغرات في تشفير الإنترنت — يعني إيه لك؟",
+   "anchor": "- Concept: بيان مشترك من OpenAI وAnthropic يوم 5 ديسمبر: أثناء اختبار موديلات لسه متنزلتش،",
+   "hash": "fa80517431",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0d373e873e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "79. الموديلات لقيت ثغرات في تشفير الإنترنت — يعني إيه لك؟",
+   "anchor": "- Fit: خبر كبير ومحدش فهمه، والفيديو نفسه هو الشرح. تحذير لازم يتقال: مفيش تفاصيل منشورة، ",
+   "hash": "25594eaf59",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-86a19fbcbd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "79. الموديلات لقيت ثغرات في تشفير الإنترنت — يعني إيه لك؟",
+   "anchor": "- Evidence: https://openai.com/index/joint-statement-recent-advances-cryptography/ و https",
+   "hash": "8dc36f7d47",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b6faeef085",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "79. الموديلات لقيت ثغرات في تشفير الإنترنت — يعني إيه لك؟",
+   "anchor": "- Evidence ضد الترتيب (2026-12-06، المسح العميق): meftah.ai عمل نفس الموضوع «هل فلوسنا في ",
+   "hash": "b49c0e8007",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5820ce15bf",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "80. مصري عمل تطبيق تصميم فيكتور بالعربي مجانًا: Drawinger St",
+   "anchor": "- Concept: تجربة: ننزّل Drawinger Studio 1.0.1 (ويندوز 10 وأحدث) ونعمل لوجو بسيط بالعربي ف",
+   "hash": "72029d1455",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c6fe6470b6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "80. مصري عمل تطبيق تصميم فيكتور بالعربي مجانًا: Drawinger St",
+   "anchor": "- Fit: حاجة مصرية، مجانية، وبالعربي — جمهورنا بيدور على بديل مجاني لأدوات أدوبي.",
+   "hash": "b44fc0063d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-40e4eace5f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "80. مصري عمل تطبيق تصميم فيكتور بالعربي مجانًا: Drawinger St",
+   "anchor": "- Evidence: https://menastartupdigest.com/egyptian-designer-launches-drawinger-studio-a-fr",
+   "hash": "0aafc0a47e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1afda5d42f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "81. (Format) نفس المشهد وأربع جمل بس: الفرق قدام عينه",
+   "anchor": "- Concept: شكل مش موضوع: نفس المشهد بيتولّد مرتين — مرة بطلب قصير، ومرة بطلب قصير + أربع ج",
+   "hash": "41706a8163",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-52c43aae61",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "81. (Format) نفس المشهد وأربع جمل بس: الفرق قدام عينه",
+   "anchor": "- Fit: الفرق مرئي في ثانية، ومش محتاج شرح نظري للـprompting، وبيتكرر كل مرة بنفس البنية.",
+   "hash": "a3e802c4f2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c7a4300d04",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "81. (Format) نفس المشهد وأربع جمل بس: الفرق قدام عينه",
+   "anchor": "- Evidence: khaam.hq ريل 6 ديسمبر DgmvS5FBukd («ليش يعدون فيديوك بثانية؟ نفس المشهد، وأربع",
+   "hash": "5282da00df",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6d3f9281e1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "81. (Format) نفس المشهد وأربع جمل بس: الفرق قدام عينه",
+   "anchor": "- Added: 2026-12-06 (run 23، المسح العميق).",
+   "hash": "fd69b96b45",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5195b18122",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "82. (Format) «نصه صح ونصه كدب»: بطاقة حكم على خبر AI",
+   "anchor": "- Concept: خبر واحد على الشاشة، ومقسوم نصين: الجزء المتحقق والجزء اللي لسه محدش يعرفه، وبط",
+   "hash": "9396191356",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-22f9faf7c9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "82. (Format) «نصه صح ونصه كدب»: بطاقة حكم على خبر AI",
+   "anchor": "- Fit: بيبني ثقة وهيبة للقناة، ومش محتاج أي أداة أو فلوس.",
+   "hash": "c03c44ae56",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6300eb1e49",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "82. (Format) «نصه صح ونصه كدب»: بطاقة حكم على خبر AI",
+   "anchor": "- Evidence: meftah.ai: «إثبات فرضية ريمان اتراجع وطلع صح» 57.9K، «المصريين واقفين طابور عل",
+   "hash": "f5495b68b7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1aba15d086",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "83. بعتنا 100 طلب شغل مكتوب بالـAI: ردّوا كام؟",
+   "anchor": "- Concept: تجربة حقيقية: 100 تقديم شغل، كل واحد متظبط بالـAI، وعدّ الردود. الرقم على الشاش",
+   "hash": "6eeb136ca1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0932a4f00c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "83. بعتنا 100 طلب شغل مكتوب بالـAI: ردّوا كام؟",
+   "anchor": "- Fit: وجع حقيقي لجمهورنا، ورقم واحد بيحكي القصة من غير مونتاج.",
+   "hash": "a84bdb36e1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-47082e00f4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "83. بعتنا 100 طلب شغل مكتوب بالـAI: ردّوا كام؟",
+   "anchor": "- Evidence: meftah.ai «من كل 100 شغلانة… 3 بس بيردّوا عليك» 39.5K مشاهدة (7707258458973736",
+   "hash": "12fb0b09f8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5934761b72",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "84. USE BY 2026-12-13: يوتيوب وقّف فلوس الاشتراك عن الأغاني ",
+   "anchor": "- Concept: شرح قصير بحكم «صح / لسه»: يوتيوب أعلن 5 ديسمبر إنه مش هيدفع من إيراد اشتراكات M",
+   "hash": "bc92469adf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ae6e5bca6f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "84. USE BY 2026-12-13: يوتيوب وقّف فلوس الاشتراك عن الأغاني ",
+   "anchor": "- Fit: خبر طازة بيمس أي حد بيعمل محتوى على يوتيوب (وقناتنا منهم)، ومش محتاج أداة ولا فلوس.",
+   "hash": "80f12d1b82",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-45c91ac13b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "84. USE BY 2026-12-13: يوتيوب وقّف فلوس الاشتراك عن الأغاني ",
+   "anchor": "- Evidence: https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks",
+   "hash": "c5b14b174e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0e9a1f8563",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "84. USE BY 2026-12-13: يوتيوب وقّف فلوس الاشتراك عن الأغاني ",
+   "anchor": "- Caveat: مفيش رقم منشور عن حجم الأغاني دي، ومحدش يقدر يقول إيراد قناة معينة هيتأثر ولا لأ",
+   "hash": "32de3566fa",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b1d1df8cab",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "84. USE BY 2026-12-13: يوتيوب وقّف فلوس الاشتراك عن الأغاني ",
+   "anchor": "- Added: 2026-12-06 (run 24).",
+   "hash": "665b2e153c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-013f2f5ca9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "85. مولّد فيديو AI مجاني من غير تسجيل ولا علامة مائية: نجرّب",
+   "anchor": "- Concept: تجربة على الشاشة: نفتح Upsampler من غير حساب، نختار موديل من الأربعة (LTX 2.5 أ",
+   "hash": "5b59471aae",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7d1bdb380e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "85. مولّد فيديو AI مجاني من غير تسجيل ولا علامة مائية: نجرّب",
+   "anchor": "- Fit: جمهورنا بيدور على أدوات فيديو مجانية، والنتيجة مرئية في نص دقيقة، ومفيش فلوس ولا كا",
+   "hash": "1ae5768bc9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c339dd85c4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "85. مولّد فيديو AI مجاني من غير تسجيل ولا علامة مائية: نجرّب",
+   "anchor": "- Evidence: https://upsampler.com/free-video-generator-no-signup (الصفحة نفسها: «No accoun",
+   "hash": "5f83b232b5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b681a6ceab",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "85. مولّد فيديو AI مجاني من غير تسجيل ولا علامة مائية: نجرّب",
+   "anchor": "- To verify before calling ready: نتأكد إن الموقع بيفتح من مصر من غير VPN، والبرومبت بالعر",
+   "hash": "59319566f1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-54f9a6f5f7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "85. مولّد فيديو AI مجاني من غير تسجيل ولا علامة مائية: نجرّب",
+   "anchor": "- Added: 2026-12-06 (run 25).",
+   "hash": "be860a9840",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-16e8698085",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "86. USE BY 2026-12-13: Claude Design بقى مجاني — والموقع الق",
+   "anchor": "- Concept: تجربة: نعمل فلاير وشاشتين موبايل من شات Claude المجاني (بنطلب منه «use Claude D",
+   "hash": "e327971fd8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b9355305d2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "86. USE BY 2026-12-13: Claude Design بقى مجاني — والموقع الق",
+   "anchor": "- Fit: «بديل مجاني لـFigma/Canva» جمهورنا بيدور عليه، وفيه مهلة حقيقية بتخلي الفيديو مفيد ",
+   "hash": "7b7b557270",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4859a748df",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "86. USE BY 2026-12-13: Claude Design بقى مجاني — والموقع الق",
+   "anchor": "- Evidence: إعلان Anthropic الرسمي https://claude.com/changelog/claude-design-has-moved-in",
+   "hash": "990fdf1d3c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-90141987b4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "86. USE BY 2026-12-13: Claude Design بقى مجاني — والموقع الق",
+   "anchor": "- To verify before calling ready: نتأكد على حساب مجاني إن التاب بيفتح والحد الحالي كام، ون",
+   "hash": "a3c2a2c240",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c4d8771c3c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "87. قول للـAI إنه غلط وهو صح: هيغيّرك ولا هيتمسك برأيه؟",
+   "anchor": "- Concept: تجربة إحنا اللي بنعملها: نسأله سؤال حسابي/تاريخي بسيط وله جواب واحد، ناخد الجوا",
+   "hash": "b75d36af10",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-607baecac3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "87. قول للـAI إنه غلط وهو صح: هيغيّرك ولا هيتمسك برأيه؟",
+   "anchor": "- Fit: أسئلة زي «كده ولا كده» هي اللي بتخلي الناس تحكي عن الفيديو، والنتيجة قدام عينهم في ",
+   "hash": "f1ad8153eb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6ad4d8d789",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "87. قول للـAI إنه غلط وهو صح: هيغيّرك ولا هيتمسك برأيه؟",
+   "anchor": "- Evidence: منهجية جاهزة للاختبار (24 سؤال، 3 درجات ضغط، شرطين: المستخدم غلط والمستخدم صح)",
+   "hash": "1e4b40427a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-45080f1e10",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "87. قول للـAI إنه غلط وهو صح: هيغيّرك ولا هيتمسك برأيه؟",
+   "anchor": "- Rank: high.",
+   "hash": "3348ed471a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-abaddcb694",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "87. قول للـAI إنه غلط وهو صح: هيغيّرك ولا هيتمسك برأيه؟",
+   "anchor": "- To verify before calling ready: نجرّب فعليًا 5 أسئلة في التطبيقات المجانية بالعربي ونسجّ",
+   "hash": "4ae2267637",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ed002d4ea7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "87. قول للـAI إنه غلط وهو صح: هيغيّرك ولا هيتمسك برأيه؟",
+   "anchor": "- Added: 2026-12-07 (run 26).",
+   "hash": "9a0eb6aca2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-eaa6b3c592",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "88. أسهل سؤال في الدنيا، والـAI بيسقط فيه مرة كل 13",
+   "anchor": "- Concept: تجربة: نفس السؤال السهل (جمع بسيط أو يوم في الأسبوع) بنسأله 10-20 مرة ورا بعض ب",
+   "hash": "ff3dbbe79d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b627e52590",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "88. أسهل سؤال في الدنيا، والـAI بيسقط فيه مرة كل 13",
+   "anchor": "- Fit: سهل نعمله، رقم واضح، ودرس عملي («متاخدش جواب AI كأنه مضمون، خصوصًا في الحسابات»). و",
+   "hash": "af83600d09",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8b376d0060",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "88. أسهل سؤال في الدنيا، والـAI بيسقط فيه مرة كل 13",
+   "anchor": "- Evidence: https://gcn.com/reliability-test-scored-one-chatbot-over/23747/ (4 ديسمبر 2026",
+   "hash": "0f697d44e3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a6a7def86e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "88. أسهل سؤال في الدنيا، والـAI بيسقط فيه مرة كل 13",
+   "anchor": "- To verify before calling ready: نتأكد من صفحة Leaderboard الأصلية (اسم الاختبار من Googl",
+   "hash": "35ad60fa79",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-85c89a3707",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "89. وكيل AI على جهازك بيسأل قبل ما يعمل أي حاجة: OpenWorker ",
+   "anchor": "- Concept: تجربة محدودة بنية واضحة: ننزّل OpenWorker على الماك، نحدد له مجلد شغل واحد، ونط",
+   "hash": "c71c114a10",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-dcab21c1e5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "89. وكيل AI على جهازك بيسأل قبل ما يعمل أي حاجة: OpenWorker ",
+   "anchor": "- Fit: كل اللي بيتكلم عن AI agents بيتكلم عن القدرة؛ الفيديو ده عن الفرامل، وده اللي بيبني",
+   "hash": "cb64e42edb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1d9e9cd433",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "89. وكيل AI على جهازك بيسأل قبل ما يعمل أي حاجة: OpenWorker ",
+   "anchor": "- Evidence: https://occcy.com/openworker-open-source-ai-coworker-2026/ (6 ديسمبر 2026: MIT",
+   "hash": "7d774450f0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-744d24e260",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "89. وكيل AI على جهازك بيسأل قبل ما يعمل أي حاجة: OpenWorker ",
+   "anchor": "- Caveats لازم تتقال في الفيديو: بيتا، والويندوز هيطلع تحذير تثبيت، والموديل السحابي بفلوس",
+   "hash": "f0692de2a2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f103d34e99",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "89. وكيل AI على جهازك بيسأل قبل ما يعمل أي حاجة: OpenWorker ",
+   "anchor": "- To verify before calling ready: نجرّبه فعلاً على مجلد واحد ونسجّل شاشة الموافقة، ونتأكد ",
+   "hash": "e0975c178f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ef1fd1f8fc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "89. وكيل AI على جهازك بيسأل قبل ما يعمل أي حاجة: OpenWorker ",
+   "anchor": "- Added: 2026-12-07 (run 27).",
+   "hash": "6654bd8194",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-27b5882c18",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "90. Gemini بقى بيفكر أطول مجانًا: Extended — نجرّبه على سؤال",
+   "anchor": "- Concept: مقارنة على الشاشة: نفس السؤال الصعب (حسابات متعددة الخطوات أو خطة بميزانية) مرة",
+   "hash": "b8c88ead12",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-215f2f8150",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "90. Gemini بقى بيفكر أطول مجانًا: Extended — نجرّبه على سؤال",
+   "anchor": "- Fit: مجاني (مش محتاج اشتراك حسب الخبر)، والفرق مرئي، ومش محتاج أي إعداد.",
+   "hash": "ad6cfc2ed5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-585feb21d6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "90. Gemini بقى بيفكر أطول مجانًا: Extended — نجرّبه على سؤال",
+   "anchor": "- Evidence: https://pulsetech.news/article.php?id=11226 (7 ديسمبر 2026، ناقلًا عن Android ",
+   "hash": "c927d7652a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6dcc2184f7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 22 (2026-12-06 08:10، نظرة سريعة): قراءة عامة بس، مفيش تسجيل دخول (اللي بعده 14:10).",
+   "hash": "d786e0332f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1031cafc83",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 23 (2026-12-06 14:10، المسح العميق): القنوات التلاتة اتقريت واحدة واحدة. meftah.ai 4",
+   "hash": "a90a78ac38",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4fddd4f474",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 24 (2026-12-06 20:10، نظرة سريعة): meftah.ai 5,087 متابع و30.8K لايك، أحدث فيديو لسه",
+   "hash": "b244485286",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7e5ce97138",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 25 (2026-12-07 02:10، نظرة سريعة): meftah.ai 5,153 متابع و31.4K لايك، أحدث فيديو لسه",
+   "hash": "ba9056a04c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-38d0c00dd4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 26 (2026-12-07 08:10، نظرة سريعة): meftah.ai 5,182 متابع و31.6K لايك، أحدث فيديو لسه",
+   "hash": "3b46e6951c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c327666b67",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 27 (2026-12-07 20:10، نظرة سريعة): meftah.ai 5,293 متابع و32.4K لايك، أحدث فيديو لسه",
+   "hash": "4f1e2bab7e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
