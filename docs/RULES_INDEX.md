@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2360 rows: gate 3, quiz 7, triage 2350; prose_allow 141
+2381 rows: gate 3, quiz 7, triage 2371; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3002,3 +3002,24 @@
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
 | R-05400eedd3 | 5. الروتين اليومي (مش مربوط بفيديو واحد) | **«مفهوش ضرر» بتتقرأ كده (7 ديسمبر 2026):** اللي بيفضل يرجعله قبل أي رفعة: نشر على حساباته | triage (RUNBOOK-SYNC) |
+| R-46f0700ab2 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | **القاعدة:** كل بوابة في الريبو بتشتغل في `.github/workflows/gates.yml` على أي push وعلى أ | triage (RUNBOOK-SYNC) |
+| R-dd3a7a5881 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | وأي حاجة بتعدّي محليًا ومابتعدّيش في CI = البوابة ناقصة. مفيش بوابة بتتخطى، مفيش سر غير ال | triage (RUNBOOK-SYNC) |
+| R-a69304e624 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | والإصدارات مثبّتة بالـSHA مش بالtag. الأمر بيغطّي المشروع كله (الريبو ده ومشروع الرندر): أ | triage (RUNBOOK-SYNC) |
+| R-bc12c1ba1f | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | بتعدّي في صناعة فيديو = البوابة فشلت. **قاعدة واحدة مصدرها واحد:** قواعد النشر مصدرها المل | triage (RUNBOOK-SYNC) |
+| R-0f8c3b94a2 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | **الترتيب:** `tools/ci_forbidden.py` (أول حاجة، أسرع فشل) ← `tools/repo_check.py` ← `tools | triage (RUNBOOK-SYNC) |
+| R-97069da801 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | **حارس الفئات الممنوعة** (`tools/ci_forbidden.py`) بيفشل البناء على: | triage (RUNBOOK-SYNC) |
+| R-f5511c6cec | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | - `SCRIPT-PER-VIDEO` — سكريبت فيديو جديد في `scripts/`، أو تعديل على سكريبت أرشيفي (هاشه ا | triage (RUNBOOK-SYNC) |
+| R-f2f72d97b3 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | المسموح بهاشه في `tools/ci_scripts_allowlist.json`، و`scripts/README.md` مستثنى (توثيق مش  | triage (RUNBOOK-SYNC) |
+| R-a13b3d382b | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | - `SECRET` — مفتاح أو توكن أو ملف اعتماد، بالاسم أو بالمحتوى. | triage (RUNBOOK-SYNC) |
+| R-4a46cca24d | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | - `LICENSED-ASSET` — خط، صوت، ملف تصميم، أرشيف، أو ميديا برة `published/` و`study/videos/` | triage (RUNBOOK-SYNC) |
+| R-a484fbcb29 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | - `INDEX-BROKEN` — فهرس القواعد فيه UNREGISTERED/STALE/DANGLING. | triage (RUNBOOK-SYNC) |
+| R-6f8d1bd7b2 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | - `UNIT-ORPHAN` — وحدة مفيش ملف بيتكلم عنها، أو حزمة منشورة مش في السجل/الإحصائيات. | triage (RUNBOOK-SYNC) |
+| R-ce09567675 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | - `PUBLISH-AI-LABEL` — التسمية مش مكتوبة لكل منصة في الحزمة (المصدر: `README.md` بند 8 و`d | triage (RUNBOOK-SYNC) |
+| R-645af627e5 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | - `PUBLISH-COVERS` — الغلافين مش موجودين بالمقاسين الحقيقيين (1080×1920 و1080×1350)، أو مف | triage (RUNBOOK-SYNC) |
+| R-5337b07886 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | كامل فيهم بفحص بتاريخه (المصدر: `docs/publishing-rule.md` حزمة النشر بند 1؛ والبوابة `COVE | triage (RUNBOOK-SYNC) |
+| R-0547205e43 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | - `QUEUE-ORPHAN` — ملف ميديا في `queue/` مش تابع لأي حزمة (فيديو اتشال وساب ملفاته)، أو حز | triage (RUNBOOK-SYNC) |
+| R-f5f5d4d535 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | - `QUEUE-UNAPPROVED` — حزمة في `queue/` من غير سطر موافقة بتاريخه (المصدر: `docs/video-que | triage (RUNBOOK-SYNC) |
+| R-37298f083e | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | **نطاق بوابات النشر:** اللي قبل `PUBLISH_EPOCH = 2026-12-08` بياخد N/A بسبب مكتوب (الأرشيف | triage (RUNBOOK-SYNC) |
+| R-43512f1b6e | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | زي `GATE_EPOCH` فوق)، وأي حزمة من التاريخ ده ورايح لازم تعدّي. أي حزمة في `queue/` دايمًا  | triage (RUNBOOK-SYNC) |
+| R-0f24a00113 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | **الحارس لازم يبان فاشل:** أي تغيير فيه بيتأكد بتجربة مقصودة — فرع مؤقت فيه نوع ممنوع واحد | triage (RUNBOOK-SYNC) |
+| R-2b8ce0953e | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | workflow عمره ما بيحمر = مش بوابة. | triage (RUNBOOK-SYNC) |

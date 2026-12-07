@@ -36699,6 +36699,342 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-46f0700ab2",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "**القاعدة:** كل بوابة في الريبو بتشتغل في `.github/workflows/gates.yml` على أي push وعلى أ",
+   "hash": "2cc7d66e51",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-dd3a7a5881",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "وأي حاجة بتعدّي محليًا ومابتعدّيش في CI = البوابة ناقصة. مفيش بوابة بتتخطى، مفيش سر غير ال",
+   "hash": "3073abc5ee",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a69304e624",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "والإصدارات مثبّتة بالـSHA مش بالtag. الأمر بيغطّي المشروع كله (الريبو ده ومشروع الرندر): أ",
+   "hash": "36270e928e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bc12c1ba1f",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "بتعدّي في صناعة فيديو = البوابة فشلت. **قاعدة واحدة مصدرها واحد:** قواعد النشر مصدرها المل",
+   "hash": "bb3ba8fd6d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0f8c3b94a2",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "**الترتيب:** `tools/ci_forbidden.py` (أول حاجة، أسرع فشل) ← `tools/repo_check.py` ← `tools",
+   "hash": "acc337b0af",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-97069da801",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "**حارس الفئات الممنوعة** (`tools/ci_forbidden.py`) بيفشل البناء على:",
+   "hash": "75942f9404",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f5511c6cec",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "- `SCRIPT-PER-VIDEO` — سكريبت فيديو جديد في `scripts/`، أو تعديل على سكريبت أرشيفي (هاشه ا",
+   "hash": "e347356855",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f2f72d97b3",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "المسموح بهاشه في `tools/ci_scripts_allowlist.json`، و`scripts/README.md` مستثنى (توثيق مش ",
+   "hash": "229e3a6d68",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a13b3d382b",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "- `SECRET` — مفتاح أو توكن أو ملف اعتماد، بالاسم أو بالمحتوى.",
+   "hash": "4feefd50e5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4a46cca24d",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "- `LICENSED-ASSET` — خط، صوت، ملف تصميم، أرشيف، أو ميديا برة `published/` و`study/videos/`",
+   "hash": "1e7877949a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a484fbcb29",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "- `INDEX-BROKEN` — فهرس القواعد فيه UNREGISTERED/STALE/DANGLING.",
+   "hash": "0da6aa36df",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6f8d1bd7b2",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "- `UNIT-ORPHAN` — وحدة مفيش ملف بيتكلم عنها، أو حزمة منشورة مش في السجل/الإحصائيات.",
+   "hash": "0fb9ddef73",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ce09567675",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "- `PUBLISH-AI-LABEL` — التسمية مش مكتوبة لكل منصة في الحزمة (المصدر: `README.md` بند 8 و`d",
+   "hash": "10f79205eb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-645af627e5",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "- `PUBLISH-COVERS` — الغلافين مش موجودين بالمقاسين الحقيقيين (1080×1920 و1080×1350)، أو مف",
+   "hash": "e2dd554fa5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5337b07886",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "كامل فيهم بفحص بتاريخه (المصدر: `docs/publishing-rule.md` حزمة النشر بند 1؛ والبوابة `COVE",
+   "hash": "d4f68a79a7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0547205e43",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "- `QUEUE-ORPHAN` — ملف ميديا في `queue/` مش تابع لأي حزمة (فيديو اتشال وساب ملفاته)، أو حز",
+   "hash": "843148aac0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f5f5d4d535",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "- `QUEUE-UNAPPROVED` — حزمة في `queue/` من غير سطر موافقة بتاريخه (المصدر: `docs/video-que",
+   "hash": "140ede0096",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-37298f083e",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "**نطاق بوابات النشر:** اللي قبل `PUBLISH_EPOCH = 2026-12-08` بياخد N/A بسبب مكتوب (الأرشيف",
+   "hash": "76af1ff306",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-43512f1b6e",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "زي `GATE_EPOCH` فوق)، وأي حزمة من التاريخ ده ورايح لازم تعدّي. أي حزمة في `queue/` دايمًا ",
+   "hash": "d533c6a10a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0f24a00113",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "**الحارس لازم يبان فاشل:** أي تغيير فيه بيتأكد بتجربة مقصودة — فرع مؤقت فيه نوع ممنوع واحد",
+   "hash": "912b19edd3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2b8ce0953e",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 ",
+   "anchor": "workflow عمره ما بيحمر = مش بوابة.",
+   "hash": "a7734239a5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
@@ -37546,6 +37882,24 @@
    "file": "docs/export-and-post-publish-checks.md",
    "hash": "a23b523a20",
    "text": "`**دليل الفشل:** published/<slug>-fail-إنستجرام-حدة.png — published/<s",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/RUNBOOK.md",
+   "hash": "7eb82b50a9",
+   "text": "ومشروع الرندر بيشاور عليها ومابيكرّرش نصّها في ملف تاني يقدر يختلف عنه",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/RUNBOOK.md",
+   "hash": "7fa6e74eef",
+   "text": "← `tools/rules_index_check.py --strict` ← `tools/rules_quiz.py --check",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/RUNBOOK.md",
+   "hash": "d1e9a48af3",
+   "text": "لسه في الطابور (المصدر: `docs/video-queue-system.md` §1).",
    "reason": "added 5 Dec 2026: no rule marker on the line"
   }
  ]

@@ -1,27 +1,49 @@
 name: gates
 
-# تحديث 5 ديسمبر 2026: الإصدارات القديمة (checkout@v4 / setup-python@v5) كانت بتشغّل Node 20
-# وده بيدّي تحذير الإهمال. اتحدّثوا لـv7 (أحدث إصدار: checkout v7.0.1، setup-python v7.1.0).
+# أمر صاحب الحساب، 7 ديسمبر 2026 (23:20 و23:22): البوابات والـpreflight بتشتغل في GitHub Actions
+# على المشروع كله (الريبو ده + مشروع الرندر) عشان أي حاجة ممنوعة ما تعديش.
+# أي بوابة بتعدّي محليًا لازم تعدّي هنا، ومفيش بوابة بتتخطى.
+# الإصدارات مثبّتة بالـSHA (مش بالtag): checkout v7.0.1، setup-python v7.1.0.
 
 on:
   push:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: gates-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   gates:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v7
+      - name: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: actions/setup-python@v7
+      - name: setup python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.11'
+
+      # الأول: أسرع فحص، وبيقفل الفئات الممنوعة قبل أي حاجة تانية
+      - name: حارس الفئات الممنوعة (سكريبت فيديو / مفاتيح / أصول مرخّصة / فهرس / وحدات يتيمة / تسمية AI / غلافين / طابور)
+        run: python3 tools/ci_forbidden.py
 
       - name: ffmpeg (البوابات بتقرا مقاسات وبت ريت من الملفات)
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
+
+      - name: repo check (الحالة ضد الواقع + المسارات + السجل)
+        run: python3 tools/repo_check.py
+
+      - name: repo check --units (preflight على كل وحدة)
+        run: python3 tools/repo_check.py --units
 
       - name: rules index (مفيش UNREGISTERED/STALE/DANGLING)
         run: python3 tools/rules_index_check.py --strict
@@ -31,6 +53,3 @@ jobs:
 
       - name: gate selftest (كل بوابة اتقفلت بتفشل على الغياب وبتعدّي على الصح)
         run: python3 tools/preflight_selftest.py
-
-      - name: repo check (الحالة ضد الواقع + المسارات + كل وحدة)
-        run: python3 tools/repo_check.py --units
