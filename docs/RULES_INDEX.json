@@ -426,8 +426,8 @@
    "kind": "rule",
    "file": "OWNERSHIP.md",
    "heading": "روتين واقف (1 ديسمبر 2026، 01:41، اليوزر)",
-   "anchor": "قواعد الشغل الدائمة (إحصائيات، ترندات كل 6 ساعات، خوارزميات، تطوير، ورفع بعد الموافقة بس) ",
-   "hash": "8ee03a7382",
+   "anchor": "قواعد الشغل الدائمة (إحصائيات، ترندات كل 6 ساعات، خوارزميات، تطوير، ورفع حسب قاعدة القسم 5",
+   "hash": "c83e638fdb",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -1814,7 +1814,8 @@
     "id": "R5",
     "basis": "quiz quote matches this line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-83c000ac83",
@@ -1832,7 +1833,8 @@
     ],
     "basis": "seeded, not assigned"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-6ce62a9d6f",
@@ -3035,7 +3037,8 @@
     ],
     "basis": "seeded, not assigned"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-7fc78a2882",
@@ -25502,7 +25505,8 @@
     ],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-a3e09f7b09",
@@ -35673,6 +35677,140 @@
     "kind": "triage",
     "candidates": [
      "VARIETY-DIFF"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b375bd35f5",
+   "kind": "rule",
+   "file": "OWNERSHIP.md",
+   "heading": "اللي مايتغيّرش أبدًا — قائمة واحدة",
+   "anchor": "| الرفع: تعديل هو طالبه ومفهوش ضرر بيترفع من غير سؤال، ولينك الكوميت بيتبعتله (7 ديسمبر 20",
+   "hash": "14d731ae4b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RULES-READ"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d963c786b1",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "5. قاعدة الرفع للمشروع: أي تعديل هو طالبه بيترفع من غير سؤال",
+   "anchor": "**القاعدة الحيّة — تعليمات صاحب الحساب، 7 ديسمبر 2026، 23:14 (واتساب، `wamid…AC763209FD5D1",
+   "hash": "114fc1d123",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RULES-READ",
+     "SCAN-DATE",
+     "SCAN-ANGLES"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-39e81d568a",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "5. قاعدة الرفع للمشروع: أي تعديل هو طالبه بيترفع من غير سؤال",
+   "anchor": "> «اي تعديل بعد كدا ارفعه من غير مقولك طلما مفهوش ضرر وانا الي طالبه وابعتلي لينك اي كوميت",
+   "hash": "fc1a0c28f5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RULES-READ",
+     "SCAN-DATE",
+     "SCAN-ANGLES"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b5485d57c8",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "5. قاعدة الرفع للمشروع: أي تعديل هو طالبه بيترفع من غير سؤال",
+   "anchor": "- أي تعديل **هو طالبه** ومفهوش ضرر بيترفع من غير ما نسأله، وكل رفعة بتتبعتله بلينك الكوميت",
+   "hash": "c0b4e4285b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RULES-READ",
+     "SCAN-DATE",
+     "SCAN-ANGLES"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c958a3f847",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "5. قاعدة الرفع للمشروع: أي تعديل هو طالبه بيترفع من غير سؤال",
+   "anchor": "- **قاعدة قايمة مابتتغيّرش:** ملفات الفيديو مش بتطلع للريبو (سكريبت فيديو، حزمة، ميديا). ك",
+   "hash": "8826ca810d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RULES-READ",
+     "SCAN-DATE",
+     "SCAN-ANGLES"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2af1816cc6",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "5. قاعدة الرفع للمشروع: أي تعديل هو طالبه بيترفع من غير سؤال",
+   "anchor": "**سجل التغيير (متسجّل مش متشال):** القاعدة هنا كانت «قاعدة الرفع للمشروع: اسأل الأول — داي",
+   "hash": "a7c5a9e9e1",
+   "coverage": {
+    "kind": "quiz",
+    "id": "R5",
+    "basis": "quiz quote matches this line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-17c7bcf9b4",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "5. الروتين اليومي (مش مربوط بفيديو واحد)",
+   "anchor": "- **الرفع:** أي تعديل هو طالبه ومفهوش ضرر بيترفع من غير سؤال، ولينك الكوميت بيتبعتله (`doc",
+   "hash": "40584697a3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e36d8408e9",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "5. الروتين اليومي (مش مربوط بفيديو واحد)",
+   "anchor": "**التاريخ:** كانت «مفيش push من غير موافقته — دي قاعدة واقفة على كل حاجة» لحد 7 ديسمبر 202",
+   "hash": "a5c458cd21",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
     ],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
