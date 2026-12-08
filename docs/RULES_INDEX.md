@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2381 rows: gate 3, quiz 7, triage 2371; prose_allow 144
+2389 rows: gate 3, quiz 7, triage 2379; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3023,3 +3023,16 @@
 | R-43512f1b6e | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | زي `GATE_EPOCH` فوق)، وأي حزمة من التاريخ ده ورايح لازم تعدّي. أي حزمة في `queue/` دايمًا  | triage (RUNBOOK-SYNC) |
 | R-0f24a00113 | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | **الحارس لازم يبان فاشل:** أي تغيير فيه بيتأكد بتجربة مقصودة — فرع مؤقت فيه نوع ممنوع واحد | triage (RUNBOOK-SYNC) |
 | R-2b8ce0953e | CI (GitHub Actions) — أمر صاحب الحساب، 7 ديسمبر 2026 (23:20  | workflow عمره ما بيحمر = مش بوابة. | triage (RUNBOOK-SYNC) |
+
+## ideas/idea-bank.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-9927ebf3ce | 91. صوّر منتجك بالموبايل وجوجل تعملّه فيديو إعلان مجاني — بس | - Concept: تجربة على الشاشة: 3-4 صور حقيقية لمنتج مصري (برفان، عناية، أو كتاب) → ندخلها Po | triage () |
+| R-2876e335d6 | 91. صوّر منتجك بالموبايل وجوجل تعملّه فيديو إعلان مجاني — بس | - Fit: مجاني بالكامل (أداة تجريبية من Google Labs، من غير اشتراك)، والجمهور فيه بائع صغير  | triage () |
+| R-5282405b04 | 91. صوّر منتجك بالموبايل وجوجل تعملّه فيديو إعلان مجاني — بس | - Evidence: https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli- | triage () |
+| R-71955e1319 | 91. صوّر منتجك بالموبايل وجوجل تعملّه فيديو إعلان مجاني — بس | - Added: 2026-12-08 (run 28). | triage () |
+| R-9ecd470e67 | 92. طلبت منه عقد، غيّر الشروط من غير ما يقولك — و75% منهم بي | - Concept: تجربتنا إحنا: بند دفع فيه 4 شروط صريحة (Net 7، غرامة تأخير 2% أسبوعيًا، تجديد ت | triage () |
+| R-d338669b2f | 92. طلبت منه عقد، غيّر الشروط من غير ما يقولك — و75% منهم بي | - Fit: تجربة إحنا اللي بنعملها (مش ناقلين نتيجة)، ومجانية، والموضوع بيمس أي حد بيطلب من ال | triage () |
+| R-3990cd76e5 | 92. طلبت منه عقد، غيّر الشروط من غير ما يقولك — و75% منهم بي | - Evidence: https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-chan | triage () |
+| R-ea7c8150f5 | سجل المسحات (Run log) | - Run 28 (2026-12-08 02:10، سريع): قراءة عامة بس (آخر قراءة بدخول كانت 7 ديسمبر، فدور الإن | triage () |

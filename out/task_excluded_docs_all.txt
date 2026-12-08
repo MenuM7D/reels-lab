@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'docs' (379)
+## belongs to task 'brief', this task is 'docs' (382)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -378,6 +378,9 @@ R-b627e52590 ideas/idea-bank.md: - Fit: سهل نعمله، رقم واضح، و
 R-8b376d0060 ideas/idea-bank.md: - Evidence: https://gcn.com/reliability-test-scored-one-chatbot-over/23747/ (4 ديسمبر 2026
 R-ef1fd1f8fc ideas/idea-bank.md: - Added: 2026-12-07 (run 27).
 R-27b5882c18 ideas/idea-bank.md: - Concept: مقارنة على الشاشة: نفس السؤال الصعب (حسابات متعددة الخطوات أو خطة بميزانية) مرة
+R-5282405b04 ideas/idea-bank.md: - Evidence: https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-
+R-71955e1319 ideas/idea-bank.md: - Added: 2026-12-08 (run 28).
+R-3990cd76e5 ideas/idea-bank.md: - Evidence: https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-chan
 ## belongs to task 'package', this task is 'docs' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

@@ -1,19 +1,19 @@
 {
- "when": "2026-12-07 23:22:47",
+ "when": "2026-12-08 02:23:49",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "38a306ea8f07",
+ "index_sha": "f8d0ef890449",
  "relevant": 83,
- "always_on": 1322,
+ "always_on": 1327,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 85,
   "history / superseded text with no rule left in it": 13,
-  "belongs to task 'brief', this task is 'stats'": 379,
+  "belongs to task 'brief', this task is 'stats'": 382,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "eefcd8fa5dc8",
- "declaration": "قرأت القواعد اللي تخص المهمة دي (فهرس القواعد الحالي) وطبقتها على الوحدة"
+ "relevant_set": "710f2dd2c3f1",
+ "declaration": "مهمة إحصائيات (stats): تحديث docs/video-stats.md من أرقام الفيديوهات المنشورة، والمجموعات التانية مش محتاجة هنا"
 }

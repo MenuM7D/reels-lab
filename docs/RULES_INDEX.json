@@ -37035,6 +37035,118 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-9927ebf3ce",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "91. صوّر منتجك بالموبايل وجوجل تعملّه فيديو إعلان مجاني — بس",
+   "anchor": "- Concept: تجربة على الشاشة: 3-4 صور حقيقية لمنتج مصري (برفان، عناية، أو كتاب) → ندخلها Po",
+   "hash": "66949c23f5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2876e335d6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "91. صوّر منتجك بالموبايل وجوجل تعملّه فيديو إعلان مجاني — بس",
+   "anchor": "- Fit: مجاني بالكامل (أداة تجريبية من Google Labs، من غير اشتراك)، والجمهور فيه بائع صغير ",
+   "hash": "b4aedfb5ca",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5282405b04",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "91. صوّر منتجك بالموبايل وجوجل تعملّه فيديو إعلان مجاني — بس",
+   "anchor": "- Evidence: https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-",
+   "hash": "3f1bbf5d8d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-71955e1319",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "91. صوّر منتجك بالموبايل وجوجل تعملّه فيديو إعلان مجاني — بس",
+   "anchor": "- Added: 2026-12-08 (run 28).",
+   "hash": "e684bdaf02",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9ecd470e67",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "92. طلبت منه عقد، غيّر الشروط من غير ما يقولك — و75% منهم بي",
+   "anchor": "- Concept: تجربتنا إحنا: بند دفع فيه 4 شروط صريحة (Net 7، غرامة تأخير 2% أسبوعيًا، تجديد ت",
+   "hash": "c8695616d8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d338669b2f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "92. طلبت منه عقد، غيّر الشروط من غير ما يقولك — و75% منهم بي",
+   "anchor": "- Fit: تجربة إحنا اللي بنعملها (مش ناقلين نتيجة)، ومجانية، والموضوع بيمس أي حد بيطلب من ال",
+   "hash": "2d47309620",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3990cd76e5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "92. طلبت منه عقد، غيّر الشروط من غير ما يقولك — و75% منهم بي",
+   "anchor": "- Evidence: https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-chan",
+   "hash": "a9597bbaf6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ea7c8150f5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 28 (2026-12-08 02:10، سريع): قراءة عامة بس (آخر قراءة بدخول كانت 7 ديسمبر، فدور الإن",
+   "hash": "3d7fc9f958",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
