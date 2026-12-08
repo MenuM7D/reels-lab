@@ -642,7 +642,7 @@ R-4a1352ee98 docs/publishing-rule.md: لحد SEO 👀
 R-634e792b05 docs/publishing-rule.md: #claude #ai #youtubetips #ذكاء_اصطناعي #صناعة_المحتوى
 R-208342261d docs/publishing-quality-per-platform.md: 3. **الغلاف** — مقاس المنصة، مش مقصوص، حاد، والكراكتر مش متقطع: مقصوص أو ناعم = FAIL.
 R-48f8f9c2d6 docs/publishing-quality-per-platform.md: 4. **أول فريم** — أسود أو مبلور أو في نص انتقال = FAIL.
-## belongs to task 'docs', this task is 'stats' (85)
+## belongs to task 'docs', this task is 'stats' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
 R-0fcf85b21c docs/COMPREHENSION.md: python3 tools/rules_quiz.py --grade answers.json # التصحيح (بيكتب out/rules_quiz_evidence.
@@ -728,6 +728,8 @@ R-a484fbcb29 docs/RUNBOOK.md: - `INDEX-BROKEN` — فهرس القواعد في�
 R-0547205e43 docs/RUNBOOK.md: - `QUEUE-ORPHAN` — ملف ميديا في `queue/` مش تابع لأي حزمة (فيديو اتشال وساب ملفاته)، أو حز
 R-37298f083e docs/RUNBOOK.md: **نطاق بوابات النشر:** اللي قبل `PUBLISH_EPOCH = 2026-12-08` بياخد N/A بسبب مكتوب (الأرشيف
 R-2b8ce0953e docs/RUNBOOK.md: workflow عمره ما بيحمر = مش بوابة.
+R-d6f9239634 docs/RUNBOOK.md: **السبب:** مرتين في الريبو ده اتكتب رقم تشغيل متخمّن في تقرير (7 و8 ديسمبر 2026)، والاتنين
+R-ee19894233 docs/RUNBOOK.md: **الطريقة:** افتح صفحة التشغيل نفسها (`/actions/runs/<id>`)، اقرا منها الحالة والمدة والكو
 ## belongs to task 'scan', this task is 'stats' (61)
 R-a07c02d11d docs/trend-scan-method.md: **معيار الفكرة:** لو الفيديو خلص والمشاهد ما خدش حاجة يستعملها بكرة، الفكرة برة الخط.
 R-037719afa8 docs/trend-scan-method.md: **التنوع المسموح جوه الخط** (في الشكل والموضوع، مش في الخط نفسه):

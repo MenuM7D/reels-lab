@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2400 rows: gate 3, quiz 7, triage 2390; prose_allow 144
+2404 rows: gate 3, quiz 7, triage 2394; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3047,3 +3047,12 @@
 | R-0ac9cbfdc5 | 94. سبع أسئلة بصرية سهلة، والـAI بيفشل فيها — نجربها بنفسنا | - Evidence: https://www.nature.com/articles/s44488-026-00020-0 (Communications AI & Comput | triage () |
 | R-2cce26924d | 94. سبع أسئلة بصرية سهلة، والـAI بيفشل فيها — نجربها بنفسنا | - To verify before calling ready: نجرّب السبع مهام على التلاتة بالعربي، ولو النتيجة إنهم ك | triage () |
 | R-8fd59a5d4c | سجل المسحات (Run log) | - Run 29 (2026-12-08 08:10، سريع): إنستجرام بالدخول (كان دوره): khaam.hq 62 بوست و16.6K فو | triage () |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-2af2bf6b93 | الأرقام والروابط في التقرير — 8 ديسمبر 2026 | **القاعدة:** أي رقم أو رابط بيتكتب في تقرير (رقم تشغيل Actions، لينك كوميت، ID أي حاجة) لا | triage (RUNBOOK-SYNC) |
+| R-754eac2552 | الأرقام والروابط في التقرير — 8 ديسمبر 2026 | **لو مش مقروء:** يتكتب «مش مقروء» في التقرير، ويتبعت الرابط اللي اتقرا فعلًا أو مفيش. الرا | triage (RUNBOOK-SYNC) |
+| R-d6f9239634 | الأرقام والروابط في التقرير — 8 ديسمبر 2026 | **السبب:** مرتين في الريبو ده اتكتب رقم تشغيل متخمّن في تقرير (7 و8 ديسمبر 2026)، والاتنين | triage (RUNBOOK-SYNC) |
+| R-ee19894233 | الأرقام والروابط في التقرير — 8 ديسمبر 2026 | **الطريقة:** افتح صفحة التشغيل نفسها (`/actions/runs/<id>`)، اقرا منها الحالة والمدة والكو | triage (RUNBOOK-SYNC) |

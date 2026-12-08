@@ -37301,6 +37301,70 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-2af2bf6b93",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "الأرقام والروابط في التقرير — 8 ديسمبر 2026",
+   "anchor": "**القاعدة:** أي رقم أو رابط بيتكتب في تقرير (رقم تشغيل Actions، لينك كوميت، ID أي حاجة) لا",
+   "hash": "f2c6cd29ad",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-754eac2552",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "الأرقام والروابط في التقرير — 8 ديسمبر 2026",
+   "anchor": "**لو مش مقروء:** يتكتب «مش مقروء» في التقرير، ويتبعت الرابط اللي اتقرا فعلًا أو مفيش. الرا",
+   "hash": "8f7a443206",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d6f9239634",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "الأرقام والروابط في التقرير — 8 ديسمبر 2026",
+   "anchor": "**السبب:** مرتين في الريبو ده اتكتب رقم تشغيل متخمّن في تقرير (7 و8 ديسمبر 2026)، والاتنين",
+   "hash": "59fe0f2744",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ee19894233",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "الأرقام والروابط في التقرير — 8 ديسمبر 2026",
+   "anchor": "**الطريقة:** افتح صفحة التشغيل نفسها (`/actions/runs/<id>`)، اقرا منها الحالة والمدة والكو",
+   "hash": "6e8418f5b0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

@@ -1,19 +1,19 @@
 {
- "when": "2026-12-08 08:24:56",
+ "when": "2026-12-08 08:27:38",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "fa2980dcc694",
+ "index_sha": "0718edd7ba0e",
  "relevant": 257,
- "always_on": 1334,
+ "always_on": 1336,
  "not_relevant": {
-  "belongs to task 'docs', this task is 'package'": 85,
+  "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 14,
   "belongs to task 'brief', this task is 'package'": 385,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "2fd717bb9f75",
+ "relevant_set": "235e39d41bec",
  "declaration": "مهمة حزمة (package): تجهيز حزمة نشر في queue/ بالغلافين وتسمية AI، والمجموعات التانية مش محتاجة هنا"
 }
