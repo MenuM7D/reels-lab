@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (382)
+## belongs to task 'brief', this task is 'post_publish' (385)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -381,6 +381,9 @@ R-27b5882c18 ideas/idea-bank.md: - Concept: مقارنة على الشاشة: ن
 R-5282405b04 ideas/idea-bank.md: - Evidence: https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-
 R-71955e1319 ideas/idea-bank.md: - Added: 2026-12-08 (run 28).
 R-3990cd76e5 ideas/idea-bank.md: - Evidence: https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-chan
+R-beed0001a1 ideas/idea-bank.md: - تحديث 2026-12-08 (run 29): مصر مكتوبة بالنص في قائمة البلاد الرسمية: https://support.goo
+R-f2684776e1 ideas/idea-bank.md: - Fit: الترند في الفيد بتاع الجمهور نفسه دلوقتي (مش خبر تقني)، وفيه «إزاي بتتعمل» + تجربة 
+R-fa68753172 ideas/idea-bank.md: - Added: 2026-12-08 (run 29).
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
@@ -871,7 +874,7 @@ R-c543a2fa5c docs/trend-study-2026-11-30.md: 2. المقارنات تتكتب ب
 R-38e7ecd34e docs/trend-study-2026-11-30.md: 3. عمود الـ AI ياخد فورمات ترند جاهز (5 مراحل / expectation vs reality) بدل شرح.
 R-5481cb1037 docs/trend-study-2026-11-30.md: 4. الطول تحت 30 ثانية.
 R-82530b4a13 docs/trend-study-2026-11-30.md: 5. أي معلومة تتحول لسكتش أو مقارنة، مش درس.
-## history / superseded text with no rule left in it (13)
+## history / superseded text with no rule left in it (14)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -885,3 +888,4 @@ R-bee3b72a45 docs/video-stats.md: - **إيه اللي اتعلمناه:** أقو
 R-0b26a1c2c5 docs/video-stats.md: - **إيه اللي اتعلمناه:** أقوى فيديو على إنستجرام (1,209 مشاهدة، 19 حفظ، 13 لايك) وأضعف واح
 R-39662134a6 ideas/idea-bank.md: 3. 6-12 s step 1, find: "بيدوّر على محلات في Google Maps، ويشوف مين موقعه قديم." Visual: o
 R-1aba15d086 ideas/idea-bank.md: - Concept: تجربة حقيقية: 100 تقديم شغل، كل واحد متظبط بالـAI، وعدّ الردود. الرقم على الشاش
+R-0ac9cbfdc5 ideas/idea-bank.md: - Evidence: https://www.nature.com/articles/s44488-026-00020-0 (Communications AI & Comput

@@ -37147,6 +37147,160 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-beed0001a1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "91. صوّر منتجك بالموبايل وجوجل تعملّه فيديو إعلان مجاني — بس",
+   "anchor": "- تحديث 2026-12-08 (run 29): مصر مكتوبة بالنص في قائمة البلاد الرسمية: https://support.goo",
+   "hash": "a62e96cbcf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-09012cc86a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "93. ليه الفيد اللي مليان فراولة وموزة؟ ده مش كرتون — ده AI",
+   "anchor": "- Concept: نبدأ من اللي المشاهد شايفه في الفيد بتاعه: فراولة بتتشاجر مع موزة، عيلة برتقان ",
+   "hash": "8a0377e051",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f2684776e1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "93. ليه الفيد اللي مليان فراولة وموزة؟ ده مش كرتون — ده AI",
+   "anchor": "- Fit: الترند في الفيد بتاع الجمهور نفسه دلوقتي (مش خبر تقني)، وفيه «إزاي بتتعمل» + تجربة ",
+   "hash": "946d4d78f6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4eeb4627a3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "93. ليه الفيد اللي مليان فراولة وموزة؟ ده مش كرتون — ده AI",
+   "anchor": "- Evidence: https://www.bbc.com/arabic/articles/cqkg53w1yjw1o (بي بي سي عربي، 6 ديسمبر 202",
+   "hash": "2eb5a2f96b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c632390c5b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "93. ليه الفيد اللي مليان فراولة وموزة؟ ده مش كرتون — ده AI",
+   "anchor": "- To verify before calling ready: نجرب نعمل مشهد فاكهة واحد بأداة مجانية ونتأكد إن الناتج ",
+   "hash": "814721ff09",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fa68753172",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "93. ليه الفيد اللي مليان فراولة وموزة؟ ده مش كرتون — ده AI",
+   "anchor": "- Added: 2026-12-08 (run 29).",
+   "hash": "84bc9311d4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-95058c2e1c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "94. سبع أسئلة بصرية سهلة، والـAI بيفشل فيها — نجربها بنفسنا",
+   "anchor": "- Concept: سبع مهام بصرية بديهية (دايرتين لامسين بعض ولا لأ، عدّ تقاطعات خطوط، أنهي حرف مع",
+   "hash": "408623232c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-65bbc51e37",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "94. سبع أسئلة بصرية سهلة، والـAI بيفشل فيها — نجربها بنفسنا",
+   "anchor": "- Fit: تجربة إحنا اللي بنعملها، مجانية، ومرئية بالكامل (مش محتاجة شرح)، وشكل «الـAI بيغلط»",
+   "hash": "5da58758ad",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0ac9cbfdc5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "94. سبع أسئلة بصرية سهلة، والـAI بيفشل فيها — نجربها بنفسنا",
+   "anchor": "- Evidence: https://www.nature.com/articles/s44488-026-00020-0 (Communications AI & Comput",
+   "hash": "2f4a4fa1fb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2cce26924d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "94. سبع أسئلة بصرية سهلة، والـAI بيفشل فيها — نجربها بنفسنا",
+   "anchor": "- To verify before calling ready: نجرّب السبع مهام على التلاتة بالعربي، ولو النتيجة إنهم ك",
+   "hash": "4bcd5cb55c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8fd59a5d4c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 29 (2026-12-08 08:10، سريع): إنستجرام بالدخول (كان دوره): khaam.hq 62 بوست و16.6K فو",
+   "hash": "8287f06957",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

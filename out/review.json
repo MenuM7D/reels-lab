@@ -1,14 +1,14 @@
 {
  "RULES-READ": {
   "by": "agent",
-  "when": "2026-12-08 02:23:12",
+  "when": "2026-12-08 08:24:55",
   "evidence": "read OWNERSHIP.md, README.md, docs/COMPREHENSION.md, docs/ROUTINES.md, docs/RULES_INDEX.md, docs/RUNBOOK.md, docs/SKILLS.md, docs/ai-skills-mcp-lane.md, docs/content-rule.md, docs/content-strategy.md, docs/export-and-post-publish-checks.md, docs/hashtag-method.md, docs/hooks-and-algorithm-2026-11-30.md, docs/hooks-and-timing-2026-11-30.md, docs/mesh3arf-voice.md, docs/platform-algorithms.md, docs/production-rules-for-character-repo.md, docs/publication-register.md, docs/publishing-quality-per-platform.md, docs/publishing-rule.md, docs/reference-channels.md, docs/rules-inventory-2026-12-01.md, docs/stats-tracking.md, docs/tiktok-study-2026-12-05.md, docs/trend-scan-method.md, docs/trend-study-2026-11-30.md, docs/variety-rule.md, docs/video-brief-template.md, docs/video-queue-system.md, docs/video-ratings.md, docs/video-stats.md, docs/youtube-agent-skill.md",
   "hashes": {
    "OWNERSHIP.md": "1080fd9434f5",
    "README.md": "b4cd863c1661",
    "docs/COMPREHENSION.md": "3e18e3e5dae2",
    "docs/ROUTINES.md": "84ede5b5cb07",
-   "docs/RULES_INDEX.md": "e3e83552a07b",
+   "docs/RULES_INDEX.md": "4ae1b97fdefe",
    "docs/RUNBOOK.md": "491d58eb78ca",
    "docs/SKILLS.md": "ecd8a7f2f04a",
    "docs/ai-skills-mcp-lane.md": "a507f75917f9",
