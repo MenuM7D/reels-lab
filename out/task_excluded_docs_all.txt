@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'docs' (385)
+## belongs to task 'brief', this task is 'docs' (391)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -384,6 +384,12 @@ R-3990cd76e5 ideas/idea-bank.md: - Evidence: https://www.theregister.com/ai-and-
 R-beed0001a1 ideas/idea-bank.md: - تحديث 2026-12-08 (run 29): مصر مكتوبة بالنص في قائمة البلاد الرسمية: https://support.goo
 R-f2684776e1 ideas/idea-bank.md: - Fit: الترند في الفيد بتاع الجمهور نفسه دلوقتي (مش خبر تقني)، وفيه «إزاي بتتعمل» + تجربة 
 R-fa68753172 ideas/idea-bank.md: - Added: 2026-12-08 (run 29).
+R-58308c776a ideas/idea-bank.md: - Concept: تجربة على الشاشة من غير أي برنامج: نرفع صورة أوضة أو منتج في بحث جوجل، ونطلب تغ
+R-9b40592114 ideas/idea-bank.md: - Evidence: https://blog.google/products-and-platforms/products/search/nano-banana-3-searc
+R-ad661ba7d6 ideas/idea-bank.md: - To verify before calling ready: نجرّبها من مصر في بحث جوجل من غير حساب مدفوع، ونتأكد إن 
+R-3a00cb4216 ideas/idea-bank.md: - Added: 2026-12-08 (run 30).
+R-2d1885562b ideas/idea-bank.md: - Concept: نعمل صورة في Nano Banana 3، وبعدين نلعب دور المحقق: نشوف إن جوجل بتحط في كل صور
+R-9d48b068e9 ideas/idea-bank.md: - To verify before calling ready: نشوف إزاي نكشف العلامة فعليًا (أداة كشف SynthID أو بيانا
 ## belongs to task 'package', this task is 'docs' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

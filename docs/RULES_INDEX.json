@@ -37365,6 +37365,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-58308c776a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "95. عدّل حاجة واحدة في الصورة وسيب الباقي زي ما هو — جوجل نز",
+   "anchor": "- Concept: تجربة على الشاشة من غير أي برنامج: نرفع صورة أوضة أو منتج في بحث جوجل، ونطلب تغ",
+   "hash": "0c721251c3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d050fe3281",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "95. عدّل حاجة واحدة في الصورة وسيب الباقي زي ما هو — جوجل نز",
+   "anchor": "- Fit: مجانية من بحث جوجل من غير تطبيق ولا اشتراك، ونزلت النهاردة (8 ديسمبر) وبتتدحرج عالم",
+   "hash": "d03375cc8f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9b40592114",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "95. عدّل حاجة واحدة في الصورة وسيب الباقي زي ما هو — جوجل نز",
+   "anchor": "- Evidence: https://blog.google/products-and-platforms/products/search/nano-banana-3-searc",
+   "hash": "b419d33e28",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ad661ba7d6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "95. عدّل حاجة واحدة في الصورة وسيب الباقي زي ما هو — جوجل نز",
+   "anchor": "- To verify before calling ready: نجرّبها من مصر في بحث جوجل من غير حساب مدفوع، ونتأكد إن ",
+   "hash": "3e07b17a88",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3a00cb4216",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "95. عدّل حاجة واحدة في الصورة وسيب الباقي زي ما هو — جوجل نز",
+   "anchor": "- Added: 2026-12-08 (run 30).",
+   "hash": "5fff7a6732",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2d1885562b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "96. الصورة اللي عملها الـAI فيها بصمة مخفية — إزاي تتكشف",
+   "anchor": "- Concept: نعمل صورة في Nano Banana 3، وبعدين نلعب دور المحقق: نشوف إن جوجل بتحط في كل صور",
+   "hash": "1f4243c19b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-eab9e3a5b8",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "96. الصورة اللي عملها الـAI فيها بصمة مخفية — إزاي تتكشف",
+   "anchor": "- Fit: تجربة إحنا اللي بنعملها وفيها مفاجأة (العلامة بتعيش ولا بتموت)، ومجانية، والموضوع ب",
+   "hash": "dd20dbefe3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8dc90962c9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "96. الصورة اللي عملها الـAI فيها بصمة مخفية — إزاي تتكشف",
+   "anchor": "- Evidence: https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini",
+   "hash": "a106e01458",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9d48b068e9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "96. الصورة اللي عملها الـAI فيها بصمة مخفية — إزاي تتكشف",
+   "anchor": "- To verify before calling ready: نشوف إزاي نكشف العلامة فعليًا (أداة كشف SynthID أو بيانا",
+   "hash": "8a5698bb19",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ec7e663af7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 30 (2026-12-08 20:10، سريع): قراءة عامة بس (الدخول اتستخدم الصبح). تيك توك علني: mef",
+   "hash": "5a799f72b1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

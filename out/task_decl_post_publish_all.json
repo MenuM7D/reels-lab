@@ -1,19 +1,19 @@
 {
- "when": "2026-12-08 08:27:39",
+ "when": "2026-12-08 20:23:23",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "0718edd7ba0e",
+ "index_sha": "f70726f4c23e",
  "relevant": 35,
- "always_on": 1336,
+ "always_on": 1340,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'post_publish'": 385,
+  "belongs to task 'brief', this task is 'post_publish'": 391,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "fc5523a8f863",
+ "relevant_set": "2aaf5e5c1d86",
  "declaration": "مهمة بعد النشر (post_publish): مراجعة حزمة اتنشرت في published/ وسجل المنشور، والمجموعات التانية مش محتاجة هنا"
 }
