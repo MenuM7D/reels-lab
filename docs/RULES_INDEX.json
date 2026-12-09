@@ -37645,6 +37645,34 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-ba01eb6fa3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "قنوات مرجعية (Reference channels — user-provided; scan EVERY",
+   "anchor": "**تصحيح 2026-12-09:** الهاندل الصح `@abdallah.khraisat` (بألفين بعد الضاد). مسحات 29 و30 و",
+   "hash": "c4f2b23f3e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cf62b92f88",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- تصحيح (2026-12-09 02:27): قناة abdallah.khraisat كانت بتتقرا بهاندل غلط (abdullah) في مس",
+   "hash": "c9f32207bf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

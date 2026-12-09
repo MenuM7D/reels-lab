@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2424 rows: gate 3, quiz 7, triage 2414; prose_allow 144
+2426 rows: gate 3, quiz 7, triage 2416; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3081,3 +3081,5 @@
 | R-b8024e4de3 | 98. قبل ما تدفع 200 دولار: الباقة الغالية بتضيف ميزة ولا بتض | - Evidence: https://x.ai/pricing (اتقرت 9 ديسمبر 2026: Free 0، Plus 8، Premium 30 «4x more | triage () |
 | R-fd3406a87d | 98. قبل ما تدفع 200 دولار: الباقة الغالية بتضيف ميزة ولا بتض | - To verify before calling ready: نتأكد إن الصفحة بتفتح من مصر بنفس الأسعار، ونقول إن الأس | triage () |
 | R-ad0f363940 | سجل المسحات (Run log) | - Run 31 (2026-12-09 02:10، سريع): إنستجرام بالدخول (كان دوره): khaam.hq 63 بوست و16.7K فو | triage () |
+| R-ba01eb6fa3 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | **تصحيح 2026-12-09:** الهاندل الصح `@abdallah.khraisat` (بألفين بعد الضاد). مسحات 29 و30 و | triage () |
+| R-cf62b92f88 | سجل المسحات (Run log) | - تصحيح (2026-12-09 02:27): قناة abdallah.khraisat كانت بتتقرا بهاندل غلط (abdullah) في مس | triage () |
