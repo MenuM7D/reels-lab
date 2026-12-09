@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2432 rows: gate 3, quiz 7, triage 2422; prose_allow 144
+2438 rows: gate 3, quiz 7, triage 2428; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3089,3 +3089,9 @@
 | R-a3818006dc | 99. فويس نوت بالعربي المصري → نص، مجانًا وفي المتصفح — ومودي | - To verify before calling ready: إن الـSpace بيفتح ويشتغل من غير حساب من مصر، ودقة العربي | triage () |
 | R-d7f3479cf6 | 99. فويس نوت بالعربي المصري → نص، مجانًا وفي المتصفح — ومودي | - Added: 2026-12-09 (run 32). | triage () |
 | R-8faaa206d4 | سجل المسحات (Run log) | - Run 32 (2026-12-09 08:10، سريع): تيك توك علني: abdallah.khraisat (الهاندل الصح) 90K فولو | triage () |
+| R-a5a1ae38ac | 100. شات جي بي تي بقى ليه إيميل — تبعتله شغلة وهو يرد عليك و | - Concept: الفكرة اللي توقف المشاهد: المساعد بقى ليه عنوان إيميل (مثلًا alex@dotmail.com،  | triage () |
+| R-5bafd59ee1 | 100. شات جي بي تي بقى ليه إيميل — تبعتله شغلة وهو يرد عليك و | - Fit: خبر بيخص أي حد بيشتغل بإيميل، وفيه «مين يقدر يستخدمه دلوقتي» اللي بيمنع المشاهد إنه | triage () |
+| R-39ad7eb57f | 100. شات جي بي تي بقى ليه إيميل — تبعتله شغلة وهو يرد عليك و | - Evidence: https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email (ص | triage () |
+| R-e509b59d54 | 100. شات جي بي تي بقى ليه إيميل — تبعتله شغلة وهو يرد عليك و | - **NOT READY للتجربة**: إحنا مش عندنا حساب Pro/Business، فمفيش تجربة إحنا اللي بنعملها. ل | triage () |
+| R-e43cb52a24 | 100. شات جي بي تي بقى ليه إيميل — تبعتله شغلة وهو يرد عليك و | - Added: 2026-12-09 (run 33). | triage () |
+| R-3076e4d461 | سجل المسحات (Run log) | - Run 33 (2026-12-09 20:10، سريع): تيك توك علني: abdallah.khraisat 90.2K فولو و696K لايك؛  | triage () |

@@ -37757,6 +37757,90 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-a5a1ae38ac",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "100. شات جي بي تي بقى ليه إيميل — تبعتله شغلة وهو يرد عليك و",
+   "anchor": "- Concept: الفكرة اللي توقف المشاهد: المساعد بقى ليه عنوان إيميل (مثلًا alex@dotmail.com، ",
+   "hash": "d157472277",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5bafd59ee1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "100. شات جي بي تي بقى ليه إيميل — تبعتله شغلة وهو يرد عليك و",
+   "anchor": "- Fit: خبر بيخص أي حد بيشتغل بإيميل، وفيه «مين يقدر يستخدمه دلوقتي» اللي بيمنع المشاهد إنه",
+   "hash": "416c80dc5b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-39ad7eb57f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "100. شات جي بي تي بقى ليه إيميل — تبعتله شغلة وهو يرد عليك و",
+   "anchor": "- Evidence: https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email (ص",
+   "hash": "135192f433",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e509b59d54",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "100. شات جي بي تي بقى ليه إيميل — تبعتله شغلة وهو يرد عليك و",
+   "anchor": "- **NOT READY للتجربة**: إحنا مش عندنا حساب Pro/Business، فمفيش تجربة إحنا اللي بنعملها. ل",
+   "hash": "1fb2dd0ee4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e43cb52a24",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "100. شات جي بي تي بقى ليه إيميل — تبعتله شغلة وهو يرد عليك و",
+   "anchor": "- Added: 2026-12-09 (run 33).",
+   "hash": "759c2b8d8f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3076e4d461",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 33 (2026-12-09 20:10، سريع): تيك توك علني: abdallah.khraisat 90.2K فولو و696K لايك؛ ",
+   "hash": "65e3a36cc4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
