@@ -37673,6 +37673,90 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-30ce5b807f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "99. فويس نوت بالعربي المصري → نص، مجانًا وفي المتصفح — ومودي",
+   "anchor": "- Concept: تجربة: نسجّل فويس نوت مصري 30 ثانية فيه كلام عادي وحشو («يعني»، «أصلًا»، «زي ما",
+   "hash": "8ecd069c22",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-56322ed8b2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "99. فويس نوت بالعربي المصري → نص، مجانًا وفي المتصفح — ومودي",
+   "anchor": "- Fit: مجاني من غير حساب، والجمهور عنده فويس نوتات على واتساب كل يوم، والفرق بين الوضعين م",
+   "hash": "9fc7f713d8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f65bcf6f34",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "99. فويس نوت بالعربي المصري → نص، مجانًا وفي المتصفح — ومودي",
+   "anchor": "- Evidence: https://cohere.com/blog/transcribe-2 (7 ديسمبر 2026، إعلان Cohere: Transcribe ",
+   "hash": "68df899bbd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a3818006dc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "99. فويس نوت بالعربي المصري → نص، مجانًا وفي المتصفح — ومودي",
+   "anchor": "- To verify before calling ready: إن الـSpace بيفتح ويشتغل من غير حساب من مصر، ودقة العربي",
+   "hash": "1c97f7b230",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d7f3479cf6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "99. فويس نوت بالعربي المصري → نص، مجانًا وفي المتصفح — ومودي",
+   "anchor": "- Added: 2026-12-09 (run 32).",
+   "hash": "29b52624d1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8faaa206d4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 32 (2026-12-09 08:10، سريع): تيك توك علني: abdallah.khraisat (الهاندل الصح) 90K فولو",
+   "hash": "42b1b1e52d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2426 rows: gate 3, quiz 7, triage 2416; prose_allow 144
+2432 rows: gate 3, quiz 7, triage 2422; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3083,3 +3083,9 @@
 | R-ad0f363940 | سجل المسحات (Run log) | - Run 31 (2026-12-09 02:10، سريع): إنستجرام بالدخول (كان دوره): khaam.hq 63 بوست و16.7K فو | triage () |
 | R-ba01eb6fa3 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | **تصحيح 2026-12-09:** الهاندل الصح `@abdallah.khraisat` (بألفين بعد الضاد). مسحات 29 و30 و | triage () |
 | R-cf62b92f88 | سجل المسحات (Run log) | - تصحيح (2026-12-09 02:27): قناة abdallah.khraisat كانت بتتقرا بهاندل غلط (abdullah) في مس | triage () |
+| R-30ce5b807f | 99. فويس نوت بالعربي المصري → نص، مجانًا وفي المتصفح — ومودي | - Concept: تجربة: نسجّل فويس نوت مصري 30 ثانية فيه كلام عادي وحشو («يعني»، «أصلًا»، «زي ما | triage () |
+| R-56322ed8b2 | 99. فويس نوت بالعربي المصري → نص، مجانًا وفي المتصفح — ومودي | - Fit: مجاني من غير حساب، والجمهور عنده فويس نوتات على واتساب كل يوم، والفرق بين الوضعين م | triage () |
+| R-f65bcf6f34 | 99. فويس نوت بالعربي المصري → نص، مجانًا وفي المتصفح — ومودي | - Evidence: https://cohere.com/blog/transcribe-2 (7 ديسمبر 2026، إعلان Cohere: Transcribe  | triage () |
+| R-a3818006dc | 99. فويس نوت بالعربي المصري → نص، مجانًا وفي المتصفح — ومودي | - To verify before calling ready: إن الـSpace بيفتح ويشتغل من غير حساب من مصر، ودقة العربي | triage () |
+| R-d7f3479cf6 | 99. فويس نوت بالعربي المصري → نص، مجانًا وفي المتصفح — ومودي | - Added: 2026-12-09 (run 32). | triage () |
+| R-8faaa206d4 | سجل المسحات (Run log) | - Run 32 (2026-12-09 08:10، سريع): تيك توك علني: abdallah.khraisat (الهاندل الصح) 90K فولو | triage () |

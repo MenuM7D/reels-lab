@@ -1,19 +1,19 @@
 {
- "when": "2026-12-09 02:27:45",
+ "when": "2026-12-09 08:23:08",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "b53febe2d7f0",
+ "index_sha": "ba355d39fa5b",
  "relevant": 61,
- "always_on": 1347,
+ "always_on": 1352,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'scan'": 396,
+  "belongs to task 'brief', this task is 'scan'": 397,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "65f8688d3763",
+ "relevant_set": "8f4e00149bc1",
  "declaration": "المهمة مسح ترند (scan): إضافة أفكار جديدة لبنك الأفكار من مصادر عامة بس، والمجموعات المستبعدة (brief/package/docs/stats/post_publish/history) مش محتاجة في المسح ده"
 }

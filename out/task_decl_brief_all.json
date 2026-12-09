@@ -1,11 +1,11 @@
 {
- "when": "2026-12-09 02:27:44",
+ "when": "2026-12-09 08:23:08",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "b53febe2d7f0",
- "relevant": 396,
- "always_on": 1347,
+ "index_sha": "ba355d39fa5b",
+ "relevant": 397,
+ "always_on": 1352,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 14,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "e7801df8a4cb",
+ "relevant_set": "2a015d7ed055",
  "declaration": "مهمة بريف (brief): كتابة بريف فيديو من فكرة في البنك، ومجموعات package/docs/stats/post_publish/history مش محتاجة هنا"
 }
