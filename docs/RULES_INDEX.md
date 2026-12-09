@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2414 rows: gate 3, quiz 7, triage 2404; prose_allow 144
+2424 rows: gate 3, quiz 7, triage 2414; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3071,3 +3071,13 @@
 | R-8dc90962c9 | 96. الصورة اللي عملها الـAI فيها بصمة مخفية — إزاي تتكشف | - Evidence: https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini | triage () |
 | R-9d48b068e9 | 96. الصورة اللي عملها الـAI فيها بصمة مخفية — إزاي تتكشف | - To verify before calling ready: نشوف إزاي نكشف العلامة فعليًا (أداة كشف SynthID أو بيانا | triage () |
 | R-ec7e663af7 | سجل المسحات (Run log) | - Run 30 (2026-12-08 20:10، سريع): قراءة عامة بس (الدخول اتستخدم الصبح). تيك توك علني: mef | triage () |
+| R-834bffefca | 97. كانفا بقت بتعمل الحملة كلها لوحدها — وبتفضل قابلة للتعدي | - Concept: تجربة على الشاشة: صورة منتج واحدة + بريف قصير → Cora (مساعد كانفا الجديد) يطلع  | triage () |
+| R-8b6f4a2b30 | 97. كانفا بقت بتعمل الحملة كلها لوحدها — وبتفضل قابلة للتعدي | - Fit: كانفا معروفة عند الجمهور ومستخدمة في مصر، والخطة المجانية داخلة، والفرق مرئي (قبل/ب | triage () |
+| R-7ed27bfe91 | 97. كانفا بقت بتعمل الحملة كلها لوحدها — وبتفضل قابلة للتعدي | - Evidence: https://www.canva.com/newsroom/news/cora-ai-creative-partner/ (8 ديسمبر 2026،  | triage () |
+| R-83b50558d3 | 97. كانفا بقت بتعمل الحملة كلها لوحدها — وبتفضل قابلة للتعدي | - To verify before calling ready: نتأكد إن Cora ظاهر فعلًا في حساب مجاني من مصر (الطرح مرا | triage () |
+| R-a7f846e96c | 97. كانفا بقت بتعمل الحملة كلها لوحدها — وبتفضل قابلة للتعدي | - Added: 2026-12-09 (run 31). | triage () |
+| R-a84be2ff05 | 98. قبل ما تدفع 200 دولار: الباقة الغالية بتضيف ميزة ولا بتض | - Concept: سكرين ريكورد لصفحة أسعار Grok، ونمشي على الباقات واحدة واحدة: Free صفر، Plus 8  | triage () |
+| R-a0f3f0d48b | 98. قبل ما تدفع 200 دولار: الباقة الغالية بتضيف ميزة ولا بتض | - Fit: مقارنة بمصدر رسمي، وبتوفّر فلوس، والشكل «قبل ما تدفع» اللي بيشتغل عندنا، وفيه باقة  | triage () |
+| R-b8024e4de3 | 98. قبل ما تدفع 200 دولار: الباقة الغالية بتضيف ميزة ولا بتض | - Evidence: https://x.ai/pricing (اتقرت 9 ديسمبر 2026: Free 0، Plus 8، Premium 30 «4x more | triage () |
+| R-fd3406a87d | 98. قبل ما تدفع 200 دولار: الباقة الغالية بتضيف ميزة ولا بتض | - To verify before calling ready: نتأكد إن الصفحة بتفتح من مصر بنفس الأسعار، ونقول إن الأس | triage () |
+| R-ad0f363940 | سجل المسحات (Run log) | - Run 31 (2026-12-09 02:10، سريع): إنستجرام بالدخول (كان دوره): khaam.hq 63 بوست و16.7K فو | triage () |

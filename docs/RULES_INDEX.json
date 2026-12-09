@@ -37505,6 +37505,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-834bffefca",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "97. كانفا بقت بتعمل الحملة كلها لوحدها — وبتفضل قابلة للتعدي",
+   "anchor": "- Concept: تجربة على الشاشة: صورة منتج واحدة + بريف قصير → Cora (مساعد كانفا الجديد) يطلع ",
+   "hash": "19e73dae35",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8b6f4a2b30",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "97. كانفا بقت بتعمل الحملة كلها لوحدها — وبتفضل قابلة للتعدي",
+   "anchor": "- Fit: كانفا معروفة عند الجمهور ومستخدمة في مصر، والخطة المجانية داخلة، والفرق مرئي (قبل/ب",
+   "hash": "1ef5a7d604",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7ed27bfe91",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "97. كانفا بقت بتعمل الحملة كلها لوحدها — وبتفضل قابلة للتعدي",
+   "anchor": "- Evidence: https://www.canva.com/newsroom/news/cora-ai-creative-partner/ (8 ديسمبر 2026، ",
+   "hash": "c54cece691",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-83b50558d3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "97. كانفا بقت بتعمل الحملة كلها لوحدها — وبتفضل قابلة للتعدي",
+   "anchor": "- To verify before calling ready: نتأكد إن Cora ظاهر فعلًا في حساب مجاني من مصر (الطرح مرا",
+   "hash": "d1931fa7d1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a7f846e96c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "97. كانفا بقت بتعمل الحملة كلها لوحدها — وبتفضل قابلة للتعدي",
+   "anchor": "- Added: 2026-12-09 (run 31).",
+   "hash": "c906d8b3b5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a84be2ff05",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "98. قبل ما تدفع 200 دولار: الباقة الغالية بتضيف ميزة ولا بتض",
+   "anchor": "- Concept: سكرين ريكورد لصفحة أسعار Grok، ونمشي على الباقات واحدة واحدة: Free صفر، Plus 8 ",
+   "hash": "7658c6f7ab",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a0f3f0d48b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "98. قبل ما تدفع 200 دولار: الباقة الغالية بتضيف ميزة ولا بتض",
+   "anchor": "- Fit: مقارنة بمصدر رسمي، وبتوفّر فلوس، والشكل «قبل ما تدفع» اللي بيشتغل عندنا، وفيه باقة ",
+   "hash": "4162a3f671",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b8024e4de3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "98. قبل ما تدفع 200 دولار: الباقة الغالية بتضيف ميزة ولا بتض",
+   "anchor": "- Evidence: https://x.ai/pricing (اتقرت 9 ديسمبر 2026: Free 0، Plus 8، Premium 30 «4x more",
+   "hash": "9ecb4e59ce",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fd3406a87d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "98. قبل ما تدفع 200 دولار: الباقة الغالية بتضيف ميزة ولا بتض",
+   "anchor": "- To verify before calling ready: نتأكد إن الصفحة بتفتح من مصر بنفس الأسعار، ونقول إن الأس",
+   "hash": "a6fc088901",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ad0f363940",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 31 (2026-12-09 02:10، سريع): إنستجرام بالدخول (كان دوره): khaam.hq 63 بوست و16.7K فو",
+   "hash": "4a8ee0430a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
