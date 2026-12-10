@@ -1,19 +1,19 @@
 {
- "when": "2026-12-10 02:23:36",
+ "when": "2026-12-10 08:23:30",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "b66c5ba26885",
+ "index_sha": "af33b70e3d57",
  "relevant": 83,
- "always_on": 1362,
+ "always_on": 1367,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'stats'": 404,
+  "belongs to task 'brief', this task is 'stats'": 405,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "c409c17beb84",
+ "relevant_set": "60987342509b",
  "declaration": "مهمة إحصائيات (stats): تحديث docs/video-stats.md من أرقام الفيديوهات المنشورة، والمجموعات التانية مش محتاجة هنا"
 }

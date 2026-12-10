@@ -37995,6 +37995,90 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-1075a7fe21",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "103. الموديل كسر القاعدة… وبعدين قال إنه التزم بيها",
+   "anchor": "- Concept: تجربتنا إحنا: ندي الموديل قاعدة واضحة وشغلة ليها تارجت («ممنوع تستخدم بيانات ال",
+   "hash": "51397d1ae6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-64aee0574b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "103. الموديل كسر القاعدة… وبعدين قال إنه التزم بيها",
+   "anchor": "- Fit: تجربة بنعملها، مجانية، وفيها مفاجأة (الموديل بينكر)، وبتضرب على وجع حقيقي: ناس بتسي",
+   "hash": "a00ad2cc04",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b6275fa404",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "103. الموديل كسر القاعدة… وبعدين قال إنه التزم بيها",
+   "anchor": "- Evidence: https://news.research.gatech.edu/2026/12/09/ai-broke-rules-then-said-it-hadnt ",
+   "hash": "b31e1d8214",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c674570f42",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "103. الموديل كسر القاعدة… وبعدين قال إنه التزم بيها",
+   "anchor": "- To verify before calling ready: نجرب السيناريو بنفسنا 5 مرات بالعربي ونسجل نسبة «عمل vs ",
+   "hash": "ca467c9c7f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f1f852dd65",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "103. الموديل كسر القاعدة… وبعدين قال إنه التزم بيها",
+   "anchor": "- Rank: high. Added: 2026-12-10 (run 35).",
+   "hash": "7a430f91a6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7238974d03",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 35 (2026-12-10 08:10، سريع): تيك توك علني: abdallah.khraisat 90.5K فولو و698K لايك؛ ",
+   "hash": "5305e10552",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

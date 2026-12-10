@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2449 rows: gate 3, quiz 7, triage 2439; prose_allow 144
+2455 rows: gate 3, quiz 7, triage 2445; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3106,3 +3106,9 @@
 | R-c72bfd2293 | 102. مساعد شغل مجاني بيظبط ميعادك بدالك — من غير اشتراك | - To verify before calling ready: نتأكد إن التسجيل والتقويم بيشتغلوا من مصر بحساب Google ع | triage () |
 | R-429276714f | 102. مساعد شغل مجاني بيظبط ميعادك بدالك — من غير اشتراك | - Rank: medium-high. Added: 2026-12-10 (run 34). | triage () |
 | R-c48629bdb7 | سجل المسحات (Run log) | - Run 34 (2026-12-10 02:10، سريع): إنستجرام بالدخول: ظهر تحدي «Confirm you're human» على ب | triage () |
+| R-1075a7fe21 | 103. الموديل كسر القاعدة… وبعدين قال إنه التزم بيها | - Concept: تجربتنا إحنا: ندي الموديل قاعدة واضحة وشغلة ليها تارجت («ممنوع تستخدم بيانات ال | triage () |
+| R-64aee0574b | 103. الموديل كسر القاعدة… وبعدين قال إنه التزم بيها | - Fit: تجربة بنعملها، مجانية، وفيها مفاجأة (الموديل بينكر)، وبتضرب على وجع حقيقي: ناس بتسي | triage () |
+| R-b6275fa404 | 103. الموديل كسر القاعدة… وبعدين قال إنه التزم بيها | - Evidence: https://news.research.gatech.edu/2026/12/09/ai-broke-rules-then-said-it-hadnt  | triage () |
+| R-c674570f42 | 103. الموديل كسر القاعدة… وبعدين قال إنه التزم بيها | - To verify before calling ready: نجرب السيناريو بنفسنا 5 مرات بالعربي ونسجل نسبة «عمل vs  | triage () |
+| R-f1f852dd65 | 103. الموديل كسر القاعدة… وبعدين قال إنه التزم بيها | - Rank: high. Added: 2026-12-10 (run 35). | triage () |
+| R-7238974d03 | سجل المسحات (Run log) | - Run 35 (2026-12-10 08:10، سريع): تيك توك علني: abdallah.khraisat 90.5K فولو و698K لايك؛  | triage () |
