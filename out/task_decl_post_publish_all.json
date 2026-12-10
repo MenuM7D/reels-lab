@@ -1,19 +1,19 @@
 {
- "when": "2026-12-10 08:23:30",
+ "when": "2026-12-10 20:24:56",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "af33b70e3d57",
+ "index_sha": "15399c81a2ee",
  "relevant": 35,
- "always_on": 1367,
+ "always_on": 1374,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'post_publish'": 405,
+  "belongs to task 'brief', this task is 'post_publish'": 409,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "c07637f41c71",
- "declaration": "مهمة بعد النشر (post_publish): مراجعة حزمة اتنشرت في published/ وسجل المنشور، والمجموعات التانية مش محتاجة هنا"
+ "relevant_set": "e2f5a6dcc485",
+ "declaration": "مراجعة بنك الأفكار في مسح 10 ديسمبر المسائي؛ الحزم المنشورة اتأكدت من غير تعديل"
 }

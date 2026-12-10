@@ -38079,6 +38079,160 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-1ee85991c2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "104. علّمته مرة… وبعدها بيلاقي الشغل لوحده من غير ما تفتكره",
+   "anchor": "- Concept: تجربة على Gemini في Chrome: نعمل skill من وصف بالعربي («راجع المسودة دي على دلي",
+   "hash": "3c6d1ef82a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7044382439",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "104. علّمته مرة… وبعدها بيلاقي الشغل لوحده من غير ما تفتكره",
+   "anchor": "- Fit: تجربة مرئية في دقيقة، ومجانية لو الحساب الشخصي شغال، وبتضرب على حاجة كل حد بيعملها:",
+   "hash": "2bd9e189ad",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f195ecc21d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "104. علّمته مرة… وبعدها بيلاقي الشغل لوحده من غير ما تفتكره",
+   "anchor": "- Evidence: https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/60",
+   "hash": "df39f9e61a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fe7979f047",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "104. علّمته مرة… وبعدها بيلاقي الشغل لوحده من غير ما تفتكره",
+   "anchor": "- To verify before calling ready: إن Gemini في Chrome شغال على حساب شخصي من مصر (صفحة التو",
+   "hash": "52389ad1e9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3374d18aa9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "104. علّمته مرة… وبعدها بيلاقي الشغل لوحده من غير ما تفتكره",
+   "anchor": "- Rank: high. Added: 2026-12-10 (run 36).",
+   "hash": "11cacfb012",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bfd2818b65",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "105. فيلم 84 ثانية… كله كود: ولا صورة ولا مونتاج ولا كاميرا",
+   "anchor": "- Concept: نعرض الفيلم ونعلّق على اللي بيتحرك: مبنى، كاميرا، مادة، إضاءة — كله اتكتب كود، ",
+   "hash": "967bc195be",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-592d725ccc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "105. فيلم 84 ثانية… كله كود: ولا صورة ولا مونتاج ولا كاميرا",
+   "anchor": "- Fit: عرض + تجربة، ومجاني (Blender مفتوح المصدر)، والجمهور بتاعنا بيحب «اعمله بنفسك». ومع",
+   "hash": "16bb4ff318",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9a3a07f3d7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "105. فيلم 84 ثانية… كله كود: ولا صورة ولا مونتاج ولا كاميرا",
+   "anchor": "- Evidence: https://dev.to/apoorvdarshan/claude-opus-55-made-this-animated-short-film-enti",
+   "hash": "f7312e2360",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ef80513093",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "105. فيلم 84 ثانية… كله كود: ولا صورة ولا مونتاج ولا كاميرا",
+   "anchor": "- To verify before calling ready: نشغّل Blender عندنا ونقيس الوقت الحقيقي لرندر 5 ثواني، و",
+   "hash": "abb207786b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-397d44bc0e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "105. فيلم 84 ثانية… كله كود: ولا صورة ولا مونتاج ولا كاميرا",
+   "anchor": "- Rank: medium-high. Added: 2026-12-10 (run 36).",
+   "hash": "ab316e886b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fa4fe80b79",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 36 (2026-12-10 20:10، سريع): قراءة عامة بس. إنستجرام بالدخول موقوف بقرار من صاحب الم",
+   "hash": "fb0047f29a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

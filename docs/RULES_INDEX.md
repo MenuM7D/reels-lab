@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2455 rows: gate 3, quiz 7, triage 2445; prose_allow 144
+2466 rows: gate 3, quiz 7, triage 2456; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3112,3 +3112,14 @@
 | R-c674570f42 | 103. الموديل كسر القاعدة… وبعدين قال إنه التزم بيها | - To verify before calling ready: نجرب السيناريو بنفسنا 5 مرات بالعربي ونسجل نسبة «عمل vs  | triage () |
 | R-f1f852dd65 | 103. الموديل كسر القاعدة… وبعدين قال إنه التزم بيها | - Rank: high. Added: 2026-12-10 (run 35). | triage () |
 | R-7238974d03 | سجل المسحات (Run log) | - Run 35 (2026-12-10 08:10، سريع): تيك توك علني: abdallah.khraisat 90.5K فولو و698K لايك؛  | triage () |
+| R-1ee85991c2 | 104. علّمته مرة… وبعدها بيلاقي الشغل لوحده من غير ما تفتكره | - Concept: تجربة على Gemini في Chrome: نعمل skill من وصف بالعربي («راجع المسودة دي على دلي | triage () |
+| R-7044382439 | 104. علّمته مرة… وبعدها بيلاقي الشغل لوحده من غير ما تفتكره | - Fit: تجربة مرئية في دقيقة، ومجانية لو الحساب الشخصي شغال، وبتضرب على حاجة كل حد بيعملها: | triage () |
+| R-f195ecc21d | 104. علّمته مرة… وبعدها بيلاقي الشغل لوحده من غير ما تفتكره | - Evidence: https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/60 | triage () |
+| R-fe7979f047 | 104. علّمته مرة… وبعدها بيلاقي الشغل لوحده من غير ما تفتكره | - To verify before calling ready: إن Gemini في Chrome شغال على حساب شخصي من مصر (صفحة التو | triage () |
+| R-3374d18aa9 | 104. علّمته مرة… وبعدها بيلاقي الشغل لوحده من غير ما تفتكره | - Rank: high. Added: 2026-12-10 (run 36). | triage () |
+| R-bfd2818b65 | 105. فيلم 84 ثانية… كله كود: ولا صورة ولا مونتاج ولا كاميرا | - Concept: نعرض الفيلم ونعلّق على اللي بيتحرك: مبنى، كاميرا، مادة، إضاءة — كله اتكتب كود،  | triage () |
+| R-592d725ccc | 105. فيلم 84 ثانية… كله كود: ولا صورة ولا مونتاج ولا كاميرا | - Fit: عرض + تجربة، ومجاني (Blender مفتوح المصدر)، والجمهور بتاعنا بيحب «اعمله بنفسك». ومع | triage () |
+| R-9a3a07f3d7 | 105. فيلم 84 ثانية… كله كود: ولا صورة ولا مونتاج ولا كاميرا | - Evidence: https://dev.to/apoorvdarshan/claude-opus-55-made-this-animated-short-film-enti | triage () |
+| R-ef80513093 | 105. فيلم 84 ثانية… كله كود: ولا صورة ولا مونتاج ولا كاميرا | - To verify before calling ready: نشغّل Blender عندنا ونقيس الوقت الحقيقي لرندر 5 ثواني، و | triage () |
+| R-397d44bc0e | 105. فيلم 84 ثانية… كله كود: ولا صورة ولا مونتاج ولا كاميرا | - Rank: medium-high. Added: 2026-12-10 (run 36). | triage () |
+| R-fa4fe80b79 | سجل المسحات (Run log) | - Run 36 (2026-12-10 20:10، سريع): قراءة عامة بس. إنستجرام بالدخول موقوف بقرار من صاحب الم | triage () |
