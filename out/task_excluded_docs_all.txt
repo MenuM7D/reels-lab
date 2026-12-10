@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'docs' (399)
+## belongs to task 'brief', this task is 'docs' (404)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -398,6 +398,11 @@ R-cf62b92f88 ideas/idea-bank.md: - تصحيح (2026-12-09 02:27): قناة abdal
 R-d7f3479cf6 ideas/idea-bank.md: - Added: 2026-12-09 (run 32).
 R-5bafd59ee1 ideas/idea-bank.md: - Fit: خبر بيخص أي حد بيشتغل بإيميل، وفيه «مين يقدر يستخدمه دلوقتي» اللي بيمنع المشاهد إنه
 R-e43cb52a24 ideas/idea-bank.md: - Added: 2026-12-09 (run 33).
+R-bff49ee3fc ideas/idea-bank.md: - Concept: ناخد أرقام OpenAI نفسها (10 ديسمبر) ونترجمها لحاجة المشاهد يعرفها: السؤال الواح
+R-786b4d327b ideas/idea-bank.md: - Evidence: https://www.afp.com/en/openai-reveals-extent-chatgpts-water-electricity-consum
+R-73c0c31774 ideas/idea-bank.md: - To verify before calling ready: نقرا تقرير OpenAI نفسه (مش الخبر) وناخد منه الوسيط والمت
+R-ce9e9d6f20 ideas/idea-bank.md: - Rank: high. Added: 2026-12-10 (run 34).
+R-429276714f ideas/idea-bank.md: - Rank: medium-high. Added: 2026-12-10 (run 34).
 ## belongs to task 'package', this task is 'docs' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

@@ -1,19 +1,19 @@
 {
- "when": "2026-12-09 20:23:36",
+ "when": "2026-12-10 02:23:37",
  "task": "docs",
  "stage": null,
  "project": null,
- "index_sha": "dd6a031b1dc6",
+ "index_sha": "b66c5ba26885",
  "relevant": 87,
- "always_on": 1356,
+ "always_on": 1362,
  "not_relevant": {
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'docs'": 399,
+  "belongs to task 'brief', this task is 'docs'": 404,
   "belongs to task 'post_publish', this task is 'docs'": 35,
   "belongs to task 'package', this task is 'docs'": 257,
   "belongs to task 'stats', this task is 'docs'": 83,
   "belongs to task 'scan', this task is 'docs'": 61
  },
- "relevant_set": "86ab6aa8f223",
+ "relevant_set": "ef99c5f0df83",
  "declaration": "مهمة توثيق (docs): تعديل ملفات القواعد والتوثيق في الريبو، والمجموعات التانية مش محتاجة هنا"
 }

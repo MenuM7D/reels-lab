@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2438 rows: gate 3, quiz 7, triage 2428; prose_allow 144
+2449 rows: gate 3, quiz 7, triage 2439; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3095,3 +3095,14 @@
 | R-e509b59d54 | 100. شات جي بي تي بقى ليه إيميل — تبعتله شغلة وهو يرد عليك و | - **NOT READY للتجربة**: إحنا مش عندنا حساب Pro/Business، فمفيش تجربة إحنا اللي بنعملها. ل | triage () |
 | R-e43cb52a24 | 100. شات جي بي تي بقى ليه إيميل — تبعتله شغلة وهو يرد عليك و | - Added: 2026-12-09 (run 33). | triage () |
 | R-3076e4d461 | سجل المسحات (Run log) | - Run 33 (2026-12-09 20:10، سريع): تيك توك علني: abdallah.khraisat 90.2K فولو و696K لايك؛  | triage () |
+| R-bff49ee3fc | 101. كل سؤال لشات جي بي تي بيكلّف مية وكهربا — وأول مرة الشر | - Concept: ناخد أرقام OpenAI نفسها (10 ديسمبر) ونترجمها لحاجة المشاهد يعرفها: السؤال الواح | triage () |
+| R-eb3cc7ddad | 101. كل سؤال لشات جي بي تي بيكلّف مية وكهربا — وأول مرة الشر | - Fit: أرقام بتتحول لحاجات محسوسة — نفس الشكل اللي بينجح عندنا؛ ومجاني (مفيش أداة نجرّبها، | triage () |
+| R-786b4d327b | 101. كل سؤال لشات جي بي تي بيكلّف مية وكهربا — وأول مرة الشر | - Evidence: https://www.afp.com/en/openai-reveals-extent-chatgpts-water-electricity-consum | triage () |
+| R-73c0c31774 | 101. كل سؤال لشات جي بي تي بيكلّف مية وكهربا — وأول مرة الشر | - To verify before calling ready: نقرا تقرير OpenAI نفسه (مش الخبر) وناخد منه الوسيط والمت | triage () |
+| R-ce9e9d6f20 | 101. كل سؤال لشات جي بي تي بيكلّف مية وكهربا — وأول مرة الشر | - Rank: high. Added: 2026-12-10 (run 34). | triage () |
+| R-0e60a4b0e1 | 102. مساعد شغل مجاني بيظبط ميعادك بدالك — من غير اشتراك | - Concept: تجربة: نعمل حساب مجاني، نقول للمساعد («Fred») إحنا بنحب نتقابل إمتى وفين، ويطلع | triage () |
+| R-d0543ef8ad | 102. مساعد شغل مجاني بيظبط ميعادك بدالك — من غير اشتراك | - Fit: مجاني على كل الخطط (إعلان الشركة)، والجمهور فيه فريلانسرز وطلبة بيظبطوا ميعادات على | triage () |
+| R-8e525e7626 | 102. مساعد شغل مجاني بيظبط ميعادك بدالك — من غير اشتراك | - Evidence: https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/fireflies-la | triage () |
+| R-c72bfd2293 | 102. مساعد شغل مجاني بيظبط ميعادك بدالك — من غير اشتراك | - To verify before calling ready: نتأكد إن التسجيل والتقويم بيشتغلوا من مصر بحساب Google ع | triage () |
+| R-429276714f | 102. مساعد شغل مجاني بيظبط ميعادك بدالك — من غير اشتراك | - Rank: medium-high. Added: 2026-12-10 (run 34). | triage () |
+| R-c48629bdb7 | سجل المسحات (Run log) | - Run 34 (2026-12-10 02:10، سريع): إنستجرام بالدخول: ظهر تحدي «Confirm you're human» على ب | triage () |
