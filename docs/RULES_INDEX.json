@@ -38597,6 +38597,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-1228f166f5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "113. فيلم كامل بصوته جوه ملف SVG واحد… وتعدّل الصورة من سطر ",
+   "anchor": "- Concept: تجربة على الشاشة: ننزّل ملف SVG من مستودع Qwen-SVG، نفتحه في المتصفح فيشتغل فيد",
+   "hash": "868d2737d2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7c94e99ba5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "113. فيلم كامل بصوته جوه ملف SVG واحد… وتعدّل الصورة من سطر ",
+   "anchor": "- Fit: «فيديو جوه ملف نص» تتفهم من أول ثانية، وبتفتح باب مش اتفتح قبل كده: الشغل بقى قابل ",
+   "hash": "30aa4bdcca",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7b3c05190e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "113. فيلم كامل بصوته جوه ملف SVG واحد… وتعدّل الصورة من سطر ",
+   "anchor": "- Evidence: Qwen (علي بابا) أعلنت 11 ديسمبر 2026 عن Qwen-SVG: صور وفيديو ونص وصوت كله كود ",
+   "hash": "979576edd5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a8d9018508",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "113. فيلم كامل بصوته جوه ملف SVG واحد… وتعدّل الصورة من سطر ",
+   "anchor": "- To verify before calling ready: العيّنة تتفتح وتطلع صوت على متصفح عادي ومن غير سيرفر، ون",
+   "hash": "5c6450ff66",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d6b957643f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "113. فيلم كامل بصوته جوه ملف SVG واحد… وتعدّل الصورة من سطر ",
+   "anchor": "- Rank: high. Added: 2026-12-11 (run 38).",
+   "hash": "f69656898d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f6811115c6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "114. سيب جوجل تعمل المهمة بدالك… ببلاش في مصر",
+   "anchor": "- Concept: تجربة: نفتح Gemini، نحوّل من «دردشة» لـ«مهمة»، ونديها شغل حقيقي — ملخص صباحي من",
+   "hash": "d259d0bc68",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5beb82425f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "114. سيب جوجل تعمل المهمة بدالك… ببلاش في مصر",
+   "anchor": "- Fit: مجاني لكل مستخدمي Gemini المؤهلين في الشرق الأوسط من 3 ديسمبر، وبيشتغل جوه Gmail وC",
+   "hash": "b8a4f5dac4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-085a5f2cd2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "114. سيب جوجل تعمل المهمة بدالك… ببلاش في مصر",
+   "anchor": "- Evidence: مدونة جوجل MENA، 3 ديسمبر 2026، «Tasks in Gemini, now available to all Gemini ",
+   "hash": "8820b366b5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2c1f7e9da1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "114. سيب جوجل تعمل المهمة بدالك… ببلاش في مصر",
+   "anchor": "- To verify before calling ready: وضع «المهمة» ظاهر فعلًا على حساب مصري (الإعلان بيقول «مؤ",
+   "hash": "a2cf4b5dc1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1ef68fad5f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 38 (2026-12-11 08:10، سريع): قراءة عامة بس. إنستجرام بالدخول موقوف — مفيش قراءة بالد",
+   "hash": "573784446d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
