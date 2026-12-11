@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (428)
+## belongs to task 'brief', this task is 'scan' (432)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -427,6 +427,10 @@ R-7c94e99ba5 ideas/idea-bank.md: - Fit: «فيديو جوه ملف نص» تتف
 R-7b3c05190e ideas/idea-bank.md: - Evidence: Qwen (علي بابا) أعلنت 11 ديسمبر 2026 عن Qwen-SVG: صور وفيديو ونص وصوت كله كود 
 R-d6b957643f ideas/idea-bank.md: - Rank: high. Added: 2026-12-11 (run 38).
 R-f6811115c6 ideas/idea-bank.md: - Concept: تجربة: نفتح Gemini، نحوّل من «دردشة» لـ«مهمة»، ونديها شغل حقيقي — ملخص صباحي من
+R-9344e599e5 ideas/idea-bank.md: - Rank: high. Added: 2026-12-11 (run 39).
+R-bf47dd54ff ideas/idea-bank.md: - Concept: تجربة: نسأل شات جي بي تي سؤال فيه تفصيلة سهلة النسيان (مقارنة عرضين من غير وقت 
+R-fe561fd9d4 ideas/idea-bank.md: - Fit: كل الناس بتاخد ردود الـAI زي ما هي؛ فكرة «في حاجة بتراقب الـAI» تتفهم في ثانية، وال
+R-7d7c131a22 ideas/idea-bank.md: - Evidence: UKTN 11 ديسمبر 2026: RAIDS AI نزّلت إضافة بيتا لـChrome وEdge بتشتغل جوه ChatG
 ## belongs to task 'package', this task is 'scan' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

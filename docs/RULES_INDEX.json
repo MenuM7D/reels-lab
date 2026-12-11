@@ -38737,6 +38737,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-0f47b9d515",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "115. أول مساعد مصري بيرد عليك بالعامية جوه واتساب… بس على قا",
+   "anchor": "- Concept: تجربة/فحص: نبعت له فويس نوت بالمصري على واتساب ونشوف بيفهم وينفّذ ولا لأ — تذكي",
+   "hash": "23afc0d0e0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c2641fb5e4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "115. أول مساعد مصري بيرد عليك بالعامية جوه واتساب… بس على قا",
+   "anchor": "- Fit: واتساب هو التطبيق اللي كل مصري فاتحه، والمساعد بيتكلم مصري مش فصحى — وعد قريب من يو",
+   "hash": "d24f7d773d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6f6712192c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "115. أول مساعد مصري بيرد عليك بالعامية جوه واتساب… بس على قا",
+   "anchor": "- Evidence: أخبار الجمهورية 10 ديسمبر 2026: يمين (yameen-ai.com) من شركة Your Digital Expe",
+   "hash": "6bf80acd7c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-87c2ea6570",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "115. أول مساعد مصري بيرد عليك بالعامية جوه واتساب… بس على قا",
+   "anchor": "- To verify before calling ready: دعوة فعلية للتجربة. و«أول مساعد مصري» جملة من المقال الت",
+   "hash": "1b22ffc8e6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9344e599e5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "115. أول مساعد مصري بيرد عليك بالعامية جوه واتساب… بس على قا",
+   "anchor": "- Rank: high. Added: 2026-12-11 (run 39).",
+   "hash": "7c0ecfa849",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bf47dd54ff",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "116. إضافة بتحط نقطة حمرا جنب رد شات جي بي تي لما يغلط",
+   "anchor": "- Concept: تجربة: نسأل شات جي بي تي سؤال فيه تفصيلة سهلة النسيان (مقارنة عرضين من غير وقت ",
+   "hash": "04674f51f2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fe561fd9d4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "116. إضافة بتحط نقطة حمرا جنب رد شات جي بي تي لما يغلط",
+   "anchor": "- Fit: كل الناس بتاخد ردود الـAI زي ما هي؛ فكرة «في حاجة بتراقب الـAI» تتفهم في ثانية، وال",
+   "hash": "f1ebb474e6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7d7c131a22",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "116. إضافة بتحط نقطة حمرا جنب رد شات جي بي تي لما يغلط",
+   "anchor": "- Evidence: UKTN 11 ديسمبر 2026: RAIDS AI نزّلت إضافة بيتا لـChrome وEdge بتشتغل جوه ChatG",
+   "hash": "588001e805",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-130c1bddc4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "116. إضافة بتحط نقطة حمرا جنب رد شات جي بي تي لما يغلط",
+   "anchor": "- To verify before calling ready: الإضافة مجانية ومتاحة من مصر، وبتشتغل على محادثة عربي ول",
+   "hash": "bf6e68f0ac",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3368e11376",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 39 (2026-12-11 20:10، سريع): تيك توك علني: abdallah.khraisat رجعت الصفحة بمحتوى بوست",
+   "hash": "288881ebf3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
