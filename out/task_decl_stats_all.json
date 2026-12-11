@@ -1,19 +1,19 @@
 {
- "when": "2026-12-11 02:23:40",
+ "when": "2026-12-11 02:24:52",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "6286d07be16e",
+ "index_sha": "94551a2bde2f",
  "relevant": 83,
- "always_on": 1380,
+ "always_on": 1386,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'stats'": 413,
+  "belongs to task 'brief', this task is 'stats'": 423,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "8aa37aa6140c",
+ "relevant_set": "2770cf98d467",
  "declaration": "مسار الإحصائيات في مسح 11 ديسمبر: مراجعة أرقام الفيديوهات المنشورة وتسجيلها، مفيش إنتاج ولا نشر."
 }

@@ -38373,6 +38373,230 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-4639551519",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "108. USE BY 2026-12-13: جوجل حطّت «Skills» جوه Chrome — وبتت",
+   "anchor": "- Concept: تجربة على الشاشة: نعمل skill جوه Gemini في Chrome بالمحادثة (بنقول عايزين إيه و",
+   "hash": "588b94d5ad",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-43ec50b7e7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "108. USE BY 2026-12-13: جوجل حطّت «Skills» جوه Chrome — وبتت",
+   "anchor": "- Fit: Chrome على كل جهاز في مصر، و«skills» بقت حاجة الجمهور العادي يقدر يلمسها مش كلام مط",
+   "hash": "15740061fc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-66652c9ec4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "108. USE BY 2026-12-13: جوجل حطّت «Skills» جوه Chrome — وبتت",
+   "anchor": "- Evidence: تحديثات جوجل الرسمية 10 ديسمبر 2026: ملفات مرجعية للـskill، بناء بالمحادثة، تط",
+   "hash": "68bfc44d6d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-29b67ac5b3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "108. USE BY 2026-12-13: جوجل حطّت «Skills» جوه Chrome — وبتت",
+   "anchor": "- Added: 2026-12-11 (مسح 00:00).",
+   "hash": "dee09101eb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-602706e4f0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "109. Google Playground وصل 30+ دولة — بس مصر مش مذكورة",
+   "anchor": "- Concept: تجربة/فحص: نفتح Playground ونجرب نعمل لعبة صغيرة بالكلام، ونقول بصراحة إذا كانت",
+   "hash": "3d93c758dc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a71b85ab31",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "109. Google Playground وصل 30+ دولة — بس مصر مش مذكورة",
+   "anchor": "- Fit: «لعبة من كلام» حاجة ممتعة وسهلة الفهم، بس لازم نتأكد الأول.",
+   "hash": "b6e7928578",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-03e2bb5725",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "109. Google Playground وصل 30+ دولة — بس مصر مش مذكورة",
+   "anchor": "- Evidence: إعلان جوجل 10 ديسمبر 2026: توسّع لأكتر من 30 دولة (الهند، كندا، الأرجنتين، تشي",
+   "hash": "bf5c68c553",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-821ec11e7f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "110. الأدوات نفسها بقت بتخبي باسورداتك عنها",
+   "anchor": "- Concept: شرح + تجربة: Claude Code 2.1.341 بقى الـsandbox بيخفي اللوجينات المحفوظة، وفيه ",
+   "hash": "2260fc7d69",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-18f84cf41a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "110. الأدوات نفسها بقت بتخبي باسورداتك عنها",
+   "anchor": "- Fit: أمان بسيط للناس اللي بتسيب AI يشتغل على جهازها. محتاج شرح بسيط عشان الجمهور العام م",
+   "hash": "3665879570",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ae9cd8cd68",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "110. الأدوات نفسها بقت بتخبي باسورداتك عنها",
+   "anchor": "- Evidence: ملاحظات إصدار Claude Code 2.1.341: الـsandbox بيخفي اللوجينات المحفوظة + gatew",
+   "hash": "9a35fc640b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4e96fe7ef2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "111. خلي الـAI يشتغل على ملفاتك من غير ما يشوف بياناتك الشخص",
+   "anchor": "- Concept: تجربة: MCP server محلي (MIT) بيمسك الـPII والأسرار ويخفيها قبل ما Claude Code ي",
+   "hash": "0194bd8a48",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0d39075525",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "111. خلي الـAI يشتغل على ملفاتك من غير ما يشوف بياناتك الشخص",
+   "anchor": "- Fit: نتيجة مرئية في دقيقة، وسؤال في دماغ أي حد بيستخدم AI في شغله.",
+   "hash": "723b486d05",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d1eff208a6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "111. خلي الـAI يشتغل على ملفاتك من غير ما يشوف بياناتك الشخص",
+   "anchor": "- Evidence: https://dev.to/promptauditsaas/show-zero-dependency-stdio-mcp-server-to-mask-p",
+   "hash": "3b551c3167",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9e46d9ea93",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "112. الـAI بيكتبلك الـCV ويجهزك للمقابلة — مجانًا",
+   "anchor": "- Concept: تجربة على CV حقيقي (من غير بيانات شخصية): skill مجاني بيراجع الـCV، وآخر بيجهز ",
+   "hash": "32ace68def",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-596a642aa2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "112. الـAI بيكتبلك الـCV ويجهزك للمقابلة — مجانًا",
+   "anchor": "- Fit: بطالة ووظايف أولى أولوية عند الشباب في مصر، والنتيجة ملموسة.",
+   "hash": "4a27fb20b1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7ede3c03d0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "112. الـAI بيكتبلك الـCV ويجهزك للمقابلة — مجانًا",
+   "anchor": "- Evidence: https://dev.to/slowkettle/4-free-claude-skills-for-job-seekers-resume-review-l",
+   "hash": "b6d865621e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

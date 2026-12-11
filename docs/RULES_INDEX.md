@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2476 rows: gate 3, quiz 7, triage 2466; prose_allow 144
+2492 rows: gate 3, quiz 7, triage 2482; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3133,3 +3133,19 @@
 | R-af890add51 | 107. موبايلك بيتحكم في نفسه من غير نت: جرّبنا موديل مايكروسو | - Evidence: https://www.ubergizmo.com/2026/12/microsofts-new-free-ai/ (10 ديسمبر 2026: أرب | triage () |
 | R-f1f61b4453 | 107. موبايلك بيتحكم في نفسه من غير نت: جرّبنا موديل مايكروسو | - To verify before calling ready: الديمو بيفتح ويشتغل من غير حساب من مصر، وهل بيفهم أمر با | triage () |
 | R-23a47ecf65 | سجل المسحات (Run log) | - Run 37 (2026-12-11 02:10، سريع): قراءة عامة بس. إنستجرام بالدخول موقوف بقرار من صاحب الم | triage () |
+| R-4639551519 | 108. USE BY 2026-12-13: جوجل حطّت «Skills» جوه Chrome — وبتت | - Concept: تجربة على الشاشة: نعمل skill جوه Gemini في Chrome بالمحادثة (بنقول عايزين إيه و | triage () |
+| R-43ec50b7e7 | 108. USE BY 2026-12-13: جوجل حطّت «Skills» جوه Chrome — وبتت | - Fit: Chrome على كل جهاز في مصر، و«skills» بقت حاجة الجمهور العادي يقدر يلمسها مش كلام مط | triage () |
+| R-66652c9ec4 | 108. USE BY 2026-12-13: جوجل حطّت «Skills» جوه Chrome — وبتت | - Evidence: تحديثات جوجل الرسمية 10 ديسمبر 2026: ملفات مرجعية للـskill، بناء بالمحادثة، تط | triage () |
+| R-29b67ac5b3 | 108. USE BY 2026-12-13: جوجل حطّت «Skills» جوه Chrome — وبتت | - Added: 2026-12-11 (مسح 00:00). | triage () |
+| R-602706e4f0 | 109. Google Playground وصل 30+ دولة — بس مصر مش مذكورة | - Concept: تجربة/فحص: نفتح Playground ونجرب نعمل لعبة صغيرة بالكلام، ونقول بصراحة إذا كانت | triage () |
+| R-a71b85ab31 | 109. Google Playground وصل 30+ دولة — بس مصر مش مذكورة | - Fit: «لعبة من كلام» حاجة ممتعة وسهلة الفهم، بس لازم نتأكد الأول. | triage () |
+| R-03e2bb5725 | 109. Google Playground وصل 30+ دولة — بس مصر مش مذكورة | - Evidence: إعلان جوجل 10 ديسمبر 2026: توسّع لأكتر من 30 دولة (الهند، كندا، الأرجنتين، تشي | triage () |
+| R-821ec11e7f | 110. الأدوات نفسها بقت بتخبي باسورداتك عنها | - Concept: شرح + تجربة: Claude Code 2.1.341 بقى الـsandbox بيخفي اللوجينات المحفوظة، وفيه  | triage () |
+| R-18f84cf41a | 110. الأدوات نفسها بقت بتخبي باسورداتك عنها | - Fit: أمان بسيط للناس اللي بتسيب AI يشتغل على جهازها. محتاج شرح بسيط عشان الجمهور العام م | triage () |
+| R-ae9cd8cd68 | 110. الأدوات نفسها بقت بتخبي باسورداتك عنها | - Evidence: ملاحظات إصدار Claude Code 2.1.341: الـsandbox بيخفي اللوجينات المحفوظة + gatew | triage () |
+| R-4e96fe7ef2 | 111. خلي الـAI يشتغل على ملفاتك من غير ما يشوف بياناتك الشخص | - Concept: تجربة: MCP server محلي (MIT) بيمسك الـPII والأسرار ويخفيها قبل ما Claude Code ي | triage () |
+| R-0d39075525 | 111. خلي الـAI يشتغل على ملفاتك من غير ما يشوف بياناتك الشخص | - Fit: نتيجة مرئية في دقيقة، وسؤال في دماغ أي حد بيستخدم AI في شغله. | triage () |
+| R-d1eff208a6 | 111. خلي الـAI يشتغل على ملفاتك من غير ما يشوف بياناتك الشخص | - Evidence: https://dev.to/promptauditsaas/show-zero-dependency-stdio-mcp-server-to-mask-p | triage () |
+| R-9e46d9ea93 | 112. الـAI بيكتبلك الـCV ويجهزك للمقابلة — مجانًا | - Concept: تجربة على CV حقيقي (من غير بيانات شخصية): skill مجاني بيراجع الـCV، وآخر بيجهز  | triage () |
+| R-596a642aa2 | 112. الـAI بيكتبلك الـCV ويجهزك للمقابلة — مجانًا | - Fit: بطالة ووظايف أولى أولوية عند الشباب في مصر، والنتيجة ملموسة. | triage () |
+| R-7ede3c03d0 | 112. الـAI بيكتبلك الـCV ويجهزك للمقابلة — مجانًا | - Evidence: https://dev.to/slowkettle/4-free-claude-skills-for-job-seekers-resume-review-l | triage () |

@@ -1,19 +1,19 @@
 {
- "when": "2026-12-11 02:23:39",
+ "when": "2026-12-11 02:24:51",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "6286d07be16e",
+ "index_sha": "94551a2bde2f",
  "relevant": 35,
- "always_on": 1380,
+ "always_on": 1386,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'post_publish'": 413,
+  "belongs to task 'brief', this task is 'post_publish'": 423,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "8129a3c835b4",
+ "relevant_set": "cfb363a47d8c",
  "declaration": "مراجعة الحزم المنشورة بعد النشر في مسح 11 ديسمبر: قراءة سجل الإحصائيات ومطابقة الحالة، مفيش إنتاج ولا نشر جديد."
 }

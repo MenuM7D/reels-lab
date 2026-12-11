@@ -745,6 +745,36 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - To verify before calling ready: الديمو بيفتح ويشتغل من غير حساب من مصر، وهل بيفهم أمر بالعامية ولا لازم فصحى، ونشوف اللمسة على سكرين شوت مصري حقيقي.
 - Rank: high. Added: 2026-12-11 (run 37).
 
+### 108. USE BY 2026-12-13: جوجل حطّت «Skills» جوه Chrome — وبتتعمل بالكلام
+- Concept: تجربة على الشاشة: نعمل skill جوه Gemini في Chrome بالمحادثة (بنقول عايزين إيه وهو بيسأل أسئلة توضيحية)، نضيف ملف مرجعي (ستايل كتابتنا مثلاً)، وبعدها نطلب حاجة عادية ونشوفه بيطبّق الـskill لوحده من غير ما نطلبه. قبل/بعد على الشاشة.
+- Fit: Chrome على كل جهاز في مصر، و«skills» بقت حاجة الجمهور العادي يقدر يلمسها مش كلام مطورين. وعد واضح: نفس الشغل بيتعمل لوحده بعد أول مرة.
+- Evidence: تحديثات جوجل الرسمية 10 ديسمبر 2026: ملفات مرجعية للـskill، بناء بالمحادثة، تطبيق تلقائي للـskill المناسب، مكتبة skills، واستيراد/تصدير بصيغة SKILL.md المفتوحة بين الأدوات. وكل skill بتتفحص بـVirusTotal قبل الحفظ (prompt injection ولينكات برامج ضارة وتصيّد)، وجوجل بتسأل قبل أي خطوة حساسة زي إرسال إيميل. https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/ و https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/ . السبب إن الفكرة دي أقوى من حكاية سكانرز الطرف التالت اللي اتكلمنا عنها: جوجل نفسها بتحط الفحص الرسمي، فسؤال الأمان اللي كان مفتوح بقى له إجابة من الشركة. TO VERIFY: هل Skills in Chrome متاحة في مصر وعلى أي باقة، قبل أي سكريبت. Rank: high. Timely: الخبر 10 ديسمبر وبيقدم بسرعة.
+- Added: 2026-12-11 (مسح 00:00).
+
+### 109. Google Playground وصل 30+ دولة — بس مصر مش مذكورة
+- Concept: تجربة/فحص: نفتح Playground ونجرب نعمل لعبة صغيرة بالكلام، ونقول بصراحة إذا كانت شغالة من مصر ولا لأ، وإيه البديل لو مقفولة.
+- Fit: «لعبة من كلام» حاجة ممتعة وسهلة الفهم، بس لازم نتأكد الأول.
+- Evidence: إعلان جوجل 10 ديسمبر 2026: توسّع لأكتر من 30 دولة (الهند، كندا، الأرجنتين، تشيلي، سويسرا، جنوب أفريقيا…) وأكتر من 40 لغة. https://blog.google/innovation-and-ai/technology/ai/playground-expansion/ . **مصر مش مذكورة في الإعلان** والقائمة الرسمية في صفحة Help Center — ممنوع نقول «شغالة في مصر» قبل ما نتأكد منها، ولو مقفولة الفيديو يبقى عن الفرق بين المتاح واللي الناس شايفاه في الإعلانات. Rank: medium.
+- Added: 2026-12-11 (مسح 00:00).
+
+### 110. الأدوات نفسها بقت بتخبي باسورداتك عنها
+- Concept: شرح + تجربة: Claude Code 2.1.341 بقى الـsandbox بيخفي اللوجينات المحفوظة، وفيه hook جديد للـgateway. نفهم يعني إيه: الوكيل اللي بيشغّل كود على جهازك مش لازم يشوف كل حاجة.
+- Fit: أمان بسيط للناس اللي بتسيب AI يشتغل على جهازها. محتاج شرح بسيط عشان الجمهور العام مش مطور.
+- Evidence: ملاحظات إصدار Claude Code 2.1.341: الـsandbox بيخفي اللوجينات المحفوظة + gateway header hook. https://dev.to/madebybrain/claude-code-21341-sandbox-hides-saved-logins-new-gateway-header-hook-25k4 (ملخص طرف تالت — نتأكد من الـchangelog الرسمي قبل السكريبت). Rank: low-medium.
+- Added: 2026-12-11 (مسح 00:00).
+
+### 111. خلي الـAI يشتغل على ملفاتك من غير ما يشوف بياناتك الشخصية
+- Concept: تجربة: MCP server محلي (MIT) بيمسك الـPII والأسرار ويخفيها قبل ما Claude Code يشوفها. نجرب على ملف فيه رقم موبايل وإيميل ونشوف اللي بيوصل للنموذج.
+- Fit: نتيجة مرئية في دقيقة، وسؤال في دماغ أي حد بيستخدم AI في شغله.
+- Evidence: https://dev.to/promptauditsaas/show-zero-dependency-stdio-mcp-server-to-mask-pii-secrets-locally-before-claude-code-sees-them-4pf5 (MIT، stdio، من غير dependencies). TO VERIFY: الريبو واللايسنس. Rank: medium.
+- Added: 2026-12-11 (مسح 00:00).
+
+### 112. الـAI بيكتبلك الـCV ويجهزك للمقابلة — مجانًا
+- Concept: تجربة على CV حقيقي (من غير بيانات شخصية): skill مجاني بيراجع الـCV، وآخر بيجهز LinkedIn، وآخر بيدربك على المقابلة. نقيس الفرق قبل/بعد.
+- Fit: بطالة ووظايف أولى أولوية عند الشباب في مصر، والنتيجة ملموسة.
+- Evidence: https://dev.to/slowkettle/4-free-claude-skills-for-job-seekers-resume-review-linkedin-interview-prep-10f2 (4 skills مجانية). TO VERIFY: اللينكات واللايسنس، وإنها شغالة على Claude Code مش على شات عادي. Rank: medium.
+- Added: 2026-12-11 (مسح 00:00).
+
 ## سجل المسحات (Run log)
 
 - Run 1 (2026-12-01 14:12): public web only (AI launch roundups, Google Trends Egypt sources). No signed-in browsing. 7 ideas.

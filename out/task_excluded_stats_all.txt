@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'stats' (413)
+## belongs to task 'brief', this task is 'stats' (423)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -412,6 +412,16 @@ R-f9d97c5f2b ideas/idea-bank.md: - Concept: Claude Duet — وكيل شغل بي
 R-ddbf6aad77 ideas/idea-bank.md: - Fit: موضوع «الـAI بقى بيبدأ هو الشغل» بيخص أي حد بيشتغل بمكتب، وفيه تفصيلة بتخلي المشاهد
 R-998659ec51 ideas/idea-bank.md: - To verify before calling ready: هل مصر جوه الـ150 دولة، وهل عندنا اشتراك نجرّب عليه. لو 
 R-3bcb766ef7 ideas/idea-bank.md: - Rank: high. Added: 2026-12-11 (run 37).
+R-4639551519 ideas/idea-bank.md: - Concept: تجربة على الشاشة: نعمل skill جوه Gemini في Chrome بالمحادثة (بنقول عايزين إيه و
+R-43ec50b7e7 ideas/idea-bank.md: - Fit: Chrome على كل جهاز في مصر، و«skills» بقت حاجة الجمهور العادي يقدر يلمسها مش كلام مط
+R-66652c9ec4 ideas/idea-bank.md: - Evidence: تحديثات جوجل الرسمية 10 ديسمبر 2026: ملفات مرجعية للـskill، بناء بالمحادثة، تط
+R-29b67ac5b3 ideas/idea-bank.md: - Added: 2026-12-11 (مسح 00:00).
+R-602706e4f0 ideas/idea-bank.md: - Concept: تجربة/فحص: نفتح Playground ونجرب نعمل لعبة صغيرة بالكلام، ونقول بصراحة إذا كانت
+R-18f84cf41a ideas/idea-bank.md: - Fit: أمان بسيط للناس اللي بتسيب AI يشتغل على جهازها. محتاج شرح بسيط عشان الجمهور العام م
+R-ae9cd8cd68 ideas/idea-bank.md: - Evidence: ملاحظات إصدار Claude Code 2.1.341: الـsandbox بيخفي اللوجينات المحفوظة + gatew
+R-4e96fe7ef2 ideas/idea-bank.md: - Concept: تجربة: MCP server محلي (MIT) بيمسك الـPII والأسرار ويخفيها قبل ما Claude Code ي
+R-0d39075525 ideas/idea-bank.md: - Fit: نتيجة مرئية في دقيقة، وسؤال في دماغ أي حد بيستخدم AI في شغله.
+R-596a642aa2 ideas/idea-bank.md: - Fit: بطالة ووظايف أولى أولوية عند الشباب في مصر، والنتيجة ملموسة.
 ## belongs to task 'package', this task is 'stats' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
