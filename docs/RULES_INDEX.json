@@ -39232,12 +39232,6 @@
   },
   {
    "file": "ideas/idea-bank.md",
-   "hash": "1ea386215a",
-   "text": "قيد المراجعة: 34 فكرة (23-59). الـ22 الأوائل اتمراجعت 1 ديسمبر 17:55-1",
-   "reason": "added 5 Dec 2026: no rule marker on the line"
-  },
-  {
-   "file": "ideas/idea-bank.md",
    "hash": "167b7ccc67",
    "text": "Concept: one real Egyptian task (e.g. explain a school topic in Arabic",
    "reason": "added 5 Dec 2026: no rule marker on the line"
@@ -39462,6 +39456,12 @@
    "file": "docs/RUNBOOK.md",
    "hash": "d1e9a48af3",
    "text": "لسه في الطابور (المصدر: `docs/video-queue-system.md` §1).",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "72987cc3aa",
+   "text": "قيد المراجعة: +7 أفكار جديدة (106-112) اتضافت 11 ديسمبر 2026. الـ22 ال",
    "reason": "added 5 Dec 2026: no rule marker on the line"
   }
  ]

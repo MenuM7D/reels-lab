@@ -1,10 +1,10 @@
 {
- "when": "2026-12-11 02:24:52",
+ "when": "2026-12-11 02:25:19",
  "unit": "docs/video-stats.md",
  "unit_type_measured": "stats",
  "task": "stats",
  "stage": "post_publish",
- "index_sha": "94551a2bde2f",
+ "index_sha": "01082dd97599",
  "relevant_set": "2770cf98d467",
  "always_on": 1386,
  "relevant": 83,

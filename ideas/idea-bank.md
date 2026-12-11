@@ -44,7 +44,7 @@ Schedule (user approved 2026-12-03 01:43): the 14:10 Cairo run each day is the D
 
 ## قيد المراجعة (Pending, ranked)
 
-قيد المراجعة: 34 فكرة (23-59). الـ22 الأوائل اتمراجعت 1 ديسمبر 17:55-17:58 (20 مقبول، 2 مرفوض).
+قيد المراجعة: +7 أفكار جديدة (106-112) اتضافت 11 ديسمبر 2026. الـ22 الأوائل اتمراجعت 1 ديسمبر 17:55-17:58 (20 مقبول، 2 مرفوض).
 Crowding note from feeds (Dec 1): Arabic tech Shorts/Reels are saturated with "Claude Code extensions / Claude Code free" lists and "faceless AI Shorts earning $X" claims. Avoid pure lists and money-claim hooks; prefer demos, tests and "AI fails". The study-with-AI angle ("why you forget after studying, fix with AI") also appears in the feed: could merge with idea 8.
 
 Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad top Egypt trends on Dec 1 (https://socialtrends.app/country/EG). Non-AI, only if tied to a useful angle.

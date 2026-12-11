@@ -1,9 +1,9 @@
 {
- "when": "2026-12-11 02:24:52",
+ "when": "2026-12-11 02:25:19",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "94551a2bde2f",
+ "index_sha": "01082dd97599",
  "relevant": 61,
  "always_on": 1386,
  "not_relevant": {

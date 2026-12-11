@@ -1,10 +1,10 @@
 {
- "when": "2026-12-11 02:24:52",
+ "when": "2026-12-11 02:25:18",
  "unit": "published/claude-5-skills.md",
  "unit_type_measured": "package",
  "task": "post_publish",
  "stage": "post_publish",
- "index_sha": "94551a2bde2f",
+ "index_sha": "01082dd97599",
  "relevant_set": "cfb363a47d8c",
  "always_on": 1386,
  "relevant": 35,
