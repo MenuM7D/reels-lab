@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (409)
+## belongs to task 'brief', this task is 'post_publish' (413)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -408,6 +408,10 @@ R-fe7979f047 ideas/idea-bank.md: - To verify before calling ready: إن Gemini �
 R-3374d18aa9 ideas/idea-bank.md: - Rank: high. Added: 2026-12-10 (run 36).
 R-bfd2818b65 ideas/idea-bank.md: - Concept: نعرض الفيلم ونعلّق على اللي بيتحرك: مبنى، كاميرا، مادة، إضاءة — كله اتكتب كود، 
 R-397d44bc0e ideas/idea-bank.md: - Rank: medium-high. Added: 2026-12-10 (run 36).
+R-f9d97c5f2b ideas/idea-bank.md: - Concept: Claude Duet — وكيل شغل بيبدأ هو، مش بيستنى سؤال. بيبص على الإيميل والتقويم والش
+R-ddbf6aad77 ideas/idea-bank.md: - Fit: موضوع «الـAI بقى بيبدأ هو الشغل» بيخص أي حد بيشتغل بمكتب، وفيه تفصيلة بتخلي المشاهد
+R-998659ec51 ideas/idea-bank.md: - To verify before calling ready: هل مصر جوه الـ150 دولة، وهل عندنا اشتراك نجرّب عليه. لو 
+R-3bcb766ef7 ideas/idea-bank.md: - Rank: high. Added: 2026-12-11 (run 37).
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

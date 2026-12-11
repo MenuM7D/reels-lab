@@ -1,19 +1,19 @@
 {
- "when": "2026-12-10 20:25:06",
+ "when": "2026-12-11 02:23:14",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "15399c81a2ee",
+ "index_sha": "6286d07be16e",
  "relevant": 61,
- "always_on": 1374,
+ "always_on": 1380,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'scan'": 409,
+  "belongs to task 'brief', this task is 'scan'": 413,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "148cc820dc6b",
- "declaration": "مسح ترندات 10 ديسمبر المسائي: قراءة عامة بس، أفكار جديدة في البنك"
+ "relevant_set": "4de301d147e7",
+ "declaration": "مسح ترندات: قراءة مصادر عامة وتسجيل أفكار في بنك الأفكار بس، مفيش سكريبت ولا نشر ولا رندر في الخطوة دي، فمجموعات قواعد الفيديو والنشر والترخيص مش محتاجة."
 }

@@ -38233,6 +38233,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-f9d97c5f2b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "106. سيبته يشتغل لوحده… ورجع لي بشغل معمول",
+   "anchor": "- Concept: Claude Duet — وكيل شغل بيبدأ هو، مش بيستنى سؤال. بيبص على الإيميل والتقويم والش",
+   "hash": "051ce2f49e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ddbf6aad77",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "106. سيبته يشتغل لوحده… ورجع لي بشغل معمول",
+   "anchor": "- Fit: موضوع «الـAI بقى بيبدأ هو الشغل» بيخص أي حد بيشتغل بمكتب، وفيه تفصيلة بتخلي المشاهد",
+   "hash": "265370eb63",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7cf97c7efa",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "106. سيبته يشتغل لوحده… ورجع لي بشغل معمول",
+   "anchor": "- Evidence: https://www.mt.co.kr/en/tech/2026/12/11/2026121107462793221 (11 ديسمبر 2026: إ",
+   "hash": "7edd80a792",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-998659ec51",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "106. سيبته يشتغل لوحده… ورجع لي بشغل معمول",
+   "anchor": "- To verify before calling ready: هل مصر جوه الـ150 دولة، وهل عندنا اشتراك نجرّب عليه. لو ",
+   "hash": "a94008a5c1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3bcb766ef7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "106. سيبته يشتغل لوحده… ورجع لي بشغل معمول",
+   "anchor": "- Rank: high. Added: 2026-12-11 (run 37).",
+   "hash": "57f3a8b670",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5cb139f0dc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "107. موبايلك بيتحكم في نفسه من غير نت: جرّبنا موديل مايكروسو",
+   "anchor": "- Concept: مايكروسوفت نزّلت Sico-GUI — أربع نسخ (0.8 و2 و4 و9 مليار باراميتر) على معمارية ",
+   "hash": "1d22fd2ab0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5089e3f472",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "107. موبايلك بيتحكم في نفسه من غير نت: جرّبنا موديل مايكروسو",
+   "anchor": "- Fit: مجاني تمامًا (رخصة MIT) وبيتجرب في المتصفح من غير حساب، وموضوعه بيخص كل واحد في مصر",
+   "hash": "2cfea031eb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-af890add51",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "107. موبايلك بيتحكم في نفسه من غير نت: جرّبنا موديل مايكروسو",
+   "anchor": "- Evidence: https://www.ubergizmo.com/2026/12/microsofts-new-free-ai/ (10 ديسمبر 2026: أرب",
+   "hash": "eb2d18ed94",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f1f61b4453",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "107. موبايلك بيتحكم في نفسه من غير نت: جرّبنا موديل مايكروسو",
+   "anchor": "- To verify before calling ready: الديمو بيفتح ويشتغل من غير حساب من مصر، وهل بيفهم أمر با",
+   "hash": "f1b9510531",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-23a47ecf65",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 37 (2026-12-11 02:10، سريع): قراءة عامة بس. إنستجرام بالدخول موقوف بقرار من صاحب الم",
+   "hash": "e77301e04b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
