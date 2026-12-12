@@ -39017,6 +39017,230 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-11a95b60c1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "119. USE BY 2026-12-16: أقوى وكيل شخصي بينجح مرة من كل أربع…",
+   "anchor": "- Concept: تجربة/فحص: من بحث Meta الجديد (PSIVal) — الوكلاء بيتحطوا في حياة محاكاة أسابيع ",
+   "hash": "3038a35960",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e414a16551",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "119. USE BY 2026-12-16: أقوى وكيل شخصي بينجح مرة من كل أربع…",
+   "anchor": "- Fit: «AI فشل» + رقم من الشركة اللي بتبيع الوعد نفسه، والتجربة مجانية ومتاحة في مصر — مش ",
+   "hash": "744fda3800",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-02f451355d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "119. USE BY 2026-12-16: أقوى وكيل شخصي بينجح مرة من كل أربع…",
+   "anchor": "- Evidence: بحث Meta Superintelligence Labs، 11 ديسمبر 2026: PSIVal، 37 سيناريو، حياة محاك",
+   "hash": "0d80571811",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2d76b0ef28",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "119. USE BY 2026-12-16: أقوى وكيل شخصي بينجح مرة من كل أربع…",
+   "anchor": "- To verify before calling ready: وضع «المهمة» ظاهر فعلًا على حساب مصري (لو مش ظاهر، التجر",
+   "hash": "d3cbbd4699",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-64bd368d93",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "119. USE BY 2026-12-16: أقوى وكيل شخصي بينجح مرة من كل أربع…",
+   "anchor": "- Rank: high. Added: 2026-12-12 (run 41).",
+   "hash": "4ca055ba8e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-77f5766d81",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "120. اطلب من يوتيوب يعدّل الفيديو بالكلام: Edit Assist لسه ف",
+   "anchor": "- Concept: تجربة: نرفع كليبس في YouTube Create، ونكلم المحرر: «رتّب المقاطع»، «حطّ عنوان»،",
+   "hash": "2b7a73d29c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d131740899",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "120. اطلب من يوتيوب يعدّل الفيديو بالكلام: Edit Assist لسه ف",
+   "anchor": "- Fit: كل واحد بيرفع شورتس بقى مونتير بالغلط؛ لو الكلام يشتغل، ده يوفر ساعة لكل فيديو. وال",
+   "hash": "31a5ff3aa3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f2fa30de9d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "120. اطلب من يوتيوب يعدّل الفيديو بالكلام: Edit Assist لسه ف",
+   "anchor": "- Evidence: Social Media Today، 10 ديسمبر 2026: يوتيوب بدأ اختبار حي للتعديل بالمحادثة — E",
+   "hash": "a2aebf5f44",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5c38d3a3ae",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "120. اطلب من يوتيوب يعدّل الفيديو بالكلام: Edit Assist لسه ف",
+   "anchor": "- To verify before calling ready: هل الاختبار بيوصل لمصر أصلًا (Test pool)، وهل الشات بيفه",
+   "hash": "e5b0774861",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1136932d67",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "120. اطلب من يوتيوب يعدّل الفيديو بالكلام: Edit Assist لسه ف",
+   "anchor": "- Rank: medium (NOT READY لحد ما التوفّر يتأكد). Added: 2026-12-12 (run 41).",
+   "hash": "7e79892604",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-53cb97c9a2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "121. شاشتك بقت تتسأل: علّم على أي حاجة في الشاشة واسأل",
+   "anchor": "- Concept: تجربة/مقارنة: Grok Bot بقى «Point and Chat» — من شريط القائمة أو اختصار، بتعلّم",
+   "hash": "bcc92dd168",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2018e4920c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "121. شاشتك بقت تتسأل: علّم على أي حاجة في الشاشة واسأل",
+   "anchor": "- Fit: «شاشتك بقت تتسأل» تتفهم من أول ثانية، والسؤال اللي بيتبعه: ده ببلاش ولا محتاج اشترا",
+   "hash": "fb9f882c29",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0b10b4c9a7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "121. شاشتك بقت تتسأل: علّم على أي حاجة في الشاشة واسأل",
+   "anchor": "- Evidence: Grok release notes، 11 ديسمبر 2026: Grok Bot 1.11.1 — Point and Chat بيفتح من ",
+   "hash": "4e2cf4ef81",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9ec9034c2c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "121. شاشتك بقت تتسأل: علّم على أي حاجة في الشاشة واسأل",
+   "anchor": "- To verify before calling ready: macOS بس ومحتاج باقة مدفوعة على الأغلب — يعني مش تجربة م",
+   "hash": "03240934bf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b1c8dceaab",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "121. شاشتك بقت تتسأل: علّم على أي حاجة في الشاشة واسأل",
+   "anchor": "- Rank: medium (NOT READY: منصة واحدة ومدفوع). Added: 2026-12-12 (run 41).",
+   "hash": "03d46e6d3e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cacf8f6b0b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 41 (2026-12-12 08:10، سريع): قراءة عامة بس. إنستجرام: القراءة العلنية وقعت على تحدي ",
+   "hash": "f3829b26e8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

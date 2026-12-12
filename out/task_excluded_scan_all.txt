@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (438)
+## belongs to task 'brief', this task is 'scan' (447)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -437,6 +437,15 @@ R-4c0dbd2a06 ideas/idea-bank.md: - Evidence: صفحة OpenAI الرسمية 11 �
 R-9676d647d1 ideas/idea-bank.md: - Rank: high. Added: 2026-12-12 (run 40).
 R-5658527f75 ideas/idea-bank.md: - Concept: تجربة: نفتح Search Live في تطبيق جوجل، نشغّل الكاميرا على حاجة حقيقية (جهاز، عل
 R-acd824301f ideas/idea-bank.md: - Evidence: مدونة جوجل الرسمية 10 ديسمبر 2026: Search Live بقى بيرد بردود بصرية على الشاشة
+R-02f451355d ideas/idea-bank.md: - Evidence: بحث Meta Superintelligence Labs، 11 ديسمبر 2026: PSIVal، 37 سيناريو، حياة محاك
+R-64bd368d93 ideas/idea-bank.md: - Rank: high. Added: 2026-12-12 (run 41).
+R-77f5766d81 ideas/idea-bank.md: - Concept: تجربة: نرفع كليبس في YouTube Create، ونكلم المحرر: «رتّب المقاطع»، «حطّ عنوان»،
+R-d131740899 ideas/idea-bank.md: - Fit: كل واحد بيرفع شورتس بقى مونتير بالغلط؛ لو الكلام يشتغل، ده يوفر ساعة لكل فيديو. وال
+R-f2fa30de9d ideas/idea-bank.md: - Evidence: Social Media Today، 10 ديسمبر 2026: يوتيوب بدأ اختبار حي للتعديل بالمحادثة — E
+R-1136932d67 ideas/idea-bank.md: - Rank: medium (NOT READY لحد ما التوفّر يتأكد). Added: 2026-12-12 (run 41).
+R-2018e4920c ideas/idea-bank.md: - Fit: «شاشتك بقت تتسأل» تتفهم من أول ثانية، والسؤال اللي بيتبعه: ده ببلاش ولا محتاج اشترا
+R-0b10b4c9a7 ideas/idea-bank.md: - Evidence: Grok release notes، 11 ديسمبر 2026: Grok Bot 1.11.1 — Point and Chat بيفتح من 
+R-b1c8dceaab ideas/idea-bank.md: - Rank: medium (NOT READY: منصة واحدة ومدفوع). Added: 2026-12-12 (run 41).
 ## belongs to task 'package', this task is 'scan' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
