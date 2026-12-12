@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (450)
+## belongs to task 'brief', this task is 'post_publish' (453)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -449,6 +449,9 @@ R-b1c8dceaab ideas/idea-bank.md: - Rank: medium (NOT READY: منصة واحدة 
 R-40a347fce3 ideas/idea-bank.md: - Concept: تجربة على الشاشة على الدومين الرسمي: نفتح الموقع، ندمج ورقتين PDF حكوميتين، ونض
 R-efad9971ea ideas/idea-bank.md: - المواقع المشابهة اللي مش تابعة (تتكتب على الشاشة في التحذير): jellykit.online، jellykit.
 R-754959819b ideas/idea-bank.md: - Rank: high. Added: 2026-12-12 (طلب من صاحب المشروع).
+R-689239eaab ideas/idea-bank.md: - المصادر: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-
+R-91788669d5 ideas/idea-bank.md: - الفكرة: صوّر صورة عادية بنفسك، صغّرها واضغطها وبعدين كبّرها في RePixel بطريقتين: General
+R-db66217bf7 ideas/idea-bank.md: - المصادر: https://github.com/juansebsol/re-pixel ؛ https://github.com/juansebsol/re-pixel
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

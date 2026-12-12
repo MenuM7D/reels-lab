@@ -1,19 +1,19 @@
 {
- "when": "2026-12-12 14:38:36",
+ "when": "2026-12-12 20:23:56",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "40358983acd8",
+ "index_sha": "7a7b8dd48e3a",
  "relevant": 61,
- "always_on": 1412,
+ "always_on": 1416,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'scan'": 450,
+  "belongs to task 'brief', this task is 'scan'": 453,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "0164d3f01768",
- "declaration": "إعادة تثبيت إعلان مهمة scan على فهرس القواعد الحالي بعد إضافة فكرة جديدة للبنك"
+ "relevant_set": "dade500508b7",
+ "declaration": "مراجعة إعلانات المسح والوحدات القديمة بعد تحديث فهرس البنك، من غير تعديل الحزم المنشورة"
 }

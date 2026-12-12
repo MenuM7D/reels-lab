@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2545 rows: gate 3, quiz 7, triage 2535; prose_allow 144
+2552 rows: gate 3, quiz 7, triage 2542; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3202,3 +3202,10 @@
 | R-efad9971ea | 122. USE BY 2026-12-18: ٥٥١ أداة في المتصفح من غير تسجيل: دم | - المواقع المشابهة اللي مش تابعة (تتكتب على الشاشة في التحذير): jellykit.online، jellykit. | triage () |
 | R-fe6c97de38 | 122. USE BY 2026-12-18: ٥٥١ أداة في المتصفح من غير تسجيل: دم | - To verify before calling ready: الأداة اللي هنصوّرها لازم تكون على الدومين الرسمي بالظبط | triage () |
 | R-754959819b | 122. USE BY 2026-12-18: ٥٥١ أداة في المتصفح من غير تسجيل: دم | - Rank: high. Added: 2026-12-12 (طلب من صاحب المشروع). | triage () |
+| R-0b04ff2aa6 | 123. USE BY 2026-12-19: يوتيوب بيكتب الكابشن بالمصري: نجرب ا | - الفكرة: اختبار للشورتس: نسجل جملتين بالمصري بنَفْس الصوت، مرة في هدوء ومرة مع دوشة شارع. | triage () |
+| R-55f916bf18 | 123. USE BY 2026-12-19: يوتيوب بيكتب الكابشن بالمصري: نجرب ا | - التحقق: جوجل أعلنت 10 ديسمبر إن Gemini Transcribe بقى ورا الكابشن التلقائي على يوتيوب بم | triage () |
+| R-689239eaab | 123. USE BY 2026-12-19: يوتيوب بيكتب الكابشن بالمصري: نجرب ا | - المصادر: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini- | triage () |
+| R-91788669d5 | 124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل | - الفكرة: صوّر صورة عادية بنفسك، صغّرها واضغطها وبعدين كبّرها في RePixel بطريقتين: General | triage () |
+| R-c1d6c3b001 | 124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل | - التحقق: RePixel مفتوح المصدر وبيشتغل محلي من غير حساب أو اشتراك بعد تنزيل الموديل. Fine  | triage () |
+| R-db66217bf7 | 124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل | - المصادر: https://github.com/juansebsol/re-pixel ؛ https://github.com/juansebsol/re-pixel | triage () |
+| R-75e1f55843 | سجل المسحات (Run log) | - Run 42 (2026-12-12 20:10، سريع): TikTok علني. abdallah.khraisat: اللقطة العامة أظهرت 91. | triage () |

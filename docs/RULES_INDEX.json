@@ -39339,6 +39339,104 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-0b04ff2aa6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "123. USE BY 2026-12-19: يوتيوب بيكتب الكابشن بالمصري: نجرب ا",
+   "anchor": "- الفكرة: اختبار للشورتس: نسجل جملتين بالمصري بنَفْس الصوت، مرة في هدوء ومرة مع دوشة شارع.",
+   "hash": "97e08bf96a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-55f916bf18",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "123. USE BY 2026-12-19: يوتيوب بيكتب الكابشن بالمصري: نجرب ا",
+   "anchor": "- التحقق: جوجل أعلنت 10 ديسمبر إن Gemini Transcribe بقى ورا الكابشن التلقائي على يوتيوب بم",
+   "hash": "06dd680385",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-689239eaab",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "123. USE BY 2026-12-19: يوتيوب بيكتب الكابشن بالمصري: نجرب ا",
+   "anchor": "- المصادر: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-",
+   "hash": "c65beeeaa6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-91788669d5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل",
+   "anchor": "- الفكرة: صوّر صورة عادية بنفسك، صغّرها واضغطها وبعدين كبّرها في RePixel بطريقتين: General",
+   "hash": "d3de8d4be8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c1d6c3b001",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل",
+   "anchor": "- التحقق: RePixel مفتوح المصدر وبيشتغل محلي من غير حساب أو اشتراك بعد تنزيل الموديل. Fine ",
+   "hash": "bec06246d3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-db66217bf7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل",
+   "anchor": "- المصادر: https://github.com/juansebsol/re-pixel ؛ https://github.com/juansebsol/re-pixel",
+   "hash": "593b0dda59",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-75e1f55843",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 42 (2026-12-12 20:10، سريع): TikTok علني. abdallah.khraisat: اللقطة العامة أظهرت 91.",
+   "hash": "20f4b59475",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
