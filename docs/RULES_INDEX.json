@@ -39241,6 +39241,104 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-40a347fce3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "122. USE BY 2026-12-18: ٥٥١ أداة في المتصفح من غير تسجيل: دم",
+   "anchor": "- Concept: تجربة على الشاشة على الدومين الرسمي: نفتح الموقع، ندمج ورقتين PDF حكوميتين، ونض",
+   "hash": "e0a47a678f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7c027c489a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "122. USE BY 2026-12-18: ٥٥١ أداة في المتصفح من غير تسجيل: دم",
+   "anchor": "- Fit: وجع يومي عند أي مصري (ورقة حكومية محتاجة دمج، صورة كبيرة مش بتترفع في الفورم)، وأدا",
+   "hash": "ff64600add",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ffffa482d8",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "122. USE BY 2026-12-18: ٥٥١ أداة في المتصفح من غير تسجيل: دم",
+   "anchor": "- Evidence: الموقع الرسمي https://jellykit.site/ وتغطية NDTV Profit https://www.ndtvprofit",
+   "hash": "32997461ef",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-301f9ae439",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "122. USE BY 2026-12-18: ٥٥١ أداة في المتصفح من غير تسجيل: دم",
+   "anchor": "- التحقق اللي اتعمل: دمج PDF فعلي على الدومين الرسمي — ٣٤ مللي ثانية، صفر طلبات شبكة، النا",
+   "hash": "845ef81a6c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-efad9971ea",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "122. USE BY 2026-12-18: ٥٥١ أداة في المتصفح من غير تسجيل: دم",
+   "anchor": "- المواقع المشابهة اللي مش تابعة (تتكتب على الشاشة في التحذير): jellykit.online، jellykit.",
+   "hash": "70d51d3aa1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fe6c97de38",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "122. USE BY 2026-12-18: ٥٥١ أداة في المتصفح من غير تسجيل: دم",
+   "anchor": "- To verify before calling ready: الأداة اللي هنصوّرها لازم تكون على الدومين الرسمي بالظبط",
+   "hash": "e1d86d258e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-754959819b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "122. USE BY 2026-12-18: ٥٥١ أداة في المتصفح من غير تسجيل: دم",
+   "anchor": "- Rank: high. Added: 2026-12-12 (طلب من صاحب المشروع).",
+   "hash": "21e2581b7e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

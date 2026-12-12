@@ -1,19 +1,19 @@
 {
- "when": "2026-12-12 08:27:33",
+ "when": "2026-12-12 14:38:37",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "ff823d7fe8e0",
+ "index_sha": "40358983acd8",
  "relevant": 83,
- "always_on": 1408,
+ "always_on": 1412,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'stats'": 447,
+  "belongs to task 'brief', this task is 'stats'": 450,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "826474cb8420",
- "declaration": "إعادة تثبيت إعلان مهمة الإحصائيات بعد تحديث فهرس القواعد: ملف docs/video-stats.md وحدة قديمة، ومحتاجش قواعد الحزم والمونتاج"
+ "relevant_set": "a42922558a4a",
+ "declaration": "إعادة تثبيت إعلان مهمة stats على فهرس القواعد الحالي بعد إضافة فكرة جديدة للبنك"
 }

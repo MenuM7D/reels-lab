@@ -838,6 +838,15 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - To verify before calling ready: macOS بس ومحتاج باقة مدفوعة على الأغلب — يعني مش تجربة مجانية لمصري. لو كده، الفيلم يبقى «شوف بتعمل إيه + جرّب البديل المجاني» ومش «جربناه».
 - Rank: medium (NOT READY: منصة واحدة ومدفوع). Added: 2026-12-12 (run 41).
 
+### 122. USE BY 2026-12-18: ٥٥١ أداة في المتصفح من غير تسجيل: دمجت ورقتين PDF في خطوتين
+- Concept: تجربة على الشاشة على الدومين الرسمي: نفتح الموقع، ندمج ورقتين PDF حكوميتين، ونضغط صورة مش راضية تترفع — كل حاجة في خطوتين، من غير تسجيل، والملفات مش بتترفع على سيرفر. نقيس الزمن على الشاشة ونعرض الناتج، وبعدها تحذير: في مواقع شبه الاسم مش تابعة، فاكتب العنوان بنفسك.
+- Fit: وجع يومي عند أي مصري (ورقة حكومية محتاجة دمج، صورة كبيرة مش بتترفع في الفورم)، وأداة مجانية من غير حساب — يعني تجربة حقيقية في ثانية واحدة.
+- Evidence: الموقع الرسمي https://jellykit.site/ وتغطية NDTV Profit https://www.ndtvprofit.com/trending/what-is-jellykit-new-free-website-puts-500-free-tools-for-editing-and-converting-files-in-one-place-12416306 وIndia Today https://www.indiatoday.in/technology/news/story/vit-grad-uses-ai-to-build-free-tools-website-for-students-turns-side-hustle-into-a-money-minting-machine-3055240-2026-12-06 وhttps://aiforeverytask.com/jellykit-viral-free-tools-site/ — ٥٥١ أداة مجانية في المتصفح من غير تسجيل.
+- التحقق اللي اتعمل: دمج PDF فعلي على الدومين الرسمي — ٣٤ مللي ثانية، صفر طلبات شبكة، الناتج صفحتين بالترتيب. والدومين الرسمي اتأكد من مصدرين مستقلين.
+- المواقع المشابهة اللي مش تابعة (تتكتب على الشاشة في التحذير): jellykit.online، jellykit.io، jellykit.tech، jellykit.dev، openjellykit.com — خمسة دومينات متسجلة بأسماء قريبة.
+- To verify before calling ready: الأداة اللي هنصوّرها لازم تكون على الدومين الرسمي بالظبط (المكتوب على الشاشة)، ونتأكد إن الملفات مش بتطلع من الجهاز (صفر طلبات شبكة أثناء العملية).
+- Rank: high. Added: 2026-12-12 (طلب من صاحب المشروع).
+
 ## سجل المسحات (Run log)
 
 - Run 1 (2026-12-01 14:12): public web only (AI launch roundups, Google Trends Egypt sources). No signed-in browsing. 7 ideas.
