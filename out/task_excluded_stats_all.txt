@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'stats' (432)
+## belongs to task 'brief', this task is 'stats' (438)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -431,6 +431,12 @@ R-9344e599e5 ideas/idea-bank.md: - Rank: high. Added: 2026-12-11 (run 39).
 R-bf47dd54ff ideas/idea-bank.md: - Concept: تجربة: نسأل شات جي بي تي سؤال فيه تفصيلة سهلة النسيان (مقارنة عرضين من غير وقت 
 R-fe561fd9d4 ideas/idea-bank.md: - Fit: كل الناس بتاخد ردود الـAI زي ما هي؛ فكرة «في حاجة بتراقب الـAI» تتفهم في ثانية، وال
 R-7d7c131a22 ideas/idea-bank.md: - Evidence: UKTN 11 ديسمبر 2026: RAIDS AI نزّلت إضافة بيتا لـChrome وEdge بتشتغل جوه ChatG
+R-83851054c9 ideas/idea-bank.md: - Concept: تجربة: نبعت له فويس نوت فيه اتنين بيتكلموا أو فيديو ٣٠ ثانية ونشوف بيرصد حاجة م
+R-4d6794413a ideas/idea-bank.md: - Fit: حاجتين جديدتين على مستخدم عادي: الشات بقى يسمع ويشوف مش بس يقرأ، وبقى يشتغل لوحده س
+R-4c0dbd2a06 ideas/idea-bank.md: - Evidence: صفحة OpenAI الرسمية 11 ديسمبر 2026: GPT-6.3 Astra بيبدأ ينزل في ChatGPT وCodex
+R-9676d647d1 ideas/idea-bank.md: - Rank: high. Added: 2026-12-12 (run 40).
+R-5658527f75 ideas/idea-bank.md: - Concept: تجربة: نفتح Search Live في تطبيق جوجل، نشغّل الكاميرا على حاجة حقيقية (جهاز، عل
+R-acd824301f ideas/idea-bank.md: - Evidence: مدونة جوجل الرسمية 10 ديسمبر 2026: Search Live بقى بيرد بردود بصرية على الشاشة
 ## belongs to task 'package', this task is 'stats' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

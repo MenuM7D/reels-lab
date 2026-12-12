@@ -38877,6 +38877,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-83851054c9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "117. شات جي بي تي بقى يسمع ويشوف… ويفضل شغال ساعات لوحده",
+   "anchor": "- Concept: تجربة: نبعت له فويس نوت فيه اتنين بيتكلموا أو فيديو ٣٠ ثانية ونشوف بيرصد حاجة م",
+   "hash": "fe42436a2b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4d6794413a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "117. شات جي بي تي بقى يسمع ويشوف… ويفضل شغال ساعات لوحده",
+   "anchor": "- Fit: حاجتين جديدتين على مستخدم عادي: الشات بقى يسمع ويشوف مش بس يقرأ، وبقى يشتغل لوحده س",
+   "hash": "07b7f0841c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4c0dbd2a06",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "117. شات جي بي تي بقى يسمع ويشوف… ويفضل شغال ساعات لوحده",
+   "anchor": "- Evidence: صفحة OpenAI الرسمية 11 ديسمبر 2026: GPT-6.3 Astra بيبدأ ينزل في ChatGPT وCodex",
+   "hash": "b3442559ff",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4804a6b35d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "117. شات جي بي تي بقى يسمع ويشوف… ويفضل شغال ساعات لوحده",
+   "anchor": "- To verify before calling ready: هل النسخة دي ظاهرة على حساب مصري مجاني ولا محتاجة باقة م",
+   "hash": "027999965f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9676d647d1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "117. شات جي بي تي بقى يسمع ويشوف… ويفضل شغال ساعات لوحده",
+   "anchor": "- Rank: high. Added: 2026-12-12 (run 40).",
+   "hash": "f3028e7944",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5658527f75",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "118. اتكلم مع جوجل وانت رافع الكاميرا… وهتلاقي الخطوات بتتكت",
+   "anchor": "- Concept: تجربة: نفتح Search Live في تطبيق جوجل، نشغّل الكاميرا على حاجة حقيقية (جهاز، عل",
+   "hash": "9b9ed471a6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2a839ef4e9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "118. اتكلم مع جوجل وانت رافع الكاميرا… وهتلاقي الخطوات بتتكت",
+   "anchor": "- Fit: على الموبايل، بالعربي، ومتاح عالميًا — يعني من مصر من غير حساب جديد ولا فلوس. وفرقه",
+   "hash": "75e3e5c17d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-acd824301f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "118. اتكلم مع جوجل وانت رافع الكاميرا… وهتلاقي الخطوات بتتكت",
+   "anchor": "- Evidence: مدونة جوجل الرسمية 10 ديسمبر 2026: Search Live بقى بيرد بردود بصرية على الشاشة",
+   "hash": "5850d4ba03",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-048fc7bf98",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "118. اتكلم مع جوجل وانت رافع الكاميرا… وهتلاقي الخطوات بتتكت",
+   "anchor": "- To verify before calling ready: الشكل ظاهر فعلًا في تطبيق جوجل بحساب مصري وبالعربي، والر",
+   "hash": "b62072c274",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6f1161171c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 40 (2026-12-12 02:10، سريع): تيك توك علني: abdallah.khraisat رجعت الصفحة من غير أرقا",
+   "hash": "08df4dabe3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
