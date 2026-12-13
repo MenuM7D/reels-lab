@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (405)
+## belongs to task 'brief', this task is 'package' (466)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -404,6 +404,67 @@ R-73c0c31774 ideas/idea-bank.md: - To verify before calling ready: نقرا تق
 R-ce9e9d6f20 ideas/idea-bank.md: - Rank: high. Added: 2026-12-10 (run 34).
 R-429276714f ideas/idea-bank.md: - Rank: medium-high. Added: 2026-12-10 (run 34).
 R-f1f852dd65 ideas/idea-bank.md: - Rank: high. Added: 2026-12-10 (run 35).
+R-fe7979f047 ideas/idea-bank.md: - To verify before calling ready: إن Gemini في Chrome شغال على حساب شخصي من مصر (صفحة التو
+R-3374d18aa9 ideas/idea-bank.md: - Rank: high. Added: 2026-12-10 (run 36).
+R-bfd2818b65 ideas/idea-bank.md: - Concept: نعرض الفيلم ونعلّق على اللي بيتحرك: مبنى، كاميرا، مادة، إضاءة — كله اتكتب كود، 
+R-397d44bc0e ideas/idea-bank.md: - Rank: medium-high. Added: 2026-12-10 (run 36).
+R-f9d97c5f2b ideas/idea-bank.md: - Concept: Claude Duet — وكيل شغل بيبدأ هو، مش بيستنى سؤال. بيبص على الإيميل والتقويم والش
+R-ddbf6aad77 ideas/idea-bank.md: - Fit: موضوع «الـAI بقى بيبدأ هو الشغل» بيخص أي حد بيشتغل بمكتب، وفيه تفصيلة بتخلي المشاهد
+R-998659ec51 ideas/idea-bank.md: - To verify before calling ready: هل مصر جوه الـ150 دولة، وهل عندنا اشتراك نجرّب عليه. لو 
+R-3bcb766ef7 ideas/idea-bank.md: - Rank: high. Added: 2026-12-11 (run 37).
+R-4639551519 ideas/idea-bank.md: - Concept: تجربة على الشاشة: نعمل skill جوه Gemini في Chrome بالمحادثة (بنقول عايزين إيه و
+R-43ec50b7e7 ideas/idea-bank.md: - Fit: Chrome على كل جهاز في مصر، و«skills» بقت حاجة الجمهور العادي يقدر يلمسها مش كلام مط
+R-66652c9ec4 ideas/idea-bank.md: - Evidence: تحديثات جوجل الرسمية 10 ديسمبر 2026: ملفات مرجعية للـskill، بناء بالمحادثة، تط
+R-29b67ac5b3 ideas/idea-bank.md: - Added: 2026-12-11 (مسح 00:00).
+R-602706e4f0 ideas/idea-bank.md: - Concept: تجربة/فحص: نفتح Playground ونجرب نعمل لعبة صغيرة بالكلام، ونقول بصراحة إذا كانت
+R-18f84cf41a ideas/idea-bank.md: - Fit: أمان بسيط للناس اللي بتسيب AI يشتغل على جهازها. محتاج شرح بسيط عشان الجمهور العام م
+R-ae9cd8cd68 ideas/idea-bank.md: - Evidence: ملاحظات إصدار Claude Code 2.1.341: الـsandbox بيخفي اللوجينات المحفوظة + gatew
+R-4e96fe7ef2 ideas/idea-bank.md: - Concept: تجربة: MCP server محلي (MIT) بيمسك الـPII والأسرار ويخفيها قبل ما Claude Code ي
+R-0d39075525 ideas/idea-bank.md: - Fit: نتيجة مرئية في دقيقة، وسؤال في دماغ أي حد بيستخدم AI في شغله.
+R-596a642aa2 ideas/idea-bank.md: - Fit: بطالة ووظايف أولى أولوية عند الشباب في مصر، والنتيجة ملموسة.
+R-1228f166f5 ideas/idea-bank.md: - Concept: تجربة على الشاشة: ننزّل ملف SVG من مستودع Qwen-SVG، نفتحه في المتصفح فيشتغل فيد
+R-7c94e99ba5 ideas/idea-bank.md: - Fit: «فيديو جوه ملف نص» تتفهم من أول ثانية، وبتفتح باب مش اتفتح قبل كده: الشغل بقى قابل 
+R-7b3c05190e ideas/idea-bank.md: - Evidence: Qwen (علي بابا) أعلنت 11 ديسمبر 2026 عن Qwen-SVG: صور وفيديو ونص وصوت كله كود 
+R-d6b957643f ideas/idea-bank.md: - Rank: high. Added: 2026-12-11 (run 38).
+R-f6811115c6 ideas/idea-bank.md: - Concept: تجربة: نفتح Gemini، نحوّل من «دردشة» لـ«مهمة»، ونديها شغل حقيقي — ملخص صباحي من
+R-9344e599e5 ideas/idea-bank.md: - Rank: high. Added: 2026-12-11 (run 39).
+R-bf47dd54ff ideas/idea-bank.md: - Concept: تجربة: نسأل شات جي بي تي سؤال فيه تفصيلة سهلة النسيان (مقارنة عرضين من غير وقت 
+R-fe561fd9d4 ideas/idea-bank.md: - Fit: كل الناس بتاخد ردود الـAI زي ما هي؛ فكرة «في حاجة بتراقب الـAI» تتفهم في ثانية، وال
+R-7d7c131a22 ideas/idea-bank.md: - Evidence: UKTN 11 ديسمبر 2026: RAIDS AI نزّلت إضافة بيتا لـChrome وEdge بتشتغل جوه ChatG
+R-83851054c9 ideas/idea-bank.md: - Concept: تجربة: نبعت له فويس نوت فيه اتنين بيتكلموا أو فيديو ٣٠ ثانية ونشوف بيرصد حاجة م
+R-4d6794413a ideas/idea-bank.md: - Fit: حاجتين جديدتين على مستخدم عادي: الشات بقى يسمع ويشوف مش بس يقرأ، وبقى يشتغل لوحده س
+R-4c0dbd2a06 ideas/idea-bank.md: - Evidence: صفحة OpenAI الرسمية 11 ديسمبر 2026: GPT-6.3 Astra بيبدأ ينزل في ChatGPT وCodex
+R-9676d647d1 ideas/idea-bank.md: - Rank: high. Added: 2026-12-12 (run 40).
+R-5658527f75 ideas/idea-bank.md: - Concept: تجربة: نفتح Search Live في تطبيق جوجل، نشغّل الكاميرا على حاجة حقيقية (جهاز، عل
+R-acd824301f ideas/idea-bank.md: - Evidence: مدونة جوجل الرسمية 10 ديسمبر 2026: Search Live بقى بيرد بردود بصرية على الشاشة
+R-02f451355d ideas/idea-bank.md: - Evidence: بحث Meta Superintelligence Labs، 11 ديسمبر 2026: PSIVal، 37 سيناريو، حياة محاك
+R-64bd368d93 ideas/idea-bank.md: - Rank: high. Added: 2026-12-12 (run 41).
+R-77f5766d81 ideas/idea-bank.md: - Concept: تجربة: نرفع كليبس في YouTube Create، ونكلم المحرر: «رتّب المقاطع»، «حطّ عنوان»،
+R-d131740899 ideas/idea-bank.md: - Fit: كل واحد بيرفع شورتس بقى مونتير بالغلط؛ لو الكلام يشتغل، ده يوفر ساعة لكل فيديو. وال
+R-f2fa30de9d ideas/idea-bank.md: - Evidence: Social Media Today، 10 ديسمبر 2026: يوتيوب بدأ اختبار حي للتعديل بالمحادثة — E
+R-1136932d67 ideas/idea-bank.md: - Rank: medium (NOT READY لحد ما التوفّر يتأكد). Added: 2026-12-12 (run 41).
+R-2018e4920c ideas/idea-bank.md: - Fit: «شاشتك بقت تتسأل» تتفهم من أول ثانية، والسؤال اللي بيتبعه: ده ببلاش ولا محتاج اشترا
+R-0b10b4c9a7 ideas/idea-bank.md: - Evidence: Grok release notes، 11 ديسمبر 2026: Grok Bot 1.11.1 — Point and Chat بيفتح من 
+R-b1c8dceaab ideas/idea-bank.md: - Rank: medium (NOT READY: منصة واحدة ومدفوع). Added: 2026-12-12 (run 41).
+R-40a347fce3 ideas/idea-bank.md: - Concept: تجربة على الشاشة على الدومين الرسمي: نفتح الموقع، ندمج ورقتين PDF حكوميتين، ونض
+R-efad9971ea ideas/idea-bank.md: - المواقع المشابهة اللي مش تابعة (تتكتب على الشاشة في التحذير): jellykit.online، jellykit.
+R-754959819b ideas/idea-bank.md: - Rank: high. Added: 2026-12-12 (طلب من صاحب المشروع).
+R-689239eaab ideas/idea-bank.md: - المصادر: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-
+R-91788669d5 ideas/idea-bank.md: - الفكرة: صوّر صورة عادية بنفسك، صغّرها واضغطها وبعدين كبّرها في RePixel بطريقتين: General
+R-db66217bf7 ideas/idea-bank.md: - المصادر: https://github.com/juansebsol/re-pixel ؛ https://github.com/juansebsol/re-pixel
+R-e305cb94f4 ideas/idea-bank.md: - المصادر: https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/ (12 ديسمبر 20
+R-9370801d47 ideas/idea-bank.md: - Added: 2026-12-13.
+R-b1552c8e9c ideas/idea-bank.md: - التحقق: Artificial Analysis نزّلت قراءة إن Astra بقى رقم ٢ في مؤشرها بفرق نقطة عن Fable 
+R-32f29758d9 ideas/idea-bank.md: - المصادر: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligenc
+R-48146d4029 ideas/idea-bank.md: - المصادر: https://github.com/Melvynx/video-agent-skills ؛ https://github.com/blotato/cont
+R-ab7e38ede5 ideas/idea-bank.md: - التحقق: XDA عملت التجربة على Inkling 2 Mini وQwen 4 وGemma 4 (لعبة شطرنج أندرويد): Qwen4
+R-dfa16675c7 ideas/idea-bank.md: - المصادر: https://www.xda-developers.com/i-asked-inkling-2-mini-qwen-4-and-gemma-4-to-bui
+R-70a794c563 ideas/idea-bank.md: - الفكرة: نضيف إضافة السفر من Customize، وبعدها نكتب `@travel planning` ونطلب رحلة من القا
+R-099138e1a4 ideas/idea-bank.md: - التحقق: جوجل أعلنت 10 ديسمبر ٣ إضافات (Productivity وTravel planning & booking وBusiness
+R-05f022c7c0 ideas/idea-bank.md: - المصادر: https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with
+R-f6dbd45388 ideas/idea-bank.md: - المصادر: https://theindependentai.com/news/2026-12-12 (12 ديسمبر 2026)؛ https://www.ai-i
+R-4bb2576298 ideas/idea-bank.md: - الفكرة: نبدأ بالرقم: بعد ما الفرق شغّلت وكلاء برمجة، سطور الكود زادت 2450% والإصدارات زا
+R-a33640e052 ideas/idea-bank.md: - المصادر: https://aibreakingwire.com/news/sonar-argues-dim-software-factories-can-tame-co
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة

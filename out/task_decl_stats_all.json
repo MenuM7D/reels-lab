@@ -1,11 +1,11 @@
 {
- "when": "2026-12-13 08:24:51",
+ "when": "2026-12-13 20:30:40",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "5ddf85f7528c",
+ "index_sha": "4319ab173e0a",
  "relevant": 83,
- "always_on": 1427,
+ "always_on": 1428,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 14,
@@ -14,6 +14,6 @@
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "2457cbd37e3b",
- "declaration": "إعادة إعلان وحدة إحصاءات الفيديو بعد تحديث فهرس القواعد (13 ديسمبر 08:10)"
+ "relevant_set": "910e0a696c9b",
+ "declaration": "تحديث قاعدة الأصالة في الشورتس (مسح ترندات 13 ديسمبر)"
 }

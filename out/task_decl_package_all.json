@@ -1,19 +1,19 @@
 {
- "when": "2026-12-10 08:23:30",
+ "when": "2026-12-13 20:30:39",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "af33b70e3d57",
+ "index_sha": "4319ab173e0a",
  "relevant": 257,
- "always_on": 1367,
+ "always_on": 1428,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'package'": 405,
+  "belongs to task 'brief', this task is 'package'": 466,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "190f4b67511f",
- "declaration": "مهمة حزمة (package): تجهيز حزمة نشر في queue/ بالغلافين وتسمية AI، والمجموعات التانية مش محتاجة هنا"
+ "relevant_set": "73f545184cd8",
+ "declaration": "تحديث قاعدة الأصالة في الشورتس (مسح ترندات 13 ديسمبر)"
 }

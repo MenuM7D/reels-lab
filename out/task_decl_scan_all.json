@@ -1,11 +1,11 @@
 {
- "when": "2026-12-13 08:24:41",
+ "when": "2026-12-13 20:30:39",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "5ddf85f7528c",
+ "index_sha": "4319ab173e0a",
  "relevant": 61,
- "always_on": 1427,
+ "always_on": 1428,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 14,
@@ -14,6 +14,6 @@
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "a60aaa199676",
- "declaration": "مسح ترندات 13 ديسمبر 08:10 (run 44): تلات أفكار جديدة (129-131) وسجل مسح وقنوات مرجعية"
+ "relevant_set": "e44df5780e06",
+ "declaration": "تحديث قاعدة الأصالة في الشورتس (مسح ترندات 13 ديسمبر)"
 }

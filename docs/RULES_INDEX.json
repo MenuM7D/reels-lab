@@ -9757,12 +9757,13 @@
    "kind": "rule",
    "file": "docs/platform-algorithms.md",
    "heading": "الخوارزميات: إيه اللي بيفرق فعلاً في كل منصة",
-   "anchor": "> آخر تحديث: 30 نوفمبر 2026. الأرقام والتصريحات من مصادر المنصات نفسها أو من دراسات عينات ",
-   "hash": "44996cacdb",
+   "anchor": "> آخر تحديث: 9 ديسمبر 2026. الأرقام والتصريحات من مصادر المنصات نفسها أو من دراسات عينات ك",
+   "hash": "ee48074b59",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -9996,11 +9997,12 @@
    "file": "docs/platform-algorithms.md",
    "heading": "يوتيوب Shorts",
    "anchor": "- المصادر: <https://support.google.com/youtube/answer/11914225> — <https://support.google.",
-   "hash": "aef6ffc7cc",
+   "hash": "5ea3a5a6b7",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -39767,6 +39769,20 @@
    "heading": "سجل المسحات (Run log)",
    "anchor": "- Run 44 (2026-12-13 08:10، سريع): TikTok علني. abdallah.khraisat: 91.9K متابع و709.5K لاي",
    "hash": "a25a4d5201",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-89f193e949",
+   "kind": "rule",
+   "file": "docs/platform-algorithms.md",
+   "heading": "يوتيوب Shorts",
+   "anchor": "- **الأصالة (تحديث نظام الترشيح، 1 أكتوبر 2026):** يوتيوب عدّل نظام ترشيح الشورتس إنه يقدّ",
+   "hash": "a07c794520",
    "coverage": {
     "kind": "triage",
     "candidates": [],
