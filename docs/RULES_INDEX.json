@@ -39633,6 +39633,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-70a794c563",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "129. USE BY 2026-12-20: جيميناي بقى له إضافات تنادي عليها بـ",
+   "anchor": "- الفكرة: نضيف إضافة السفر من Customize، وبعدها نكتب `@travel planning` ونطلب رحلة من القا",
+   "hash": "c9b767592f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-099138e1a4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "129. USE BY 2026-12-20: جيميناي بقى له إضافات تنادي عليها بـ",
+   "anchor": "- التحقق: جوجل أعلنت 10 ديسمبر ٣ إضافات (Productivity وTravel planning & booking وBusiness",
+   "hash": "c261c977de",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-05f022c7c0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "129. USE BY 2026-12-20: جيميناي بقى له إضافات تنادي عليها بـ",
+   "anchor": "- المصادر: https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with",
+   "hash": "add11c5350",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6b2faed9db",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "130. أبلّع فيديو لـChatGPT وأسأله عن الصوت اللي جواه — مين ا",
+   "anchor": "- الفكرة: نرفع كليب قصير فيه كلام بالمصري (فيديو عادي من موبايلنا)، ونسأل عن اللي اتقال وع",
+   "hash": "29d56db792",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9265897299",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "130. أبلّع فيديو لـChatGPT وأسأله عن الصوت اللي جواه — مين ا",
+   "anchor": "- التحقق: OpenAI أطلقت GPT-6.3 Astra بفهم صوت وفيديو مدمج (11 ديسمبر)، والاستخدام بيزيد ٣ ",
+   "hash": "4201459a1b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f6dbd45388",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "130. أبلّع فيديو لـChatGPT وأسأله عن الصوت اللي جواه — مين ا",
+   "anchor": "- المصادر: https://theindependentai.com/news/2026-12-12 (12 ديسمبر 2026)؛ https://www.ai-i",
+   "hash": "f50811d8a3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4bb2576298",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "131. ليه الـAI بيخلي الشغل يزيد مش يقل؟ رقم من دراسة: كود +2",
+   "anchor": "- الفكرة: نبدأ بالرقم: بعد ما الفرق شغّلت وكلاء برمجة، سطور الكود زادت 2450% والإصدارات زا",
+   "hash": "56846f62a5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e57cf68471",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "131. ليه الـAI بيخلي الشغل يزيد مش يقل؟ رقم من دراسة: كود +2",
+   "anchor": "- التحقق: دراسة NBER اتذكرت في مقال مدفوع من Sonar على MIT Technology Review (11 ديسمبر)، ",
+   "hash": "4db53efab3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a33640e052",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "131. ليه الـAI بيخلي الشغل يزيد مش يقل؟ رقم من دراسة: كود +2",
+   "anchor": "- المصادر: https://aibreakingwire.com/news/sonar-argues-dim-software-factories-can-tame-co",
+   "hash": "aa19d73aa1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-90ad6d39de",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 44 (2026-12-13 08:10، سريع): TikTok علني. abdallah.khraisat: 91.9K متابع و709.5K لاي",
+   "hash": "a25a4d5201",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

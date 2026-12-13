@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2566 rows: gate 3, quiz 7, triage 2556; prose_allow 144
+2576 rows: gate 3, quiz 7, triage 2566; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3223,3 +3223,13 @@
 | R-ab7e38ede5 | 128. تلات موديلات، نفس الطلب، واحد بس اللي طلع شغال — نعيد ا | - التحقق: XDA عملت التجربة على Inkling 2 Mini وQwen 4 وGemma 4 (لعبة شطرنج أندرويد): Qwen4 | triage () |
 | R-dfa16675c7 | 128. تلات موديلات، نفس الطلب، واحد بس اللي طلع شغال — نعيد ا | - المصادر: https://www.xda-developers.com/i-asked-inkling-2-mini-qwen-4-and-gemma-4-to-bui | triage () |
 | R-6458a9f589 | سجل المسحات (Run log) | - Run 43 (2026-12-13 02:10، سريع): TikTok علني. abdallah.khraisat: 91.9K متابع و708.9K لاي | triage () |
+| R-70a794c563 | 129. USE BY 2026-12-20: جيميناي بقى له إضافات تنادي عليها بـ | - الفكرة: نضيف إضافة السفر من Customize، وبعدها نكتب `@travel planning` ونطلب رحلة من القا | triage () |
+| R-099138e1a4 | 129. USE BY 2026-12-20: جيميناي بقى له إضافات تنادي عليها بـ | - التحقق: جوجل أعلنت 10 ديسمبر ٣ إضافات (Productivity وTravel planning & booking وBusiness | triage () |
+| R-05f022c7c0 | 129. USE BY 2026-12-20: جيميناي بقى له إضافات تنادي عليها بـ | - المصادر: https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with | triage () |
+| R-6b2faed9db | 130. أبلّع فيديو لـChatGPT وأسأله عن الصوت اللي جواه — مين ا | - الفكرة: نرفع كليب قصير فيه كلام بالمصري (فيديو عادي من موبايلنا)، ونسأل عن اللي اتقال وع | triage () |
+| R-9265897299 | 130. أبلّع فيديو لـChatGPT وأسأله عن الصوت اللي جواه — مين ا | - التحقق: OpenAI أطلقت GPT-6.3 Astra بفهم صوت وفيديو مدمج (11 ديسمبر)، والاستخدام بيزيد ٣  | triage () |
+| R-f6dbd45388 | 130. أبلّع فيديو لـChatGPT وأسأله عن الصوت اللي جواه — مين ا | - المصادر: https://theindependentai.com/news/2026-12-12 (12 ديسمبر 2026)؛ https://www.ai-i | triage () |
+| R-4bb2576298 | 131. ليه الـAI بيخلي الشغل يزيد مش يقل؟ رقم من دراسة: كود +2 | - الفكرة: نبدأ بالرقم: بعد ما الفرق شغّلت وكلاء برمجة، سطور الكود زادت 2450% والإصدارات زا | triage () |
+| R-e57cf68471 | 131. ليه الـAI بيخلي الشغل يزيد مش يقل؟ رقم من دراسة: كود +2 | - التحقق: دراسة NBER اتذكرت في مقال مدفوع من Sonar على MIT Technology Review (11 ديسمبر)،  | triage () |
+| R-a33640e052 | 131. ليه الـAI بيخلي الشغل يزيد مش يقل؟ رقم من دراسة: كود +2 | - المصادر: https://aibreakingwire.com/news/sonar-argues-dim-software-factories-can-tame-co | triage () |
+| R-90ad6d39de | سجل المسحات (Run log) | - Run 44 (2026-12-13 08:10، سريع): TikTok علني. abdallah.khraisat: 91.9K متابع و709.5K لاي | triage () |
