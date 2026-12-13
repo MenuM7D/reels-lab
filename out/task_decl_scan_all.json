@@ -1,19 +1,19 @@
 {
- "when": "2026-12-12 20:23:56",
+ "when": "2026-12-13 02:24:47",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "7a7b8dd48e3a",
+ "index_sha": "652dd2096ef4",
  "relevant": 61,
- "always_on": 1416,
+ "always_on": 1423,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'scan'": 453,
+  "belongs to task 'brief', this task is 'scan'": 460,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "dade500508b7",
- "declaration": "مراجعة إعلانات المسح والوحدات القديمة بعد تحديث فهرس البنك، من غير تعديل الحزم المنشورة"
+ "relevant_set": "b9e8bd02cc9c",
+ "declaration": "مسح ترندات 13 ديسمبر 02:10 (run 43): أربع أفكار جديدة في البنك (125-128) وسجل مسح وقنوات مرجعية"
 }

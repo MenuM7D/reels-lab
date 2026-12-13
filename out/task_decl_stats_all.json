@@ -1,19 +1,19 @@
 {
- "when": "2026-12-12 20:23:56",
+ "when": "2026-12-13 02:24:55",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "7a7b8dd48e3a",
+ "index_sha": "652dd2096ef4",
  "relevant": 83,
- "always_on": 1416,
+ "always_on": 1423,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'stats'": 453,
+  "belongs to task 'brief', this task is 'stats'": 460,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "c480518ab03d",
- "declaration": "مراجعة إعلانات المسح والوحدات القديمة بعد تحديث فهرس البنك، من غير تعديل الحزم المنشورة"
+ "relevant_set": "905ac9e6d839",
+ "declaration": "إعادة إعلان وحدة إحصاءات الفيديو بعد تصحيح فهرس القواعد"
 }

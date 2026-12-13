@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2552 rows: gate 3, quiz 7, triage 2542; prose_allow 144
+2566 rows: gate 3, quiz 7, triage 2556; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3209,3 +3209,17 @@
 | R-c1d6c3b001 | 124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل | - التحقق: RePixel مفتوح المصدر وبيشتغل محلي من غير حساب أو اشتراك بعد تنزيل الموديل. Fine  | triage () |
 | R-db66217bf7 | 124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل | - المصادر: https://github.com/juansebsol/re-pixel ؛ https://github.com/juansebsol/re-pixel | triage () |
 | R-75e1f55843 | سجل المسحات (Run log) | - Run 42 (2026-12-12 20:10، سريع): TikTok علني. abdallah.khraisat: اللقطة العامة أظهرت 91. | triage () |
+| R-5de170a0a4 | 125. USE BY 2026-12-19: جيميناي لايف بقى تكلّمه وتكتبله في ن | - الفكرة: نفتح Gemini Live، نكلمه بالمصري، وبعدين نكتب سؤال تاني وهو لسه بيرد، ونقاطعه بصو | triage () |
+| R-383a7cdaa2 | 125. USE BY 2026-12-19: جيميناي لايف بقى تكلّمه وتكتبله في ن | - التحقق: جوجل أعادت تصميم Gemini Live وبدأت تطرحه على Android وiOS في 12 ديسمبر 2026 (الم | triage () |
+| R-e305cb94f4 | 125. USE BY 2026-12-19: جيميناي لايف بقى تكلّمه وتكتبله في ن | - المصادر: https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/ (12 ديسمبر 20 | triage () |
+| R-9370801d47 | 125. USE BY 2026-12-19: جيميناي لايف بقى تكلّمه وتكتبله في ن | - Added: 2026-12-13. | triage () |
+| R-98da0c250f | 126. USE BY 2026-12-18: أقوى موديل في السوق — نختبره بحقيقة  | - الفكرة: نسأل GPT-6.3 Astra تلات حقائق نقدر نتأكد منها في ثانية (تاريخ، سعر، اسم)، ونورّي | triage () |
+| R-b1552c8e9c | 126. USE BY 2026-12-18: أقوى موديل في السوق — نختبره بحقيقة  | - التحقق: Artificial Analysis نزّلت قراءة إن Astra بقى رقم ٢ في مؤشرها بفرق نقطة عن Fable  | triage () |
+| R-32f29758d9 | 126. USE BY 2026-12-18: أقوى موديل في السوق — نختبره بحقيقة  | - المصادر: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligenc | triage () |
+| R-a62f313fd1 | 127. نفس الكليب في أداتين مجانيتين لتقطيع الشورتس بالـClaude | - الفكرة: نسجّل تيك واحد خام بالمصري، ونديه لـVideo Agent Skills وContentSkills، ونعدّ على | triage () |
+| R-9e08e51410 | 127. نفس الكليب في أداتين مجانيتين لتقطيع الشورتس بالـClaude | - التحقق: الاتنين مجانيين ومفتوحين على GitHub (Melvynx/video-agent-skills وblotato/content | triage () |
+| R-48146d4029 | 127. نفس الكليب في أداتين مجانيتين لتقطيع الشورتس بالـClaude | - المصادر: https://github.com/Melvynx/video-agent-skills ؛ https://github.com/blotato/cont | triage () |
+| R-d0c5c540a2 | 128. تلات موديلات، نفس الطلب، واحد بس اللي طلع شغال — نعيد ا | - الفكرة: نفس البرومبت (لعبة أو صفحة صغيرة) على تلات موديلات مجانية من المتصفح، وبعدين نفت | triage () |
+| R-ab7e38ede5 | 128. تلات موديلات، نفس الطلب، واحد بس اللي طلع شغال — نعيد ا | - التحقق: XDA عملت التجربة على Inkling 2 Mini وQwen 4 وGemma 4 (لعبة شطرنج أندرويد): Qwen4 | triage () |
+| R-dfa16675c7 | 128. تلات موديلات، نفس الطلب، واحد بس اللي طلع شغال — نعيد ا | - المصادر: https://www.xda-developers.com/i-asked-inkling-2-mini-qwen-4-and-gemma-4-to-bui | triage () |
+| R-6458a9f589 | سجل المسحات (Run log) | - Run 43 (2026-12-13 02:10، سريع): TikTok علني. abdallah.khraisat: 91.9K متابع و708.9K لاي | triage () |

@@ -1,19 +1,19 @@
 {
- "when": "2026-12-12 20:23:56",
+ "when": "2026-12-13 02:24:54",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "7a7b8dd48e3a",
+ "index_sha": "652dd2096ef4",
  "relevant": 35,
- "always_on": 1416,
+ "always_on": 1423,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'post_publish'": 453,
+  "belongs to task 'brief', this task is 'post_publish'": 460,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "ca06127f0aa8",
- "declaration": "مراجعة إعلانات المسح والوحدات القديمة بعد تحديث فهرس البنك، من غير تعديل الحزم المنشورة"
+ "relevant_set": "121a198966d8",
+ "declaration": "تسجيل وحدات منشورة بعد تصحيح فهرس القواعد (مسح 13 ديسمبر)"
 }

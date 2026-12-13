@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (453)
+## belongs to task 'brief', this task is 'scan' (460)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -452,6 +452,13 @@ R-754959819b ideas/idea-bank.md: - Rank: high. Added: 2026-12-12 (طلب من ص
 R-689239eaab ideas/idea-bank.md: - المصادر: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-
 R-91788669d5 ideas/idea-bank.md: - الفكرة: صوّر صورة عادية بنفسك، صغّرها واضغطها وبعدين كبّرها في RePixel بطريقتين: General
 R-db66217bf7 ideas/idea-bank.md: - المصادر: https://github.com/juansebsol/re-pixel ؛ https://github.com/juansebsol/re-pixel
+R-e305cb94f4 ideas/idea-bank.md: - المصادر: https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/ (12 ديسمبر 20
+R-9370801d47 ideas/idea-bank.md: - Added: 2026-12-13.
+R-b1552c8e9c ideas/idea-bank.md: - التحقق: Artificial Analysis نزّلت قراءة إن Astra بقى رقم ٢ في مؤشرها بفرق نقطة عن Fable 
+R-32f29758d9 ideas/idea-bank.md: - المصادر: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligenc
+R-48146d4029 ideas/idea-bank.md: - المصادر: https://github.com/Melvynx/video-agent-skills ؛ https://github.com/blotato/cont
+R-ab7e38ede5 ideas/idea-bank.md: - التحقق: XDA عملت التجربة على Inkling 2 Mini وQwen 4 وGemma 4 (لعبة شطرنج أندرويد): Qwen4
+R-dfa16675c7 ideas/idea-bank.md: - المصادر: https://www.xda-developers.com/i-asked-inkling-2-mini-qwen-4-and-gemma-4-to-bui
 ## belongs to task 'package', this task is 'scan' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
