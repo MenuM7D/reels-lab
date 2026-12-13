@@ -262,6 +262,14 @@ def unit_task(unit, stage):
 
 
 def declare_unit(unit, stage):
+    # a unit is a repo-relative path to a real file. A bare slug ('ai-day1') or a wrong path used to write
+    # out/rules_used_<slug>.json with unit_type 'missing' and exit 0, so the units gate failed later with no
+    # hint where the bad declaration came from. Refuse it here instead of writing it.
+    ut = unit_type(unit)
+    if ut in ('missing', 'unknown'):
+        print(f"REFUSED: {unit} is not a unit file (unit_type={ut}). Pass the repo-relative path, "
+              f"e.g. published/<slug>.md, queue/<slug>.md, trends/<date>.md, docs/video-stats.md")
+        sys.exit(2)
     task = unit_task(unit, stage); C = compute(task, None, None); slug = Path(unit).stem; out = ROOT / 'out'; out.mkdir(exist_ok=True)
     nm = {k: len(v) for k, v in C['notrel'].items()}
     (out / f'rules_used_{slug}.json').write_text(json.dumps({'when': time.strftime('%Y-%m-%d %H:%M:%S'), 'unit': unit, 'unit_type_measured': unit_type(unit), 'task': task, 'stage': stage,

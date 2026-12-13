@@ -12,6 +12,7 @@
   DEAD-PATHS       أي مسار ملف مكتوب بين backticks في أي md لازم يكون موجود.
   RULES-INDEX      tools/rules_index_check.py --strict يعدّي (مفيش UNREGISTERED/STALE/DANGLING).
   UNITS            (بـ--units) preflight على كل وحدة شغل، وكلها لازم تخرج 0.
+  UNIT-ORPHAN      (بـ--units) مفيش out/rules_used_*.json لوحدة مش موجودة.
 
 وبيطبع قسم تقرير (مش بوابة): عمر آخر مسح ترند، والحالات المسجلة كـ«نزل من غير تسجيل كامل».
 """
@@ -196,6 +197,12 @@ def check_units():
         if p.returncode != 0:
             bad = [l for l in p.stdout.split('\n') if l.strip().startswith('[FAIL]')]
             fail('UNITS', f'{u}: {len(bad)} بوابة فاشلة — ' + '، '.join(b.split(']')[1].split()[0] for b in bad[:6]))
+    # إعلان وحدة لمسار مش موجود بيفضل في out/ ومحدش بيشوفه (اسم الوحدة من غير مجلدها، أو README)
+    known = {Path(u).stem for u in units}
+    for f in sorted((ROOT / 'out').glob('rules_used_*.json')):
+        slug = f.stem[len('rules_used_'):]
+        if slug not in known:
+            fail('UNIT-ORPHAN', f'out/{f.name}: مفيش وحدة اسمها «{slug}» — إعلان لمسار غلط أو لوحدة اتشالت')
     NOTES.append(f'units: {len(units)} وحدة اتفحصت')
 
 
