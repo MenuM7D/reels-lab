@@ -1,19 +1,19 @@
 {
- "when": "2026-12-13 20:30:40",
+ "when": "2026-12-14 02:22:52",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "4319ab173e0a",
+ "index_sha": "e22b8ea268b6",
  "relevant": 35,
- "always_on": 1428,
+ "always_on": 1436,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'post_publish'": 466,
+  "belongs to task 'brief', this task is 'post_publish'": 473,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "0a531663abf9",
- "declaration": "تحديث قاعدة الأصالة في الشورتس (مسح ترندات 13 ديسمبر)"
+ "relevant_set": "d573fcc47279",
+ "declaration": "مسح ترندات 14 ديسمبر 02:10: أفكار جديدة للبنك"
 }

@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (466)
+## belongs to task 'brief', this task is 'scan' (473)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -465,6 +465,13 @@ R-05f022c7c0 ideas/idea-bank.md: - المصادر: https://workspaceupdates.goog
 R-f6dbd45388 ideas/idea-bank.md: - المصادر: https://theindependentai.com/news/2026-12-12 (12 ديسمبر 2026)؛ https://www.ai-i
 R-4bb2576298 ideas/idea-bank.md: - الفكرة: نبدأ بالرقم: بعد ما الفرق شغّلت وكلاء برمجة، سطور الكود زادت 2450% والإصدارات زا
 R-a33640e052 ideas/idea-bank.md: - المصادر: https://aibreakingwire.com/news/sonar-argues-dim-software-factories-can-tame-co
+R-1c6f1faac7 ideas/idea-bank.md: - المصادر: https://e-acc.ai/daily/2026-12-13 (13 ديسمبر 2026)؛ https://ai.zhiliao168.com/e
+R-685ce286be ideas/idea-bank.md: - التحقق: SecureBio نشرت 11 ديسمبر إن 15 من 33 موديل مفتوح صغير عدّوا baseline الخبراء في 
+R-b2b736abd3 ideas/idea-bank.md: - المصادر: https://securebio.org/blog/open-weight-bio-capabilities/ (11 ديسمبر 2026)؛ http
+R-9e0836e679 ideas/idea-bank.md: - المصادر: https://agihunt.info/en/p/1a2376ec434664ab615096a86d1 (13 ديسمبر 2026).
+R-63c4de5440 ideas/idea-bank.md: - Added: 2026-12-14.
+R-49485e435c ideas/idea-bank.md: - التحقق: تقرير 13 ديسمبر عن NotebookBench بيقول جوجل أعلنت إن Gemini 4 قلّل هلوسة النوتبو
+R-5b8a22b424 ideas/idea-bank.md: - المصادر: https://shattered.io/gemini-4-gemini-notebook-93-percent-fewer-hallucinations-n
 ## belongs to task 'package', this task is 'scan' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

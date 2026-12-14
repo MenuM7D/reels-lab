@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2577 rows: gate 3, quiz 7, triage 2567; prose_allow 144
+2592 rows: gate 3, quiz 7, triage 2582; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3239,3 +3239,23 @@
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
 | R-89f193e949 | يوتيوب Shorts | - **الأصالة (تحديث نظام الترشيح، 1 أكتوبر 2026):** يوتيوب عدّل نظام ترشيح الشورتس إنه يقدّ | triage () |
+
+## ideas/idea-bank.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-6aa5af8ff6 | 132. USE BY 2026-12-17: وكيل بيقعد على التليفون بدالك — نجرّ | - الفكرة: الخبر إن وكيل JD الصيني (JoyAI) قعد على التليفون مع 13 ستوديو تصوير وطلع مقارنة  | triage () |
+| R-97132d58b3 | 132. USE BY 2026-12-17: وكيل بيقعد على التليفون بدالك — نجرّ | - التحقق: QbitAI جرّبت JoyAI في بيتا عامة، ووكيلها اتصل بـ13 ستوديو برقم تليفون مستقل وطلع | triage () |
+| R-1c6f1faac7 | 132. USE BY 2026-12-17: وكيل بيقعد على التليفون بدالك — نجرّ | - المصادر: https://e-acc.ai/daily/2026-12-13 (13 ديسمبر 2026)؛ https://ai.zhiliao168.com/e | triage () |
+| R-f0e9bda812 | 133. USE BY 2026-12-18: موديل مجاني صغير عدّى دكاترة الفيروس | - الفكرة: الرقم اللي في الخبر: 15 من 33 موديل مفتوح عدّوا خط خبراء PhD في اختبارين معرفة ب | triage () |
+| R-685ce286be | 133. USE BY 2026-12-18: موديل مجاني صغير عدّى دكاترة الفيروس | - التحقق: SecureBio نشرت 11 ديسمبر إن 15 من 33 موديل مفتوح صغير عدّوا baseline الخبراء في  | triage () |
+| R-b2b736abd3 | 133. USE BY 2026-12-18: موديل مجاني صغير عدّى دكاترة الفيروس | - المصادر: https://securebio.org/blog/open-weight-bio-capabilities/ (11 ديسمبر 2026)؛ http | triage () |
+| R-d1b2791c22 | 134. USE BY 2026-12-31: بيبني لك فيديو شرح كامل من موضوع — م | - الفكرة: بركبلكسوري بيسيبك تحط موضوع، وهو بيدوّر ويكتب سكريبت بمصادره ويعمل فيلم متكلّم ب | triage () |
+| R-2e05f9358b | 134. USE BY 2026-12-31: بيبني لك فيديو شرح كامل من موضوع — م | - التحقق: AGI Hunt نقلت 13 ديسمبر إن Perplexity نزّلت skill اسمها Explainer Video لكل مستخ | triage () |
+| R-9e0836e679 | 134. USE BY 2026-12-31: بيبني لك فيديو شرح كامل من موضوع — م | - المصادر: https://agihunt.info/en/p/1a2376ec434664ab615096a86d1 (13 ديسمبر 2026). | triage () |
+| R-63c4de5440 | 134. USE BY 2026-12-31: بيبني لك فيديو شرح كامل من موضوع — م | - Added: 2026-12-14. | triage () |
+| R-6c5e7ca1eb | 135. USE BY 2026-12-20: جوجل بتقول هلوسة النوتبوك قلت 93% —  | - الفكرة: نجيب مستند عربي (ورقة أو تقرير) ونحط جواه رقم صح ورقم غلط، ونسأل NotebookLM أسئل | triage () |
+| R-49485e435c | 135. USE BY 2026-12-20: جوجل بتقول هلوسة النوتبوك قلت 93% —  | - التحقق: تقرير 13 ديسمبر عن NotebookBench بيقول جوجل أعلنت إن Gemini 4 قلّل هلوسة النوتبو | triage () |
+| R-5b8a22b424 | 135. USE BY 2026-12-20: جوجل بتقول هلوسة النوتبوك قلت 93% —  | - المصادر: https://shattered.io/gemini-4-gemini-notebook-93-percent-fewer-hallucinations-n | triage () |
+| R-6106593143 | سجل المسحات (Run log) | - Run 46 (2026-12-14 02:10، سريع): TikTok علني: abdallah.khraisat 91.1K متابع و704.1K لايك | triage () |
+| R-6de1bccc07 | سجل المسحات (Run log) | - Run 45 (2026-12-13 20:10، سريع): TikTok علني: abdallah.khraisat 91.1K متابع و704.1K لايك | triage () |

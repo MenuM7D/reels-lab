@@ -262,6 +262,30 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - Evidence: dev.to post Dec 3 2026 by Haider Farooq: free Claude Code skill, 7 scenes from one prompt, renders about 30 s on a laptop, local Kokoro voice, whisper.cpp word timing; the author says the skill is MIT licensed with parts vendored from the MIT project "animate" (cth9191). Source: https://dev.to/haiderfarooq3/paper-reel-a-free-claude-code-skill-that-draws-cut-paper-explainer-reels-from-one-prompt-2nco . Repo (named in the post, not yet opened by me): https://github.com/haiderfarooq3/paper-reel . TO VERIFY: repo exists and its LICENSE file says MIT; Mac-first setup, Windows via Git Bash; the voice model is English (Arabic voice unverified), so check Arabic before use. Rank: medium.
 - Added: 2026-12-04.
 
+### 132. USE BY 2026-12-17: وكيل بيقعد على التليفون بدالك — نجرّب نفس الشغل من مصر ببلاش
+- الفكرة: الخبر إن وكيل JD الصيني (JoyAI) قعد على التليفون مع 13 ستوديو تصوير وطلع مقارنة بـ16 بُعد لحد ما وصّل الاختيارات لأقل من خمسة. إحنا مش عندنا JoyAI في مصر، فالتجربة تبقى: نطلب من Gemini (المهام، مجاني في مصر) نفس الشغل — يجمع ستوديوهات تصوير في القاهرة من نتايج البحث، يبني جدول 16 بُعد، ويقلّلهم لـ5 — وبعدين نفتح صفحة كل ستوديو ونتأكد من كل خانة. الزاوية: الوكيل بيكلم، إحنا بنتأكد.
+- التحقق: QbitAI جرّبت JoyAI في بيتا عامة، ووكيلها اتصل بـ13 ستوديو برقم تليفون مستقل وطلع جدول مقارنة 16 بُعد (13 ديسمبر 2026). JoyAI بيتصل بخدمات JD وWeChat وFeishu وDidi — صيني، مش لمصر. المسار المصري المجاني (Gemini Tasks) متسجل قبل كده في فكرة 114 (مدونة جوجل MENA، 3 ديسمبر).
+- المصادر: https://e-acc.ai/daily/2026-12-13 (13 ديسمبر 2026)؛ https://ai.zhiliao168.com/en/article/2026/12/jd-joyai-personal-agent-public-beta/ (13 ديسمبر 2026)؛ https://agihunt.info/en/p/1a26834038a3b22830f359a3016 (12 ديسمبر 2026).
+- Added: 2026-12-13.
+
+### 133. USE BY 2026-12-18: موديل مجاني صغير عدّى دكاترة الفيروسات — وواحد منهم على كارت بـ599 دولار
+- الفكرة: الرقم اللي في الخبر: 15 من 33 موديل مفتوح عدّوا خط خبراء PhD في اختبارين معرفة بيولوجية. الزاوية اللي تخص المشاهد: الأقوى مش بالضرورة الأغلى، وواحد منهم بيشتغل على كارت شاشة عادي. نعرض الأرقام على الشاشة ونعمل اختبار واحد حقيقي: سؤال معرفي من نفس نوع الأسئلة، نديه لموديل مجاني وندوّر على الإجابة المنشورة قبل ما نحكم. لو ملقيناش مسار مجاني يتشغّل من مصر، الفيديو يبقى «الأرقام معناها إيه» مش «جرّبناه».
+- التحقق: SecureBio نشرت 11 ديسمبر إن 15 من 33 موديل مفتوح صغير عدّوا baseline الخبراء في اختبارين؛ aifrontierpost (13 ديسمبر) بتقول إن واحد منهم بيشتغل على كارت بـ599 دولار — الرقم ده منقول عنهم ومش مقيس عندنا. تشغيل موديل محلي أو AI Studio من مصر لسه محتاج تشييك قبل التصوير.
+- المصادر: https://securebio.org/blog/open-weight-bio-capabilities/ (11 ديسمبر 2026)؛ https://aifrontierpost.com/articles/securebio-open-weight-models-outscore-phd-virologists/ (13 ديسمبر 2026)؛ https://ai.info/news/securebio-open-weight-models-virologist-benchmarks (12 ديسمبر 2026).
+- Added: 2026-12-13.
+
+### 134. USE BY 2026-12-31: بيبني لك فيديو شرح كامل من موضوع — مجانًا لحد آخر ديسمبر
+- الفكرة: بركبلكسوري بيسيبك تحط موضوع، وهو بيدوّر ويكتب سكريبت بمصادره ويعمل فيلم متكلّم بكابشن ومزيكا. التجربة: ندي له موضوع بالعربي عن حاجة بنشرحها أصلًا على القناة، ونقارن اللي طلع باللي بنعمله بإيدينا: السكريبت بيمسك اللهجة؟ الكابشن مظبوط على الصوت؟ والمصادر اللي حطها بتفتح ولا لأ. الزاوية: «أداة بتعمل الفيديو كله، إحنا هنحكم على الشغل مش على الإعلان».
+- التحقق: AGI Hunt نقلت 13 ديسمبر إن Perplexity نزّلت skill اسمها Explainer Video لكل مستخدمي Perplexity Computer، بتدوّر وتكتب سكريبت بمصادره وتطلع فيلم متكلّم بكابشن وسكور، والمهام مجانية لحد 31 ديسمبر بحد 15,000 كريدت للمستخدم. اللي لسه محتاج تشييك قبل التصوير: هل الحساب المجاني في مصر داخل في «كل مستخدمي Computer» ولا محتاج باقة — نسجّلها زي ما هي بدل ما نفترضها.
+- المصادر: https://agihunt.info/en/p/1a2376ec434664ab615096a86d1 (13 ديسمبر 2026).
+- Added: 2026-12-14.
+
+### 135. USE BY 2026-12-20: جوجل بتقول هلوسة النوتبوك قلت 93% — نختبرها بمستند عربي فيه فخ
+- الفكرة: نجيب مستند عربي (ورقة أو تقرير) ونحط جواه رقم صح ورقم غلط، ونسأل NotebookLM أسئلة تجبره يختار: هل هيرجع للرقم الغلط اللي في المستند ولا هيصلّحه من بره؟ ونسأل سؤال مش موجود في المستند أصلًا ونشوف بيخترع ولا بيقول مش موجود. الزاوية: الرقم بتاع جوجل (93% أقل هلوسة) مش قياسنا — إحنا بنشوف سلوكه على مستندنا.
+- التحقق: تقرير 13 ديسمبر عن NotebookBench بيقول جوجل أعلنت إن Gemini 4 قلّل هلوسة النوتبوك بنسبة 93% في الاختبار. ده رقم الشركة نفسها، ومش مقيس عندنا؛ وتوفّر Gemini 4 في النوتبوك من مصر محتاج تشييك قبل التصوير.
+- المصادر: https://shattered.io/gemini-4-gemini-notebook-93-percent-fewer-hallucinations-notebookbench-dec-13/ (13 ديسمبر 2026).
+- Added: 2026-12-14.
+
 ## مقبول (Accepted)
 
 - سلسلة «جملة واحدة = نتيجة مبهرة»: موافَق عليها 2026-12-05، ومش بادئة الآن. قراره 2026-12-05 05:35: الحلقات تتسجل هنا وتتنفذ بعدين (أفكار 60-62).
@@ -900,6 +924,12 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - Rank: high. Added: 2026-12-12 (طلب من صاحب المشروع).
 
 ## سجل المسحات (Run log)
+- Run 46 (2026-12-14 02:10، سريع): TikTok علني: abdallah.khraisat 91.1K متابع و704.1K لايك (نفس قراءة مسح 45 قبل ٤ ساعات)؛ نفس الفيديو الظاهر «15 أداة قوية ومجانية من قوقل». meftah.ai 6,095 متابع و36.7K لايك (نفس القراءة)؛ «المجاني ولا المدفوع». Instagram khaam.hq: القراءة العلنية رجعت SOURCE_NOT_AVAILABLE — مسجّلة كعدم توفّر، ومفيش أي محاولة دخول (القيد شغال). فكرتين: 134 Perplexity Explainer Video (مجاني لحد 31 ديسمبر، 15 ألف كريدت)، 135 ادعاء جوجل إن Gemini 4 قلّل هلوسة النوتبوك 93% (نختبرها بمستند عربي). اتشيك واترمى: Nano Banana 3 (متسجل)، Google Vids توسّع الفيديو المجاني (توفّر مصر غير مؤكد، ومصدر ضعيف)، Yandex للمدرسين وVibecraft (روسي/شركات)، GBrain وFreeLLMAPI (أدوات مبرمجين)، DeskPing وEney (ويندوز/ماك)، «Google AI Plus سنة مجانًا لطلاب MENA» (مصادره مدونات مش صفحة جوجل، ومش جديد — محتاج تأكيد رسمي قبل أي فكرة)، Astra 64% هلوسة (متغطي في 126).
+
+
+- Run 45 (2026-12-13 20:10، سريع): TikTok علني: abdallah.khraisat 91.1K متابع و704.1K لايك (كان 91.9K/709.5K في مسح 44 — قراءة أقل، مش دليل على نزول حقيقي)؛ اللي ظهر: «15 أداة قوية ومجانية من قوقل». meftah.ai 6,095 متابع و36.7K لايك (كان 6,161/37.1K)؛ اللي ظهر: «المجاني ولا المدفوع» (متسجل قبل كده). Instagram khaam.hq: القراءة العلنية رجعت SOURCE_NOT_AVAILABLE — مسجّلة كعدم توفّر، ومفيش أي محاولة دخول (القيد شغال). فكرتين: 132 وكيل JD/JoyAI بيكلم 13 ستوديو (نجرب نسخته المصرية المجانية)، 133 SecureBio: 15 من 33 موديل مفتوح عدّوا خط خبراء الفيروسات. اتشيك واترمى: Gemini Transcribe 1/Live 1 («نموذج مجاني جديد» في العناوين العربية) — متغطي في 123 و125؛ Nano Banana 3 — متسجل قبل كده؛ Qwen-SVG — فكرة 113؛ Clef 2 وZyphra ZAYA1.5 — موديلات مطورين (اتشيكوا في 39 و41)؛ OpenAI IPO/تباطؤ إيرادات وCalifornia shutdown — أخبار شركات وسياسة مفيش حاجة المشاهد يشوفها؛ Canva Cora — متغطي.
+
+
 
 - Run 1 (2026-12-01 14:12): public web only (AI launch roundups, Google Trends Egypt sources). No signed-in browsing. 7 ideas.
 - Run 2 (2026-12-01 15:12): public web only (ChatGPT/Gemini/Claude release news, AI video trend roundups, student tools). 6 ideas (8-13). Ranking within Pending is rough: time-sensitive and demo-able first.

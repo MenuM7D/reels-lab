@@ -39789,6 +39789,216 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-6aa5af8ff6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "132. USE BY 2026-12-17: وكيل بيقعد على التليفون بدالك — نجرّ",
+   "anchor": "- الفكرة: الخبر إن وكيل JD الصيني (JoyAI) قعد على التليفون مع 13 ستوديو تصوير وطلع مقارنة ",
+   "hash": "4022697419",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-97132d58b3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "132. USE BY 2026-12-17: وكيل بيقعد على التليفون بدالك — نجرّ",
+   "anchor": "- التحقق: QbitAI جرّبت JoyAI في بيتا عامة، ووكيلها اتصل بـ13 ستوديو برقم تليفون مستقل وطلع",
+   "hash": "cd71c73fed",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1c6f1faac7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "132. USE BY 2026-12-17: وكيل بيقعد على التليفون بدالك — نجرّ",
+   "anchor": "- المصادر: https://e-acc.ai/daily/2026-12-13 (13 ديسمبر 2026)؛ https://ai.zhiliao168.com/e",
+   "hash": "26760c1ec0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f0e9bda812",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "133. USE BY 2026-12-18: موديل مجاني صغير عدّى دكاترة الفيروس",
+   "anchor": "- الفكرة: الرقم اللي في الخبر: 15 من 33 موديل مفتوح عدّوا خط خبراء PhD في اختبارين معرفة ب",
+   "hash": "dc6a13bcc3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-685ce286be",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "133. USE BY 2026-12-18: موديل مجاني صغير عدّى دكاترة الفيروس",
+   "anchor": "- التحقق: SecureBio نشرت 11 ديسمبر إن 15 من 33 موديل مفتوح صغير عدّوا baseline الخبراء في ",
+   "hash": "e283277c21",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b2b736abd3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "133. USE BY 2026-12-18: موديل مجاني صغير عدّى دكاترة الفيروس",
+   "anchor": "- المصادر: https://securebio.org/blog/open-weight-bio-capabilities/ (11 ديسمبر 2026)؛ http",
+   "hash": "b8169d23e3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d1b2791c22",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "134. USE BY 2026-12-31: بيبني لك فيديو شرح كامل من موضوع — م",
+   "anchor": "- الفكرة: بركبلكسوري بيسيبك تحط موضوع، وهو بيدوّر ويكتب سكريبت بمصادره ويعمل فيلم متكلّم ب",
+   "hash": "72703a4c99",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2e05f9358b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "134. USE BY 2026-12-31: بيبني لك فيديو شرح كامل من موضوع — م",
+   "anchor": "- التحقق: AGI Hunt نقلت 13 ديسمبر إن Perplexity نزّلت skill اسمها Explainer Video لكل مستخ",
+   "hash": "c9199a3fa1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9e0836e679",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "134. USE BY 2026-12-31: بيبني لك فيديو شرح كامل من موضوع — م",
+   "anchor": "- المصادر: https://agihunt.info/en/p/1a2376ec434664ab615096a86d1 (13 ديسمبر 2026).",
+   "hash": "f5ab3ae5d5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-63c4de5440",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "134. USE BY 2026-12-31: بيبني لك فيديو شرح كامل من موضوع — م",
+   "anchor": "- Added: 2026-12-14.",
+   "hash": "b7f88d4d52",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6c5e7ca1eb",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "135. USE BY 2026-12-20: جوجل بتقول هلوسة النوتبوك قلت 93% — ",
+   "anchor": "- الفكرة: نجيب مستند عربي (ورقة أو تقرير) ونحط جواه رقم صح ورقم غلط، ونسأل NotebookLM أسئل",
+   "hash": "11a719bd59",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-49485e435c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "135. USE BY 2026-12-20: جوجل بتقول هلوسة النوتبوك قلت 93% — ",
+   "anchor": "- التحقق: تقرير 13 ديسمبر عن NotebookBench بيقول جوجل أعلنت إن Gemini 4 قلّل هلوسة النوتبو",
+   "hash": "ad19633c4c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5b8a22b424",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "135. USE BY 2026-12-20: جوجل بتقول هلوسة النوتبوك قلت 93% — ",
+   "anchor": "- المصادر: https://shattered.io/gemini-4-gemini-notebook-93-percent-fewer-hallucinations-n",
+   "hash": "cfa4082a5b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6106593143",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 46 (2026-12-14 02:10، سريع): TikTok علني: abdallah.khraisat 91.1K متابع و704.1K لايك",
+   "hash": "0690b20810",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6de1bccc07",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 45 (2026-12-13 20:10، سريع): TikTok علني: abdallah.khraisat 91.1K متابع و704.1K لايك",
+   "hash": "5c416515d9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
