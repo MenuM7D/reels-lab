@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2592 rows: gate 3, quiz 7, triage 2582; prose_allow 144
+2599 rows: gate 3, quiz 7, triage 2589; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3259,3 +3259,10 @@
 | R-5b8a22b424 | 135. USE BY 2026-12-20: جوجل بتقول هلوسة النوتبوك قلت 93% —  | - المصادر: https://shattered.io/gemini-4-gemini-notebook-93-percent-fewer-hallucinations-n | triage () |
 | R-6106593143 | سجل المسحات (Run log) | - Run 46 (2026-12-14 02:10، سريع): TikTok علني: abdallah.khraisat 91.1K متابع و704.1K لايك | triage () |
 | R-6de1bccc07 | سجل المسحات (Run log) | - Run 45 (2026-12-13 20:10، سريع): TikTok علني: abdallah.khraisat 91.1K متابع و704.1K لايك | triage () |
+| R-9a86bec674 | 136. USE BY 2026-12-20: موديل عربي بيكتب وانت لسه بتتكلم — ب | - الفكرة: نجرب Voxtral Mini 4B Realtime Arabic: نتكلم بالمصري عادي (ومرة نقلب على الفرنساو | triage () |
+| R-2ed1ae311a | 136. USE BY 2026-12-20: موديل عربي بيكتب وانت لسه بتتكلم — ب | - التحقق: Mistral ووزارة التحول الرقمي المغربية نزّلوا Voxtral Mini 4B Realtime Arabic — ت | triage () |
+| R-85208d11aa | 136. USE BY 2026-12-20: موديل عربي بيكتب وانت لسه بتتكلم — ب | - المصادر: https://thenomadcreator.com/posts/ai-news-dec-14-2026/ (14 ديسمبر 2026). | triage () |
+| R-ed4420c602 | 137. USE BY 2026-12-18: جوجل نزّلت موديل مجاني جديد — نشوفه  | - الفكرة: الخبر إن Gemini 3.6 Flash و3.5 Flash-Lite بقوا مجانًا لكل مستخدمي تطبيق Gemini.  | triage () |
+| R-3543338278 | 137. USE BY 2026-12-18: جوجل نزّلت موديل مجاني جديد — نشوفه  | - التحقق: مقال 14 ديسمبر بيقول إن الموديلين متاحين مجانًا لكل مستخدمي تطبيق Gemini، وإن 3. | triage () |
+| R-ca54a6a204 | 137. USE BY 2026-12-18: جوجل نزّلت موديل مجاني جديد — نشوفه  | - المصادر: https://theirepair.co.uk/14-640515858-google-launches-gemini-3-6-flash-and-gemi | triage () |
+| R-d7c7709504 | سجل المسحات (Run log) | - Run 47 (2026-12-14 08:10، سريع): TikTok علني: abdallah.khraisat 91.1K متابع و704.1K لايك | triage () |

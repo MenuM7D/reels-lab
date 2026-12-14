@@ -39999,6 +39999,104 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-9a86bec674",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "136. USE BY 2026-12-20: موديل عربي بيكتب وانت لسه بتتكلم — ب",
+   "anchor": "- الفكرة: نجرب Voxtral Mini 4B Realtime Arabic: نتكلم بالمصري عادي (ومرة نقلب على الفرنساو",
+   "hash": "9ba686e960",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2ed1ae311a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "136. USE BY 2026-12-20: موديل عربي بيكتب وانت لسه بتتكلم — ب",
+   "anchor": "- التحقق: Mistral ووزارة التحول الرقمي المغربية نزّلوا Voxtral Mini 4B Realtime Arabic — ت",
+   "hash": "c2f5e9dc61",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-85208d11aa",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "136. USE BY 2026-12-20: موديل عربي بيكتب وانت لسه بتتكلم — ب",
+   "anchor": "- المصادر: https://thenomadcreator.com/posts/ai-news-dec-14-2026/ (14 ديسمبر 2026).",
+   "hash": "e28067e4cd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ed4420c602",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "137. USE BY 2026-12-18: جوجل نزّلت موديل مجاني جديد — نشوفه ",
+   "anchor": "- الفكرة: الخبر إن Gemini 3.6 Flash و3.5 Flash-Lite بقوا مجانًا لكل مستخدمي تطبيق Gemini. ",
+   "hash": "5a7a94deb4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3543338278",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "137. USE BY 2026-12-18: جوجل نزّلت موديل مجاني جديد — نشوفه ",
+   "anchor": "- التحقق: مقال 14 ديسمبر بيقول إن الموديلين متاحين مجانًا لكل مستخدمي تطبيق Gemini، وإن 3.",
+   "hash": "23c3a8d525",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ca54a6a204",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "137. USE BY 2026-12-18: جوجل نزّلت موديل مجاني جديد — نشوفه ",
+   "anchor": "- المصادر: https://theirepair.co.uk/14-640515858-google-launches-gemini-3-6-flash-and-gemi",
+   "hash": "9072916163",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d7c7709504",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 47 (2026-12-14 08:10، سريع): TikTok علني: abdallah.khraisat 91.1K متابع و704.1K لايك",
+   "hash": "31163d4ad7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
