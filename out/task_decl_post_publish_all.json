@@ -1,19 +1,19 @@
 {
- "when": "2026-12-14 08:22:58",
+ "when": "2026-12-14 20:25:03",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "abebf6a2cb13",
+ "index_sha": "7d9e37458355",
  "relevant": 35,
- "always_on": 1441,
+ "always_on": 1443,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 14,
-  "belongs to task 'brief', this task is 'post_publish'": 475,
+  "belongs to task 'brief', this task is 'post_publish'": 477,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "74068faf8b06",
- "declaration": "مسح ترندات 14 ديسمبر 08:10: أفكار جديدة للبنك"
+ "relevant_set": "50bd33a89b4d",
+ "declaration": "مسح ترندات 14 ديسمبر 20:10: أفكار جديدة للبنك"
 }

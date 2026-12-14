@@ -40097,6 +40097,62 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-067b10b708",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "138. USE BY 2026-12-18: وكيل جوجل المجاني نزل النهاردة — بس ",
+   "anchor": "- الفكرة: الخبر إن Gemini Agent بقى بيتطرح مجانًا جوه تطبيق Gemini من 14 ديسمبر، شغال في ش",
+   "hash": "bfbc0f8462",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d92c18abe7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "138. USE BY 2026-12-18: وكيل جوجل المجاني نزل النهاردة — بس ",
+   "anchor": "- التحقق: Ars Technica (14 ديسمبر 2026) بتقول إن Gemini Agent بيبدأ التطرح النهاردة في US ",
+   "hash": "cd25001e0d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c97d47b4a8",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "138. USE BY 2026-12-18: وكيل جوجل المجاني نزل النهاردة — بس ",
+   "anchor": "- المصادر: https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-",
+   "hash": "792d21f2a1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e549ad9347",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 48 (2026-12-14 20:10، سريع): TikTok علني: abdallah.khraisat وmeftah.ai فتحوا (مفيش أ",
+   "hash": "a5053a8566",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

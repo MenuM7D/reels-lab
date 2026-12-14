@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (475)
+## belongs to task 'brief', this task is 'post_publish' (477)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -474,6 +474,8 @@ R-49485e435c ideas/idea-bank.md: - التحقق: تقرير 13 ديسمبر عن
 R-5b8a22b424 ideas/idea-bank.md: - المصادر: https://shattered.io/gemini-4-gemini-notebook-93-percent-fewer-hallucinations-n
 R-85208d11aa ideas/idea-bank.md: - المصادر: https://thenomadcreator.com/posts/ai-news-dec-14-2026/ (14 ديسمبر 2026).
 R-ca54a6a204 ideas/idea-bank.md: - المصادر: https://theirepair.co.uk/14-640515858-google-launches-gemini-3-6-flash-and-gemi
+R-d92c18abe7 ideas/idea-bank.md: - التحقق: Ars Technica (14 ديسمبر 2026) بتقول إن Gemini Agent بيبدأ التطرح النهاردة في US 
+R-c97d47b4a8 ideas/idea-bank.md: - المصادر: https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

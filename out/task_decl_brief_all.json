@@ -1,11 +1,11 @@
 {
- "when": "2026-12-14 08:22:57",
+ "when": "2026-12-14 20:25:02",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "abebf6a2cb13",
- "relevant": 475,
- "always_on": 1441,
+ "index_sha": "7d9e37458355",
+ "relevant": 477,
+ "always_on": 1443,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 14,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "c76b449fe646",
- "declaration": "مسح ترندات 14 ديسمبر 08:10: أفكار جديدة للبنك"
+ "relevant_set": "6e4fda3d5182",
+ "declaration": "مسح ترندات 14 ديسمبر 20:10: أفكار جديدة للبنك"
 }

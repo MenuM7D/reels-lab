@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2599 rows: gate 3, quiz 7, triage 2589; prose_allow 144
+2603 rows: gate 3, quiz 7, triage 2593; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3266,3 +3266,7 @@
 | R-3543338278 | 137. USE BY 2026-12-18: جوجل نزّلت موديل مجاني جديد — نشوفه  | - التحقق: مقال 14 ديسمبر بيقول إن الموديلين متاحين مجانًا لكل مستخدمي تطبيق Gemini، وإن 3. | triage () |
 | R-ca54a6a204 | 137. USE BY 2026-12-18: جوجل نزّلت موديل مجاني جديد — نشوفه  | - المصادر: https://theirepair.co.uk/14-640515858-google-launches-gemini-3-6-flash-and-gemi | triage () |
 | R-d7c7709504 | سجل المسحات (Run log) | - Run 47 (2026-12-14 08:10، سريع): TikTok علني: abdallah.khraisat 91.1K متابع و704.1K لايك | triage () |
+| R-067b10b708 | 138. USE BY 2026-12-18: وكيل جوجل المجاني نزل النهاردة — بس  | - الفكرة: الخبر إن Gemini Agent بقى بيتطرح مجانًا جوه تطبيق Gemini من 14 ديسمبر، شغال في ش | triage () |
+| R-d92c18abe7 | 138. USE BY 2026-12-18: وكيل جوجل المجاني نزل النهاردة — بس  | - التحقق: Ars Technica (14 ديسمبر 2026) بتقول إن Gemini Agent بيبدأ التطرح النهاردة في US  | triage () |
+| R-c97d47b4a8 | 138. USE BY 2026-12-18: وكيل جوجل المجاني نزل النهاردة — بس  | - المصادر: https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in- | triage () |
+| R-e549ad9347 | سجل المسحات (Run log) | - Run 48 (2026-12-14 20:10، سريع): TikTok علني: abdallah.khraisat وmeftah.ai فتحوا (مفيش أ | triage () |

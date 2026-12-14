@@ -298,6 +298,12 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - المصادر: https://theirepair.co.uk/14-640515858-google-launches-gemini-3-6-flash-and-gemini-3-5-flash-lite-for-free-users/ (14 ديسمبر 2026)؛ https://www.lpqz.cn/news/25218 (13 ديسمبر 2026، الرأي المضاد).
 - Added: 2026-12-14.
 
+### 138. USE BY 2026-12-18: وكيل جوجل المجاني نزل النهاردة — بس مش لمصر، وده اللي تعمله بداله
+- الفكرة: الخبر إن Gemini Agent بقى بيتطرح مجانًا جوه تطبيق Gemini من 14 ديسمبر، شغال في شات واحد على الموبايل والويب والماك والويندوز، وبيشتغل على مهام متعددة الخطوات ومربوط بخدمات جوجل. الزاوية اللي تخص المشاهد المصري: الطرح بيبدأ في أمريكا وكندا وأستراليا وكوريا الجنوبية بس. الفيديو: نفتح التطبيق من مصر على الشاشة ونشوف الوكيل ظاهر ولا لأ، وبعدها نورّي إيه اللي متاح فعلاً عندنا النهاردة (المهام Tasks اللي بقت مجانية في مصر) وإزاي نعرف أول ما يوصل.
+- التحقق: Ars Technica (14 ديسمبر 2026) بتقول إن Gemini Agent بيبدأ التطرح النهاردة في US وكندا وأستراليا وكوريا الجنوبية، وإنه نسخة معادة من محاولة سابقة اسمها Spark اتحوّلت لخانة Tasks. TechCrunch وCNBC (14 ديسمبر) بيغطوا نفس الإطلاق. توفّر مصر مش معلن — والفيديو نفسه هو التحقق (فتح التطبيق من مصر). متقولش إنه متاح في مصر قبل ما تشوفه.
+- المصادر: https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/ (14 ديسمبر 2026)؛ https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/ (14 ديسمبر 2026)؛ https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html (14 ديسمبر 2026).
+- Added: 2026-12-14.
+
 ## مقبول (Accepted)
 
 - سلسلة «جملة واحدة = نتيجة مبهرة»: موافَق عليها 2026-12-05، ومش بادئة الآن. قراره 2026-12-05 05:35: الحلقات تتسجل هنا وتتنفذ بعدين (أفكار 60-62).
@@ -936,6 +942,9 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - Rank: high. Added: 2026-12-12 (طلب من صاحب المشروع).
 
 ## سجل المسحات (Run log)
+- Run 48 (2026-12-14 20:10، سريع): TikTok علني: abdallah.khraisat وmeftah.ai فتحوا (مفيش أرقام في النص المستخرج)، وInstagram khaam.hq رجع SOURCE_NOT_AVAILABLE — مسجّلة كعدم توفّر، مفيش أي محاولة دخول. فكرة واحدة: 138 Gemini Agent مجانًا في التطبيق (أمريكا/كندا/أستراليا/كوريا بس) مع تحقق على الشاشة من مصر. اتشيك واترمى: ESTsoft ALagent (كوري)، Yandex Vibecraft (شركات/روسي)، NetEase Youdao (صيني)، Perfect Corp (بيوتي B2B)، إعادة تغطية Astra (126/130).
+
+
 - Run 47 (2026-12-14 08:10، سريع): TikTok علني: abdallah.khraisat 91.1K متابع و704.1K لايك (نفس قراءة مسح 46)، meftah.ai 6,095 متابع و36.7K لايك (نفس القراءة) — مفيش تغيير في ٦ ساعات. Instagram khaam.hq: SOURCE_NOT_AVAILABLE — مسجّلة كعدم توفّر، مفيش أي محاولة دخول. فكرتين: 136 Voxtral Mini 4B Realtime Arabic (Mistral + المغرب، دارجة ولهجات، أوزان مفتوحة)، 137 Gemini 3.6 Flash/3.5 Flash-Lite مجانًا في التطبيق (تحقق على الشاشة + اختبار). اتشيك واترمى: كوريا الجنوبية خدمة AI مجانية (مش لجمهورنا)، Yandex للمدرسين، Midjourney V9 (من 10 دولار)، SynthID Detector وC2PA (متغطي قبل كده)، قوالب press-release لأدوات Flux وvirtual try-on (إعلانات مدفوعة مش أخبار)، Buffy/Freebuff (أداة مجهولة المصدر).
 
 
