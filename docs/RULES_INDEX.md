@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2603 rows: gate 3, quiz 7, triage 2593; prose_allow 144
+2613 rows: gate 3, quiz 7, triage 2603; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3270,3 +3270,13 @@
 | R-d92c18abe7 | 138. USE BY 2026-12-18: وكيل جوجل المجاني نزل النهاردة — بس  | - التحقق: Ars Technica (14 ديسمبر 2026) بتقول إن Gemini Agent بيبدأ التطرح النهاردة في US  | triage () |
 | R-c97d47b4a8 | 138. USE BY 2026-12-18: وكيل جوجل المجاني نزل النهاردة — بس  | - المصادر: https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in- | triage () |
 | R-e549ad9347 | سجل المسحات (Run log) | - Run 48 (2026-12-14 20:10، سريع): TikTok علني: abdallah.khraisat وmeftah.ai فتحوا (مفيش أ | triage () |
+| R-6589d0f4df | 139. USE BY 2026-12-18: شات جي بي تي بقى يشغّل الماك بتاعك ب | - الفكرة: OpenAI نزّلت Skydive يوم الاثنين 14 ديسمبر. الفرق عن الوكيل القديم: بياخد فيديو  | triage () |
+| R-5b70266bb1 | 139. USE BY 2026-12-18: شات جي بي تي بقى يشغّل الماك بتاعك ب | - الزاوية: نقعد على الماك ونشوف Skydive ظاهر في التطبيق من مصر ولا لأ — المقال مبيقولش مصر | triage () |
+| R-c8e26072ef | 139. USE BY 2026-12-18: شات جي بي تي بقى يشغّل الماك بتاعك ب | - الفرق اللي يتقال: مش زيرو-معرفة — الشركة بتقول الفيديو والصوت مش بيتخزنوا، بس الحساب الل | triage () |
+| R-6160813736 | 139. USE BY 2026-12-18: شات جي بي تي بقى يشغّل الماك بتاعك ب | - المصادر: https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydiv | triage () |
+| R-d20135e10e | 139. USE BY 2026-12-18: شات جي بي تي بقى يشغّل الماك بتاعك ب | - Added: 2026-12-15. | triage () |
+| R-aafcf53f48 | 140. USE BY 2026-12-18: DeepSeek نزّلت تحديث بيخلي الوكيل ين | - الفكرة: نسخة V4.1-Flash-1214 نزلت 14 ديسمبر ومتاحة على الويب وفي التطبيق وبالـAPI، وأوزا | triage () |
+| R-2f1b3cea8b | 140. USE BY 2026-12-18: DeepSeek نزّلت تحديث بيخلي الوكيل ين | - الفيديو: نفس المهمة متعددة الخطوات على النسخة القديمة والجديدة، ونعدّ الخطوات والوقت قدا | triage () |
+| R-66e53e6e5b | 140. USE BY 2026-12-18: DeepSeek نزّلت تحديث بيخلي الوكيل ين | - التحقق: التطبيق والويب متاحين من مصر ومجانًا — الفيديو يفتحهم ويتأكد قبل أي كلام. | triage () |
+| R-17d1d8e2fc | 140. USE BY 2026-12-18: DeepSeek نزّلت تحديث بيخلي الوكيل ين | - المصادر: https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with- | triage () |
+| R-cfdce88c4d | سجل المسحات (Run log) | - Run 49 (2026-12-15 02:10، سريع): TikTok علني — abdallah.khraisat: 92.5K متابع / 715K لاي | triage () |

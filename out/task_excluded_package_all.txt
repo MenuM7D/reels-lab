@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (477)
+## belongs to task 'brief', this task is 'package' (482)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -476,6 +476,11 @@ R-85208d11aa ideas/idea-bank.md: - المصادر: https://thenomadcreator.com/p
 R-ca54a6a204 ideas/idea-bank.md: - المصادر: https://theirepair.co.uk/14-640515858-google-launches-gemini-3-6-flash-and-gemi
 R-d92c18abe7 ideas/idea-bank.md: - التحقق: Ars Technica (14 ديسمبر 2026) بتقول إن Gemini Agent بيبدأ التطرح النهاردة في US 
 R-c97d47b4a8 ideas/idea-bank.md: - المصادر: https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-
+R-c8e26072ef ideas/idea-bank.md: - الفرق اللي يتقال: مش زيرو-معرفة — الشركة بتقول الفيديو والصوت مش بيتخزنوا، بس الحساب الل
+R-d20135e10e ideas/idea-bank.md: - Added: 2026-12-15.
+R-aafcf53f48 ideas/idea-bank.md: - الفكرة: نسخة V4.1-Flash-1214 نزلت 14 ديسمبر ومتاحة على الويب وفي التطبيق وبالـAPI، وأوزا
+R-17d1d8e2fc ideas/idea-bank.md: - المصادر: https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-
+R-cfdce88c4d ideas/idea-bank.md: - Run 49 (2026-12-15 02:10، سريع): TikTok علني — abdallah.khraisat: 92.5K متابع / 715K لاي
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
@@ -746,7 +751,7 @@ R-652024f65a docs/export-and-post-publish-checks.md: | الغلاف | نفس م�
 R-72dc64248f docs/export-and-post-publish-checks.md: **اللي بيفضل FAIL في البوابة** هو نقص التسجيل مش حكم على الجودة: السطر مش موجود، أو منصة م
 R-320de07346 docs/export-and-post-publish-checks.md: **والتحذير مش كلام لوحده (أمره، 5 ديسمبر 2026): «ولو مثلا حاجه مبتتبعش المتطلبات وتبعتلي ا
 R-ee4cee93f5 docs/export-and-post-publish-checks.md: 1. **فريم العيب** — صورة من البوست الحيّ على الشاشة الكاملة في اللحظة اللي فيها العيب (`pu
-## history / superseded text with no rule left in it (14)
+## history / superseded text with no rule left in it (16)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -761,3 +766,5 @@ R-0b26a1c2c5 docs/video-stats.md: - **إيه اللي اتعلمناه:** أقو
 R-39662134a6 ideas/idea-bank.md: 3. 6-12 s step 1, find: "بيدوّر على محلات في Google Maps، ويشوف مين موقعه قديم." Visual: o
 R-1aba15d086 ideas/idea-bank.md: - Concept: تجربة حقيقية: 100 تقديم شغل، كل واحد متظبط بالـAI، وعدّ الردود. الرقم على الشاش
 R-0ac9cbfdc5 ideas/idea-bank.md: - Evidence: https://www.nature.com/articles/s44488-026-00020-0 (Communications AI & Comput
+R-6589d0f4df ideas/idea-bank.md: - الفكرة: OpenAI نزّلت Skydive يوم الاثنين 14 ديسمبر. الفرق عن الوكيل القديم: بياخد فيديو 
+R-2f1b3cea8b ideas/idea-bank.md: - الفيديو: نفس المهمة متعددة الخطوات على النسخة القديمة والجديدة، ونعدّ الخطوات والوقت قدا

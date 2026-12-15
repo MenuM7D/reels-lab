@@ -40153,6 +40153,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-6589d0f4df",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "139. USE BY 2026-12-18: شات جي بي تي بقى يشغّل الماك بتاعك ب",
+   "anchor": "- الفكرة: OpenAI نزّلت Skydive يوم الاثنين 14 ديسمبر. الفرق عن الوكيل القديم: بياخد فيديو ",
+   "hash": "c0179bbf00",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5b70266bb1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "139. USE BY 2026-12-18: شات جي بي تي بقى يشغّل الماك بتاعك ب",
+   "anchor": "- الزاوية: نقعد على الماك ونشوف Skydive ظاهر في التطبيق من مصر ولا لأ — المقال مبيقولش مصر",
+   "hash": "885208fa62",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c8e26072ef",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "139. USE BY 2026-12-18: شات جي بي تي بقى يشغّل الماك بتاعك ب",
+   "anchor": "- الفرق اللي يتقال: مش زيرو-معرفة — الشركة بتقول الفيديو والصوت مش بيتخزنوا، بس الحساب الل",
+   "hash": "02555b8842",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6160813736",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "139. USE BY 2026-12-18: شات جي بي تي بقى يشغّل الماك بتاعك ب",
+   "anchor": "- المصادر: https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydiv",
+   "hash": "40d1d460bb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d20135e10e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "139. USE BY 2026-12-18: شات جي بي تي بقى يشغّل الماك بتاعك ب",
+   "anchor": "- Added: 2026-12-15.",
+   "hash": "e8817f9fc2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-aafcf53f48",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "140. USE BY 2026-12-18: DeepSeek نزّلت تحديث بيخلي الوكيل ين",
+   "anchor": "- الفكرة: نسخة V4.1-Flash-1214 نزلت 14 ديسمبر ومتاحة على الويب وفي التطبيق وبالـAPI، وأوزا",
+   "hash": "c35ae9cb16",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2f1b3cea8b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "140. USE BY 2026-12-18: DeepSeek نزّلت تحديث بيخلي الوكيل ين",
+   "anchor": "- الفيديو: نفس المهمة متعددة الخطوات على النسخة القديمة والجديدة، ونعدّ الخطوات والوقت قدا",
+   "hash": "298ff5356e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-66e53e6e5b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "140. USE BY 2026-12-18: DeepSeek نزّلت تحديث بيخلي الوكيل ين",
+   "anchor": "- التحقق: التطبيق والويب متاحين من مصر ومجانًا — الفيديو يفتحهم ويتأكد قبل أي كلام.",
+   "hash": "67b628f8e8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-17d1d8e2fc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "140. USE BY 2026-12-18: DeepSeek نزّلت تحديث بيخلي الوكيل ين",
+   "anchor": "- المصادر: https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-",
+   "hash": "bd1b3f4794",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cfdce88c4d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 49 (2026-12-15 02:10، سريع): TikTok علني — abdallah.khraisat: 92.5K متابع / 715K لاي",
+   "hash": "37ecf776fd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
