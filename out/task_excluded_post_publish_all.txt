@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (485)
+## belongs to task 'brief', this task is 'post_publish' (494)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -484,6 +484,15 @@ R-cfdce88c4d ideas/idea-bank.md: - Run 49 (2026-12-15 02:10، سريع): TikTok 
 R-c3eda0a5dc ideas/idea-bank.md: - الفيديو: نوصّله على الشاشة من مصر بالإيميل، نطلب صورة ونشوفها، وبعدها نرفع صورة حقيقية م
 R-1776afafee ideas/idea-bank.md: - الفكرة: Anthropic نزّلت Explore في 9 ديسمبر: صفحة بتشوف فيها الأرتيفاكتس اللي الناس عملت
 R-124c220d45 ideas/idea-bank.md: - إشارة ترند: meftah.ai عمل فيديو عن نفس الحاجة 13 ديسمبر (https://www.tiktok.com/@meftah.
+R-5955cfc6ab ideas/idea-bank.md: - الفكرة: جوجل قالت 14 ديسمبر إنها بتضيف قدرات وكيل لـGemini Live **عالميًا في أكتر من 70 
+R-381070d365 ideas/idea-bank.md: - الفيديو: مهمة صوتية واحدة من موبايلنا (مثلًا «دوّر على مطعم قريب من العنوان ده وابعتلي ا
+R-4e4600ec80 ideas/idea-bank.md: - المصادر: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/ (14
+R-a8bbceef28 ideas/idea-bank.md: - الفكرة: OpenAI من 14 ديسمبر شالت تابّين Chat وWork وخلاها محادثة واحدة. ولما الطلب يبقى 
+R-81af325183 ideas/idea-bank.md: - الفيديو: في نفس المحادثة: سؤال سريع الأول (كام يوم في الشهر ده؟) وبعده طلب حقيقي: «اعمل 
+R-84bdc549f0 ideas/idea-bank.md: - التحقق: نفتح التطبيق من مصر ونتأكد إن التابات اختفت والمحادثة شغالة عادي؛ ولو الحاجات ال
+R-1c9402f6d8 ideas/idea-bank.md: - المصادر: https://help.openai.com/en/articles/6825453-chatgpt-release-notes (14 ديسمبر 20
+R-5be5ab947e ideas/idea-bank.md: - الفكرة: FIDA-Bench (ورقة على arXiv، 15 ديسمبر): 260 مهمة، منها 108 معمولة مخصوص عشان تغر
+R-d0aa2f98d0 ideas/idea-bank.md: - المصادر: https://www.ai.jp.net/article/new-fida-bench-benchmark-exposes-how-often-llm-ag
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

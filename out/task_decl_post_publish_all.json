@@ -1,19 +1,19 @@
 {
- "when": "2026-12-15 12:37:58",
+ "when": "2026-12-15 20:28:14",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "5b77dc31c7b1",
+ "index_sha": "0c2300492af0",
  "relevant": 35,
- "always_on": 1485,
+ "always_on": 1490,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'post_publish'": 485,
+  "belongs to task 'brief', this task is 'post_publish'": 494,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "e46c40c4c5b7",
- "declaration": "بناء معيار السكريبت السبعة (أمر 15 ديسمبر)"
+ "relevant_set": "d0ecf2c8ebf5",
+ "declaration": "إعادة تثبيت إعلان مهمة post_publish على الفهرس الجديد بعد إضافة أفكار المسح؛ المجموعات المستبعدة (brief/package/scan/stats/docs) مش محتاجة لمهمة ما بعد النشر."
 }

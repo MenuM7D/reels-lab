@@ -1,19 +1,19 @@
 {
- "when": "2026-12-15 12:37:58",
+ "when": "2026-12-15 20:27:56",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "5b77dc31c7b1",
+ "index_sha": "0c2300492af0",
  "relevant": 257,
- "always_on": 1485,
+ "always_on": 1490,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'package'": 485,
+  "belongs to task 'brief', this task is 'package'": 494,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "0076a7f8fe1f",
- "declaration": "بناء معيار السكريبت السبعة (أمر 15 ديسمبر)"
+ "relevant_set": "5389600f3758",
+ "declaration": "إعادة تثبيت إعلان مهمة package على الفهرس الجديد بعد إضافة أفكار المسح؛ المجموعات المستبعدة (brief/scan/stats/docs/post_publish) مش محتاجة لمهمة الحزمة."
 }
