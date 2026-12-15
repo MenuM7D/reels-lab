@@ -78,6 +78,16 @@ def main():
         print('الأسباب:', why)
         print('المرجع: docs/production-rules-for-character-repo.md — تسليم السكريبت الصوتي')
         return 1
+    # معيار السكريبت السبعة (أمر صاحب الحساب 15 ديسمبر 2026): التسليم بيتقفل عليه كمان،
+    # بنفس دالة البوابة — ملف بيعدّي الشكل ويفشل المعيار مايتسلمش.
+    import script_standard as ss
+    bad = ss.check_text(path.read_text(encoding='utf-8'), path)
+    if bad:
+        print('مرفوض — السكريبت مش مطابق لمعيار السكريبت السبعة، ومش بيتسلم للتحويل.')
+        for rid, msg in bad:
+            print(f'  [{rid}] {msg}')
+        print('المرجع: docs/script-standard.md')
+        return 1
     text = path.read_text(encoding='utf-8')
     if want_beats:
         print('\n'.join(beats_rows(text)))

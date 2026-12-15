@@ -809,6 +809,18 @@ def g_voice(c):
     return PASS, f'{len(spoken)} سطر مشهد، {body.count("[long pause]")} فاصل، وجدول beats'
 
 
+@gate('SCRIPT-STANDARD', 1, 'معيار السكريبت السبعة: فكرة في كل سطر، صورة لكل سطر، مصدر لكل رقم، طول بالثواني، وحدات ذرية كاملة، كابشن سطر واحد، وحلقة مختلفة عن كل حلقة تانية', 'docs/script-standard.md، tools/script_standard.py (أمر صاحب الحساب 15 ديسمبر 2026: «خلّص المعيار وارفعه»)', 'auto', 'pre_publish',
+      ('package', 'brief'))
+def g_script_standard(c):
+    """القواعد السبعة كتشيكات (مش صفات). نسخة واحدة في tools/script_standard.py، وscript_handoff.py
+    بترفض التسليم بنفس الدالة — يعني المعيار بيتقاس على الملف اللي هيتحوّل لصوت، مش على وصف."""
+    import script_standard as ss
+    bad = ss.check_text(c.text, c.path)
+    if bad:
+        return FAIL, ' | '.join(f'[{rid}] {msg}' for rid, msg in bad[:8])
+    return PASS, f'{len(ss.lines_of_voice(c.text))} سطر منطوق — القواعد السبعة عدّت'
+
+
 VARIETY_AXES = ['الهوك', 'الفيجوال', 'المسار', 'الطول', 'CTA', 'الصيغة']
 
 

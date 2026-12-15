@@ -1,11 +1,11 @@
 {
- "when": "2026-12-15 08:23:42",
+ "when": "2026-12-15 12:37:58",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "7bfbcdb1ca19",
+ "index_sha": "5b77dc31c7b1",
  "relevant": 83,
- "always_on": 1452,
+ "always_on": 1485,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 16,
@@ -14,6 +14,6 @@
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "d5e5d8917dd6",
- "declaration": "مسح ترندات 15 ديسمبر 08:10: أفكار جديدة للبنك"
+ "relevant_set": "5a28f6547ce9",
+ "declaration": "بناء معيار السكريبت السبعة (أمر 15 ديسمبر)"
 }

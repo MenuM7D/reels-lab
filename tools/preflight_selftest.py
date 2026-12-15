@@ -243,10 +243,14 @@ def main():
     print('== VOICE-SCRIPT: شكل السكريبت إلزامي (مفيش سكريبت صوت بره قالبنا)')
     vs_beats = ('\n## الـbeats\n| السطر | ملاحظة الصورة | المود |\n|---|---|---|\n'
                 '| الهوك | كراكتر للكاميرا | حماس |\n| الأربع جمل | كروت على الشاشة | شرح |\n| الـCTA | كراكتر للكاميرا | ودّي |\n')
-    vs_ok = ('# حزمة اختبار\n\n## بلوك الصوت (جاهز للـTTS)\n'
+    vs_ok = ('# حزمة اختبار\n\n- **الطول:** 30 ثانية\n'
+             '- **أساس الخبر:** تقرير منشور 2026-12-10 (https://example.com/budget)\n\n'
+             '## بلوك الصوت (جاهز للـTTS)\n'
              'لو طلبت من الـAI ميزانية من غير الأربع جمل دول، هيرد عليك بكلام مفيش منه فايدة.\n\n[long pause]\n\n'
              'أول جملة: ميزانيتي عشرة آلاف جنيه في الشهر.\n\n[long pause]\n\n'
-             'اكتب «ميزانية» في الكومنتات وأنا أبعتهالك الأربع جمل جاهزة.\n' + vs_beats)
+             'اكتب «ميزانية» في الكومنتات وأنا أبعتهالك الأربع جمل جاهزة.\n' + vs_beats +
+             '\n## العنوان والكابشن\n\n- **كابشن إنستجرام:** ميزانيتك في أربع جمل\n'
+             '\n## المصادر\n\n- التقرير: https://example.com/budget — ميزانية عشرة آلاف جنيه (2026-12-10)\n')
     write('queue/_st-vs.md', vs_ok)
     expect('سكريبت بصيغة المشروع', 'VOICE-SCRIPT', 'queue/_st-vs.md', pf.PASS, 'فاصل')
     write('queue/_st-vs-none.md', '# حزمة اختبار\n\n## السكريبت\nسطر أول\nسطر تاني\nسطر تالت\n' + vs_beats)
@@ -355,6 +359,51 @@ def main():
 
     print('== SKILLS-OK: السجلين الاتنين (skills/ + .claude/skills)')
     expect('السجلين موجودين ومتوثقين', 'SKILLS-OK', 'queue/_st-read.md', pf.PASS, '.claude/skills')
+
+    print('== SCRIPT-STANDARD: معيار السكريبت السبعة (أمر صاحب الحساب 15 ديسمبر 2026)')
+    ss_good = (
+        '# سكريبت اختبار المعيار\n\n'
+        '- **الطول:** 24 ثانية\n'
+        '- **أساس الخبر:** إعلان OpenAI يوم 2026-12-14 (https://example.com/skydive)\n\n'
+        '## نص الصوت (انسخه زي ما هو)\n\n```text\n'
+        'OpenAI نزّلت Skydive: الماك بيتشغل بصوتك.\n\n[long pause]\n\n'
+        'بياخد فيديو مباشر للشاشة بدل سكرين شوت، وأسرع من عشرة مرات.\n\n[long pause]\n\n'
+        'بس ده للي مشترك Pro على الماك، مش مجاني.\n```\n\n'
+        '## المشاهد\n\n| # | نص الصوت | ملاحظة بصرية | المود |\n|---|---|---|---|\n'
+        '| 1 | OpenAI نزّلت Skydive: الماك بيتشغل بصوتك. | الماوس بيتحرك لوحده والكلام بيتكتب | تركيز |\n'
+        '| 2 | بياخد فيديو مباشر للشاشة بدل سكرين شوت، وأسرع من عشرة مرات. | سكرين شوت بتتشطب وبدالها فيديو متصل | شرح هادي |\n'
+        '| 3 | بس ده للي مشترك Pro على الماك، مش مجاني. | كلمة Pro وعلامة دولار جنبها | حسم |\n\n'
+        '## العنوان والكابشن\n\n- **كابشن إنستجرام:** الماك بيتشغل بالكلام\n\n'
+        '## المصادر\n\n- صفحة الشركة: https://example.com/skydive — أسرع من عشرة مرات، للـPro (2026-12-14)\n'
+    )
+    write('queue/_st-ss-good.md', ss_good)
+    expect('سكريبت مطابق للمعيار', 'SCRIPT-STANDARD', 'queue/_st-ss-good.md', pf.PASS, 'القواعد السبعة')
+    write('queue/_st-ss-dup.md', ss_good.replace(
+        'بس ده للي مشترك Pro على الماك، مش مجاني.',
+        'بياخد فيديو مباشر للشاشة بدل سكرين شوت، وأسرع من عشرة مرات.'))
+    expect('سطر مكرر = فكرة مش جديدة', 'SCRIPT-STANDARD', 'queue/_st-ss-dup.md', pf.FAIL, 'مفيش فكرة جديدة')
+    write('queue/_st-ss-screen.md', ss_good.replace('| 3 | بس ده للي مشترك Pro على الماك، مش مجاني. | كلمة Pro وعلامة دولار جنبها | حسم |',
+                                                    '| 3 | سطر تالت مختلف تماماً عن اللي فوق | — | حسم |'))
+    expect('سطر بلا صورة = مرفوض', 'SCRIPT-STANDARD', 'queue/_st-ss-screen.md', pf.FAIL, 'مالوش صف')
+    write('queue/_st-ss-num.md', ss_good.replace('## المصادر', '## ملاحظات').replace(
+        'بياخد فيديو مباشر للشاشة بدل سكرين شوت، وأسرع من عشرة مرات.',
+        'بياخد فيديو مباشر للشاشة، والموديل ستميه وستة وعشرين جيجا.'))
+    expect('رقم بلا مصدر = مرفوض', 'SCRIPT-STANDARD', 'queue/_st-ss-num.md', pf.FAIL, 'من غير قسم')
+    write('queue/_st-ss-words.md', ss_good.replace('- **الطول:** 24 ثانية', '- **الطول:** 40 كلمة'))
+    expect('طول بالكلمات = مرفوض', 'SCRIPT-STANDARD', 'queue/_st-ss-words.md', pf.FAIL, 'مش بالثواني')
+    write('queue/_st-ss-atomic.md', ss_good.replace('OpenAI نزّلت Skydive', 'الشركة نزّلت Skydive').replace('إعلان OpenAI يوم', 'إعلان الشركة يوم'))
+    expect('وحدة ذرية مقسومة = مرفوض', 'SCRIPT-STANDARD', 'queue/_st-ss-atomic.md', pf.FAIL, 'وحدة ذرية مقسومة')
+    write('queue/_st-ss-cap.md', ss_good.replace('- **كابشن إنستجرام:** الماك بيتشغل بالكلام',
+                                                '- **كابشن إنستجرام:**\n  الماك بيتشغل بالكلام؟\n  والكلام بيشتغل و'))
+    expect('كابشن سطرين وترقيم = مرفوض', 'SCRIPT-STANDARD', 'queue/_st-ss-cap.md', pf.FAIL, 'سطر واحد')
+    import script_standard as ss
+    twin = ss_good.replace('بس ده للي مشترك Pro على الماك، مش مجاني.', 'ومش هتلاقي الحكاية دي في مكان تاني خالص.')
+    hits = ss.check_text(twin, None, peers=[('episode-99.md', ss_good, None)])
+    ok = bool(hits) and any('نفس التمبلت' in m for _, m in hits)
+    results.append((ok, 'نفس التمبلت بكلام جديد = مرفوض', 'SCRIPT-STANDARD', 'FAIL', 'FAIL' if ok else 'PASS',
+                    '; '.join(m for _, m in hits)[:160]))
+    print(('  ok   ' if ok else '  FAIL ') + 'نفس التمبلت بكلام جديد: متوقع FAIL')
+    print('         ← ' + '; '.join(m for _, m in hits)[:200])
 
     bad = [r for r in results if not r[0]]
     print(f'\n{len(results)} حالة: {len(results) - len(bad)} صح، {len(bad)} غلط')

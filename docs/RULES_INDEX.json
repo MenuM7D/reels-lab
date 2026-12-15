@@ -40419,6 +40419,534 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-76ef7c7029",
+   "kind": "rule",
+   "file": "docs/RUNBOOK.md",
+   "heading": "2. الحزمة (لما الـmp4 يرجع من m7d-character)",
+   "anchor": "| 17 | **معيار السكريبت السبعة (أمر صاحب الحساب 15 ديسمبر 2026: «خلّص المعيار وارفعه»):** ",
+   "hash": "36c2997dcd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RUNBOOK-SYNC"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6e3dcb5f87",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "معيار السكريبت السبعة (أمر صاحب الحساب 15 ديسمبر 2026)",
+   "anchor": "**نصه:** «خلّصه وارفعه».",
+   "hash": "49c6026a52",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0f8186296d",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "معيار السكريبت السبعة (أمر صاحب الحساب 15 ديسمبر 2026)",
+   "anchor": "المعيار مش صفات — سبع قواعد، كل واحدة تشيك بيفشل على حاجة محددة. النسخة الوحيدة من التشيك ",
+   "hash": "780a98af3b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a6ccfccb7e",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "معيار السكريبت السبعة (أمر صاحب الحساب 15 ديسمبر 2026)",
+   "anchor": "الإثبات: `tools/preflight_selftest.py` فيه ٨ حالات للمعيار (حالة عدّاية وحالة فاشلة لكل قا",
+   "hash": "afde04f201",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a2289ffdad",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "معيار السكريبت السبعة (أمر صاحب الحساب 15 ديسمبر 2026)",
+   "anchor": "وبتتشغّل مع كل ست تشيكات.",
+   "hash": "5002c5ca00",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ebad02b12b",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "1. `1-IDEA-EVERY-LINE` — كل سطر بيجيب فكرة أو معلومة أو تحوّ",
+   "anchor": "**التشيك:** كلمات المضمون في السطر (بعد شيل الحروف الزايدة وكلمات الربط) لو كلها ظهرت في ا",
+   "hash": "65e1785294",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-700420cd92",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "1. `1-IDEA-EVERY-LINE` — كل سطر بيجيب فكرة أو معلومة أو تحوّ",
+   "anchor": "اللي قبله، أو تشابهه مع سطر سابق 60% أو أكتر، أو السطر حشو من قايمة معروفة = FAIL.",
+   "hash": "1387929338",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a41f05e62e",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "1. `1-IDEA-EVERY-LINE` — كل سطر بيجيب فكرة أو معلومة أو تحوّ",
+   "anchor": "**بيرفض:** سطر بيعيد اللي اتقال. مثال: سطر 3 بيقول نفس كلام سطر 2 بكلمات أقل:",
+   "hash": "d54a31338b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-01e4b18a76",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "1. `1-IDEA-EVERY-LINE` — كل سطر بيجيب فكرة أو معلومة أو تحوّ",
+   "anchor": "«مفيش فكرة جديدة — كل كلماته اتقالت قبله».",
+   "hash": "7ae13112a8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6f52e98d5d",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "2. `2-SCREEN-EVERY-LINE` — كل سطر ليه صورة، ومفيش سطر من غير",
+   "anchor": "**التشيك:** لكل سطر منطوق لازم صف في جدول المشاهد، وخانة «ملاحظة بصرية» مليانة (مش «—» ولا",
+   "hash": "ab2b444f9b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bca86ac9cd",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "2. `2-SCREEN-EVERY-LINE` — كل سطر ليه صورة، ومفيش سطر من غير",
+   "anchor": "لو الجدول قديم من غير عمود نص صوت، بيتقري بالترتيب: صف لكل سطر. صفوف الكليبات الثابتة مستث",
+   "hash": "6e59cb8b21",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cfb8c3eece",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "2. `2-SCREEN-EVERY-LINE` — كل سطر ليه صورة، ومفيش سطر من غير",
+   "anchor": "لأنها كليب جاهز مش سطر بيتولّد.",
+   "hash": "b2cae2c1bf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c386dd2d98",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "2. `2-SCREEN-EVERY-LINE` — كل سطر ليه صورة، ومفيش سطر من غير",
+   "anchor": "**بيرفض:** سطر منطوق مالوش صف: «سطر 3: مالوش صف في جدول المشاهد».",
+   "hash": "c508a49d5b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-df7cf415dc",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "3. `3-SOURCE-EVERY-NUMBER` — مفيش رقم بلا مصدر، ومفيش ميزة ب",
+   "anchor": "**التشيك:** أي رقم (بعلامة أو بالكلمات) جنبه وحدة قياس (جيجا، كارت، دولار، باراميتر…) لازم",
+   "hash": "c5b530ac4d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1d9b36b494",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "3. `3-SOURCE-EVERY-NUMBER` — مفيش رقم بلا مصدر، ومفيش ميزة ب",
+   "anchor": "قسم «## المصادر» موجود، فيه URL، كل سطر مصدر معاه تاريخ (YYYY-MM-DD أو «14 ديسمبر 2026»)،",
+   "hash": "1af4a07d41",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5deb8d5e29",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "3. `3-SOURCE-EVERY-NUMBER` — مفيش رقم بلا مصدر، ومفيش ميزة ب",
+   "anchor": "**بيرفض:** «فيه أرقام من غير قسم المصادر: ستة جيجا، عشرين جيجا» أو «سطر مصدر من غير تاريخ»",
+   "hash": "95655ed8d1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-353430fddc",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "4. `4-SECONDS-NOT-WORDS` — الطول بالثواني مش بالكلمات",
+   "anchor": "**التشيك:** «**الطول:**» فيه رقم + ثانية/ثواني، والرقم بين 5 و180 ثانية. الطول بالكلمات لو",
+   "hash": "031f8bd428",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8a0558b853",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "4. `4-SECONDS-NOT-WORDS` — الطول بالثواني مش بالكلمات",
+   "anchor": "**بيرفض:** «الطول مش بالثواني («40 كلمة») — الكلمات مش مقياس».",
+   "hash": "add5c40d9f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-29580e6537",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "5. `5-ATOMIC-UNITS` — الوحدات الذرية مبتتقسمش",
+   "anchor": "**التشيك:** على النص المسلَّم (السطور المنطوقة + جدول المشاهد + الكابشن + عنوان يوتيوب):",
+   "hash": "6faa4d6ac2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-885e8a8019",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "5. `5-ATOMIC-UNITS` — الوحدات الذرية مبتتقسمش",
+   "anchor": "«Astra» لازم يظهر معاها «GPT-6.3»، «Opus» معاها «Claude»، «Skydive» معاها «OpenAI»، «Ember",
+   "hash": "0cce086a02",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3e0b3906a9",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "5. `5-ATOMIC-UNITS` — الوحدات الذرية مبتتقسمش",
+   "anchor": "**بيرفض:** «وحدة ذرية مقسومة: «Skydive» اتقال من غير OpenAI في أي مكان».",
+   "hash": "83709c6eb5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8020f00c0f",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "6. `6-CAPTION-ONE-LINE` — الكابشن سطر واحد، بلا ترقيم، ومابي",
+   "anchor": "**التشيك:** كابشن إنستجرام سطر واحد بالظبط، من غير أي علامة ترقيم، وآخر كلمة مش حرف/كلمة ر",
+   "hash": "5c66ad9e2d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-addd4ba27b",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "6. `6-CAPTION-ONE-LINE` — الكابشن سطر واحد، بلا ترقيم، ومابي",
+   "anchor": "(و، أو، ثم، لكن، بس، يعني، عشان، زي، كمان…).",
+   "hash": "efb4698ec5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4d1cb8fc92",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "6. `6-CAPTION-ONE-LINE` — الكابشن سطر واحد، بلا ترقيم، ومابي",
+   "anchor": "**بيرفض:** «الكابشن 2 سطر — المطلوب سطر واحد» و«الكابشن فيه علامات ترقيم: ؟» و«بينتهي بكلم",
+   "hash": "bf0a68f1f6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bd3f0dac53",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "7. `7-EPISODE-DIFFERENT` — كل حلقة فكرة مختلفة مش نفس التمبل",
+   "anchor": "**التشيك:** بصمة الحلقة (أول تلات كلمات مضمون في الهوك + تتابع المود + عدد المشاهد) بتتقار",
+   "hash": "907ebc87c6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7de95b5a29",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "7. `7-EPISODE-DIFFERENT` — كل حلقة فكرة مختلفة مش نفس التمبل",
+   "anchor": "باسم الملف اللي اتطابقت معاه. ملفات الاختبار (اللي بتبدأ بـ`_`) مش حلقات ومش بتتقارن.",
+   "hash": "00f731e85e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-360a202800",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "7. `7-EPISODE-DIFFERENT` — كل حلقة فكرة مختلفة مش نفس التمبل",
+   "anchor": "**بيرفض:** «نفس بنية المشاهد والمود بتاعة <ملف> (3 مشهد) — نفس التمبلت بكلام جديد».",
+   "hash": "894ff56a39",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d8ba67fa2b",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "7. `7-EPISODE-DIFFERENT` — كل حلقة فكرة مختلفة مش نفس التمبل",
+   "anchor": "**الأساس:** قاعدة يوتيوب للمحتوى غير الأصيل: المحتوى المتكرر بقوالب عامة مش بيتحوّل لفلوس ",
+   "hash": "38b89d026b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-17237ff97a",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "حدود المعيار (مكتوبة عشان تفضل صادقة)",
+   "anchor": "- التشيك بيقيس النص، مش جودة الفكرة. حلقة ممكن تعدّي المعيار كله وتفضل فكرة ضعيفة — الرأي ",
+   "hash": "7f72cc98db",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-567c9ee2b8",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "حدود المعيار (مكتوبة عشان تفضل صادقة)",
+   "anchor": "فيها شغل البوابة `VARIETY-DIFF` والمراجعة البشرية، مش ده.",
+   "hash": "7469c833da",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ac7fece093",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "حدود المعيار (مكتوبة عشان تفضل صادقة)",
+   "anchor": "- قايمة الوحدات الذرية (`ATOMIC`) وقايمة الحشو (`FILLER`) وقايمة وحدات القياس (`CLAIM_UNIT",
+   "hash": "f85482a21c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-60c3272111",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "حدود المعيار (مكتوبة عشان تفضل صادقة)",
+   "anchor": "`tools/script_standard.py` — بتتحدّث لما يظهر موديل جديد أو عبارة جديدة، مش بتتوسّع عشان ت",
+   "hash": "cee868452b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b71b2b3351",
+   "kind": "rule",
+   "file": "docs/script-standard.md",
+   "heading": "حدود المعيار (مكتوبة عشان تفضل صادقة)",
+   "anchor": "- الملفات المؤرشفة في `scripts/` **مش** بتتحاكم على المعيار: البوابة `pre_publish` على الح",
+   "hash": "cbfce37358",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "SCRIPT-STANDARD"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
@@ -41284,6 +41812,54 @@
    "file": "ideas/idea-bank.md",
    "hash": "72987cc3aa",
    "text": "قيد المراجعة: +7 أفكار جديدة (106-112) اتضافت 11 ديسمبر 2026. الـ22 ال",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/script-standard.md",
+   "hash": "e0794e6910",
+   "text": "`tools/script_standard.py`، وبتستخدمها تلات أماكن: بوابة `SCRIPT-STAND",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/script-standard.md",
+   "hash": "0ed3d422c0",
+   "text": "و`tools/script_handoff.py` (بتقفل التسليم للتحويل على نفس الشرط)، والأ",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/script-standard.md",
+   "hash": "8e50057c7d",
+   "text": "`python3 tools/script_standard.py <الملف>`.",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/script-standard.md",
+   "hash": "f096409a53",
+   "text": "ووحدة القياس بتاعة الرقم مذكورة في المصادر، و«**أساس الخبر:**» فيه تار",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/script-standard.md",
+   "hash": "20e3348848",
+   "text": "«Muse/Meta»؛ وعيلة موديل من غير إصدار = FAIL؛ ورقم إصدار لوحده من غير ",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/script-standard.md",
+   "hash": "5c3d62b2e0",
+   "text": "السكريبتات التانية في `scripts/` و`queue/`. نفس الهوك، أو نفس عدد المش",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/script-standard.md",
+   "hash": "93a8195895",
+   "text": "(https://support.google.com/youtube/answer/1311392).",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "docs/script-standard.md",
+   "hash": "45ea35e535",
+   "text": "زي `VOICE-SCRIPT` بالظبط. اللي بيتنشر من النهاردة ورايح هو اللي بيتحاك",
    "reason": "added 5 Dec 2026: no rule marker on the line"
   }
  ]
