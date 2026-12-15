@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'stats' (482)
+## belongs to task 'brief', this task is 'stats' (485)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -481,6 +481,9 @@ R-d20135e10e ideas/idea-bank.md: - Added: 2026-12-15.
 R-aafcf53f48 ideas/idea-bank.md: - الفكرة: نسخة V4.1-Flash-1214 نزلت 14 ديسمبر ومتاحة على الويب وفي التطبيق وبالـAPI، وأوزا
 R-17d1d8e2fc ideas/idea-bank.md: - المصادر: https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-
 R-cfdce88c4d ideas/idea-bank.md: - Run 49 (2026-12-15 02:10، سريع): TikTok علني — abdallah.khraisat: 92.5K متابع / 715K لاي
+R-c3eda0a5dc ideas/idea-bank.md: - الفيديو: نوصّله على الشاشة من مصر بالإيميل، نطلب صورة ونشوفها، وبعدها نرفع صورة حقيقية م
+R-1776afafee ideas/idea-bank.md: - الفكرة: Anthropic نزّلت Explore في 9 ديسمبر: صفحة بتشوف فيها الأرتيفاكتس اللي الناس عملت
+R-124c220d45 ideas/idea-bank.md: - إشارة ترند: meftah.ai عمل فيديو عن نفس الحاجة 13 ديسمبر (https://www.tiktok.com/@meftah.
 ## belongs to task 'package', this task is 'stats' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

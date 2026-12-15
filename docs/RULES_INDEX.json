@@ -40293,6 +40293,132 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-ff60d25de6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "141. USE BY 2026-12-18: كلود كان مش بيعرف يرسم — بقى يرسم وي",
+   "anchor": "- الفكرة: HEAT AI عامل MCP server بعيد بيضيف لكلود حاجتين كان مش بيعرفهم: توليد صورة من وص",
+   "hash": "2732526a47",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4e24386665",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "141. USE BY 2026-12-18: كلود كان مش بيعرف يرسم — بقى يرسم وي",
+   "anchor": "- الفرق بين المجاني وPRIORITY: نفس الأدوات ونفس الحصص ونفس الجودة، الفرق بس الترتيب في الط",
+   "hash": "8c1c4a4f2c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c3eda0a5dc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "141. USE BY 2026-12-18: كلود كان مش بيعرف يرسم — بقى يرسم وي",
+   "anchor": "- الفيديو: نوصّله على الشاشة من مصر بالإيميل، نطلب صورة ونشوفها، وبعدها نرفع صورة حقيقية م",
+   "hash": "f79a53cc5a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-88d8d9c8c5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "141. USE BY 2026-12-18: كلود كان مش بيعرف يرسم — بقى يرسم وي",
+   "anchor": "- مصدر: https://dev.to/heat_1b3154e84dd50014/g-58ng (15 ديسمبر 2026) + دليل الإعداد https:",
+   "hash": "fe8d837dd2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1776afafee",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "142. USE BY 2026-12-18: متجر تطبيقات جوه كلود — تاخد تطبيق ح",
+   "anchor": "- الفكرة: Anthropic نزّلت Explore في 9 ديسمبر: صفحة بتشوف فيها الأرتيفاكتس اللي الناس عملت",
+   "hash": "ffc85f1213",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d9ca02776b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "142. USE BY 2026-12-18: متجر تطبيقات جوه كلود — تاخد تطبيق ح",
+   "anchor": "- الزاوية: نفتح Explore من مصر على الشاشة ونتأكد إنها ظاهرة (مصر مش في قائمة المنع، بس مفي",
+   "hash": "250a4f1973",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-124c220d45",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "142. USE BY 2026-12-18: متجر تطبيقات جوه كلود — تاخد تطبيق ح",
+   "anchor": "- إشارة ترند: meftah.ai عمل فيديو عن نفس الحاجة 13 ديسمبر (https://www.tiktok.com/@meftah.",
+   "hash": "546cb0847e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-18fceb3212",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "142. USE BY 2026-12-18: متجر تطبيقات جوه كلود — تاخد تطبيق ح",
+   "anchor": "- مصدر: https://claude.com/resources/articles/explore-artifacts (9 ديسمبر 2026) + https://",
+   "hash": "2581a5a51b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-615e392b07",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 50 (2026-12-15 08:10، سريع): TikTok علني — abdallah.khraisat: 92.2K متابع / 715.6K ل",
+   "hash": "b3e051103f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2613 rows: gate 3, quiz 7, triage 2603; prose_allow 144
+2622 rows: gate 3, quiz 7, triage 2612; prose_allow 144
 
 
 ## OWNERSHIP.md
@@ -3280,3 +3280,12 @@
 | R-66e53e6e5b | 140. USE BY 2026-12-18: DeepSeek نزّلت تحديث بيخلي الوكيل ين | - التحقق: التطبيق والويب متاحين من مصر ومجانًا — الفيديو يفتحهم ويتأكد قبل أي كلام. | triage () |
 | R-17d1d8e2fc | 140. USE BY 2026-12-18: DeepSeek نزّلت تحديث بيخلي الوكيل ين | - المصادر: https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with- | triage () |
 | R-cfdce88c4d | سجل المسحات (Run log) | - Run 49 (2026-12-15 02:10، سريع): TikTok علني — abdallah.khraisat: 92.5K متابع / 715K لاي | triage () |
+| R-ff60d25de6 | 141. USE BY 2026-12-18: كلود كان مش بيعرف يرسم — بقى يرسم وي | - الفكرة: HEAT AI عامل MCP server بعيد بيضيف لكلود حاجتين كان مش بيعرفهم: توليد صورة من وص | triage () |
+| R-4e24386665 | 141. USE BY 2026-12-18: كلود كان مش بيعرف يرسم — بقى يرسم وي | - الفرق بين المجاني وPRIORITY: نفس الأدوات ونفس الحصص ونفس الجودة، الفرق بس الترتيب في الط | triage () |
+| R-c3eda0a5dc | 141. USE BY 2026-12-18: كلود كان مش بيعرف يرسم — بقى يرسم وي | - الفيديو: نوصّله على الشاشة من مصر بالإيميل، نطلب صورة ونشوفها، وبعدها نرفع صورة حقيقية م | triage () |
+| R-88d8d9c8c5 | 141. USE BY 2026-12-18: كلود كان مش بيعرف يرسم — بقى يرسم وي | - مصدر: https://dev.to/heat_1b3154e84dd50014/g-58ng (15 ديسمبر 2026) + دليل الإعداد https: | triage () |
+| R-1776afafee | 142. USE BY 2026-12-18: متجر تطبيقات جوه كلود — تاخد تطبيق ح | - الفكرة: Anthropic نزّلت Explore في 9 ديسمبر: صفحة بتشوف فيها الأرتيفاكتس اللي الناس عملت | triage () |
+| R-d9ca02776b | 142. USE BY 2026-12-18: متجر تطبيقات جوه كلود — تاخد تطبيق ح | - الزاوية: نفتح Explore من مصر على الشاشة ونتأكد إنها ظاهرة (مصر مش في قائمة المنع، بس مفي | triage () |
+| R-124c220d45 | 142. USE BY 2026-12-18: متجر تطبيقات جوه كلود — تاخد تطبيق ح | - إشارة ترند: meftah.ai عمل فيديو عن نفس الحاجة 13 ديسمبر (https://www.tiktok.com/@meftah. | triage () |
+| R-18fceb3212 | 142. USE BY 2026-12-18: متجر تطبيقات جوه كلود — تاخد تطبيق ح | - مصدر: https://claude.com/resources/articles/explore-artifacts (9 ديسمبر 2026) + https:// | triage () |
+| R-615e392b07 | سجل المسحات (Run log) | - Run 50 (2026-12-15 08:10، سريع): TikTok علني — abdallah.khraisat: 92.2K متابع / 715.6K ل | triage () |
