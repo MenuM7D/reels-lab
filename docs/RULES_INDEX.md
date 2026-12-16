@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2685 rows: gate 3, quiz 7, triage 2675; prose_allow 152
+2690 rows: gate 3, quiz 7, triage 2680; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3367,3 +3367,8 @@
 | R-00a3d09859 | 148. USE BY 2026-12-22: موديل من OpenAI كتب برهان مسألة عليه | - الفيديو: نفتح ريبو openai/math وصفحة الفحص بتاعة MIT على الشاشة، ونشرح الحدسية بمثال بسي | triage () |
 | R-f66282f0ac | 148. USE BY 2026-12-22: موديل من OpenAI كتب برهان مسألة عليه | - المصادر: https://math.mit.edu/~drew/beal/ (15 ديسمبر 2026)؛ https://github.com/openai/ma | triage () |
 | R-2f569d2926 | سجل المسحات (Run log) | - Run 53 (2026-12-16 08:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |
+| R-b6341f9b4d | 149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu | - الفكرة: وزارة الاتصالات مع جوجل، مبادرة «مليون طالب مصري يبدع مع Gemini»: اشتراك Google  | triage () |
+| R-a1922b2138 | 149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu | - الزاوية: عرض مصري بتاريخ انتهاء — أنسب حاجة للقناة دلوقتي، ومفيد لجمهور طلاب كتير. الفيد | triage () |
+| R-7310d73ff1 | 149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu | - التحقق: الخبر من وكالة أنباء الشرق الأوسط على موقع الهيئة الوطنية للإعلام (12 أكتوبر 202 | triage () |
+| R-d67566d04c | 149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu | - المصادر: https://www.maspero.eg/science-and-technology/2026/10/12/997032/%D8%A7%D9%84%D8 | triage () |
+| R-669ebfd3f7 | سجل المسحات (Run log) | - Run 54 (2026-12-16 20:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |

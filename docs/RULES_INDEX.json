@@ -41368,6 +41368,76 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-b6341f9b4d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu",
+   "anchor": "- الفكرة: وزارة الاتصالات مع جوجل، مبادرة «مليون طالب مصري يبدع مع Gemini»: اشتراك Google ",
+   "hash": "fd41b4fc75",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a1922b2138",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu",
+   "anchor": "- الزاوية: عرض مصري بتاريخ انتهاء — أنسب حاجة للقناة دلوقتي، ومفيد لجمهور طلاب كتير. الفيد",
+   "hash": "8378f9c280",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7310d73ff1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu",
+   "anchor": "- التحقق: الخبر من وكالة أنباء الشرق الأوسط على موقع الهيئة الوطنية للإعلام (12 أكتوبر 202",
+   "hash": "3ea681ed95",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d67566d04c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu",
+   "anchor": "- المصادر: https://www.maspero.eg/science-and-technology/2026/10/12/997032/%D8%A7%D9%84%D8",
+   "hash": "e9cbc8fdc3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-669ebfd3f7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 54 (2026-12-16 20:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا",
+   "hash": "7caa85dff9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

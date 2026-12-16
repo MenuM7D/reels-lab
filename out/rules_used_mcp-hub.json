@@ -1,17 +1,17 @@
 {
- "when": "2026-12-16 08:23:41",
+ "when": "2026-12-16 20:25:23",
  "unit": "published/mcp-hub.md",
  "unit_type_measured": "package",
  "task": "post_publish",
  "stage": "post_publish",
- "index_sha": "5c4c9e896721",
- "relevant_set": "c72cd01d9e8b",
- "always_on": 1499,
+ "index_sha": "21cea9252a8f",
+ "relevant_set": "b89afb42957b",
+ "always_on": 1503,
  "relevant": 35,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'post_publish'": 501,
+  "belongs to task 'brief', this task is 'post_publish'": 502,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61

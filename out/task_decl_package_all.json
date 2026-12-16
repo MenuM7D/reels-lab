@@ -1,19 +1,19 @@
 {
- "when": "2026-12-16 08:23:39",
+ "when": "2026-12-16 20:25:21",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "5c4c9e896721",
+ "index_sha": "21cea9252a8f",
  "relevant": 257,
- "always_on": 1499,
+ "always_on": 1503,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'package'": 501,
+  "belongs to task 'brief', this task is 'package'": 502,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "eaa5840a2c18",
- "declaration": "إعادة تثبيت إعلان مهمة package على الفهرس الجديد بعد مسح 08:10؛ المجموعات المستبعدة (brief/scan/stats/docs/post_publish) مش محتاجة لمهمة الحزمة."
+ "relevant_set": "ff2b5907c89a",
+ "declaration": "إعادة تثبيت إعلان مهمة package على الفهرس الجديد بعد مسح 20:10؛ المجموعات المستبعدة (brief/scan/stats/docs/post_publish) مش محتاجة لمهمة الحزمة."
 }
