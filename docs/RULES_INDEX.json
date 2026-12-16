@@ -41009,12 +41009,13 @@
    "kind": "rule",
    "file": "ideas/idea-bank.md",
    "heading": "143. USE BY 2026-12-19: جيميناي لايف بقى ينفّذ المهمة وهو ما",
-   "anchor": "- المصادر: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/ (14",
-   "hash": "d7979fb07a",
+   "anchor": "- المصادر: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+   "hash": "6198773dea",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -41137,6 +41138,90 @@
    "heading": "سجل المسحات (Run log)",
    "anchor": "- Run 51 (2026-12-15 20:10، سريع): TikTok علني — abdallah.khraisat: 91.1K متابع / 704.1K ل",
    "hash": "b124828e96",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-00eff67edc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "146. USE BY 2026-12-20: ويدجت على شاشة موبايلك بالكلام — ومج",
+   "anchor": "- الفكرة: Anthropic (14 ديسمبر، بيتا) خلّت كلود يبني ويدجت لشاشة الآيفون والآيباد والأندرو",
+   "hash": "49d4b240e8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d4858673b1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "146. USE BY 2026-12-20: ويدجت على شاشة موبايلك بالكلام — ومج",
+   "anchor": "- الزاوية: الحاجة اللي تهم المشاهد مش الويدجت نفسه، ده السؤال اللي كل تعليق هيسأله: «مجاني",
+   "hash": "72bd43cb51",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5cade010c3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "146. USE BY 2026-12-20: ويدجت على شاشة موبايلك بالكلام — ومج",
+   "anchor": "- الفيديو: نطلب ويدجت بسيط (عدّاد أيام أو سعر الدولار بالجنيه) على حساب مجاني الأول، وبعده",
+   "hash": "d8ec80bc44",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a20874cc30",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "146. USE BY 2026-12-20: ويدجت على شاشة موبايلك بالكلام — ومج",
+   "anchor": "- المصادر: https://claude.com/changelog/home-screen-widgets-from-claude (14 ديسمبر 2026)؛ ",
+   "hash": "45ddec2850",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-89059dafc7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "146. USE BY 2026-12-20: ويدجت على شاشة موبايلك بالكلام — ومج",
+   "anchor": "- Added: 2026-12-16.",
+   "hash": "d47606f978",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ddabf5d401",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 52 (2026-12-16 02:10، سريع): TikTok علني — abdallah.khraisat: 91.1K متابع / 704.1K ل",
+   "hash": "43be62efdf",
    "coverage": {
     "kind": "triage",
     "candidates": [],

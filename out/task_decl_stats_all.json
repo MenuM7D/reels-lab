@@ -1,19 +1,19 @@
 {
- "when": "2026-12-15 20:27:57",
+ "when": "2026-12-16 02:22:58",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "0c2300492af0",
+ "index_sha": "2bf6ddded3ad",
  "relevant": 83,
- "always_on": 1490,
+ "always_on": 1495,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'stats'": 494,
+  "belongs to task 'brief', this task is 'stats'": 495,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "4918af22e70d",
- "declaration": "إعادة تثبيت إعلان مهمة stats على الفهرس الجديد بعد إضافة أفكار المسح؛ المجموعات المستبعدة (brief/package/scan/docs/post_publish) مش محتاجة لمهمة الإحصائيات."
+ "relevant_set": "310a377db37f",
+ "declaration": "إعادة تثبيت إعلان مهمة stats على الفهرس الجديد بعد مسح 02:10؛ المجموعات المستبعدة (brief/package/scan/docs/post_publish) مش محتاجة لمهمة الإحصائيات."
 }

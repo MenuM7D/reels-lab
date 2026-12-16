@@ -1,17 +1,17 @@
 {
- "when": "2026-12-15 20:28:00",
+ "when": "2026-12-16 02:22:59",
  "unit": "published/veo_retire.md",
  "unit_type_measured": "package",
  "task": "post_publish",
  "stage": "post_publish",
- "index_sha": "0c2300492af0",
- "relevant_set": "d0ecf2c8ebf5",
- "always_on": 1490,
+ "index_sha": "2bf6ddded3ad",
+ "relevant_set": "b0f510503b72",
+ "always_on": 1495,
  "relevant": 35,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'post_publish'": 494,
+  "belongs to task 'brief', this task is 'post_publish'": 495,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
