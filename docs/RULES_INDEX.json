@@ -41228,6 +41228,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-2a5807125c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق",
+   "anchor": "- الفكرة: جوجل نزّلت Lyria 4 في Flow Music يوم 15 ديسمبر. الجديد مش «ولّد أغنية»، الجديد إ",
+   "hash": "99ce1d8067",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1de3ba3e52",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق",
+   "anchor": "- التحقق: Flow Music ببلاغ بحصة يومية وكل الخصائص الأساسية (صفحة الأسعار)، وموجود في أكتر ",
+   "hash": "ba70a3a0f8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d4a45ea1c4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق",
+   "anchor": "- الفيديو: نطلب أغنية بالمصري، نغيّر المقطع التاني بس ونشغّل قبل/بعد، وبعدها ندوّن لحن ونح",
+   "hash": "bad2edb502",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-79b30f1f0d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق",
+   "anchor": "- الزاوية: الفرق اللي هيفرق مع الناس: تعدّل مش تعيد من الأول — يعني الشغل اللي عجبك مايتلو",
+   "hash": "c2338fb3d3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-edb1a8ee51",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق",
+   "anchor": "- المصادر: https://blog.google/innovation-and-ai/models-and-research/google-labs/introduci",
+   "hash": "7b1e7a75c4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e591675d8e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "148. USE BY 2026-12-22: موديل من OpenAI كتب برهان مسألة عليه",
+   "anchor": "- الفكرة: OpenAI نشرت ورقة 14 ديسمبر بتقول إن موديل داخلي كتب برهان حدسية Beal (a^x + b^y ",
+   "hash": "3379146946",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-051776cd8b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "148. USE BY 2026-12-22: موديل من OpenAI كتب برهان مسألة عليه",
+   "anchor": "- اللي لازم يتقال بصراحة: الورقة نفسها لسه ما اتحكمتش، وجايزة المليون دولار مش بتتاخد غير ",
+   "hash": "c276fbb071",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-00a3d09859",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "148. USE BY 2026-12-22: موديل من OpenAI كتب برهان مسألة عليه",
+   "anchor": "- الفيديو: نفتح ريبو openai/math وصفحة الفحص بتاعة MIT على الشاشة، ونشرح الحدسية بمثال بسي",
+   "hash": "d85ca85822",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f66282f0ac",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "148. USE BY 2026-12-22: موديل من OpenAI كتب برهان مسألة عليه",
+   "anchor": "- المصادر: https://math.mit.edu/~drew/beal/ (15 ديسمبر 2026)؛ https://github.com/openai/ma",
+   "hash": "62cad8e0f2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2f569d2926",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 53 (2026-12-16 08:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا",
+   "hash": "4f430015be",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

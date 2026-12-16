@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2675 rows: gate 3, quiz 7, triage 2665; prose_allow 152
+2685 rows: gate 3, quiz 7, triage 2675; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3357,3 +3357,13 @@
 | R-a20874cc30 | 146. USE BY 2026-12-20: ويدجت على شاشة موبايلك بالكلام — ومج | - المصادر: https://claude.com/changelog/home-screen-widgets-from-claude (14 ديسمبر 2026)؛  | triage () |
 | R-89059dafc7 | 146. USE BY 2026-12-20: ويدجت على شاشة موبايلك بالكلام — ومج | - Added: 2026-12-16. | triage () |
 | R-ddabf5d401 | سجل المسحات (Run log) | - Run 52 (2026-12-16 02:10، سريع): TikTok علني — abdallah.khraisat: 91.1K متابع / 704.1K ل | triage () |
+| R-2a5807125c | 147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق | - الفكرة: جوجل نزّلت Lyria 4 في Flow Music يوم 15 ديسمبر. الجديد مش «ولّد أغنية»، الجديد إ | triage () |
+| R-1de3ba3e52 | 147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق | - التحقق: Flow Music ببلاغ بحصة يومية وكل الخصائص الأساسية (صفحة الأسعار)، وموجود في أكتر  | triage () |
+| R-d4a45ea1c4 | 147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق | - الفيديو: نطلب أغنية بالمصري، نغيّر المقطع التاني بس ونشغّل قبل/بعد، وبعدها ندوّن لحن ونح | triage () |
+| R-79b30f1f0d | 147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق | - الزاوية: الفرق اللي هيفرق مع الناس: تعدّل مش تعيد من الأول — يعني الشغل اللي عجبك مايتلو | triage () |
+| R-edb1a8ee51 | 147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق | - المصادر: https://blog.google/innovation-and-ai/models-and-research/google-labs/introduci | triage () |
+| R-e591675d8e | 148. USE BY 2026-12-22: موديل من OpenAI كتب برهان مسألة عليه | - الفكرة: OpenAI نشرت ورقة 14 ديسمبر بتقول إن موديل داخلي كتب برهان حدسية Beal (a^x + b^y  | triage () |
+| R-051776cd8b | 148. USE BY 2026-12-22: موديل من OpenAI كتب برهان مسألة عليه | - اللي لازم يتقال بصراحة: الورقة نفسها لسه ما اتحكمتش، وجايزة المليون دولار مش بتتاخد غير  | triage () |
+| R-00a3d09859 | 148. USE BY 2026-12-22: موديل من OpenAI كتب برهان مسألة عليه | - الفيديو: نفتح ريبو openai/math وصفحة الفحص بتاعة MIT على الشاشة، ونشرح الحدسية بمثال بسي | triage () |
+| R-f66282f0ac | 148. USE BY 2026-12-22: موديل من OpenAI كتب برهان مسألة عليه | - المصادر: https://math.mit.edu/~drew/beal/ (15 ديسمبر 2026)؛ https://github.com/openai/ma | triage () |
+| R-2f569d2926 | سجل المسحات (Run log) | - Run 53 (2026-12-16 08:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |

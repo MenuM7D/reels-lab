@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'stats' (495)
+## belongs to task 'brief', this task is 'stats' (501)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -494,6 +494,12 @@ R-5be5ab947e ideas/idea-bank.md: - الفكرة: FIDA-Bench (ورقة على arX
 R-d0aa2f98d0 ideas/idea-bank.md: - المصادر: https://www.ai.jp.net/article/new-fida-bench-benchmark-exposes-how-often-llm-ag
 R-a20874cc30 ideas/idea-bank.md: - المصادر: https://claude.com/changelog/home-screen-widgets-from-claude (14 ديسمبر 2026)؛ 
 R-89059dafc7 ideas/idea-bank.md: - Added: 2026-12-16.
+R-2a5807125c ideas/idea-bank.md: - الفكرة: جوجل نزّلت Lyria 4 في Flow Music يوم 15 ديسمبر. الجديد مش «ولّد أغنية»، الجديد إ
+R-79b30f1f0d ideas/idea-bank.md: - الزاوية: الفرق اللي هيفرق مع الناس: تعدّل مش تعيد من الأول — يعني الشغل اللي عجبك مايتلو
+R-edb1a8ee51 ideas/idea-bank.md: - المصادر: https://blog.google/innovation-and-ai/models-and-research/google-labs/introduci
+R-e591675d8e ideas/idea-bank.md: - الفكرة: OpenAI نشرت ورقة 14 ديسمبر بتقول إن موديل داخلي كتب برهان حدسية Beal (a^x + b^y 
+R-00a3d09859 ideas/idea-bank.md: - الفيديو: نفتح ريبو openai/math وصفحة الفحص بتاعة MIT على الشاشة، ونشرح الحدسية بمثال بسي
+R-f66282f0ac ideas/idea-bank.md: - المصادر: https://math.mit.edu/~drew/beal/ (15 ديسمبر 2026)؛ https://github.com/openai/ma
 ## belongs to task 'package', this task is 'stats' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
