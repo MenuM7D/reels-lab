@@ -41438,6 +41438,160 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-d65d3d20ab",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "150. USE BY 2026-12-21: جيميناي بقى بيسمعك وانت بتقاطعه — مو",
+   "anchor": "- الفكرة: جوجل نزّلت 16 ديسمبر موديلين: Gemini Live 1 (الموديل اللي بيشغّل المحادثة الصوتي",
+   "hash": "6901634c08",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-da63022a8f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "150. USE BY 2026-12-21: جيميناي بقى بيسمعك وانت بتقاطعه — مو",
+   "anchor": "- الفيديو: نفتح Live من موبايلنا بالمصري، نتكلم ونسيبه يرد، وبعدها نقاطعه في نص الجملة ونع",
+   "hash": "de7ec5d8bc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a32ed44e82",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "150. USE BY 2026-12-21: جيميناي بقى بيسمعك وانت بتقاطعه — مو",
+   "anchor": "- الفرق: «كتابة وصوت على نفس الشاشة» عن الواجهة، و«المهمة بتكمل بعد ما تقفل» عن الشغل في ا",
+   "hash": "ab4118c188",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c8e7f508d0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "150. USE BY 2026-12-21: جيميناي بقى بيسمعك وانت بتقاطعه — مو",
+   "anchor": "- التحقق: Live 1 متاح النهاردة في التطبيق على الموبايل (بلوج جوجل)، ومجانًا زي ما هو. Dupl",
+   "hash": "fbbf83eee4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9c41e189c6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "150. USE BY 2026-12-21: جيميناي بقى بيسمعك وانت بتقاطعه — مو",
+   "anchor": "- المصادر: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-",
+   "hash": "aeb283f086",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f67f9237e2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "150. USE BY 2026-12-21: جيميناي بقى بيسمعك وانت بتقاطعه — مو",
+   "anchor": "- Added: 2026-12-17.",
+   "hash": "09e3e1c9c3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c2986d2dbc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "151. USE BY 2026-12-23: تطبيق مصري مجاني بيشرح المنهج بالحوا",
+   "anchor": "- الفكرة: «سيا» من وزارة الاتصالات وتكنولوجيا المعلومات (مركز الابتكار التطبيقي): مساعد تع",
+   "hash": "f14cb17b75",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5c331c5495",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "151. USE BY 2026-12-23: تطبيق مصري مجاني بيشرح المنهج بالحوا",
+   "anchor": "- الفيديو: نفتح التطبيق من موبايلنا، نختار مادة ودرس من المنهج المصري، نشوفه بيشرح ولا بيق",
+   "hash": "4bb69db8c8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4dab23bf3f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "151. USE BY 2026-12-23: تطبيق مصري مجاني بيشرح المنهج بالحوا",
+   "anchor": "- التحقق: التطبيق موجود ومتاح من مصر على المتجرين (الصفحتين اتفتحوا)، ومجاني. **اللي مش مق",
+   "hash": "ea4ce9e855",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-04c0060725",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "151. USE BY 2026-12-23: تطبيق مصري مجاني بيشرح المنهج بالحوا",
+   "anchor": "- المصادر: https://play.google.com/store/apps/details?id=com.mcit.aic.sia ؛ https://apps.a",
+   "hash": "6421dbb17b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3a0dedcde2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 55 (2026-12-17 02:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا",
+   "hash": "f4b0ec68d0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

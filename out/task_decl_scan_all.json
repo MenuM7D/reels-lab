@@ -1,19 +1,19 @@
 {
- "when": "2026-12-16 20:25:21",
+ "when": "2026-12-17 02:23:05",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "21cea9252a8f",
+ "index_sha": "b1003366466d",
  "relevant": 61,
- "always_on": 1503,
+ "always_on": 1509,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'scan'": 502,
+  "belongs to task 'brief', this task is 'scan'": 507,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "8c5b46d9f1f2",
- "declaration": "مسح ترندات 20:10: فكرة واحدة جديدة في بنك الأفكار وسجل المسحات، والمجموعات المستبعدة (brief/package/docs/stats/post_publish) مش محتاجة في المسح ده."
+ "relevant_set": "034e4ca6482e",
+ "declaration": "مسح ترندات 02:10: فكرتين جديدتين في بنك الأفكار وسجل المسحات، والمجموعات المستبعدة (brief/package/docs/stats/post_publish) مش محتاجة في المسح ده."
 }

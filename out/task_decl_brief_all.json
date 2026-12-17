@@ -1,11 +1,11 @@
 {
- "when": "2026-12-16 20:25:22",
+ "when": "2026-12-17 02:23:05",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "21cea9252a8f",
- "relevant": 502,
- "always_on": 1503,
+ "index_sha": "b1003366466d",
+ "relevant": 507,
+ "always_on": 1509,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 16,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "5839b11ea96b",
- "declaration": "إعادة تثبيت إعلان مهمة brief على الفهرس الجديد بعد مسح 20:10؛ المجموعات المستبعدة (package/scan/stats/docs/post_publish) مش محتاجة لمهمة البريف."
+ "relevant_set": "8ef3dbb621e3",
+ "declaration": "إعادة تثبيت إعلان مهمة brief على الفهرس الجديد بعد مسح 02:10؛ المجموعات المستبعدة (package/scan/stats/docs/post_publish) مش محتاجة لمهمتها."
 }
