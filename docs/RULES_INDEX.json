@@ -41409,7 +41409,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-d67566d04c",
@@ -41423,7 +41424,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-669ebfd3f7",
@@ -41642,6 +41644,48 @@
    "heading": "86. USE BY 2026-12-13: Claude Design بقى مجاني — والموقع الق",
    "anchor": "- **الحالة 2026-12-16: ميتة** — Claude Design المستقل اتقفل فعليًا. في Claude Code v2.1.34",
    "hash": "cc4e2748e3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-33c7b8e6c6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu",
+   "anchor": "- التحقق (محدَّث 17 ديسمبر): العرض نفسه من جوجل الشرق الأوسط على مدونة جوجل الرسمية (1 سبت",
+   "hash": "498ccb4083",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-40a8de8c80",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu",
+   "anchor": "- المصادر: https://blog.google/intl/ar-mena/company-news/outreach-initiatives/gemini-unive",
+   "hash": "9610aa7ff1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0350f36938",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 57 (2026-12-17 20:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا",
+   "hash": "4b0234a34f",
    "coverage": {
     "kind": "triage",
     "candidates": [],

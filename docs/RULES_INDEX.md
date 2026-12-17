@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2705 rows: gate 3, quiz 7, triage 2695; prose_allow 152
+2708 rows: gate 3, quiz 7, triage 2698; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3387,3 +3387,6 @@
 | R-518b20fa5a | سجل المسحات (Run log) | - Run 56 (2026-12-17 08:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |
 | R-418ad045da | بنك الأفكار | **الفكرة اللي تموت مبتتمسحش** (قرار 2026-12-17): بتتعلّم «ميتة» في مكانها بتاريخ وسبب ومصد | triage () |
 | R-90163a83f7 | 86. USE BY 2026-12-13: Claude Design بقى مجاني — والموقع الق | - **الحالة 2026-12-16: ميتة** — Claude Design المستقل اتقفل فعليًا. في Claude Code v2.1.34 | triage () |
+| R-33c7b8e6c6 | 149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu | - التحقق (محدَّث 17 ديسمبر): العرض نفسه من جوجل الشرق الأوسط على مدونة جوجل الرسمية (1 سبت | triage () |
+| R-40a8de8c80 | 149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu | - المصادر: https://blog.google/intl/ar-mena/company-news/outreach-initiatives/gemini-unive | triage () |
+| R-0350f36938 | سجل المسحات (Run log) | - Run 57 (2026-12-17 20:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |

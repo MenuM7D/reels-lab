@@ -500,12 +500,12 @@ R-edb1a8ee51 ideas/idea-bank.md: - المصادر: https://blog.google/innovatio
 R-e591675d8e ideas/idea-bank.md: - الفكرة: OpenAI نشرت ورقة 14 ديسمبر بتقول إن موديل داخلي كتب برهان حدسية Beal (a^x + b^y 
 R-00a3d09859 ideas/idea-bank.md: - الفيديو: نفتح ريبو openai/math وصفحة الفحص بتاعة MIT على الشاشة، ونشرح الحدسية بمثال بسي
 R-f66282f0ac ideas/idea-bank.md: - المصادر: https://math.mit.edu/~drew/beal/ (15 ديسمبر 2026)؛ https://github.com/openai/ma
-R-d67566d04c ideas/idea-bank.md: - المصادر: https://www.maspero.eg/science-and-technology/2026/10/12/997032/%D8%A7%D9%84%D8
 R-d65d3d20ab ideas/idea-bank.md: - الفكرة: جوجل نزّلت 16 ديسمبر موديلين: Gemini Live 1 (الموديل اللي بيشغّل المحادثة الصوتي
 R-a32ed44e82 ideas/idea-bank.md: - الفرق: «كتابة وصوت على نفس الشاشة» عن الواجهة، و«المهمة بتكمل بعد ما تقفل» عن الشغل في ا
 R-9c41e189c6 ideas/idea-bank.md: - المصادر: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-
 R-f67f9237e2 ideas/idea-bank.md: - Added: 2026-12-17.
 R-04c0060725 ideas/idea-bank.md: - المصادر: https://play.google.com/store/apps/details?id=com.mcit.aic.sia ؛ https://apps.a
+R-40a8de8c80 ideas/idea-bank.md: - المصادر: https://blog.google/intl/ar-mena/company-news/outreach-initiatives/gemini-unive
 ## belongs to task 'package', this task is 'stats' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

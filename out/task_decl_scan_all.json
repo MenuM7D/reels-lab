@@ -1,11 +1,11 @@
 {
- "when": "2026-12-17 09:29:27",
+ "when": "2026-12-17 20:24:05",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "97bff706aab6",
+ "index_sha": "95ff0a063c6e",
  "relevant": 61,
- "always_on": 1513,
+ "always_on": 1514,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 16,
@@ -14,6 +14,6 @@
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "f39d84f75ac0",
- "declaration": "تعديل بنك الأفكار: تعليم فكرة 86 ميتة في مكانها وتسجيل قاعدة عدم الحذف، والمجموعات المستبعدة (brief/package/docs/stats/post_publish) مش محتاجة في الشغل ده."
+ "relevant_set": "35ce022bf268",
+ "declaration": "مسح ترندات 20:10: تحديث فكرة 149 بمصدر جوجل الرسمي وسجل المسحات، والمجموعات المستبعدة (brief/package/docs/stats/post_publish) مش محتاجة في المسح ده."
 }
