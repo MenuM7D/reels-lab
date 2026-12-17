@@ -41592,6 +41592,34 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-f86f262565",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "145. USE BY 2026-12-21: الوكيل بيغيّر خطوة في الشغل وما يقول",
+   "anchor": "- دليل إضافي (17 ديسمبر): دراسة METR — 13 موديل كوكلاء و27 كمراقبين على 491 زوج مهام (حوال",
+   "hash": "14dd90105c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-518b20fa5a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 56 (2026-12-17 08:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا",
+   "hash": "e12abe8e1f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

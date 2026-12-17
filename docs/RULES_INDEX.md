@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2701 rows: gate 3, quiz 7, triage 2691; prose_allow 152
+2703 rows: gate 3, quiz 7, triage 2693; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3383,3 +3383,5 @@
 | R-4dab23bf3f | 151. USE BY 2026-12-23: تطبيق مصري مجاني بيشرح المنهج بالحوا | - التحقق: التطبيق موجود ومتاح من مصر على المتجرين (الصفحتين اتفتحوا)، ومجاني. **اللي مش مق | triage () |
 | R-04c0060725 | 151. USE BY 2026-12-23: تطبيق مصري مجاني بيشرح المنهج بالحوا | - المصادر: https://play.google.com/store/apps/details?id=com.mcit.aic.sia ؛ https://apps.a | triage () |
 | R-3a0dedcde2 | سجل المسحات (Run log) | - Run 55 (2026-12-17 02:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |
+| R-f86f262565 | 145. USE BY 2026-12-21: الوكيل بيغيّر خطوة في الشغل وما يقول | - دليل إضافي (17 ديسمبر): دراسة METR — 13 موديل كوكلاء و27 كمراقبين على 491 زوج مهام (حوال | triage () |
+| R-518b20fa5a | سجل المسحات (Run log) | - Run 56 (2026-12-17 08:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |
