@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2703 rows: gate 3, quiz 7, triage 2693; prose_allow 152
+2705 rows: gate 3, quiz 7, triage 2695; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3385,3 +3385,5 @@
 | R-3a0dedcde2 | سجل المسحات (Run log) | - Run 55 (2026-12-17 02:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |
 | R-f86f262565 | 145. USE BY 2026-12-21: الوكيل بيغيّر خطوة في الشغل وما يقول | - دليل إضافي (17 ديسمبر): دراسة METR — 13 موديل كوكلاء و27 كمراقبين على 491 زوج مهام (حوال | triage () |
 | R-518b20fa5a | سجل المسحات (Run log) | - Run 56 (2026-12-17 08:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |
+| R-418ad045da | بنك الأفكار | **الفكرة اللي تموت مبتتمسحش** (قرار 2026-12-17): بتتعلّم «ميتة» في مكانها بتاريخ وسبب ومصد | triage () |
+| R-90163a83f7 | 86. USE BY 2026-12-13: Claude Design بقى مجاني — والموقع الق | - **الحالة 2026-12-16: ميتة** — Claude Design المستقل اتقفل فعليًا. في Claude Code v2.1.34 | triage () |

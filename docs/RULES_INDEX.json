@@ -41620,6 +41620,34 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-418ad045da",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "بنك الأفكار",
+   "anchor": "**الفكرة اللي تموت مبتتمسحش** (قرار 2026-12-17): بتتعلّم «ميتة» في مكانها بتاريخ وسبب ومصد",
+   "hash": "6fab9b208e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-90163a83f7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "86. USE BY 2026-12-13: Claude Design بقى مجاني — والموقع الق",
+   "anchor": "- **الحالة 2026-12-16: ميتة** — Claude Design المستقل اتقفل فعليًا. في Claude Code v2.1.34",
+   "hash": "cc4e2748e3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

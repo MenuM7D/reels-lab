@@ -3,6 +3,7 @@
 كل فكرة هنا جاهزة تتحول لسكريبت. الترتيب مش أولوية — الأولوية بتتحدد من مسح الترندات ورد فعل الجمهور.
 **الأرقام:** البنك ده هو المكان الوحيد اللي بيتحدد فيه رقم الفكرة. أي ملف تاني (زي المسودة mesh3arf-ideas-scripts.md (ملف مسودة برة الريبو)) بيتكلم بالفكرة بالعنوان، مش برقم — ومفيش ملف تاني بيبدأ ترقيم من نفسه (قرار 5 ديسمبر 2026، 08:30).
 **الحالة:** فكرة / سكريبت / متنفذ / منشور / مقفول.
+**الفكرة اللي تموت مبتتمسحش** (قرار 2026-12-17): بتتعلّم «ميتة» في مكانها بتاريخ وسبب ومصدر، وبتفضل في البنك زي ما هي. مفيش فكرة بتتشال من الريبو غير باستئذان صاحب المشروع.
 **الأفكار المؤجلة والمقفولة** (اللي قال عليها «مش دلوقت» أو «لأ») في `ideas/deferred.md` — متترشحش تاني من نفسنا.
 
 ## سير عمل أفكار مسح الترندات (قرار صاحب الحساب 1 ديسمبر 2026، 13:28)
@@ -781,6 +782,7 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - Added: 2026-12-06 (run 25).
 
 ### 86. USE BY 2026-12-13: Claude Design بقى مجاني — والموقع القديم بيتقفل 14 ديسمبر
+- **الحالة 2026-12-16: ميتة** — Claude Design المستقل اتقفل فعليًا. في Claude Code v2.1.349 اتشالت أوامر `/design-login` و `/design consent` و `/design revoke`، و `/design-sync` بقى ينشر على Design System artifacts بس. الفكرة مش قابلة للتنفيذ، ومتعرضش تاني. المصدر: https://github.com/anthropics/claude-code/releases/tag/v2.1.349 (16 ديسمبر 2026، السطور: «Removed /design-login, /design consent and /design revoke, now that standalone Claude Design has closed»).
 - Concept: تجربة: نعمل فلاير وشاشتين موبايل من شات Claude المجاني (بنطلب منه «use Claude Design»)، ونوريهم جنب شغل Figma/Canva. الجزء اللي بيوقف الناس: لازم تشغّل Create and Edit Files من Settings > Capabilities، والحصة المجانية محدودة كل 5 ساعات وكل أسبوع، والـOpus وFable مش متاحين في المجاني. والمهلة: اللي عنده مشاريع على الموقع القديم claude.ai/design لازم ينقلها أو ينزّلها ZIP قبل 14 ديسمبر، والنقل مش بياخد الشات ولا الكومنتات ومش بيرجع.
 - Fit: «بديل مجاني لـFigma/Canva» جمهورنا بيدور عليه، وفيه مهلة حقيقية بتخلي الفيديو مفيد دلوقتي مش بعد شهر.
 - Evidence: إعلان Anthropic الرسمي https://claude.com/changelog/claude-design-has-moved-into-claude (1 ديسمبر 2026: «artifact type on every plan»، والموقع القديم بيتقفل 14 ديسمبر، النقل Move to Claude أو ZIP)، https://www.xda-developers.com/use-claude-design-without-paying-a-cent-it-replaced-canva-and-figma-subscription/ (5 ديسمبر: تجربة على حساب مجاني — فلاير + شاشتين قبل ما الحصة تخلص، على Sonnet 5.5)، وتغطية عربية: https://tarqiatak.com/claude-design-free-plan/ (6 ديسمبر). USE BY 2026-12-13. Rank: high.
