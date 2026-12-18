@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (518)
+## belongs to task 'brief', this task is 'scan' (519)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -517,6 +517,7 @@ R-aa31415596 ideas/idea-bank.md: - الفيديو: نصوّر إيدينا وه�
 R-11484a8714 ideas/idea-bank.md: - التحقق: الرقم من ملخص The AI Rankings (18 ديسمبر) عن بوست X (16 ديسمبر)؛ مش ورقة محكّمة 
 R-5deb5a1e3d ideas/idea-bank.md: - المصادر: https://theairrankings.com/daily/2026-12-18/ (18 ديسمبر 2026).
 R-44aae08bef ideas/idea-bank.md: - الشكل المسموح (لو اتنفذت أصلًا): «خلّي الكيبورد وإيدك اللي بتكتب بره الكادر» — نصيحة دفا
+R-50dc9e5716 ideas/idea-bank.md: - المصادر: https://openai.com/index/introducing-gpt-live-1-2/ (18 ديسمبر 2026)؛ https://te
 ## belongs to task 'package', this task is 'scan' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

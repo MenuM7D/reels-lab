@@ -41727,11 +41727,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "152. USE BY 2026-12-22: اتكلم وهو يكتب في أي برنامج على الكم",
    "anchor": "- التحقق: متاح على الخطة المجانية (صفحة التغيير بتقول Free, Pro, Max, Ultra)، بس **ديسكتوب",
-   "hash": "6bb9bb805c",
+   "hash": "4632235536",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -41810,12 +41811,13 @@
    "kind": "rule",
    "file": "ideas/idea-bank.md",
    "heading": "153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود ",
-   "anchor": "- التحقق: متاح على Pro/Max/Ultra بس (صفحة الدعم)، وعلى iPhone وAndroid. العربي لازم يتأكد ",
-   "hash": "0696ce68e0",
+   "anchor": "- التحقق: متاح على Pro/Max/Ultra بس (صفحة الدعم)، وعلى iPhone وAndroid، وبشتغل في كل لغات ",
+   "hash": "08f22cae22",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -41952,6 +41954,90 @@
    "heading": "154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس ",
    "anchor": "- الشكل المسموح (لو اتنفذت أصلًا): «خلّي الكيبورد وإيدك اللي بتكتب بره الكادر» — نصيحة دفا",
    "hash": "469c079206",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3013e09145",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "155. USE BY 2026-12-21: شات جي بي تي بقى شايف الكاميرا وله ص",
+   "anchor": "- الفكرة: OpenAI نزّلت 18 ديسمبر GPT-Live-1.2: موديل صوتي full-duplex بيسمع ويتكلم ويشوف ف",
+   "hash": "3a7e6b59b3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-770f1b5421",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "155. USE BY 2026-12-21: شات جي بي تي بقى شايف الكاميرا وله ص",
+   "anchor": "- الزاوية: الصوت المصري هو الخبر بالنسبة للمشاهد — أول مرة يتكلم مع جهاز بصوت بلده. والكام",
+   "hash": "a4f153d7f6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2d06878bee",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "155. USE BY 2026-12-21: شات جي بي تي بقى شايف الكاميرا وله ص",
+   "anchor": "- الفيديو: نفتح voice mode على موبايلنا من مصر، نشوف الصوت المصري ظاهر ولا لأ، نكلمه بالمص",
+   "hash": "2570623fb6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b4a0a17481",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "155. USE BY 2026-12-21: شات جي بي تي بقى شايف الكاميرا وله ص",
+   "anchor": "- التحقق: الصوت المصري في قائمة الـ15 صوت (TechRadar وthe-decoder)، والنسخة المجانية مختلف",
+   "hash": "75caf8ed16",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-50dc9e5716",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "155. USE BY 2026-12-21: شات جي بي تي بقى شايف الكاميرا وله ص",
+   "anchor": "- المصادر: https://openai.com/index/introducing-gpt-live-1-2/ (18 ديسمبر 2026)؛ https://te",
+   "hash": "7e25331c6f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9846829063",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 60 (2026-12-18 20:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا",
+   "hash": "782cae2e25",
    "coverage": {
     "kind": "triage",
     "candidates": [],

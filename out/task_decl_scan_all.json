@@ -1,19 +1,19 @@
 {
- "when": "2026-12-18 12:05:24",
+ "when": "2026-12-18 20:23:07",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "db31412edcaa",
+ "index_sha": "8ac71a84e8e3",
  "relevant": 61,
- "always_on": 1522,
+ "always_on": 1527,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'scan'": 518,
+  "belongs to task 'brief', this task is 'scan'": 519,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "5adc6afc1cc9",
- "declaration": "تقييد فكرة 154 دفاعيًا في بنك الأفكار بعد قرار المنسّق، والمجموعات المستبعدة (brief/package/docs/stats/post_publish) مش محتاجة في الشغل ده."
+ "relevant_set": "6e672a193fcb",
+ "declaration": "مسح ترندات 20:10: فكرة جديدة (GPT-Live-1.2) وتحديث لغات فكرتين وسجل المسحات، والمجموعات المستبعدة (brief/package/docs/stats/post_publish) مش محتاجة في المسح ده."
 }
