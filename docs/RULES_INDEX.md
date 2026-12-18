@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2719 rows: gate 3, quiz 7, triage 2709; prose_allow 152
+2725 rows: gate 3, quiz 7, triage 2715; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3401,3 +3401,9 @@
 | R-c150cd8f46 | 153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود  | - التحقق: متاح على Pro/Max/Ultra بس (صفحة الدعم)، وعلى iPhone وAndroid. العربي لازم يتأكد  | triage () |
 | R-537d3af47d | 153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود  | - المصادر: https://support.claude.com/en/articles/19080023-use-live-translation (17 ديسمبر | triage () |
 | R-24e8eb21aa | سجل المسحات (Run log) | - Run 58 (2026-12-18 02:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |
+| R-7d2f22dbe1 | 154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس  | - الفكرة: معمل اسمه Intelligence نزّل على X يوم 16 ديسمبر اختبار: صوّر 5 مقاطع لواحد بيكتب | triage () |
+| R-70f1ef6e24 | 154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس  | - الزاوية: ده مش خبر تقني — ده حاجة تخص أي حد بيدخل رقمه قدام حد أو بيفتح موبايله في مكان  | triage () |
+| R-aa31415596 | 154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس  | - الفيديو: نصوّر إيدينا وهي بتكتب PIN على موبايلنا (الشاشة مش ظاهرة)، ندي المقطع للموديل و | triage () |
+| R-11484a8714 | 154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس  | - التحقق: الرقم من ملخص The AI Rankings (18 ديسمبر) عن بوست X (16 ديسمبر)؛ مش ورقة محكّمة  | triage () |
+| R-5deb5a1e3d | 154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس  | - المصادر: https://theairrankings.com/daily/2026-12-18/ (18 ديسمبر 2026). | triage () |
+| R-3d9f5b4acd | سجل المسحات (Run log) | - Run 59 (2026-12-18 08:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |

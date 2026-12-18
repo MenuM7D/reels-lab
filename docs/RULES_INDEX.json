@@ -41846,6 +41846,90 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-7d2f22dbe1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس ",
+   "anchor": "- الفكرة: معمل اسمه Intelligence نزّل على X يوم 16 ديسمبر اختبار: صوّر 5 مقاطع لواحد بيكتب",
+   "hash": "96e7a5fdc3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-70f1ef6e24",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس ",
+   "anchor": "- الزاوية: ده مش خبر تقني — ده حاجة تخص أي حد بيدخل رقمه قدام حد أو بيفتح موبايله في مكان ",
+   "hash": "0e27c1834b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-aa31415596",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس ",
+   "anchor": "- الفيديو: نصوّر إيدينا وهي بتكتب PIN على موبايلنا (الشاشة مش ظاهرة)، ندي المقطع للموديل و",
+   "hash": "d429114daf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-11484a8714",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس ",
+   "anchor": "- التحقق: الرقم من ملخص The AI Rankings (18 ديسمبر) عن بوست X (16 ديسمبر)؛ مش ورقة محكّمة ",
+   "hash": "cc10a6ec3e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5deb5a1e3d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس ",
+   "anchor": "- المصادر: https://theairrankings.com/daily/2026-12-18/ (18 ديسمبر 2026).",
+   "hash": "740119b8cd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3d9f5b4acd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 59 (2026-12-18 08:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا",
+   "hash": "42a3be59de",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
