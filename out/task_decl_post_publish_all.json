@@ -1,19 +1,19 @@
 {
- "when": "2026-12-17 20:24:07",
+ "when": "2026-12-18 02:22:48",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "95ff0a063c6e",
+ "index_sha": "dd71d2f78e09",
  "relevant": 35,
- "always_on": 1514,
+ "always_on": 1520,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'post_publish'": 507,
+  "belongs to task 'brief', this task is 'post_publish'": 512,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "a77c1d064817",
- "declaration": "إعادة تثبيت إعلان مهمة post_publish على الفهرس الجديد بعد مسح 20:10؛ المجموعات المستبعدة (brief/package/scan/stats/docs) مش محتاجة لمهمتها."
+ "relevant_set": "f5fd66165c81",
+ "declaration": "إعادة تثبيت إعلان مهمة post_publish على الفهرس الجديد بعد مسح 02:10؛ المجموعات المستبعدة (brief/package/scan/stats/docs) مش محتاجة لمهمتها."
 }

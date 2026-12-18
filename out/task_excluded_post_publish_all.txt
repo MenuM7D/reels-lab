@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (507)
+## belongs to task 'brief', this task is 'post_publish' (512)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -506,6 +506,11 @@ R-9c41e189c6 ideas/idea-bank.md: - المصادر: https://blog.google/innovatio
 R-f67f9237e2 ideas/idea-bank.md: - Added: 2026-12-17.
 R-04c0060725 ideas/idea-bank.md: - المصادر: https://play.google.com/store/apps/details?id=com.mcit.aic.sia ؛ https://apps.a
 R-40a8de8c80 ideas/idea-bank.md: - المصادر: https://blog.google/intl/ar-mena/company-news/outreach-initiatives/gemini-unive
+R-3a43929be0 ideas/idea-bank.md: - الفكرة: Anthropic نزّلت 17 ديسمبر Quick write (بيتا): تفتح Claude Desktop على ماك أو وين
+R-3c113f304f ideas/idea-bank.md: - المصادر: https://claude.com/changelog/dictate-with-quick-write (17 ديسمبر 2026)؛ https:/
+R-f30bdd2b1f ideas/idea-bank.md: - Added: 2026-12-18.
+R-b2f793660a ideas/idea-bank.md: - الفكرة: نفس تحديث 17 ديسمبر فيه Live translation (بيتا): تفتح شات في تطبيق كلود على المو
+R-537d3af47d ideas/idea-bank.md: - المصادر: https://support.claude.com/en/articles/19080023-use-live-translation (17 ديسمبر
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

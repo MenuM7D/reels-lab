@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2708 rows: gate 3, quiz 7, triage 2698; prose_allow 152
+2719 rows: gate 3, quiz 7, triage 2709; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3390,3 +3390,14 @@
 | R-33c7b8e6c6 | 149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu | - التحقق (محدَّث 17 ديسمبر): العرض نفسه من جوجل الشرق الأوسط على مدونة جوجل الرسمية (1 سبت | triage () |
 | R-40a8de8c80 | 149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu | - المصادر: https://blog.google/intl/ar-mena/company-news/outreach-initiatives/gemini-unive | triage () |
 | R-0350f36938 | سجل المسحات (Run log) | - Run 57 (2026-12-17 20:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |
+| R-3a43929be0 | 152. USE BY 2026-12-22: اتكلم وهو يكتب في أي برنامج على الكم | - الفكرة: Anthropic نزّلت 17 ديسمبر Quick write (بيتا): تفتح Claude Desktop على ماك أو وين | triage () |
+| R-565b32112b | 152. USE BY 2026-12-22: اتكلم وهو يكتب في أي برنامج على الكم | - الفيديو: نفتح مسودة إيميل في Gmail (أو وورد) على الكمبيوتر، ندوس الاختصار ونتكلم بالمصري | triage () |
+| R-433141f649 | 152. USE BY 2026-12-22: اتكلم وهو يكتب في أي برنامج على الكم | - التحقق: متاح على الخطة المجانية (صفحة التغيير بتقول Free, Pro, Max, Ultra)، بس **ديسكتوب | triage () |
+| R-3c113f304f | 152. USE BY 2026-12-22: اتكلم وهو يكتب في أي برنامج على الكم | - المصادر: https://claude.com/changelog/dictate-with-quick-write (17 ديسمبر 2026)؛ https:/ | triage () |
+| R-f30bdd2b1f | 152. USE BY 2026-12-22: اتكلم وهو يكتب في أي برنامج على الكم | - Added: 2026-12-18. | triage () |
+| R-b2f793660a | 153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود  | - الفكرة: نفس تحديث 17 ديسمبر فيه Live translation (بيتا): تفتح شات في تطبيق كلود على المو | triage () |
+| R-677ccfc5e6 | 153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود  | - الزاوية: موقف مصري حقيقي — حد بيتكلم إنجليزي في شغل/عيادة/فندق، والموبايل في النص. والفي | triage () |
+| R-f53ca97701 | 153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود  | - الفيديو: محادثة قصيرة عربي↔إنجليزي على موبايل واحد، نقيس الوقت بين الكلام والترجمة، ونجر | triage () |
+| R-c150cd8f46 | 153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود  | - التحقق: متاح على Pro/Max/Ultra بس (صفحة الدعم)، وعلى iPhone وAndroid. العربي لازم يتأكد  | triage () |
+| R-537d3af47d | 153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود  | - المصادر: https://support.claude.com/en/articles/19080023-use-live-translation (17 ديسمبر | triage () |
+| R-24e8eb21aa | سجل المسحات (Run log) | - Run 58 (2026-12-18 02:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |

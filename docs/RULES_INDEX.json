@@ -41692,6 +41692,160 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-3a43929be0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "152. USE BY 2026-12-22: اتكلم وهو يكتب في أي برنامج على الكم",
+   "anchor": "- الفكرة: Anthropic نزّلت 17 ديسمبر Quick write (بيتا): تفتح Claude Desktop على ماك أو وين",
+   "hash": "1ab38542f4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-565b32112b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "152. USE BY 2026-12-22: اتكلم وهو يكتب في أي برنامج على الكم",
+   "anchor": "- الفيديو: نفتح مسودة إيميل في Gmail (أو وورد) على الكمبيوتر، ندوس الاختصار ونتكلم بالمصري",
+   "hash": "885d7cde74",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-433141f649",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "152. USE BY 2026-12-22: اتكلم وهو يكتب في أي برنامج على الكم",
+   "anchor": "- التحقق: متاح على الخطة المجانية (صفحة التغيير بتقول Free, Pro, Max, Ultra)، بس **ديسكتوب",
+   "hash": "6bb9bb805c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3c113f304f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "152. USE BY 2026-12-22: اتكلم وهو يكتب في أي برنامج على الكم",
+   "anchor": "- المصادر: https://claude.com/changelog/dictate-with-quick-write (17 ديسمبر 2026)؛ https:/",
+   "hash": "7db21e562c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f30bdd2b1f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "152. USE BY 2026-12-22: اتكلم وهو يكتب في أي برنامج على الكم",
+   "anchor": "- Added: 2026-12-18.",
+   "hash": "1d38b4e54d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b2f793660a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود ",
+   "anchor": "- الفكرة: نفس تحديث 17 ديسمبر فيه Live translation (بيتا): تفتح شات في تطبيق كلود على المو",
+   "hash": "3fd0dfb99c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-677ccfc5e6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود ",
+   "anchor": "- الزاوية: موقف مصري حقيقي — حد بيتكلم إنجليزي في شغل/عيادة/فندق، والموبايل في النص. والفي",
+   "hash": "021f577104",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f53ca97701",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود ",
+   "anchor": "- الفيديو: محادثة قصيرة عربي↔إنجليزي على موبايل واحد، نقيس الوقت بين الكلام والترجمة، ونجر",
+   "hash": "bf12040c09",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c150cd8f46",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود ",
+   "anchor": "- التحقق: متاح على Pro/Max/Ultra بس (صفحة الدعم)، وعلى iPhone وAndroid. العربي لازم يتأكد ",
+   "hash": "0696ce68e0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-537d3af47d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "153. USE BY 2026-12-24: اتنين على موبايل واحد بلغتين — كلود ",
+   "anchor": "- المصادر: https://support.claude.com/en/articles/19080023-use-live-translation (17 ديسمبر",
+   "hash": "6d9f4b6a07",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-24e8eb21aa",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 58 (2026-12-18 02:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا",
+   "hash": "efdedbd2cb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

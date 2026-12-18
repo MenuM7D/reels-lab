@@ -1,17 +1,17 @@
 {
- "when": "2026-12-17 20:24:09",
+ "when": "2026-12-18 02:22:50",
  "unit": "docs/video-stats.md",
  "unit_type_measured": "stats",
  "task": "stats",
  "stage": "pre_publish",
- "index_sha": "95ff0a063c6e",
- "relevant_set": "bf40da3840f3",
- "always_on": 1514,
+ "index_sha": "dd71d2f78e09",
+ "relevant_set": "7b38b2865b13",
+ "always_on": 1520,
  "relevant": 83,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'stats'": 507,
+  "belongs to task 'brief', this task is 'stats'": 512,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
