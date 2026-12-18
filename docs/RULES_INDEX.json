@@ -41930,6 +41930,34 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-b000c30df5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس ",
+   "anchor": "- **الحالة 2026-12-18: مقيَّدة — دفاعية بس** (قرار المنسّق 18 ديسمبر 12:05): مفيش تصوير لر",
+   "hash": "e934c1a455",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-44aae08bef",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس ",
+   "anchor": "- الشكل المسموح (لو اتنفذت أصلًا): «خلّي الكيبورد وإيدك اللي بتكتب بره الكادر» — نصيحة دفا",
+   "hash": "469c079206",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

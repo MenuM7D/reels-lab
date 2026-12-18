@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2725 rows: gate 3, quiz 7, triage 2715; prose_allow 152
+2727 rows: gate 3, quiz 7, triage 2717; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3407,3 +3407,5 @@
 | R-11484a8714 | 154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس  | - التحقق: الرقم من ملخص The AI Rankings (18 ديسمبر) عن بوست X (16 ديسمبر)؛ مش ورقة محكّمة  | triage () |
 | R-5deb5a1e3d | 154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس  | - المصادر: https://theairrankings.com/daily/2026-12-18/ (18 ديسمبر 2026). | triage () |
 | R-3d9f5b4acd | سجل المسحات (Run log) | - Run 59 (2026-12-18 08:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |
+| R-b000c30df5 | 154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس  | - **الحالة 2026-12-18: مقيَّدة — دفاعية بس** (قرار المنسّق 18 ديسمبر 12:05): مفيش تصوير لر | triage () |
+| R-44aae08bef | 154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس  | - الشكل المسموح (لو اتنفذت أصلًا): «خلّي الكيبورد وإيدك اللي بتكتب بره الكادر» — نصيحة دفا | triage () |
