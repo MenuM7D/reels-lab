@@ -42240,6 +42240,161 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-6606fed9de",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "158. USE BY 2026-12-26: جيميناي بقى يشتغل على موبايل 2 جيجا ",
+   "anchor": "- الفكرة: جوجل أعلنت (19 نوفمبر) إن Gemini بقى متاح على هواتف **Android Go** بذاكرة 2 جيجا",
+   "hash": "c200a38b3e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-95c7dbec33",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "158. USE BY 2026-12-26: جيميناي بقى يشتغل على موبايل 2 جيجا ",
+   "anchor": "- الزاوية: جمهور كتير عندنا على موبايلات اقتصادية، والسؤال اللي بيتكرر «هيشتغل عندي ولا لأ",
+   "hash": "f3cc456f2a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e9c063d6f4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "158. USE BY 2026-12-26: جيميناي بقى يشتغل على موبايل 2 جيجا ",
+   "anchor": "- الفيديو: نفتح موبايل اقتصادي (لو عندنا واحد Android Go، أو أقل أندرويد بذاكرة صغيرة متاح",
+   "hash": "a268fea576",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-52d78da630",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "158. USE BY 2026-12-26: جيميناي بقى يشتغل على موبايل 2 جيجا ",
+   "anchor": "- التحقق: الشرط الرسمي جهاز Android Go بـ2 جيجا+ وحساب مؤهل — لازم نتأكد على الجهاز نفسه، ",
+   "hash": "56b20b0cdc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e20b7e86cf",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "158. USE BY 2026-12-26: جيميناي بقى يشتغل على موبايل 2 جيجا ",
+   "anchor": "- المصادر: https://mashbac.com/gemini-android-go-2gb-ram-egypt-limits/ (19 نوفمبر 2026، وف",
+   "hash": "bc900c0bd8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3acc170ace",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 64 (2026-12-19 20:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا",
+   "hash": "6e7c2ef6e3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-95327d2619",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "158. الوكلاء الجدد: مين فيهم بيشتغل من مصر النهاردة، وبكام، ",
+   "anchor": "- Concept: مقارنة عملية مش إخبارية. نعرض تلاتة على الشاشة: (1) وكيل Gemini — مجاني، بس تاب",
+   "hash": "a3d1a04edc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3a8a8dcd5d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "158. الوكلاء الجدد: مين فيهم بيشتغل من مصر النهاردة، وبكام، ",
+   "anchor": "- Fit: الناس شايفة إعلانات التلاتة ومش عارفة مين فيهم شغال عندها؛ الفيديو بيحل اللبس ده وي",
+   "hash": "d571aaf5b6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fb2c2f0da1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "158. الوكلاء الجدد: مين فيهم بيشتغل من مصر النهاردة، وبكام، ",
+   "anchor": "- Evidence: وكيل Gemini (14 ديسمبر، مجاني، 4 دول + Gemini Live عالمي) https://blog.google/",
+   "hash": "113a957e5f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b7acb98cea",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "158. الوكلاء الجدد: مين فيهم بيشتغل من مصر النهاردة، وبكام، ",
+   "anchor": "- تنبيهات تمنع إن الفكرة تقدم: عرض Skydive بينتهي 2 يناير 2027؛ لازم ويندوز (أو ماك macOS ",
+   "hash": "716564d619",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9d315666c6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "158. الوكلاء الجدد: مين فيهم بيشتغل من مصر النهاردة، وبكام، ",
+   "anchor": "- Added: 2026-12-19 (مسح 12:00، بناءً على مسح 18-19 ديسمبر).",
+   "hash": "b3b14c2bf7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'stats' (528)
+## belongs to task 'brief', this task is 'stats' (534)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -527,6 +527,12 @@ R-b24928387a ideas/idea-bank.md: - الزاوية: ده مش «الـAI بيغل
 R-e3ef64c1dd ideas/idea-bank.md: - الفيديو: المهمة على الشاشة (نطلب منه يجهّز ملف/يجمع أسعار)، نسيب الشغل يخلص، ونقفل الشاش
 R-70a3ee6999 ideas/idea-bank.md: - التحقق: الأرقام من دراسة OpenAI المنشورة (19 ديسمبر تغطية)، والدراسة نفسها على مدونة Ope
 R-017f147dcd ideas/idea-bank.md: - المصادر: https://morningtokens.com/issues/2026-12-19/ (19 ديسمبر 2026، وفيها الرابط لدرا
+R-6606fed9de ideas/idea-bank.md: - الفكرة: جوجل أعلنت (19 نوفمبر) إن Gemini بقى متاح على هواتف **Android Go** بذاكرة 2 جيجا
+R-95c7dbec33 ideas/idea-bank.md: - الزاوية: جمهور كتير عندنا على موبايلات اقتصادية، والسؤال اللي بيتكرر «هيشتغل عندي ولا لأ
+R-e9c063d6f4 ideas/idea-bank.md: - الفيديو: نفتح موبايل اقتصادي (لو عندنا واحد Android Go، أو أقل أندرويد بذاكرة صغيرة متاح
+R-e20b7e86cf ideas/idea-bank.md: - المصادر: https://mashbac.com/gemini-android-go-2gb-ram-egypt-limits/ (19 نوفمبر 2026، وف
+R-3a8a8dcd5d ideas/idea-bank.md: - Fit: الناس شايفة إعلانات التلاتة ومش عارفة مين فيهم شغال عندها؛ الفيديو بيحل اللبس ده وي
+R-9d315666c6 ideas/idea-bank.md: - Added: 2026-12-19 (مسح 12:00، بناءً على مسح 18-19 ديسمبر).
 ## belongs to task 'package', this task is 'stats' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

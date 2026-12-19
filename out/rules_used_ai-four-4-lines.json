@@ -1,17 +1,17 @@
 {
- "when": "2026-12-19 08:22:43",
+ "when": "2026-12-19 20:23:08",
  "unit": "published/ai-four-4-lines.md",
  "unit_type_measured": "package",
  "task": "post_publish",
  "stage": "post_publish",
- "index_sha": "bae2d5769c49",
- "relevant_set": "a028d90f18cf",
- "always_on": 1532,
+ "index_sha": "6dc9fb727875",
+ "relevant_set": "aab87a39c5ea",
+ "always_on": 1537,
  "relevant": 35,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'post_publish'": 528,
+  "belongs to task 'brief', this task is 'post_publish'": 534,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
