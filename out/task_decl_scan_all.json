@@ -1,11 +1,11 @@
 {
- "when": "2026-12-19 20:23:06",
+ "when": "2026-12-19 20:28:36",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "6dc9fb727875",
+ "index_sha": "cef0674a3e6d",
  "relevant": 61,
- "always_on": 1537,
+ "always_on": 1538,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 16,
@@ -14,6 +14,6 @@
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "5a4ed2d287c6",
- "declaration": "قرأت قواعد مهمة scan على الفهرس بعد مسح 20:10 (فكرة 159 + فكرة 158 اللي نزلت من مسح 12:00) والتزمت بيها، والمجموعات المستبعدة مش محتاجة للمهمة دي."
+ "relevant_set": "7956e8eafd7d",
+ "declaration": "revised the index after adding the idea-bank push rule to RUNBOOK; the declarations are regenerated against it"
 }

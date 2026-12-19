@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2758 rows: gate 3, quiz 7, triage 2748; prose_allow 152
+2759 rows: gate 3, quiz 7, triage 2749; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3440,3 +3440,9 @@
 | R-fb2c2f0da1 | 158. الوكلاء الجدد: مين فيهم بيشتغل من مصر النهاردة، وبكام،  | - Evidence: وكيل Gemini (14 ديسمبر، مجاني، 4 دول + Gemini Live عالمي) https://blog.google/ | triage () |
 | R-b7acb98cea | 158. الوكلاء الجدد: مين فيهم بيشتغل من مصر النهاردة، وبكام،  | - تنبيهات تمنع إن الفكرة تقدم: عرض Skydive بينتهي 2 يناير 2027؛ لازم ويندوز (أو ماك macOS  | triage () |
 | R-9d315666c6 | 158. الوكلاء الجدد: مين فيهم بيشتغل من مصر النهاردة، وبكام،  | - Added: 2026-12-19 (مسح 12:00، بناءً على مسح 18-19 ديسمبر). | triage () |
+
+## docs/RUNBOOK.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-c4d63ac86e | 5. الروتين اليومي (مش مربوط بفيديو واحد) | - **بنك الأفكار وسجل المسح مش تعديل سطر، ده كوميت كامل (تصحيح صاحب الحساب عبر Main، 19 ديس | triage (RUNBOOK-SYNC) |

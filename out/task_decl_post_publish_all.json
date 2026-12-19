@@ -1,11 +1,11 @@
 {
- "when": "2026-12-19 20:23:07",
+ "when": "2026-12-19 20:28:36",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "6dc9fb727875",
+ "index_sha": "cef0674a3e6d",
  "relevant": 35,
- "always_on": 1537,
+ "always_on": 1538,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 16,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "aab87a39c5ea",
- "declaration": "قرأت قواعد مهمة post_publish على الفهرس بعد مسح 20:10 (فكرة 159 + فكرة 158 اللي نزلت من مسح 12:00) والتزمت بيها، والمجموعات المستبعدة مش محتاجة للمهمة دي."
+ "relevant_set": "b8054e044050",
+ "declaration": "revised the index after adding the idea-bank push rule to RUNBOOK; the declarations are regenerated against it"
 }
