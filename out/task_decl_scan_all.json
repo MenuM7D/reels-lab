@@ -1,19 +1,19 @@
 {
- "when": "2026-12-19 02:22:41",
+ "when": "2026-12-19 08:22:41",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "481ae7b334d2",
+ "index_sha": "bae2d5769c49",
  "relevant": 61,
- "always_on": 1530,
+ "always_on": 1532,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'scan'": 524,
+  "belongs to task 'brief', this task is 'scan'": 528,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "aceab4616b86",
- "declaration": "مسح ترندات 02:10: فكرة جديدة (Gemini Helium) وقاعدة الماسكوت وسجل المسحات، والمجموعات المستبعدة (brief/package/docs/stats/post_publish) مش محتاجة في المسح ده."
+ "relevant_set": "b8353cfea64e",
+ "declaration": "مسح ترندات 08:10: فكرة جديدة (دراسة إشراف البشر على الوكلاء) وسجل المسحات، والمجموعات المستبعدة (brief/package/docs/stats/post_publish) مش محتاجة في المسح ده."
 }

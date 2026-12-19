@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2741 rows: gate 3, quiz 7, triage 2731; prose_allow 152
+2747 rows: gate 3, quiz 7, triage 2737; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3423,3 +3423,9 @@
 | R-515a95880d | 156. USE BY 2026-12-23: الموديل اللي بيرد عليك في جيميناي ات | - المصادر: https://9to5google.com/2026/12/18/gemini-helium/ (18 ديسمبر 2026)؛ https://www. | triage () |
 | R-8394cedfad | 156. USE BY 2026-12-23: الموديل اللي بيرد عليك في جيميناي ات | - Added: 2026-12-19. | triage () |
 | R-b40049fca4 | سجل المسحات (Run log) | - Run 61 (2026-12-19 02:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |
+| R-399821fce4 | 157. USE BY 2026-12-24: باحثين OpenAI نفسهم عرفوا يجاوبوا 45 | - الفكرة: OpenAI نشرت دراسة داخلية على 150 ألف جلسة Codex بين 1 أبريل و30 نوفمبر: قرارات ا | triage () |
+| R-b24928387a | 157. USE BY 2026-12-24: باحثين OpenAI نفسهم عرفوا يجاوبوا 45 | - الزاوية: ده مش «الـAI بيغلط» — ده «إنت نفسك مش شايف نص اللي بيعمله». والفيديو يعمل نسخة  | triage () |
+| R-e3ef64c1dd | 157. USE BY 2026-12-24: باحثين OpenAI نفسهم عرفوا يجاوبوا 45 | - الفيديو: المهمة على الشاشة (نطلب منه يجهّز ملف/يجمع أسعار)، نسيب الشغل يخلص، ونقفل الشاش | triage () |
+| R-70a3ee6999 | 157. USE BY 2026-12-24: باحثين OpenAI نفسهم عرفوا يجاوبوا 45 | - التحقق: الأرقام من دراسة OpenAI المنشورة (19 ديسمبر تغطية)، والدراسة نفسها على مدونة Ope | triage () |
+| R-017f147dcd | 157. USE BY 2026-12-24: باحثين OpenAI نفسهم عرفوا يجاوبوا 45 | - المصادر: https://morningtokens.com/issues/2026-12-19/ (19 ديسمبر 2026، وفيها الرابط لدرا | triage () |
+| R-c6b71df237 | سجل المسحات (Run log) | - Run 62 (2026-12-19 08:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |

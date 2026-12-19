@@ -42156,6 +42156,90 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-399821fce4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "157. USE BY 2026-12-24: باحثين OpenAI نفسهم عرفوا يجاوبوا 45",
+   "anchor": "- الفكرة: OpenAI نشرت دراسة داخلية على 150 ألف جلسة Codex بين 1 أبريل و30 نوفمبر: قرارات ا",
+   "hash": "70f0c699a6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b24928387a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "157. USE BY 2026-12-24: باحثين OpenAI نفسهم عرفوا يجاوبوا 45",
+   "anchor": "- الزاوية: ده مش «الـAI بيغلط» — ده «إنت نفسك مش شايف نص اللي بيعمله». والفيديو يعمل نسخة ",
+   "hash": "1ef16e7dbb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e3ef64c1dd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "157. USE BY 2026-12-24: باحثين OpenAI نفسهم عرفوا يجاوبوا 45",
+   "anchor": "- الفيديو: المهمة على الشاشة (نطلب منه يجهّز ملف/يجمع أسعار)، نسيب الشغل يخلص، ونقفل الشاش",
+   "hash": "7e0e9476e1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-70a3ee6999",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "157. USE BY 2026-12-24: باحثين OpenAI نفسهم عرفوا يجاوبوا 45",
+   "anchor": "- التحقق: الأرقام من دراسة OpenAI المنشورة (19 ديسمبر تغطية)، والدراسة نفسها على مدونة Ope",
+   "hash": "096e53ce7d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-017f147dcd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "157. USE BY 2026-12-24: باحثين OpenAI نفسهم عرفوا يجاوبوا 45",
+   "anchor": "- المصادر: https://morningtokens.com/issues/2026-12-19/ (19 ديسمبر 2026، وفيها الرابط لدرا",
+   "hash": "474865589b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c6b71df237",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 62 (2026-12-19 08:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا",
+   "hash": "5004bfaed7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'stats' (524)
+## belongs to task 'brief', this task is 'stats' (528)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -523,6 +523,10 @@ R-f672dd25d8 ideas/idea-bank.md: - الزاوية: «الموديل اللي ب�
 R-09d90d5a5a ideas/idea-bank.md: - الفيديو: نفس ٣ طلبات (سؤال قصير، سؤال حسابي، طلب طويل) على التطبيق من موبايلنا، نقيس الو
 R-515a95880d ideas/idea-bank.md: - المصادر: https://9to5google.com/2026/12/18/gemini-helium/ (18 ديسمبر 2026)؛ https://www.
 R-8394cedfad ideas/idea-bank.md: - Added: 2026-12-19.
+R-b24928387a ideas/idea-bank.md: - الزاوية: ده مش «الـAI بيغلط» — ده «إنت نفسك مش شايف نص اللي بيعمله». والفيديو يعمل نسخة 
+R-e3ef64c1dd ideas/idea-bank.md: - الفيديو: المهمة على الشاشة (نطلب منه يجهّز ملف/يجمع أسعار)، نسيب الشغل يخلص، ونقفل الشاش
+R-70a3ee6999 ideas/idea-bank.md: - التحقق: الأرقام من دراسة OpenAI المنشورة (19 ديسمبر تغطية)، والدراسة نفسها على مدونة Ope
+R-017f147dcd ideas/idea-bank.md: - المصادر: https://morningtokens.com/issues/2026-12-19/ (19 ديسمبر 2026، وفيها الرابط لدرا
 ## belongs to task 'package', this task is 'stats' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
