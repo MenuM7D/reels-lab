@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (534)
+## belongs to task 'brief', this task is 'post_publish' (541)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -533,6 +533,13 @@ R-e9c063d6f4 ideas/idea-bank.md: - الفيديو: نفتح موبايل اقت�
 R-e20b7e86cf ideas/idea-bank.md: - المصادر: https://mashbac.com/gemini-android-go-2gb-ram-egypt-limits/ (19 نوفمبر 2026، وف
 R-3a8a8dcd5d ideas/idea-bank.md: - Fit: الناس شايفة إعلانات التلاتة ومش عارفة مين فيهم شغال عندها؛ الفيديو بيحل اللبس ده وي
 R-9d315666c6 ideas/idea-bank.md: - Added: 2026-12-19 (مسح 12:00، بناءً على مسح 18-19 ديسمبر).
+R-04a49f9c13 ideas/idea-bank.md: - الزاوية: ده بيشيل أشهر خطوة مملة — تنزيل الملف ورفعه تاني. الفيديو يوريها في نص دقيقة: «
+R-628386eb63 ideas/idea-bank.md: - المصادر: https://claude.com/changelog/files-now-work-with-connectors (18 ديسمبر 2026، GA
+R-37d78a41dc ideas/idea-bank.md: - Added: 2026-12-20.
+R-28ba4a821e ideas/idea-bank.md: - الفكرة: أنثروبيك أعلنت (19 ديسمبر) إنها بتوسّع الحمايات على استخدام كلود في أبحاث الـAI،
+R-3bd1d271e9 ideas/idea-bank.md: - الزاوية: الغريبة إن كلود لسه هيشرحلك يعني إيه tokenizer، بس مش هيساعدك تعمله. الفيديو يف
+R-d92bd26c2e ideas/idea-bank.md: - التحقق: نتأكد من صياغة السياسة على صفحة أنثروبيك نفسها قبل التصوير، ومن أنهي إصدار بيتفع
+R-c8db5119d6 ideas/idea-bank.md: - المصادر: https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-resea
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

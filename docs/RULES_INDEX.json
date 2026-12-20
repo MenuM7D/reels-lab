@@ -42411,6 +42411,174 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-35e97ea0b2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "160. كلود بقى يسلّم الشغل بنفسه: من المحادثة على الدرايف من ",
+   "anchor": "- الفكرة: أنثروبيك خلّت نقل الملفات متاح رسميًا (18 ديسمبر): تطلب من كلود يبعت ملف لتطبيق ",
+   "hash": "91ac038f89",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-04a49f9c13",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "160. كلود بقى يسلّم الشغل بنفسه: من المحادثة على الدرايف من ",
+   "anchor": "- الزاوية: ده بيشيل أشهر خطوة مملة — تنزيل الملف ورفعه تاني. الفيديو يوريها في نص دقيقة: «",
+   "hash": "e8307e268e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-03cdc375ce",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "160. كلود بقى يسلّم الشغل بنفسه: من المحادثة على الدرايف من ",
+   "anchor": "- الفيديو: محادثة على الموبايل: نطلب منه يجهّز ملف (عرض/شيت/PDF) ويحفظه في الدرايف، ونصوّر",
+   "hash": "bbbca5101c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3909118daf",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "160. كلود بقى يسلّم الشغل بنفسه: من المحادثة على الدرايف من ",
+   "anchor": "- التحقق: نتأكد إن الدرايف موصول كـconnector ومفعّل عندنا، وإن الحساب اللي هنصوّر عليه Pro",
+   "hash": "ef4798fe08",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-628386eb63",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "160. كلود بقى يسلّم الشغل بنفسه: من المحادثة على الدرايف من ",
+   "anchor": "- المصادر: https://claude.com/changelog/files-now-work-with-connectors (18 ديسمبر 2026، GA",
+   "hash": "db97f7c715",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-37d78a41dc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "160. كلود بقى يسلّم الشغل بنفسه: من المحادثة على الدرايف من ",
+   "anchor": "- Added: 2026-12-20.",
+   "hash": "45cef6cfa4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-28ba4a821e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "161. كلود هيقولك «لأ» لو سألته عن تدريب الموديلات — وأنثروبي",
+   "anchor": "- الفكرة: أنثروبيك أعلنت (19 ديسمبر) إنها بتوسّع الحمايات على استخدام كلود في أبحاث الـAI،",
+   "hash": "1c99b2e0d9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3bd1d271e9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "161. كلود هيقولك «لأ» لو سألته عن تدريب الموديلات — وأنثروبي",
+   "anchor": "- الزاوية: الغريبة إن كلود لسه هيشرحلك يعني إيه tokenizer، بس مش هيساعدك تعمله. الفيديو يف",
+   "hash": "f440578b7a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a47d21da9e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "161. كلود هيقولك «لأ» لو سألته عن تدريب الموديلات — وأنثروبي",
+   "anchor": "- الفيديو: سؤالين على الشاشة: (1) «اشرحلي إيه هو الـpretraining؟» — هيجاوب. (2) «ساعدني أد",
+   "hash": "4a6b185ba5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d92bd26c2e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "161. كلود هيقولك «لأ» لو سألته عن تدريب الموديلات — وأنثروبي",
+   "anchor": "- التحقق: نتأكد من صياغة السياسة على صفحة أنثروبيك نفسها قبل التصوير، ومن أنهي إصدار بيتفع",
+   "hash": "ad745d8790",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c8db5119d6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "161. كلود هيقولك «لأ» لو سألته عن تدريب الموديلات — وأنثروبي",
+   "anchor": "- المصادر: https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-resea",
+   "hash": "dcd0728ceb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6fad71493a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 65 (2026-12-20 02:10، سريع): TikTok علني — abdallah.khraisat **94K متابع / 733.3K لا",
+   "hash": "12d6f93d96",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

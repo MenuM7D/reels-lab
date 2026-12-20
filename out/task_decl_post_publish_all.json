@@ -1,19 +1,19 @@
 {
- "when": "2026-12-19 20:28:36",
+ "when": "2026-12-20 02:31:53",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "cef0674a3e6d",
+ "index_sha": "7626c5ffe0cd",
  "relevant": 35,
- "always_on": 1538,
+ "always_on": 1543,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'post_publish'": 534,
+  "belongs to task 'brief', this task is 'post_publish'": 541,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "b8054e044050",
- "declaration": "revised the index after adding the idea-bank push rule to RUNBOOK; the declarations are regenerated against it"
+ "relevant_set": "5c67e8cfc800",
+ "declaration": "قرأت قواعد مهمة post_publish على الفهرس بعد مسح 20 ديسمبر 02:10 (فكرتين جديدتين 160 و161 + قاعدة الرفع الجديدة) والتزمت بيها."
 }
