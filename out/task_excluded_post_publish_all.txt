@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (541)
+## belongs to task 'brief', this task is 'post_publish' (542)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -540,6 +540,7 @@ R-28ba4a821e ideas/idea-bank.md: - الفكرة: أنثروبيك أعلنت (19
 R-3bd1d271e9 ideas/idea-bank.md: - الزاوية: الغريبة إن كلود لسه هيشرحلك يعني إيه tokenizer، بس مش هيساعدك تعمله. الفيديو يف
 R-d92bd26c2e ideas/idea-bank.md: - التحقق: نتأكد من صياغة السياسة على صفحة أنثروبيك نفسها قبل التصوير، ومن أنهي إصدار بيتفع
 R-c8db5119d6 ideas/idea-bank.md: - المصادر: https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-resea
+R-8286f4e1c7 ideas/idea-bank.md: - الزاوية الزمنية عدّت (2026-12-20): الفكرة كانت مربوطة بنافذة ترند Chimera (بداية نوفمبر 
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

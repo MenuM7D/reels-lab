@@ -42579,6 +42579,48 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-de16ce2ebf",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "بنك الأفكار",
+   "anchor": "**USE BY اللي بيعدّي** (قرار 2026-12-20): الإدخال وتاريخ USE BY بتوعه بيفضلوا زي ما هما، و",
+   "hash": "e54ca6751a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e7800999d1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "49. USE BY 2026-12-10: جرّبت Gemini Tasks المجاني: اديته شغل",
+   "anchor": "- الزاوية الزمنية عدّت (2026-12-20): الفكرة كانت مربوطة بتغطية إطلاق Gemini Tasks المجاني ",
+   "hash": "68d94a33f1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8286f4e1c7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "51. USE BY 2026-12-18: ده صوت بيغني من غير ولا AI ولا تسجيل:",
+   "anchor": "- الزاوية الزمنية عدّت (2026-12-20): الفكرة كانت مربوطة بنافذة ترند Chimera (بداية نوفمبر ",
+   "hash": "9b029340a8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

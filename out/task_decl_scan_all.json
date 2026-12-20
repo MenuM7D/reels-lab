@@ -1,19 +1,19 @@
 {
- "when": "2026-12-20 02:31:52",
+ "when": "2026-12-20 04:03:55",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "7626c5ffe0cd",
+ "index_sha": "fcf51adfa63d",
  "relevant": 61,
- "always_on": 1543,
+ "always_on": 1545,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'scan'": 541,
+  "belongs to task 'brief', this task is 'scan'": 542,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "8268f049f892",
- "declaration": "قرأت قواعد مهمة scan على الفهرس بعد مسح 20 ديسمبر 02:10 (فكرتين جديدتين 160 و161 + قاعدة الرفع الجديدة) والتزمت بيها."
+ "relevant_set": "2c08d5fa67d5",
+ "declaration": "قرأت قواعد مهمة scan على الفهرس بعد قاعدة USE BY اللي بيعدّي (تعليم 49 و51) والتزمت بيها."
 }

@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2771 rows: gate 3, quiz 7, triage 2761; prose_allow 152
+2774 rows: gate 3, quiz 7, triage 2764; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3463,3 +3463,6 @@
 | R-d92bd26c2e | 161. كلود هيقولك «لأ» لو سألته عن تدريب الموديلات — وأنثروبي | - التحقق: نتأكد من صياغة السياسة على صفحة أنثروبيك نفسها قبل التصوير، ومن أنهي إصدار بيتفع | triage () |
 | R-c8db5119d6 | 161. كلود هيقولك «لأ» لو سألته عن تدريب الموديلات — وأنثروبي | - المصادر: https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-resea | triage () |
 | R-6fad71493a | سجل المسحات (Run log) | - Run 65 (2026-12-20 02:10، سريع): TikTok علني — abdallah.khraisat **94K متابع / 733.3K لا | triage () |
+| R-de16ce2ebf | بنك الأفكار | **USE BY اللي بيعدّي** (قرار 2026-12-20): الإدخال وتاريخ USE BY بتوعه بيفضلوا زي ما هما، و | triage () |
+| R-e7800999d1 | 49. USE BY 2026-12-10: جرّبت Gemini Tasks المجاني: اديته شغل | - الزاوية الزمنية عدّت (2026-12-20): الفكرة كانت مربوطة بتغطية إطلاق Gemini Tasks المجاني  | triage () |
+| R-8286f4e1c7 | 51. USE BY 2026-12-18: ده صوت بيغني من غير ولا AI ولا تسجيل: | - الزاوية الزمنية عدّت (2026-12-20): الفكرة كانت مربوطة بنافذة ترند Chimera (بداية نوفمبر  | triage () |

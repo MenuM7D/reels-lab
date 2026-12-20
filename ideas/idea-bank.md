@@ -5,6 +5,7 @@
 **الحالة:** فكرة / سكريبت / متنفذ / منشور / مقفول.
 **الماسكوت اتشال من المشروع في ٧ ديسمبر ٢٠٢٦ ومش بيرجع** (تأكيد المنسّق ١٨ ديسمبر): أي عنصر بصري بيرجّع الماسكوت مرفوض، وأي فكرة معتمدة على ظهوره تتعدّل أو تتعلّم مقيَّدة.
 **الفكرة اللي تموت مبتتمسحش** (قرار 2026-12-17): بتتعلّم «ميتة» في مكانها بتاريخ وسبب ومصدر، وبتفضل في البنك زي ما هي. مفيش فكرة بتتشال من الريبو غير باستئذان صاحب المشروع.
+**USE BY اللي بيعدّي** (قرار 2026-12-20): الإدخال وتاريخ USE BY بتوعه بيفضلوا زي ما هما، وبتتعلّم **زاوية إن النافذة عدّت** بتاريخ وسبب، وبتنزل **unranked** لحد ما يبقى فيه دليل جديد — مش بتتمسح وبتتشالش تواريخها. عدّي النافذة مش دليل إن الأداة ماتت، بس ترتيبها زي ما هي بيخلّي البنك يقترح زاوية ميتة كأنها لسه حيّة.
 **الأفكار المؤجلة والمقفولة** (اللي قال عليها «مش دلوقت» أو «لأ») في `ideas/deferred.md` — متترشحش تاني من نفسنا.
 
 ## سير عمل أفكار مسح الترندات (قرار صاحب الحساب 1 ديسمبر 2026، 13:28)
@@ -354,12 +355,14 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - Fit: demo عملي بنتيجة مرئية، لسه جديد فمنافسة قليلة، ويوضح مجانًا لأول مرة.
 - Evidence: Google expanded free Gemini Tasks to 190 countries and territories on Dec 2 2026 (not Europe); up to 15 running Tasks; uses connected apps, location, logged-in websites. Sources: https://9to5google.com/2026/12/02/gemini-tasks-free-world/ and https://digg.com/ai/tuqtxhh1 . UPDATE 2026-12-04: Google's Arabic MENA blog (https://blog.google/intl/ar-mena/products/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/, Dec 3) says Tasks is free for all eligible Gemini users in the Arab world, 18+ only, availability varies by region (Egypt not named explicitly). Still confirm "Task" appears next to "Chat" in an Egyptian account before shooting. Privacy note needed (it reads connected apps). Rank: high (time-sensitive).
 - Added: 2026-12-03 (run 12b).
+- الزاوية الزمنية عدّت (2026-12-20): الفكرة كانت مربوطة بتغطية إطلاق Gemini Tasks المجاني (2 ديسمبر 2026) — النافذة قفلت. الإدخال وتاريخ USE BY فضلوا زي ما هما، والفكرة بقت **unranked** لحد ما يبقى فيه دليل جديد.
 
 ### 51. USE BY 2026-12-18: ده صوت بيغني من غير ولا AI ولا تسجيل: جرّبت Chimera
 - Concept: demo/test: نفتح Chimera في المتصفح، نكتب جملة أو أغنية معروفة ونسمع الراس الشفاف وهو بيغنيها، وبعدين نشرح بجملة إزاي بيطلع الصوت (محاكاة للحنجرة، مش AI). نجرب نغنّي كلمة مصرية لو بيدعم العربي.
 - Fit: demo غريب ومرئي، الصوت والشكل هو الهوك، مناسب لشكل 9:16.
 - Evidence: Soundverse article (Dec 3 2026) says Chimera, a free MIT-licensed browser voice synth, has pulled millions of views since early November; one TikTok passed 5.8M views; GitHub repo 3,700+ stars. Source: https://www.soundverse.ai/blog/article/chimera-vocal-synth-viral-tiktok-instagram . The numbers come from one article that sells a competing tool: treat as likely, not proven. Trend may fade in weeks, so shoot soon. Verify before ready: it opens in Egypt, six languages include Arabic or not (say it honestly if not). Rank: medium-high.
 - Added: 2026-12-04 (run 15).
+- الزاوية الزمنية عدّت (2026-12-20): الفكرة كانت مربوطة بنافذة ترند Chimera (بداية نوفمبر – منتصف ديسمبر 2026) — النافذة قفلت. الإدخال وتاريخ USE BY فضلوا زي ما هما، والفكرة بقت **unranked** لحد ما يبقى فيه دليل جديد.
 
 ### 52. Google Pillowfort: لعبة من رسمة بخط إيدك؟
 - Concept: test: نرسم لعبة بسيطة على ورقة، نرفعها في Pillowfort ونشوف اللعبة الشغالة، ونوري اللي نجح واللي فشل.
