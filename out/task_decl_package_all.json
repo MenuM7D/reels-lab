@@ -1,19 +1,19 @@
 {
- "when": "2026-12-20 20:19:28",
+ "when": "2026-12-20 20:22:31",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "2491ac284955",
+ "index_sha": "9da04838c006",
  "relevant": 257,
- "always_on": 1551,
+ "always_on": 1552,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 17,
-  "belongs to task 'brief', this task is 'package'": 562,
+  "belongs to task 'brief', this task is 'package'": 561,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "327df5ac2f55",
- "declaration": "قرأت قواعد مهمة package على الفهرس بعد مسح 20 ديسمبر 20:10 (فكرتين 164 و165) والتزمت بيها."
+ "relevant_set": "e6b98903c819",
+ "declaration": "قرأت قواعد مهمة package على الفهرس بعد تحديث تحقق فكرة 164 (الوصول من مصر عبر Alibaba Cloud Model Studio) والتزمت بيها."
 }

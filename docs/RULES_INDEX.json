@@ -42945,7 +42945,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-2998592433",
@@ -42953,11 +42954,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل",
    "anchor": "- المصادر: https://cn.ai123.com/news/1176 (20 ديسمبر 2026)؛ https://tongyi.aliyun.com/wan ",
-   "hash": "64e956082b",
+   "hash": "cb3505f137",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -43038,6 +43040,20 @@
    "heading": "سجل المسحات (Run log)",
    "anchor": "- Run 67 (2026-12-20 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **93.9K متاب",
    "hash": "26806fac2e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-471e8a9afe",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل",
+   "anchor": "- التحقق (محدَّث 20 ديسمبر، اتحل): الوصول من مصر متاح عن طريق **Alibaba Cloud Model Studio",
+   "hash": "49a2045f8d",
    "coverage": {
     "kind": "triage",
     "candidates": [],

@@ -1,19 +1,19 @@
 {
- "when": "2026-12-20 20:19:29",
+ "when": "2026-12-20 20:22:32",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "2491ac284955",
+ "index_sha": "9da04838c006",
  "relevant": 83,
- "always_on": 1551,
+ "always_on": 1552,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 17,
-  "belongs to task 'brief', this task is 'stats'": 562,
+  "belongs to task 'brief', this task is 'stats'": 561,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "48270e21efe3",
- "declaration": "قرأت قواعد مهمة stats على الفهرس بعد مسح 20 ديسمبر 20:10 (فكرتين 164 و165) والتزمت بيها."
+ "relevant_set": "377311ffa1db",
+ "declaration": "قرأت قواعد مهمة stats على الفهرس بعد تحديث تحقق فكرة 164 (الوصول من مصر عبر Alibaba Cloud Model Studio) والتزمت بيها."
 }

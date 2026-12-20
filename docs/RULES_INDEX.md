@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2804 rows: gate 3, quiz 7, triage 2794; prose_allow 152
+2805 rows: gate 3, quiz 7, triage 2795; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3496,3 +3496,4 @@
 | R-6c7ccd5e7f | 165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها | - التحقق: الأرقام من تغطية the-decoder لادعاء OpenAI — لازم نتأكد من مصدر OpenAI نفسه (الم | triage () |
 | R-f2268d6dda | 165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها | - المصادر: https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthrop | triage () |
 | R-6b4a85b119 | سجل المسحات (Run log) | - Run 67 (2026-12-20 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **93.9K متاب | triage () |
+| R-471e8a9afe | 164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل | - التحقق (محدَّث 20 ديسمبر، اتحل): الوصول من مصر متاح عن طريق **Alibaba Cloud Model Studio | triage () |

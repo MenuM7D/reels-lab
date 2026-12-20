@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (562)
+## belongs to task 'brief', this task is 'post_publish' (561)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -556,7 +556,6 @@ R-df3b0c27a1 ideas/idea-bank.md: - Added: 2026-12-04، واتكتبت من جد�
 R-5f330080c9 ideas/idea-bank.md: - الفكرة: علي بابا نزّلت Wan2.7-Image (20 ديسمبر): بيرندر لحد 3K token نص (حوالي صفحة A4 م
 R-88f9586dbc ideas/idea-bank.md: - الزاوية: أشهر عيب في نماذج الصور إن النص بيطلع مكسّر — لو ده بيعمل صفحة كاملة مقروءة، ده
 R-82f1c12f86 ideas/idea-bank.md: - الفيديو: (1) الطلب على الشاشة (2) الصورة بتتولد (3) زوم على المعادلات وهي مقروءة (4) مقا
-R-8c0677c382 ideas/idea-bank.md: - التحقق: **الأهم** — هل ينفع من مصر؟ الموقع tongyi.aliyun.com/wan ومنصة 阿里云百炼 صينيين وممك
 R-2998592433 ideas/idea-bank.md: - المصادر: https://cn.ai123.com/news/1176 (20 ديسمبر 2026)؛ https://tongyi.aliyun.com/wan 
 R-cdfab64a2f ideas/idea-bank.md: - الفكرة: OpenAI قالت إنها سابت موديلاتها تكتب كود تشغيل (kernel) لموديل Kimi K3 على شريحة
 R-9c366853be ideas/idea-bank.md: - الزاوية: دي بالظبط الحاجة اللي أنثروبيك قالت إنها خايفة منها (compute multipliers — فكرة
