@@ -1,19 +1,19 @@
 {
- "when": "2026-12-20 08:24:18",
+ "when": "2026-12-20 09:53:17",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "1bb2e8dd8b70",
+ "index_sha": "406cf38c14e9",
  "relevant": 83,
- "always_on": 1547,
+ "always_on": 1548,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'stats'": 551,
+  "belongs to task 'brief', this task is 'stats'": 553,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "f407498b3081",
- "declaration": "قرأت قواعد مهمة stats على الفهرس بعد مسح 20 ديسمبر 08:10 (فكرتين 162 و163 من ترندات جوجل) والتزمت بيها."
+ "relevant_set": "21f09bef2b53",
+ "declaration": "قرأت قواعد مهمة stats على الفهرس بعد تعليم 149 و159 و160 كأفكار جاهزة للموشن والتزمت بيها."
 }

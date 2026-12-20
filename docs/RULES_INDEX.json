@@ -42775,6 +42775,48 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-87246f293d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "159. USE BY 2026-12-26: جيميناي بقى يشتغل على موبايل 2 جيجا ",
+   "anchor": "- جاهزة للموشن (2026-12-20): اختيرت لفيلم موشن جرافيك (تشيك ليست ✔/✘ على جهاز حقيقي + شاشة",
+   "hash": "57b800f2d9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-da41cf6fc6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "160. كلود بقى يسلّم الشغل بنفسه: من المحادثة على الدرايف من ",
+   "anchor": "- جاهزة للموشن (2026-12-20): اختيرت لفيلم موشن جرافيك — واجهة بالكامل (محادثة → صندوق مواف",
+   "hash": "ab0cbdd86b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c55931ec99",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu",
+   "anchor": "- جاهزة للموشن (2026-12-20): اختيرت لفيلم موشن جرافيك (خطوات تسجيل + سعر 0 + عدّاد 31 ديسم",
+   "hash": "927ca8559a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

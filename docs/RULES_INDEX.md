@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2785 rows: gate 3, quiz 7, triage 2775; prose_allow 152
+2788 rows: gate 3, quiz 7, triage 2778; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3477,3 +3477,6 @@
 | R-ee26e5f9d3 | 163. USE BY 2027-01-03: سلايدر واحد بيحوّل الكارتون من «قرف» | - التحقق: نفس تحقق 162 (AI Mode في مصر والنتيجة تفاعلية)، ونشوف الترند لسه حي وقت التصوير. | triage () |
 | R-b5283093a8 | 163. USE BY 2027-01-03: سلايدر واحد بيحوّل الكارتون من «قرف» | - المصادر: https://on4t.com/blog/what-is-the-google-obsession-slider-trend-on-tiktok-how-t | triage () |
 | R-e89fa9bea5 | سجل المسحات (Run log) | - Run 66 (2026-12-20 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **93.8K متاب | triage () |
+| R-87246f293d | 159. USE BY 2026-12-26: جيميناي بقى يشتغل على موبايل 2 جيجا  | - جاهزة للموشن (2026-12-20): اختيرت لفيلم موشن جرافيك (تشيك ليست ✔/✘ على جهاز حقيقي + شاشة | triage () |
+| R-da41cf6fc6 | 160. كلود بقى يسلّم الشغل بنفسه: من المحادثة على الدرايف من  | - جاهزة للموشن (2026-12-20): اختيرت لفيلم موشن جرافيك — واجهة بالكامل (محادثة → صندوق مواف | triage () |
+| R-c55931ec99 | 149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu | - جاهزة للموشن (2026-12-20): اختيرت لفيلم موشن جرافيك (خطوات تسجيل + سعر 0 + عدّاد 31 ديسم | triage () |

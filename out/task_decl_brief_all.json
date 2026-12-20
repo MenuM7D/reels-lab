@@ -1,11 +1,11 @@
 {
- "when": "2026-12-20 08:24:18",
+ "when": "2026-12-20 09:53:17",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "1bb2e8dd8b70",
- "relevant": 551,
- "always_on": 1547,
+ "index_sha": "406cf38c14e9",
+ "relevant": 553,
+ "always_on": 1548,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 16,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "a3f7771e45e0",
- "declaration": "قرأت قواعد مهمة brief على الفهرس بعد مسح 20 ديسمبر 08:10 (فكرتين 162 و163 من ترندات جوجل) والتزمت بيها."
+ "relevant_set": "da1c6d3d66be",
+ "declaration": "قرأت قواعد مهمة brief على الفهرس بعد تعليم 149 و159 و160 كأفكار جاهزة للموشن والتزمت بيها."
 }
