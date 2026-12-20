@@ -1,19 +1,19 @@
 {
- "when": "2026-12-20 09:53:17",
+ "when": "2026-12-20 12:31:04",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "406cf38c14e9",
+ "index_sha": "531a9dc4ff11",
  "relevant": 257,
- "always_on": 1548,
+ "always_on": 1549,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 16,
-  "belongs to task 'brief', this task is 'package'": 553,
+  "belongs to task 'brief', this task is 'package'": 554,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "607fee76c99f",
- "declaration": "قرأت قواعد مهمة package على الفهرس بعد تعليم 149 و159 و160 كأفكار جاهزة للموشن والتزمت بيها."
+ "relevant_set": "e410204ea0d0",
+ "declaration": "قرأت قواعد مهمة package على الفهرس بعد إعادة كتابة فكرة 55 (تجربة خادم MCP بدل الشرح) والتزمت بيها."
 }

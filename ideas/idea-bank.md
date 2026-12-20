@@ -402,11 +402,12 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - Evidence: GitHub Trending #10 on Dec 3 2026; mvanhorn/last30days-skill, MIT, about 79.7K stars, 20+ sources scored by real engagement. Source (secondary, a documented read of the README, not a hands-on run): https://mokhames.com/en/articles/repo-of-the-day-8-last30days-skill/ . Verify the repo and that it works without paid API keys before calling it ready. Rank: medium-high.
 - Added: 2026-12-04.
 
-### 55. USE BY 2026-12-12: يعني إيه Skills over MCP؟ (مفيش شرح عربي لسه)
-- Concept: explainer بسيط بالمشهد: MCP = وصلة بين ال AI والأدوات، Skill = ورقة تعليمات، وإيه اللي اتغير لما اتجمعوا. مثال واحد بسيط من الحياة (مش كود).
-- Fit: فجوة عربية: مفيش شرح بالعربي في النتائج، وده نوع شرح قناتنا. يتعمل بسرعة قبل ما يتغطى.
-- Evidence: n8n added preview support for sharing skills over MCP on Dec 2-3 2026; Anthropic published its Skills over MCP post Nov 24; trend-scan agent found no Arabic explainer in results (Dec 3 and Dec 4). Sources: https://inite.ai/en/news/n8n-previews-sharing-agent-skills-with-mcp-clients , https://claude.com/resources/articles/skills-over-mcp-tasks-and-more , https://adamusesai.com/en/news/skills-over-mcp-beta . Risk: dev-heavy topic, keep it to one analogy and no setup. Rank: medium-high because of the gap.
-- Added: 2026-12-04.
+### 55. USE BY 2027-01-15 (اقتراحي): خادم MCP بيعلّم Claude شغلة جديدة من غير ما تكتب كود — جرّبناه
+- Concept: تجربة على الشاشة، مش شرح. نوصّل خادم MCP واحد بيعمل حاجة محددة (يقرأ PDF ويطلّع ملخص، أو يسأل خدمة طقس)، ونوري إن الخادم جايب معاه skill — ورقة تعليمات بتقول لـClaude إزاي يعمل الشغلة صح — وإن Claude استخدمها لوحده من غير ما نكتب كود. وبعدها المقارنة: نفس الطلب قبل توصيل الخادم وبعده، والفرق قدام عين المشاهد.
+- Fit: الشرح بقى متاح بالعربي مكتوب، فاللي لسه مش موجود هو التجربة: حد بيوري الخادم وهو بيعلم Claude شغلة جديدة في نفس الفيديو. وكمان الخبر طازة: بقى مفعّل افتراضيًا، فمش محتاج إعداد ولا اشتراك زيادة.
+- Evidence: Anthropic أعلنت 18 ديسمبر 2026 إن Skills from MCP servers بقت GA: خرجت من البيتا، ومفعّلة افتراضيًا على Pro وMax وUltra من غير أي سويتش. على Team وEnterprise لسه مقفولة وبتشتغل افتراضيًا 21 يناير 2027 لو الأدمن ماغيّرش إعدادين (هامش، مش موضوع فيديو). https://claude.com/changelog/skills-from-mcp-servers-are-generally-available . الخلفية: https://claude.com/resources/articles/skills-over-mcp-tasks-and-more .
+- تصحيح مهم: النسخة الأصلية من الفكرة دي كانت مبنية على «مفيش شرح عربي لسه». ده كان صح وقت كتابتها (4 ديسمبر) وبقى غلط دلوقتي: فيه شروح عربية مكتوبة، منها https://news.hamidun.com/ar/news/18200/anthropic-mcp-claude-skills و https://apidog.com/ar/blog/mcp-skills-over-mcp-servers/ و https://tegdar.com/blog/claude-code-skills-for-mcp/ . عشان كده الفكرة اتحوّلت من «يعني إيه» لتجربة قدام الكاميرا.
+- Added: 2026-12-04، واتكتبت من جديد 2026-12-20 (مسح 12:00).
 
 ### 56. USE BY 2026-12-15: ليه كل AI بيختار نفس الاختيار؟ skill اسمه antialgorithm
 - Concept: test: نسأل AI عن اسم مشروع أو بوستر أو تصميم ونشوف الاختيار "المتوسط"، وبعدين نضيف antialgorithm ونقارن النتيجة قبل/بعد. (يربط بفكرة 44 لكن بنسخة قبل/بعد.) ملحوظة جانبية: skill-distill (MIT، 1.1K نجمة) بيخلّي Claude يعلّم موديل أرخص يكرر مهمة، لكنه للمطورين فنكتفي بذكره في جملة.

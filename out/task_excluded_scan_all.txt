@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (553)
+## belongs to task 'brief', this task is 'scan' (554)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -221,8 +221,6 @@ R-3b3ff8e4f2 ideas/idea-bank.md: - Source of the finding: trend-scan agent repor
 R-0345537939 ideas/idea-bank.md: - Added: 2026-12-04.
 R-364fea2d37 ideas/idea-bank.md: - Concept: demo: نكتب موضوع ونشغّل /last30days ونشوف التقرير اللي بيطلعه (Reddit, X, YouTu
 R-a57d5032e7 ideas/idea-bank.md: - Evidence: GitHub Trending #10 on Dec 3 2026; mvanhorn/last30days-skill, MIT, about 79.7K
-R-a6889c1848 ideas/idea-bank.md: - Concept: explainer بسيط بالمشهد: MCP = وصلة بين ال AI والأدوات، Skill = ورقة تعليمات، وإ
-R-e91d04a6f5 ideas/idea-bank.md: - Evidence: n8n added preview support for sharing skills over MCP on Dec 2-3 2026; Anthrop
 R-947d5b0252 ideas/idea-bank.md: - Concept: test: نسأل AI عن اسم مشروع أو بوستر أو تصميم ونشوف الاختيار "المتوسط"، وبعدين ن
 R-7f980bf5c7 ideas/idea-bank.md: - Fit: قبل/بعد مرئي، حل لمشكلة يحسها كل واحد بيستخدم AI.
 R-a554993ebb ideas/idea-bank.md: - Evidence: antialgorithm is an MIT skill with 1.2K GitHub stars that makes the agent name
@@ -552,6 +550,9 @@ R-ee26e5f9d3 ideas/idea-bank.md: - التحقق: نفس تحقق 162 (AI Mode ف
 R-b5283093a8 ideas/idea-bank.md: - المصادر: https://on4t.com/blog/what-is-the-google-obsession-slider-trend-on-tiktok-how-t
 R-87246f293d ideas/idea-bank.md: - جاهزة للموشن (2026-12-20): اختيرت لفيلم موشن جرافيك (تشيك ليست ✔/✘ على جهاز حقيقي + شاشة
 R-c55931ec99 ideas/idea-bank.md: - جاهزة للموشن (2026-12-20): اختيرت لفيلم موشن جرافيك (خطوات تسجيل + سعر 0 + عدّاد 31 ديسم
+R-10d57059ca ideas/idea-bank.md: - Concept: تجربة على الشاشة، مش شرح. نوصّل خادم MCP واحد بيعمل حاجة محددة (يقرأ PDF ويطلّع
+R-f3b7658fc7 ideas/idea-bank.md: - Evidence: Anthropic أعلنت 18 ديسمبر 2026 إن Skills from MCP servers بقت GA: خرجت من البي
+R-df3b0c27a1 ideas/idea-bank.md: - Added: 2026-12-04، واتكتبت من جديد 2026-12-20 (مسح 12:00).
 ## belongs to task 'package', this task is 'scan' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

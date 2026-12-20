@@ -1,11 +1,11 @@
 {
- "when": "2026-12-20 09:53:17",
+ "when": "2026-12-20 12:31:04",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "406cf38c14e9",
- "relevant": 553,
- "always_on": 1548,
+ "index_sha": "531a9dc4ff11",
+ "relevant": 554,
+ "always_on": 1549,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 16,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "da1c6d3d66be",
- "declaration": "قرأت قواعد مهمة brief على الفهرس بعد تعليم 149 و159 و160 كأفكار جاهزة للموشن والتزمت بيها."
+ "relevant_set": "70b6997942c7",
+ "declaration": "قرأت قواعد مهمة brief على الفهرس بعد إعادة كتابة فكرة 55 (تجربة خادم MCP بدل الشرح) والتزمت بيها."
 }

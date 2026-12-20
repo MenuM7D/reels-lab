@@ -24371,7 +24371,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-5a7bb991f3",
@@ -24385,7 +24386,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-e91d04a6f5",
@@ -24399,7 +24401,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-947d5b0252",
@@ -42811,6 +42814,76 @@
    "heading": "149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu",
    "anchor": "- جاهزة للموشن (2026-12-20): اختيرت لفيلم موشن جرافيك (خطوات تسجيل + سعر 0 + عدّاد 31 ديسم",
    "hash": "927ca8559a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-10d57059ca",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "55. USE BY 2027-01-15 (اقتراحي): خادم MCP بيعلّم Claude شغلة",
+   "anchor": "- Concept: تجربة على الشاشة، مش شرح. نوصّل خادم MCP واحد بيعمل حاجة محددة (يقرأ PDF ويطلّع",
+   "hash": "42bd8f7de4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-322a80c487",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "55. USE BY 2027-01-15 (اقتراحي): خادم MCP بيعلّم Claude شغلة",
+   "anchor": "- Fit: الشرح بقى متاح بالعربي مكتوب، فاللي لسه مش موجود هو التجربة: حد بيوري الخادم وهو بي",
+   "hash": "d67f777d09",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f3b7658fc7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "55. USE BY 2027-01-15 (اقتراحي): خادم MCP بيعلّم Claude شغلة",
+   "anchor": "- Evidence: Anthropic أعلنت 18 ديسمبر 2026 إن Skills from MCP servers بقت GA: خرجت من البي",
+   "hash": "b471e0d32e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-89d5c3ffe2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "55. USE BY 2027-01-15 (اقتراحي): خادم MCP بيعلّم Claude شغلة",
+   "anchor": "- تصحيح مهم: النسخة الأصلية من الفكرة دي كانت مبنية على «مفيش شرح عربي لسه». ده كان صح وقت",
+   "hash": "39e7e6eaaf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-df3b0c27a1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "55. USE BY 2027-01-15 (اقتراحي): خادم MCP بيعلّم Claude شغلة",
+   "anchor": "- Added: 2026-12-04، واتكتبت من جديد 2026-12-20 (مسح 12:00).",
+   "hash": "00d543bc8f",
    "coverage": {
     "kind": "triage",
     "candidates": [],
