@@ -42621,6 +42621,160 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-a3dadfd159",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "162. USE BY 2027-01-03: صورة واحدة بتبقى أنيميشن بيرقص على ا",
+   "anchor": "- الفكرة: ترند على تيك توك بدأ 12 ديسمبر: ترفع صورة (شخص أو حيوان أو كارتون) في AI Mode بت",
+   "hash": "eef874c5c2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0ed0705de4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "162. USE BY 2027-01-03: صورة واحدة بتبقى أنيميشن بيرقص على ا",
+   "anchor": "- الزاوية: الترند شغال عندنا حرفيًا — AI Mode متاح في مصر (صفحة دعم جوجل). الفيديو: نرفع ص",
+   "hash": "16d99795ae",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e7cf9c213e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "162. USE BY 2027-01-03: صورة واحدة بتبقى أنيميشن بيرقص على ا",
+   "anchor": "- الفيديو: سكرين ريكورد عمودي: صورة → طلب → انتظار → أنيميشن بيشتغل → سلايدر tempo/bounce ",
+   "hash": "e3a8134ad8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-872f446814",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "162. USE BY 2027-01-03: صورة واحدة بتبقى أنيميشن بيرقص على ا",
+   "anchor": "- التحقق: AI Mode على حسابنا في مصر، وإن الطلب بيرجّع أنيميشن تفاعلي مش صورة ساكنة (المقال",
+   "hash": "9d1c7a211f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-dc9460d2ae",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "162. USE BY 2027-01-03: صورة واحدة بتبقى أنيميشن بيرقص على ا",
+   "anchor": "- المصادر: https://trendrundown.com/x/what-is-the-google-headbop-trend (16 ديسمبر 2026، بد",
+   "hash": "c8efd33347",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-56d172ffcf",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "163. USE BY 2027-01-03: سلايدر واحد بيحوّل الكارتون من «قرف»",
+   "anchor": "- الفكرة: نفس ميكانيكا 162 بأداة جوجل، بشكل تاني: تطلب كارتون صغير فيه شريط مشاعر بتسحبه، ",
+   "hash": "f05a2d4919",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-55a0bf7cd3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "163. USE BY 2027-01-03: سلايدر واحد بيحوّل الكارتون من «قرف»",
+   "anchor": "- الزاوية: الترند بيبيع تفاعل مش فيديو جاهز — المشاهد عايز يعمل واحد بنفسه. الفيديو يوريه ",
+   "hash": "18c9400d5b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9f6afc4842",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "163. USE BY 2027-01-03: سلايدر واحد بيحوّل الكارتون من «قرف»",
+   "anchor": "- الفيديو: صورة (حد من الفريق أو كارتون) → طلب فيه وصف الشريط → سحب السلايدر على الشاشة → ",
+   "hash": "6ad9332e11",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ee26e5f9d3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "163. USE BY 2027-01-03: سلايدر واحد بيحوّل الكارتون من «قرف»",
+   "anchor": "- التحقق: نفس تحقق 162 (AI Mode في مصر والنتيجة تفاعلية)، ونشوف الترند لسه حي وقت التصوير.",
+   "hash": "bceae8f021",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b5283093a8",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "163. USE BY 2027-01-03: سلايدر واحد بيحوّل الكارتون من «قرف»",
+   "anchor": "- المصادر: https://on4t.com/blog/what-is-the-google-obsession-slider-trend-on-tiktok-how-t",
+   "hash": "a97e14424e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e89fa9bea5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 66 (2026-12-20 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **93.8K متاب",
+   "hash": "522559253a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (542)
+## belongs to task 'brief', this task is 'package' (551)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -541,6 +541,15 @@ R-3bd1d271e9 ideas/idea-bank.md: - الزاوية: الغريبة إن كلود 
 R-d92bd26c2e ideas/idea-bank.md: - التحقق: نتأكد من صياغة السياسة على صفحة أنثروبيك نفسها قبل التصوير، ومن أنهي إصدار بيتفع
 R-c8db5119d6 ideas/idea-bank.md: - المصادر: https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-resea
 R-8286f4e1c7 ideas/idea-bank.md: - الزاوية الزمنية عدّت (2026-12-20): الفكرة كانت مربوطة بنافذة ترند Chimera (بداية نوفمبر 
+R-0ed0705de4 ideas/idea-bank.md: - الزاوية: الترند شغال عندنا حرفيًا — AI Mode متاح في مصر (صفحة دعم جوجل). الفيديو: نرفع ص
+R-e7cf9c213e ideas/idea-bank.md: - الفيديو: سكرين ريكورد عمودي: صورة → طلب → انتظار → أنيميشن بيشتغل → سلايدر tempo/bounce 
+R-872f446814 ideas/idea-bank.md: - التحقق: AI Mode على حسابنا في مصر، وإن الطلب بيرجّع أنيميشن تفاعلي مش صورة ساكنة (المقال
+R-dc9460d2ae ideas/idea-bank.md: - المصادر: https://trendrundown.com/x/what-is-the-google-headbop-trend (16 ديسمبر 2026، بد
+R-56d172ffcf ideas/idea-bank.md: - الفكرة: نفس ميكانيكا 162 بأداة جوجل، بشكل تاني: تطلب كارتون صغير فيه شريط مشاعر بتسحبه، 
+R-55a0bf7cd3 ideas/idea-bank.md: - الزاوية: الترند بيبيع تفاعل مش فيديو جاهز — المشاهد عايز يعمل واحد بنفسه. الفيديو يوريه 
+R-9f6afc4842 ideas/idea-bank.md: - الفيديو: صورة (حد من الفريق أو كارتون) → طلب فيه وصف الشريط → سحب السلايدر على الشاشة → 
+R-ee26e5f9d3 ideas/idea-bank.md: - التحقق: نفس تحقق 162 (AI Mode في مصر والنتيجة تفاعلية)، ونشوف الترند لسه حي وقت التصوير.
+R-b5283093a8 ideas/idea-bank.md: - المصادر: https://on4t.com/blog/what-is-the-google-obsession-slider-trend-on-tiktok-how-t
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
