@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (554)
+## belongs to task 'brief', this task is 'package' (562)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -553,6 +553,14 @@ R-c55931ec99 ideas/idea-bank.md: - جاهزة للموشن (2026-12-20): اخت�
 R-10d57059ca ideas/idea-bank.md: - Concept: تجربة على الشاشة، مش شرح. نوصّل خادم MCP واحد بيعمل حاجة محددة (يقرأ PDF ويطلّع
 R-f3b7658fc7 ideas/idea-bank.md: - Evidence: Anthropic أعلنت 18 ديسمبر 2026 إن Skills from MCP servers بقت GA: خرجت من البي
 R-df3b0c27a1 ideas/idea-bank.md: - Added: 2026-12-04، واتكتبت من جديد 2026-12-20 (مسح 12:00).
+R-5f330080c9 ideas/idea-bank.md: - الفكرة: علي بابا نزّلت Wan2.7-Image (20 ديسمبر): بيرندر لحد 3K token نص (حوالي صفحة A4 م
+R-88f9586dbc ideas/idea-bank.md: - الزاوية: أشهر عيب في نماذج الصور إن النص بيطلع مكسّر — لو ده بيعمل صفحة كاملة مقروءة، ده
+R-82f1c12f86 ideas/idea-bank.md: - الفيديو: (1) الطلب على الشاشة (2) الصورة بتتولد (3) زوم على المعادلات وهي مقروءة (4) مقا
+R-8c0677c382 ideas/idea-bank.md: - التحقق: **الأهم** — هل ينفع من مصر؟ الموقع tongyi.aliyun.com/wan ومنصة 阿里云百炼 صينيين وممك
+R-2998592433 ideas/idea-bank.md: - المصادر: https://cn.ai123.com/news/1176 (20 ديسمبر 2026)؛ https://tongyi.aliyun.com/wan 
+R-cdfab64a2f ideas/idea-bank.md: - الفكرة: OpenAI قالت إنها سابت موديلاتها تكتب كود تشغيل (kernel) لموديل Kimi K3 على شريحة
+R-9c366853be ideas/idea-bank.md: - الزاوية: دي بالظبط الحاجة اللي أنثروبيك قالت إنها خايفة منها (compute multipliers — فكرة
+R-f2268d6dda ideas/idea-bank.md: - المصادر: https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthrop
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
@@ -823,7 +831,7 @@ R-652024f65a docs/export-and-post-publish-checks.md: | الغلاف | نفس م�
 R-72dc64248f docs/export-and-post-publish-checks.md: **اللي بيفضل FAIL في البوابة** هو نقص التسجيل مش حكم على الجودة: السطر مش موجود، أو منصة م
 R-320de07346 docs/export-and-post-publish-checks.md: **والتحذير مش كلام لوحده (أمره، 5 ديسمبر 2026): «ولو مثلا حاجه مبتتبعش المتطلبات وتبعتلي ا
 R-ee4cee93f5 docs/export-and-post-publish-checks.md: 1. **فريم العيب** — صورة من البوست الحيّ على الشاشة الكاملة في اللحظة اللي فيها العيب (`pu
-## history / superseded text with no rule left in it (16)
+## history / superseded text with no rule left in it (17)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -840,3 +848,4 @@ R-1aba15d086 ideas/idea-bank.md: - Concept: تجربة حقيقية: 100 تقد�
 R-0ac9cbfdc5 ideas/idea-bank.md: - Evidence: https://www.nature.com/articles/s44488-026-00020-0 (Communications AI & Comput
 R-6589d0f4df ideas/idea-bank.md: - الفكرة: OpenAI نزّلت Skydive يوم الاثنين 14 ديسمبر. الفرق عن الوكيل القديم: بياخد فيديو 
 R-2f1b3cea8b ideas/idea-bank.md: - الفيديو: نفس المهمة متعددة الخطوات على النسخة القديمة والجديدة، ونعدّ الخطوات والوقت قدا
+R-85601b20bf ideas/idea-bank.md: - الفيديو: (1) اسم الشريحة والتوثيق (2) الخط الزمني 28 ساعة (3) الرقم 97% على مقياس (4) +1

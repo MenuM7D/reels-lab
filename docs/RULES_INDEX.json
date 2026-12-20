@@ -42890,6 +42890,160 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-5f330080c9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل",
+   "anchor": "- الفكرة: علي بابا نزّلت Wan2.7-Image (20 ديسمبر): بيرندر لحد 3K token نص (حوالي صفحة A4 م",
+   "hash": "ceee1e6184",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-88f9586dbc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل",
+   "anchor": "- الزاوية: أشهر عيب في نماذج الصور إن النص بيطلع مكسّر — لو ده بيعمل صفحة كاملة مقروءة، ده",
+   "hash": "38eaffb766",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-82f1c12f86",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل",
+   "anchor": "- الفيديو: (1) الطلب على الشاشة (2) الصورة بتتولد (3) زوم على المعادلات وهي مقروءة (4) مقا",
+   "hash": "97785c723f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8c0677c382",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل",
+   "anchor": "- التحقق: **الأهم** — هل ينفع من مصر؟ الموقع tongyi.aliyun.com/wan ومنصة 阿里云百炼 صينيين وممك",
+   "hash": "b09e47b7e5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2998592433",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل",
+   "anchor": "- المصادر: https://cn.ai123.com/news/1176 (20 ديسمبر 2026)؛ https://tongyi.aliyun.com/wan ",
+   "hash": "64e956082b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cdfab64a2f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها",
+   "anchor": "- الفكرة: OpenAI قالت إنها سابت موديلاتها تكتب كود تشغيل (kernel) لموديل Kimi K3 على شريحة",
+   "hash": "a4416e4eaf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9c366853be",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها",
+   "anchor": "- الزاوية: دي بالظبط الحاجة اللي أنثروبيك قالت إنها خايفة منها (compute multipliers — فكرة",
+   "hash": "9dd0e1bc7d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-85601b20bf",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها",
+   "anchor": "- الفيديو: (1) اسم الشريحة والتوثيق (2) الخط الزمني 28 ساعة (3) الرقم 97% على مقياس (4) +1",
+   "hash": "4a53f0ec39",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6c7ccd5e7f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها",
+   "anchor": "- التحقق: الأرقام من تغطية the-decoder لادعاء OpenAI — لازم نتأكد من مصدر OpenAI نفسه (الم",
+   "hash": "399b5f0910",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f2268d6dda",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها",
+   "anchor": "- المصادر: https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthrop",
+   "hash": "d46687cf20",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6b4a85b119",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 67 (2026-12-20 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **93.9K متاب",
+   "hash": "26806fac2e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

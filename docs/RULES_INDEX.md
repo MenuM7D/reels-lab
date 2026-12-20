@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2793 rows: gate 3, quiz 7, triage 2783; prose_allow 152
+2804 rows: gate 3, quiz 7, triage 2794; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3485,3 +3485,14 @@
 | R-f3b7658fc7 | 55. USE BY 2027-01-15 (اقتراحي): خادم MCP بيعلّم Claude شغلة | - Evidence: Anthropic أعلنت 18 ديسمبر 2026 إن Skills from MCP servers بقت GA: خرجت من البي | triage () |
 | R-89d5c3ffe2 | 55. USE BY 2027-01-15 (اقتراحي): خادم MCP بيعلّم Claude شغلة | - تصحيح مهم: النسخة الأصلية من الفكرة دي كانت مبنية على «مفيش شرح عربي لسه». ده كان صح وقت | triage () |
 | R-df3b0c27a1 | 55. USE BY 2027-01-15 (اقتراحي): خادم MCP بيعلّم Claude شغلة | - Added: 2026-12-04، واتكتبت من جديد 2026-12-20 (مسح 12:00). | triage () |
+| R-5f330080c9 | 164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل | - الفكرة: علي بابا نزّلت Wan2.7-Image (20 ديسمبر): بيرندر لحد 3K token نص (حوالي صفحة A4 م | triage () |
+| R-88f9586dbc | 164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل | - الزاوية: أشهر عيب في نماذج الصور إن النص بيطلع مكسّر — لو ده بيعمل صفحة كاملة مقروءة، ده | triage () |
+| R-82f1c12f86 | 164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل | - الفيديو: (1) الطلب على الشاشة (2) الصورة بتتولد (3) زوم على المعادلات وهي مقروءة (4) مقا | triage () |
+| R-8c0677c382 | 164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل | - التحقق: **الأهم** — هل ينفع من مصر؟ الموقع tongyi.aliyun.com/wan ومنصة 阿里云百炼 صينيين وممك | triage () |
+| R-2998592433 | 164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل | - المصادر: https://cn.ai123.com/news/1176 (20 ديسمبر 2026)؛ https://tongyi.aliyun.com/wan  | triage () |
+| R-cdfab64a2f | 165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها | - الفكرة: OpenAI قالت إنها سابت موديلاتها تكتب كود تشغيل (kernel) لموديل Kimi K3 على شريحة | triage () |
+| R-9c366853be | 165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها | - الزاوية: دي بالظبط الحاجة اللي أنثروبيك قالت إنها خايفة منها (compute multipliers — فكرة | triage () |
+| R-85601b20bf | 165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها | - الفيديو: (1) اسم الشريحة والتوثيق (2) الخط الزمني 28 ساعة (3) الرقم 97% على مقياس (4) +1 | triage () |
+| R-6c7ccd5e7f | 165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها | - التحقق: الأرقام من تغطية the-decoder لادعاء OpenAI — لازم نتأكد من مصدر OpenAI نفسه (الم | triage () |
+| R-f2268d6dda | 165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها | - المصادر: https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthrop | triage () |
+| R-6b4a85b119 | سجل المسحات (Run log) | - Run 67 (2026-12-20 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **93.9K متاب | triage () |
