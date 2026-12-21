@@ -1,19 +1,19 @@
 {
- "when": "2026-12-21 04:03:39",
+ "when": "2026-12-21 08:23:17",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "54c941836e12",
+ "index_sha": "69b0f7c26ec0",
  "relevant": 83,
- "always_on": 1564,
+ "always_on": 1570,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 17,
-  "belongs to task 'brief', this task is 'stats'": 568,
+  "belongs to task 'brief', this task is 'stats'": 571,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "690b9052e2cd",
- "declaration": "قرأت قواعد مهمة stats على الفهرس بعد إضافة الخط الأحمر لكتابة 147 (مفيش موسيقى بلا حقوق) والتزمت بيها."
+ "relevant_set": "f6004d6c161a",
+ "declaration": "قرأت قواعد مهمة stats على الفهرس بعد مسح 21 ديسمبر 08:10 (فكرة 167 + تحديث 166) والتزمت بيها."
 }

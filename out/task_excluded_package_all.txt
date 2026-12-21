@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (568)
+## belongs to task 'brief', this task is 'package' (571)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -567,6 +567,9 @@ R-416ce3a64f ideas/idea-bank.md: - الزاوية الزمنية عدّت (2026-
 R-2b3ed662bb ideas/idea-bank.md: - دمج إدخال مسح 00:18 (21 ديسمبر) — كان مكتوب برقم 166 ومتاخدش رقم: ديمو على الشاشة: دندنة
 R-ba113b8e75 ideas/idea-bank.md: - مصادر مضافة من مسح 00:18: https://blog.google/innovation-and-ai/models-and-research/goog
 R-585fcd73a5 ideas/idea-bank.md: - مصادر الخط الأحمر: https://www.flowmusic.app/pricing ؛ https://blog.google/innovation-an
+R-a05b4b98ef ideas/idea-bank.md: - المصادر: https://digg.com/ai/h2zbygzo (20 ديسمبر 2026، وفيه 7 مصادر أولية).
+R-21756ad2c4 ideas/idea-bank.md: - تفاصيل إضافية (CNN، 21 ديسمبر): الموظف اللي شغّل الفريق **تجاوز إجراءات الأمان** وفتح لل
+R-8bd22ac7e4 ideas/idea-bank.md: - المصادر المضافة: https://edition.cnn.com/2026/12/21/business/openai-agents-experimental-
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
