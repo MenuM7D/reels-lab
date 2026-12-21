@@ -43581,6 +43581,104 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-713ad6c64a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- الفكرة: الترند اللي مالي فيسبوك: سيلفي عادي يتحوّل غلاف مجلة أبيض وأسود واسمك مكتوب جنبه",
+   "hash": "61e58dca7b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-358bdc726f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- الزاوية: كل واحد في الجمهور شاف الترند ده أو جرّبه، وأكبر خوف عنده إن الصورة تطلع حد تان",
+   "hash": "6ab13ae48f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-46ff6b46d3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- إطار مهم (شرط في الفكرة نفسها): المقارنة لازم تبقى قابلة للتكرار. نفس الصورة، نفس البروم",
+   "hash": "c75514c990",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-de71e04572",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- الفيديو: (1) السيلفي الأصلي ملء الشاشة (2) البرومبت الواحد على الشاشة (3) نتيجة الأداة ا",
+   "hash": "f43284b997",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7cec04ce38",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- التحقق (جزء من الفكرة): نفس السيلفي على الاتنين من حساب مصري مجاني، نفس البرومبت، ومين ح",
+   "hash": "a52d900005",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6bfbe4794f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- Evidence: meftah.ai نزّل الفكرة ٢١ ديسمبر ٢٠٢٦ بنفس الاختبار، وبيكتب إن الترند مالي فيسب",
+   "hash": "e5ed69c056",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d019cff390",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- Rank: high. Added: 2026-12-21.",
+   "hash": "5389e0f295",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

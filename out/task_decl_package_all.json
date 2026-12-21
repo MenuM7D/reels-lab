@@ -1,19 +1,19 @@
 {
- "when": "2026-12-21 12:32:05",
+ "when": "2026-12-21 15:14:29",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "26b39402ad1f",
+ "index_sha": "b3098d9c07fd",
  "relevant": 257,
- "always_on": 1576,
+ "always_on": 1579,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 17,
-  "belongs to task 'brief', this task is 'package'": 573,
+  "belongs to task 'brief', this task is 'package'": 577,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "80feb301b0fe",
- "declaration": "قرأت قواعد مهمة package على الفهرس بعد إدخال فكرة 169 (Antigravity Remote Agents) والتزمت بيها."
+ "relevant_set": "2681dbfcf3fa",
+ "declaration": "قرأت قواعد مهمة package على الفهرس بعد إدخال فكرة 170 (سيلفي وأداتين) والتزمت بيها."
 }

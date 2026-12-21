@@ -1,19 +1,19 @@
 {
- "when": "2026-12-21 12:32:05",
+ "when": "2026-12-21 15:14:29",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "26b39402ad1f",
+ "index_sha": "b3098d9c07fd",
  "relevant": 61,
- "always_on": 1576,
+ "always_on": 1579,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 17,
-  "belongs to task 'brief', this task is 'scan'": 573,
+  "belongs to task 'brief', this task is 'scan'": 577,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "bd61e15c235a",
- "declaration": "قرأت قواعد مهمة scan على الفهرس بعد إدخال فكرة 169 (Antigravity Remote Agents) والتزمت بيها."
+ "relevant_set": "99fa73dc968e",
+ "declaration": "قرأت قواعد مهمة scan على الفهرس بعد إدخال فكرة 170 (سيلفي وأداتين) والتزمت بيها."
 }

@@ -1,11 +1,11 @@
 {
- "when": "2026-12-21 12:32:05",
+ "when": "2026-12-21 15:14:29",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "26b39402ad1f",
- "relevant": 573,
- "always_on": 1576,
+ "index_sha": "b3098d9c07fd",
+ "relevant": 577,
+ "always_on": 1579,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 17,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "afbe9e7d539b",
- "declaration": "قرأت قواعد مهمة brief على الفهرس بعد إدخال فكرة 169 (Antigravity Remote Agents) والتزمت بيها."
+ "relevant_set": "2c7ee4dd72af",
+ "declaration": "قرأت قواعد مهمة brief على الفهرس بعد إدخال فكرة 170 (سيلفي وأداتين) والتزمت بيها."
 }

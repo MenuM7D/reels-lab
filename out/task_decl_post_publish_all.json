@@ -1,19 +1,19 @@
 {
- "when": "2026-12-21 12:32:06",
+ "when": "2026-12-21 15:14:30",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "26b39402ad1f",
+ "index_sha": "b3098d9c07fd",
  "relevant": 35,
- "always_on": 1576,
+ "always_on": 1579,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 17,
-  "belongs to task 'brief', this task is 'post_publish'": 573,
+  "belongs to task 'brief', this task is 'post_publish'": 577,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "152ca8f10d6f",
- "declaration": "قرأت قواعد مهمة post_publish على الفهرس بعد إدخال فكرة 169 (Antigravity Remote Agents) والتزمت بيها."
+ "relevant_set": "4458553fe478",
+ "declaration": "قرأت قواعد مهمة post_publish على الفهرس بعد إدخال فكرة 170 (سيلفي وأداتين) والتزمت بيها."
 }
