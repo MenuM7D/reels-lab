@@ -1,19 +1,19 @@
 {
- "when": "2026-12-21 02:20:03",
+ "when": "2026-12-21 02:23:02",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "01ce4334b09c",
+ "index_sha": "09b91ab8b224",
  "relevant": 257,
- "always_on": 1556,
+ "always_on": 1557,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 17,
-  "belongs to task 'brief', this task is 'package'": 564,
+  "belongs to task 'brief', this task is 'package'": 565,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "e4706fe1a044",
- "declaration": "قرأت قواعد مهمة package على الفهرس بعد مسح 21 ديسمبر 02:10 (فكرة 166: وكلاء EIM1) والتزمت بيها."
+ "relevant_set": "6b207c135773",
+ "declaration": "قرأت قواعد مهمة package على الفهرس بعد تعليم 147 و155 إن زاويهم الزمنية عدّت والتزمت بيها."
 }

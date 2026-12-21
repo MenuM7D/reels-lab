@@ -43158,6 +43158,34 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-509700d60c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "155. USE BY 2026-12-21: شات جي بي تي بقى شايف الكاميرا وله ص",
+   "anchor": "- الزاوية الزمنية عدّت (2026-12-21): USE BY كان 21 ديسمبر ومفيش قرار اتنفّذ — النافذة قفلت",
+   "hash": "1dc7bbe0aa",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-598c3e1ae6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق",
+   "anchor": "- الزاوية الزمنية عدّت (2026-12-21): الفكرة كانت مربوطة بنافذة إطلاق Lyria 4 في Flow Music",
+   "hash": "21be5eac3e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

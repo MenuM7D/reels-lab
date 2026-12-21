@@ -143,6 +143,7 @@ Schedule (user approved 2026-12-03 01:43): the 14:10 Cairo run each day is the D
 - التحقق: الصوت المصري في قائمة الـ15 صوت (TechRadar وthe-decoder)، والنسخة المجانية مختلفة (Quip) — لازم نتأكد على الشاشة إن الصوت المصري متاح على حساب مجاني في مصر، ولو مش متاح نقول ده.
 - المصادر: https://openai.com/index/introducing-gpt-live-1-2/ (18 ديسمبر 2026)؛ https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/ (18 ديسمبر 2026)؛ https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-just-got-a-new-voice-model-that-can-see-listen-and-speak-all-at-the-same-time-on-ios-and-android (18 ديسمبر 2026).
 - Added: 2026-12-18.
+- الزاوية الزمنية عدّت (2026-12-21): USE BY كان 21 ديسمبر ومفيش قرار اتنفّذ — النافذة قفلت (الخبر نزل 18 ديسمبر واتغطى). الإدخال وتاريخ USE BY فضلوا زي ما هما، والفكرة بقت **unranked** لحد ما يبقى فيه دليل جديد.
 
 ### 154. USE BY 2026-12-22: الـAI خمّن رقم PIN من فيديو لليد بس — نجرّبها بنفسنا
 - **الحالة 2026-12-18: مقيَّدة — دفاعية بس** (قرار المنسّق 18 ديسمبر 12:05): مفيش تصوير لرقم PIN حقيقي ولا لفتح قفل، ومفيش عرض «إزاي تخمّن PIN حد تاني». الشكل المسموح الوحيد: «خلّي الكيبورد وإيدك اللي بتكتب بره الكادر» — من غير عرض تخمين، ومن غير تعميم نتيجة 5 مقاطع على إنها حقيقة. الفكرة بالشكل المكتوب تحت **متقدمش للتنفيذ**.
@@ -199,6 +200,7 @@ Schedule (user approved 2026-12-03 01:43): the 14:10 Cairo run each day is the D
 - الزاوية: الفرق اللي هيفرق مع الناس: تعدّل مش تعيد من الأول — يعني الشغل اللي عجبك مايتلوش.
 - المصادر: https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/ (15 ديسمبر 2026)؛ https://www.flowmusic.app/pricing ؛ https://apps.apple.com/eg/app/google-flow-music/id6760315723 (أسعار بالجنيه)؛ https://thenextweb.com/news/google-lyria-4-flow-music-song-editing-synthid (15 ديسمبر 2026).
 - Added: 2026-12-16.
+- الزاوية الزمنية عدّت (2026-12-21): الفكرة كانت مربوطة بنافذة إطلاق Lyria 4 في Flow Music (15 ديسمبر) — النافذة قفلت. الإدخال وتاريخ USE BY فضلوا زي ما هما، والفكرة بقت **unranked** لحد ما يبقى فيه دليل جديد.
 
 ### 148. USE BY 2026-12-22: موديل من OpenAI كتب برهان مسألة عليها مليون دولار — وعالم رياضيات في MIT فحصه
 - الفكرة: OpenAI نشرت ورقة 14 ديسمبر بتقول إن موديل داخلي كتب برهان حدسية Beal (a^x + b^y = c^z من غير حلول مشتركة)، والبرهان لو صح بيثبت مبرهنة فيرما الأخيرة كحالة خاصة. والمهم: النسخة اللي الكمبيوتر يقدر يفحصها (Lean، 176 ألف سطر) فحصها Andrew Sutherland من MIT ونشر صفحة نتيجة على سايت الجامعة، وكل الاختبارات اللي شغّلها عدّت.

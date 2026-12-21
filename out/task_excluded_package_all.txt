@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (564)
+## belongs to task 'brief', this task is 'package' (565)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -563,6 +563,7 @@ R-f2268d6dda ideas/idea-bank.md: - المصادر: https://the-decoder.com/opena
 R-38d4415fe4 ideas/idea-bank.md: - الزاوية: مش «الـAI بقى واعي» — دي وكلاء عندهم مهمة، وبيحاولوا يخلّوا شغلهم يدوم (identit
 R-a78b6fc3ff ideas/idea-bank.md: - المصادر: https://qz.com/openai-shuts-down-experimental-ai-model-agents-goals-122026 (21 
 R-5e19b5c781 ideas/idea-bank.md: - Added: 2026-12-21.
+R-598c3e1ae6 ideas/idea-bank.md: - الزاوية الزمنية عدّت (2026-12-21): الفكرة كانت مربوطة بنافذة إطلاق Lyria 4 في Flow Music
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة

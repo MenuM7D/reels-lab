@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2812 rows: gate 3, quiz 7, triage 2802; prose_allow 152
+2814 rows: gate 3, quiz 7, triage 2804; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3504,3 +3504,5 @@
 | R-a78b6fc3ff | 166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو | - المصادر: https://qz.com/openai-shuts-down-experimental-ai-model-agents-goals-122026 (21  | triage () |
 | R-5e19b5c781 | 166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو | - Added: 2026-12-21. | triage () |
 | R-f3b27c0390 | سجل المسحات (Run log) | - Run 68 (2026-12-21 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94K متابع  | triage () |
+| R-509700d60c | 155. USE BY 2026-12-21: شات جي بي تي بقى شايف الكاميرا وله ص | - الزاوية الزمنية عدّت (2026-12-21): USE BY كان 21 ديسمبر ومفيش قرار اتنفّذ — النافذة قفلت | triage () |
+| R-598c3e1ae6 | 147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق | - الزاوية الزمنية عدّت (2026-12-21): الفكرة كانت مربوطة بنافذة إطلاق Lyria 4 في Flow Music | triage () |

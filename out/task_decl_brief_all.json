@@ -1,11 +1,11 @@
 {
- "when": "2026-12-21 02:20:04",
+ "when": "2026-12-21 02:23:02",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "01ce4334b09c",
- "relevant": 564,
- "always_on": 1556,
+ "index_sha": "09b91ab8b224",
+ "relevant": 565,
+ "always_on": 1557,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 17,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "e8e35b6e9259",
- "declaration": "قرأت قواعد مهمة brief على الفهرس بعد مسح 21 ديسمبر 02:10 (فكرة 166: وكلاء EIM1) والتزمت بيها."
+ "relevant_set": "991cfcc603de",
+ "declaration": "قرأت قواعد مهمة brief على الفهرس بعد تعليم 147 و155 إن زاويهم الزمنية عدّت والتزمت بيها."
 }

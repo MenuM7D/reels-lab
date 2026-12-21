@@ -1,19 +1,19 @@
 {
- "when": "2026-12-21 02:20:04",
+ "when": "2026-12-21 02:23:03",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "01ce4334b09c",
+ "index_sha": "09b91ab8b224",
  "relevant": 35,
- "always_on": 1556,
+ "always_on": 1557,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 17,
-  "belongs to task 'brief', this task is 'post_publish'": 564,
+  "belongs to task 'brief', this task is 'post_publish'": 565,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "b295508e4007",
- "declaration": "قرأت قواعد مهمة post_publish على الفهرس بعد مسح 21 ديسمبر 02:10 (فكرة 166: وكلاء EIM1) والتزمت بيها."
+ "relevant_set": "ca382dad0fc9",
+ "declaration": "قرأت قواعد مهمة post_publish على الفهرس بعد تعليم 147 و155 إن زاويهم الزمنية عدّت والتزمت بيها."
 }
