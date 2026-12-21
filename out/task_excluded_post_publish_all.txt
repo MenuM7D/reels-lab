@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (567)
+## belongs to task 'brief', this task is 'post_publish' (568)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -566,6 +566,7 @@ R-5e19b5c781 ideas/idea-bank.md: - Added: 2026-12-21.
 R-416ce3a64f ideas/idea-bank.md: - الزاوية الزمنية عدّت (2026-12-21 صباحًا) — واترجعت في نفس اليوم: مسح 00:18 جاب دليل جديد
 R-2b3ed662bb ideas/idea-bank.md: - دمج إدخال مسح 00:18 (21 ديسمبر) — كان مكتوب برقم 166 ومتاخدش رقم: ديمو على الشاشة: دندنة
 R-ba113b8e75 ideas/idea-bank.md: - مصادر مضافة من مسح 00:18: https://blog.google/innovation-and-ai/models-and-research/goog
+R-585fcd73a5 ideas/idea-bank.md: - مصادر الخط الأحمر: https://www.flowmusic.app/pricing ؛ https://blog.google/innovation-an
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
