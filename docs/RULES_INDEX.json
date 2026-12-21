@@ -43301,6 +43301,20 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-33533659c9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "بنك الأفكار",
+   "anchor": "**الترجيع بدليل جديد** (قرار 2026-12-21): الإدخال اللي زاويته عدّت ينفع يرجع لو جه دليل جد",
+   "hash": "6251c5b4db",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

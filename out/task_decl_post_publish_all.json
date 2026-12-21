@@ -1,11 +1,11 @@
 {
- "when": "2026-12-21 02:25:37",
+ "when": "2026-12-21 02:29:22",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "cb168ea4b943",
+ "index_sha": "750e84c12459",
  "relevant": 35,
- "always_on": 1562,
+ "always_on": 1563,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 17,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "9eea2bd30aaa",
- "declaration": "قرأت قواعد مهمة post_publish على الفهرس بعد دمج دليل مسح 00:18 في فكرة 147 وتصحيح توفّر مصر والتزمت بيها."
+ "relevant_set": "9f8cc167bee0",
+ "declaration": "قرأت قواعد مهمة post_publish على الفهرس بعد كتابة قاعدة الترجيع بدليل جديد والتزمت بيها."
 }

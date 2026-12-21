@@ -1,11 +1,11 @@
 {
- "when": "2026-12-21 02:25:37",
+ "when": "2026-12-21 02:29:22",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "cb168ea4b943",
+ "index_sha": "750e84c12459",
  "relevant": 567,
- "always_on": 1562,
+ "always_on": 1563,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 17,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "aa17ae799977",
- "declaration": "قرأت قواعد مهمة brief على الفهرس بعد دمج دليل مسح 00:18 في فكرة 147 وتصحيح توفّر مصر والتزمت بيها."
+ "relevant_set": "b0d7caabc36f",
+ "declaration": "قرأت قواعد مهمة brief على الفهرس بعد كتابة قاعدة الترجيع بدليل جديد والتزمت بيها."
 }

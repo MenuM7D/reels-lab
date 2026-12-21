@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2822 rows: gate 3, quiz 7, triage 2812; prose_allow 152
+2823 rows: gate 3, quiz 7, triage 2813; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3514,3 +3514,4 @@
 | R-f93fc6066f | 147. غيّر مقطع واحد في الأغنية وسيب الباقي — Lyria 4 في Flow | - الكافيات الحقيقية التلاتة: (1) حجم الكوتة المجانية اليومية مش منشور في أي مكان — الفيديو | triage () |
 | R-dcfcec6715 | 147. غيّر مقطع واحد في الأغنية وسيب الباقي — Lyria 4 في Flow | - التفاصيل: Lyria 4 نزل 15 ديسمبر 2026: مراجع صوتية، تحويل الدندنة لآلة، تعديل stem لوحده، | triage () |
 | R-ba113b8e75 | 147. غيّر مقطع واحد في الأغنية وسيب الباقي — Lyria 4 في Flow | - مصادر مضافة من مسح 00:18: https://blog.google/innovation-and-ai/models-and-research/goog | triage () |
+| R-33533659c9 | بنك الأفكار | **الترجيع بدليل جديد** (قرار 2026-12-21): الإدخال اللي زاويته عدّت ينفع يرجع لو جه دليل جد | triage () |
