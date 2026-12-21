@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (565)
+## belongs to task 'brief', this task is 'post_publish' (567)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -563,7 +563,9 @@ R-f2268d6dda ideas/idea-bank.md: - المصادر: https://the-decoder.com/opena
 R-38d4415fe4 ideas/idea-bank.md: - الزاوية: مش «الـAI بقى واعي» — دي وكلاء عندهم مهمة، وبيحاولوا يخلّوا شغلهم يدوم (identit
 R-a78b6fc3ff ideas/idea-bank.md: - المصادر: https://qz.com/openai-shuts-down-experimental-ai-model-agents-goals-122026 (21 
 R-5e19b5c781 ideas/idea-bank.md: - Added: 2026-12-21.
-R-598c3e1ae6 ideas/idea-bank.md: - الزاوية الزمنية عدّت (2026-12-21): الفكرة كانت مربوطة بنافذة إطلاق Lyria 4 في Flow Music
+R-416ce3a64f ideas/idea-bank.md: - الزاوية الزمنية عدّت (2026-12-21 صباحًا) — واترجعت في نفس اليوم: مسح 00:18 جاب دليل جديد
+R-2b3ed662bb ideas/idea-bank.md: - دمج إدخال مسح 00:18 (21 ديسمبر) — كان مكتوب برقم 166 ومتاخدش رقم: ديمو على الشاشة: دندنة
+R-ba113b8e75 ideas/idea-bank.md: - مصادر مضافة من مسح 00:18: https://blog.google/innovation-and-ai/models-and-research/goog
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

@@ -43177,9 +43177,124 @@
    "id": "R-598c3e1ae6",
    "kind": "rule",
    "file": "ideas/idea-bank.md",
-   "heading": "147. USE BY 2026-12-20: غيّر مقطع واحد في الأغنية وسيب الباق",
-   "anchor": "- الزاوية الزمنية عدّت (2026-12-21): الفكرة كانت مربوطة بنافذة إطلاق Lyria 4 في Flow Music",
-   "hash": "21be5eac3e",
+   "heading": "155. USE BY 2026-12-21: شات جي بي تي بقى شايف الكاميرا وله ص",
+   "anchor": "- الزاوية الزمنية عدّت (2026-12-21): USE BY كان 21 ديسمبر ومفيش قرار اتنفّذ — النافذة قفلت",
+   "hash": "1dc7bbe0aa",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c195f6108f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "155. USE BY 2026-12-21: شات جي بي تي بقى شايف الكاميرا وله ص",
+   "anchor": "- الزاوية الزمنية عدّت (2026-12-21): USE BY كان 21 ديسمبر ومفيش قرار اتنفّذ — النافذة قفلت",
+   "hash": "1dc7bbe0aa",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0d681013b0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. غيّر مقطع واحد في الأغنية وسيب الباقي — Lyria 4 في Flow",
+   "anchor": "- دمج دليل مسح 00:18 (21 ديسمبر): الطبقة المجانية والمدفوع زي ما فوق؛ **اللي لسه مش مؤكد:*",
+   "hash": "578347c2fe",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
+  },
+  {
+   "id": "R-416ce3a64f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. غيّر مقطع واحد في الأغنية وسيب الباقي — Lyria 4 في Flow",
+   "anchor": "- الزاوية الزمنية عدّت (2026-12-21 صباحًا) — واترجعت في نفس اليوم: مسح 00:18 جاب دليل جديد",
+   "hash": "0d87bc01fc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2b3ed662bb",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. غيّر مقطع واحد في الأغنية وسيب الباقي — Lyria 4 في Flow",
+   "anchor": "- دمج إدخال مسح 00:18 (21 ديسمبر) — كان مكتوب برقم 166 ومتاخدش رقم: ديمو على الشاشة: دندنة",
+   "hash": "ec00c4dfd3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c70e9638b7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. غيّر مقطع واحد في الأغنية وسيب الباقي — Lyria 4 في Flow",
+   "anchor": "- توفّر مصر (مؤكد 21 ديسمبر): صفحة آب ستور المصرية لـGoogle Flow Music بتقول «Free · In-Ap",
+   "hash": "30638ead25",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f93fc6066f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. غيّر مقطع واحد في الأغنية وسيب الباقي — Lyria 4 في Flow",
+   "anchor": "- الكافيات الحقيقية التلاتة: (1) حجم الكوتة المجانية اليومية مش منشور في أي مكان — الفيديو",
+   "hash": "a0ead37ab7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-dcfcec6715",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. غيّر مقطع واحد في الأغنية وسيب الباقي — Lyria 4 في Flow",
+   "anchor": "- التفاصيل: Lyria 4 نزل 15 ديسمبر 2026: مراجع صوتية، تحويل الدندنة لآلة، تعديل stem لوحده،",
+   "hash": "ae746c7841",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ba113b8e75",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "147. غيّر مقطع واحد في الأغنية وسيب الباقي — Lyria 4 في Flow",
+   "anchor": "- مصادر مضافة من مسح 00:18: https://blog.google/innovation-and-ai/models-and-research/goog",
+   "hash": "75ad55ec4a",
    "coverage": {
     "kind": "triage",
     "candidates": [],
