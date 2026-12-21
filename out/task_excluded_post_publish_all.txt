@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (577)
+## belongs to task 'brief', this task is 'post_publish' (580)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -576,6 +576,9 @@ R-713ad6c64a ideas/idea-bank.md: - الفكرة: الترند اللي مالي 
 R-358bdc726f ideas/idea-bank.md: - الزاوية: كل واحد في الجمهور شاف الترند ده أو جرّبه، وأكبر خوف عنده إن الصورة تطلع حد تان
 R-6bfbe4794f ideas/idea-bank.md: - Evidence: meftah.ai نزّل الفكرة ٢١ ديسمبر ٢٠٢٦ بنفس الاختبار، وبيكتب إن الترند مالي فيسب
 R-d019cff390 ideas/idea-bank.md: - Rank: high. Added: 2026-12-21.
+R-77db5093ac ideas/idea-bank.md: - الزاوية: مش نتفرج على الترند — نبنيه. نطلب من موديل يشوف فيديو ويعلّم اتجاه النظرة فريم 
+R-ca925d3493 ideas/idea-bank.md: - الفيديو: (1) الكليب بتاعنا (2) الطلب للموديل (3) نقاط النظرة بتترسم على الوش (4) لحظة ال
+R-41d9651c83 ideas/idea-bank.md: - المصادر: https://whatstrending.com/no-glance-is-safe-from-this-viral-ai-eye-tracker/ (21
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
@@ -1068,7 +1071,7 @@ R-c543a2fa5c docs/trend-study-2026-11-30.md: 2. المقارنات تتكتب ب
 R-38e7ecd34e docs/trend-study-2026-11-30.md: 3. عمود الـ AI ياخد فورمات ترند جاهز (5 مراحل / expectation vs reality) بدل شرح.
 R-5481cb1037 docs/trend-study-2026-11-30.md: 4. الطول تحت 30 ثانية.
 R-82530b4a13 docs/trend-study-2026-11-30.md: 5. أي معلومة تتحول لسكتش أو مقارنة، مش درس.
-## history / superseded text with no rule left in it (17)
+## history / superseded text with no rule left in it (18)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -1086,3 +1089,4 @@ R-0ac9cbfdc5 ideas/idea-bank.md: - Evidence: https://www.nature.com/articles/s44
 R-6589d0f4df ideas/idea-bank.md: - الفكرة: OpenAI نزّلت Skydive يوم الاثنين 14 ديسمبر. الفرق عن الوكيل القديم: بياخد فيديو 
 R-2f1b3cea8b ideas/idea-bank.md: - الفيديو: نفس المهمة متعددة الخطوات على النسخة القديمة والجديدة، ونعدّ الخطوات والوقت قدا
 R-85601b20bf ideas/idea-bank.md: - الفيديو: (1) اسم الشريحة والتوثيق (2) الخط الزمني 28 ساعة (3) الرقم 97% على مقياس (4) +1
+R-e822c3bda7 ideas/idea-bank.md: - الفكرة: الترند اللي عمل 23 مليون مشاهدة: كليب قديم لسيدني سويني وجيمي فالون، وواحد مهندس

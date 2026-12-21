@@ -1,19 +1,19 @@
 {
- "when": "2026-12-21 15:14:29",
+ "when": "2026-12-21 20:25:34",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "b3098d9c07fd",
- "relevant": 577,
- "always_on": 1579,
+ "index_sha": "a47eaec6dc99",
+ "relevant": 580,
+ "always_on": 1586,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
-  "history / superseded text with no rule left in it": 17,
+  "history / superseded text with no rule left in it": 18,
   "belongs to task 'post_publish', this task is 'brief'": 35,
   "belongs to task 'package', this task is 'brief'": 257,
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "2c7ee4dd72af",
- "declaration": "قرأت قواعد مهمة brief على الفهرس بعد إدخال فكرة 170 (سيلفي وأداتين) والتزمت بيها."
+ "relevant_set": "c7ff8e85a488",
+ "declaration": "قرأت قواعد مهمة brief على الفهرس بعد مسح 21 ديسمبر 20:10 (فكرتين 171 و172) والتزمت بيها."
 }

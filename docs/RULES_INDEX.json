@@ -43679,6 +43679,160 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-965788b5fd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف",
+   "anchor": "- الفكرة: في تحديث 17 ديسمبر، أنثروبيك ضافت **اللهجة المصرية** كخيار مستقل في الوضع الصوتي",
+   "hash": "5b222e2a42",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bd1e837d87",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف",
+   "anchor": "- الزاوية: أول مرة تكلّم مساعد كبير بالمصري ويرد بالمصري من غير ما تدفع. الفيديو: نسأله سؤ",
+   "hash": "9a83daf803",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b56d8f8067",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف",
+   "anchor": "- الفيديو: (1) قائمة اللغات وفيها اللهجة المصرية لوحدها (2) سؤال بالمصري (3) رده الصوتي (4",
+   "hash": "9ceb49e4dc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-768b0c0f5c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف",
+   "anchor": "- التحقق: نتأكد على تطبيقنا من مصر إن الخيار ظاهر ومتاح على الحساب المجاني، وإن الرد فعلًا",
+   "hash": "523e94173b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e432b39f96",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف",
+   "anchor": "- المصادر: https://claude.com/changelog/more-voice-and-dictation-languages (17 ديسمبر 2026",
+   "hash": "d2a3d22a05",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e822c3bda7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "172. USE BY 2027-01-05: ترند تحليل النظرات — نعمله بنفسنا ون",
+   "anchor": "- الفكرة: الترند اللي عمل 23 مليون مشاهدة: كليب قديم لسيدني سويني وجيمي فالون، وواحد مهندس",
+   "hash": "c73fcabe03",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-77db5093ac",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "172. USE BY 2027-01-05: ترند تحليل النظرات — نعمله بنفسنا ون",
+   "anchor": "- الزاوية: مش نتفرج على الترند — نبنيه. نطلب من موديل يشوف فيديو ويعلّم اتجاه النظرة فريم ",
+   "hash": "9e804e590d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ca925d3493",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "172. USE BY 2027-01-05: ترند تحليل النظرات — نعمله بنفسنا ون",
+   "anchor": "- الفيديو: (1) الكليب بتاعنا (2) الطلب للموديل (3) نقاط النظرة بتترسم على الوش (4) لحظة ال",
+   "hash": "609f63772b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cd3bfcd593",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "172. USE BY 2027-01-05: ترند تحليل النظرات — نعمله بنفسنا ون",
+   "anchor": "- التحقق: الأرقام (23 مليون و5.6 مليون) من تقرير whatstrending مش من المنصة، فتتقال كـ«اتق",
+   "hash": "8a94d0fd52",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-41d9651c83",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "172. USE BY 2027-01-05: ترند تحليل النظرات — نعمله بنفسنا ون",
+   "anchor": "- المصادر: https://whatstrending.com/no-glance-is-safe-from-this-viral-ai-eye-tracker/ (21",
+   "hash": "bd25a47a39",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ea72f03fb3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 70 (2026-12-21 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.2K متاب",
+   "hash": "6d33f9f9a6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

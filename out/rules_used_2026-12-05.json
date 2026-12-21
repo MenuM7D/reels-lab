@@ -1,17 +1,17 @@
 {
- "when": "2026-12-21 15:14:31",
+ "when": "2026-12-21 20:25:35",
  "unit": "trends/2026-12-05.md",
  "unit_type_measured": "scan",
  "task": "scan",
  "stage": "post_publish",
- "index_sha": "b3098d9c07fd",
- "relevant_set": "99fa73dc968e",
- "always_on": 1579,
+ "index_sha": "a47eaec6dc99",
+ "relevant_set": "d65ed1228bdd",
+ "always_on": 1586,
  "relevant": 61,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'scan'": 87,
-  "history / superseded text with no rule left in it": 17,
-  "belongs to task 'brief', this task is 'scan'": 577,
+  "history / superseded text with no rule left in it": 18,
+  "belongs to task 'brief', this task is 'scan'": 580,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83

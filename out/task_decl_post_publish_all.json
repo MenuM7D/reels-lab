@@ -1,19 +1,19 @@
 {
- "when": "2026-12-21 15:14:30",
+ "when": "2026-12-21 20:25:34",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "b3098d9c07fd",
+ "index_sha": "a47eaec6dc99",
  "relevant": 35,
- "always_on": 1579,
+ "always_on": 1586,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
-  "history / superseded text with no rule left in it": 17,
-  "belongs to task 'brief', this task is 'post_publish'": 577,
+  "history / superseded text with no rule left in it": 18,
+  "belongs to task 'brief', this task is 'post_publish'": 580,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "4458553fe478",
- "declaration": "قرأت قواعد مهمة post_publish على الفهرس بعد إدخال فكرة 170 (سيلفي وأداتين) والتزمت بيها."
+ "relevant_set": "42ef74001af0",
+ "declaration": "قرأت قواعد مهمة post_publish على الفهرس بعد مسح 21 ديسمبر 20:10 (فكرتين 171 و172) والتزمت بيها."
 }
