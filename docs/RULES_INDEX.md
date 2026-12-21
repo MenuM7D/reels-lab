@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2834 rows: gate 3, quiz 7, triage 2824; prose_allow 152
+2842 rows: gate 3, quiz 7, triage 2832; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3526,3 +3526,11 @@
 | R-6ad61957c8 | 166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو | - تغطية عربية ظهرت 21 ديسمبر (France24 عربي، Euronews عربي، العربية) — يعني الفكرة وصلت لل | triage () |
 | R-8bd22ac7e4 | 166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو | - المصادر المضافة: https://edition.cnn.com/2026/12/21/business/openai-agents-experimental- | triage () |
 | R-1b421e9ed4 | سجل المسحات (Run log) | - Run 69 (2026-12-21 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.1K متاب | triage () |
+| R-056d7475fa | 169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق | - الفكرة: من غير تسطيب أي حاجة. نفتح antigravity.google.com، نعمل مشروع من فولدر على Googl | triage () |
+| R-d353349ec4 | 169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق | - الزاوية: «الكمبيوتر بيقفل والشغل بيكمل» حاجة الناس مش متعودة عليها، والنتيجة تتشاف من ال | triage () |
+| R-83401bf631 | 169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق | - إطار مهم (شرط في الفكرة نفسها): ده منتج برمجة، فالفيديو لازم يتكلم عن «حاجة صغيرة لشغلك  | triage () |
+| R-a72453d0dc | 169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق | - الفيديو: (1) نفتح الموقع ونعمل مشروع من Drive (2) نوصف المطلوب في سطرين (3) **نفتح إعداد | triage () |
+| R-1bf605713f | 169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق | - تحذير أمان (جزء من التجربة، مش هامش): الـRemote Agents بتنفّذ أوامر من غير ما تسأل افترا | triage () |
+| R-d52599f627 | 169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق | - التحقق: جوجل فتحت Remote Agents في Antigravity للمستخدمين المجانيين وAI Plus وتجربة Pro  | triage () |
+| R-6ab119a2a6 | 169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق | - المصادر: https://www.digitaltrends.com/computing/google-antigravity-free-remote-agents/  | triage () |
+| R-47a749426b | 169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق | - Added: 2026-12-21 (مسح 12:00). | triage () |

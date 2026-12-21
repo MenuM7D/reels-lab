@@ -43469,6 +43469,118 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-056d7475fa",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق",
+   "anchor": "- الفكرة: من غير تسطيب أي حاجة. نفتح antigravity.google.com، نعمل مشروع من فولدر على Googl",
+   "hash": "da9ee9fdbc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d353349ec4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق",
+   "anchor": "- الزاوية: «الكمبيوتر بيقفل والشغل بيكمل» حاجة الناس مش متعودة عليها، والنتيجة تتشاف من ال",
+   "hash": "c971d3b03c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-83401bf631",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق",
+   "anchor": "- إطار مهم (شرط في الفكرة نفسها): ده منتج برمجة، فالفيديو لازم يتكلم عن «حاجة صغيرة لشغلك ",
+   "hash": "1cfbe9be82",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a72453d0dc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق",
+   "anchor": "- الفيديو: (1) نفتح الموقع ونعمل مشروع من Drive (2) نوصف المطلوب في سطرين (3) **نفتح إعداد",
+   "hash": "25bf74490c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1bf605713f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق",
+   "anchor": "- تحذير أمان (جزء من التجربة، مش هامش): الـRemote Agents بتنفّذ أوامر من غير ما تسأل افترا",
+   "hash": "4f6c6704b6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d52599f627",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق",
+   "anchor": "- التحقق: جوجل فتحت Remote Agents في Antigravity للمستخدمين المجانيين وAI Plus وتجربة Pro ",
+   "hash": "5839498f98",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6ab119a2a6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق",
+   "anchor": "- المصادر: https://www.digitaltrends.com/computing/google-antigravity-free-remote-agents/ ",
+   "hash": "2339789de7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-47a749426b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق",
+   "anchor": "- Added: 2026-12-21 (مسح 12:00).",
+   "hash": "65d5a597ca",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
