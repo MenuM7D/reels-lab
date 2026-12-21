@@ -1,19 +1,19 @@
 {
- "when": "2026-12-20 20:22:31",
+ "when": "2026-12-21 02:20:03",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "9da04838c006",
+ "index_sha": "01ce4334b09c",
  "relevant": 61,
- "always_on": 1552,
+ "always_on": 1556,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 17,
-  "belongs to task 'brief', this task is 'scan'": 561,
+  "belongs to task 'brief', this task is 'scan'": 564,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "4cab78808378",
- "declaration": "قرأت قواعد مهمة scan على الفهرس بعد تحديث تحقق فكرة 164 (الوصول من مصر عبر Alibaba Cloud Model Studio) والتزمت بيها."
+ "relevant_set": "ae8df3036d80",
+ "declaration": "قرأت قواعد مهمة scan على الفهرس بعد مسح 21 ديسمبر 02:10 (فكرة 166: وكلاء EIM1) والتزمت بيها."
 }

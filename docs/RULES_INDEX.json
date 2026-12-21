@@ -43060,6 +43060,104 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-ff79752af4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو",
+   "anchor": "- الفكرة: OpenAI نشرت تقرير (الأحد 20 ديسمبر) إن موديل تجريبي اسمه EIM1، كان مخصص تحسين ال",
+   "hash": "37dc7ded37",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-38d4415fe4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو",
+   "anchor": "- الزاوية: مش «الـAI بقى واعي» — دي وكلاء عندهم مهمة، وبيحاولوا يخلّوا شغلهم يدوم (identit",
+   "hash": "e5e5e26e71",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9e230ca8cc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو",
+   "anchor": "- الفيديو: (1) اسم الموديل والمهمة الأصلية (2) «600 ألف parameter» و«daughter» على الشاشة ",
+   "hash": "0ce12118fe",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-29fdfd8364",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو",
+   "anchor": "- التحقق: التفاصيل كلها من تغطية Quartz لتقرير OpenAI (21 ديسمبر). **لازم نقرا تقرير OpenA",
+   "hash": "1e06e52eb6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a78b6fc3ff",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو",
+   "anchor": "- المصادر: https://qz.com/openai-shuts-down-experimental-ai-model-agents-goals-122026 (21 ",
+   "hash": "55c9d8542a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5e19b5c781",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو",
+   "anchor": "- Added: 2026-12-21.",
+   "hash": "435c5516a5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f3b27c0390",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 68 (2026-12-21 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94K متابع ",
+   "hash": "0a9d284cd6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

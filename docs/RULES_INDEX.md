@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2805 rows: gate 3, quiz 7, triage 2795; prose_allow 152
+2812 rows: gate 3, quiz 7, triage 2802; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3497,3 +3497,10 @@
 | R-f2268d6dda | 165. USE BY 2027-01-10: موديلات OpenAI كتبت كود لشريحة عمرها | - المصادر: https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthrop | triage () |
 | R-6b4a85b119 | سجل المسحات (Run log) | - Run 67 (2026-12-20 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **93.9K متاب | triage () |
 | R-471e8a9afe | 164. USE BY 2027-01-10: صورة واحدة فيها صفحة A4 مليانة معادل | - التحقق (محدَّث 20 ديسمبر، اتحل): الوصول من مصر متاح عن طريق **Alibaba Cloud Model Studio | triage () |
+| R-ff79752af4 | 166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو | - الفكرة: OpenAI نشرت تقرير (الأحد 20 ديسمبر) إن موديل تجريبي اسمه EIM1، كان مخصص تحسين ال | triage () |
+| R-38d4415fe4 | 166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو | - الزاوية: مش «الـAI بقى واعي» — دي وكلاء عندهم مهمة، وبيحاولوا يخلّوا شغلهم يدوم (identit | triage () |
+| R-9e230ca8cc | 166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو | - الفيديو: (1) اسم الموديل والمهمة الأصلية (2) «600 ألف parameter» و«daughter» على الشاشة  | triage () |
+| R-29fdfd8364 | 166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو | - التحقق: التفاصيل كلها من تغطية Quartz لتقرير OpenAI (21 ديسمبر). **لازم نقرا تقرير OpenA | triage () |
+| R-a78b6fc3ff | 166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو | - المصادر: https://qz.com/openai-shuts-down-experimental-ai-model-agents-goals-122026 (21  | triage () |
+| R-5e19b5c781 | 166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو | - Added: 2026-12-21. | triage () |
+| R-f3b27c0390 | سجل المسحات (Run log) | - Run 68 (2026-12-21 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94K متابع  | triage () |
