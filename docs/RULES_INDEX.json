@@ -24239,11 +24239,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "52. Google Pillowfort: لعبة من رسمة بخط إيدك؟",
    "anchor": "- Evidence: Google Labs announced Pillowfort on Dec 3 2026 (build, iterate and export 2D/3",
-   "hash": "e32f3277bd",
+   "hash": "f8790e94ab",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -44149,6 +44150,174 @@
    "heading": "سجل المسحات (Run log)",
    "anchor": "- Run 72 (2026-12-22 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.4K متاب",
    "hash": "e8b060848e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7c9df900c1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "177. USE BY 2027-01-05: مليون توكن مجانًا في محادثة واحدة — ",
+   "anchor": "- الفكرة: Moonshot نزّلت **Kimi K3.2 Flash** (22 ديسمبر): أول موديل Flash عندهم، بـ**نافذة",
+   "hash": "7d575c325e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f5f392e82f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "177. USE BY 2027-01-05: مليون توكن مجانًا في محادثة واحدة — ",
+   "anchor": "- الزاوية: «مليون توكن» رقم كبير ومش محسوس — الفيديو يخليه ملموس: كتاب PDF عربي طويل أو في",
+   "hash": "6fcfa0abac",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2c62dc68e2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "177. USE BY 2027-01-05: مليون توكن مجانًا في محادثة واحدة — ",
+   "anchor": "- الفيديو: (1) «1M context» على الشاشة (2) رفع PDF عربي طويل (3) سؤال بيحتاج حتة محددة جوا",
+   "hash": "1da857ced6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-31cfc3d42c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "177. USE BY 2027-01-05: مليون توكن مجانًا في محادثة واحدة — ",
+   "anchor": "- التحقق: **مش مؤكد إن الخطة المجانية بتاخد المليون توكن كاملة** (صفحة الأسعار بتقول Free ",
+   "hash": "bf4ede4955",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7b649ed8fd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "177. USE BY 2027-01-05: مليون توكن مجانًا في محادثة واحدة — ",
+   "anchor": "- المصادر: https://www.kimi.ai/blog/kimi-k3-2-flash (22 ديسمبر 2026)؛ https://technode.com",
+   "hash": "dd51342d8a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cfc05f0c21",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "178. من رسمة بإيدك لمجسّم جاهز للطباعة — Claude 3D Builds (ب",
+   "anchor": "- الفكرة: مع إطلاق 5.6 (21 ديسمبر) أنثروبيك فتحت **Claude 3D Builds** نسخة تجريبية: توصف ا",
+   "hash": "f997207518",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c3389afed3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "178. من رسمة بإيدك لمجسّم جاهز للطباعة — Claude 3D Builds (ب",
+   "anchor": "- الزاوية: «من ورقة لمجسّم» أقوى من أي كلام عن «3D». الفيديو: رسمة كرسي صغيرة بأبعاد، والت",
+   "hash": "29a57dbe87",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5071b45783",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "178. من رسمة بإيدك لمجسّم جاهز للطباعة — Claude 3D Builds (ب",
+   "anchor": "- الفيديو: (1) الرسمة والأبعاد (2) التصميم بيتولد (3) تفكيك الأجزاء (4) محاكاة الضغط (5) ت",
+   "hash": "9ebd61acf5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ec461389ec",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "178. من رسمة بإيدك لمجسّم جاهز للطباعة — Claude 3D Builds (ب",
+   "anchor": "- التحقق: **مدفوع** (Pro وMax وUltra) — مش متاح لجمهور المجاني، والفيديو يقول ده في أول 3 ",
+   "hash": "3793eb0c8a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b2a6098d26",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "178. من رسمة بإيدك لمجسّم جاهز للطباعة — Claude 3D Builds (ب",
+   "anchor": "- المصادر: https://aitnews.com/2026/12/22/%D9%83%D9%84%D9%88%D8%AF-5-6-%D8%AA%D8%B5%D9%85%",
+   "hash": "4d50c21dbd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a2a3ba5359",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "169. USE BY 2027-01-05: جوجل تكمّل مشروعك على السحابة وإنت ق",
+   "anchor": "- تحديث 2026-12-22: التطبيق نزل على أندرويد وiOS (21 ديسمبر) — تبدأ وتتابع وتوافق من الموب",
+   "hash": "ab1b9a4aa1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ac2192bfbe",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 73 (2026-12-22 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.5K متاب",
+   "hash": "5b2768d117",
    "coverage": {
     "kind": "triage",
     "candidates": [],

@@ -526,7 +526,7 @@ R-652024f65a docs/export-and-post-publish-checks.md: | الغلاف | نفس م�
 R-72dc64248f docs/export-and-post-publish-checks.md: **اللي بيفضل FAIL في البوابة** هو نقص التسجيل مش حكم على الجودة: السطر مش موجود، أو منصة م
 R-320de07346 docs/export-and-post-publish-checks.md: **والتحذير مش كلام لوحده (أمره، 5 ديسمبر 2026): «ولو مثلا حاجه مبتتبعش المتطلبات وتبعتلي ا
 R-ee4cee93f5 docs/export-and-post-publish-checks.md: 1. **فريم العيب** — صورة من البوست الحيّ على الشاشة الكاملة في اللحظة اللي فيها العيب (`pu
-## history / superseded text with no rule left in it (18)
+## history / superseded text with no rule left in it (19)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -545,3 +545,4 @@ R-6589d0f4df ideas/idea-bank.md: - الفكرة: OpenAI نزّلت Skydive يو�
 R-2f1b3cea8b ideas/idea-bank.md: - الفيديو: نفس المهمة متعددة الخطوات على النسخة القديمة والجديدة، ونعدّ الخطوات والوقت قدا
 R-85601b20bf ideas/idea-bank.md: - الفيديو: (1) اسم الشريحة والتوثيق (2) الخط الزمني 28 ساعة (3) الرقم 97% على مقياس (4) +1
 R-e822c3bda7 ideas/idea-bank.md: - الفكرة: الترند اللي عمل 23 مليون مشاهدة: كليب قديم لسيدني سويني وجيمي فالون، وواحد مهندس
+R-cfc05f0c21 ideas/idea-bank.md: - الفكرة: مع إطلاق 5.6 (21 ديسمبر) أنثروبيك فتحت **Claude 3D Builds** نسخة تجريبية: توصف ا
