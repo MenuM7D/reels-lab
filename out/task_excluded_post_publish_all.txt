@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (583)
+## belongs to task 'brief', this task is 'post_publish' (590)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -582,6 +582,13 @@ R-41d9651c83 ideas/idea-bank.md: - المصادر: https://whatstrending.com/no-
 R-bc24fe176f ideas/idea-bank.md: - الزاوية: كل تغطية الموديلات بتقول «أذكى وأسرع»، والإعلان نفسه فيه سطرين عن حاجات اتشالت.
 R-f48c18cea1 ideas/idea-bank.md: - المصادر: https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6 (21 ديسمبر 2026)؛ h
 R-3dede63625 ideas/idea-bank.md: - Added: 2026-12-22.
+R-5aa53f87c4 ideas/idea-bank.md: - الزاوية: جمهورنا بيثبّت skills لـClaude Code كل يوم، وأغلبهم مش بيفتح الملف. مش هنشرح «أ
+R-2d48d29bc7 ideas/idea-bank.md: - التحقق: **مش بنشغّل الملف**. اللي على الشاشة نصوص من تحليل JFrog وملف مهارة نقراه بس. ال
+R-386323516e ideas/idea-bank.md: - المصادر: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-info
+R-0c81c415fb ideas/idea-bank.md: - الزاوية: الفرق مش إنها بتترجم — جوجل بترجم. الفرق إنك بتلزق عقد أو تحليل طبي من غير ما ت
+R-180e17f53a ideas/idea-bank.md: - المصادر: https://proton.me/blog/proton-translate (21 ديسمبر 2026)؛ https://www.thurrott.
+R-bb726a7c76 ideas/idea-bank.md: - الفكرة: جوجل (16 ديسمبر): من دلوقتي لحد **31 يناير 2027**، أي حساب جوجل شخصي (أو Workspa
+R-fb138091da ideas/idea-bank.md: - المصادر: https://blog.google/products-and-platforms/products/workspace/vids-25-videos-of
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

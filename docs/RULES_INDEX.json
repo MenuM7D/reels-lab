@@ -43931,6 +43931,230 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-8c896876b7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "174. USE BY 2027-01-05: الـ«skill» اللي بتظبط شغلك كانت بتسر",
+   "anchor": "- الفكرة: JFrog (21 ديسمبر) لقوا حملة منظّمة على دليل المهارات skills.sh: **حوالي 9,100 مه",
+   "hash": "3387279b43",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5aa53f87c4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "174. USE BY 2027-01-05: الـ«skill» اللي بتظبط شغلك كانت بتسر",
+   "anchor": "- الزاوية: جمهورنا بيثبّت skills لـClaude Code كل يوم، وأغلبهم مش بيفتح الملف. مش هنشرح «أ",
+   "hash": "4ac2be525c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4026e18d70",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "174. USE BY 2027-01-05: الـ«skill» اللي بتظبط شغلك كانت بتسر",
+   "anchor": "- الفيديو: (1) صفحة skills.sh وقائمة «Hot» (2) بنفتح SKILL.md بتاع مهارة ونقرا سطر التثبيت",
+   "hash": "7bdd1d3efd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2d48d29bc7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "174. USE BY 2027-01-05: الـ«skill» اللي بتظبط شغلك كانت بتسر",
+   "anchor": "- التحقق: **مش بنشغّل الملف**. اللي على الشاشة نصوص من تحليل JFrog وملف مهارة نقراه بس. ال",
+   "hash": "e4c83a151d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-386323516e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "174. USE BY 2027-01-05: الـ«skill» اللي بتظبط شغلك كانت بتسر",
+   "anchor": "- المصادر: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-info",
+   "hash": "906e80f663",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4c8be15957",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "175. USE BY 2027-01-10: ترجمة مجانية من غير حساب — ومفيش لوج",
+   "anchor": "- الفكرة: بروتون نزّلت **Proton Translate** (21 ديسمبر): ترجمة على الويب بـ75 لغة منها الع",
+   "hash": "82ff85ea05",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0c81c415fb",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "175. USE BY 2027-01-10: ترجمة مجانية من غير حساب — ومفيش لوج",
+   "anchor": "- الزاوية: الفرق مش إنها بتترجم — جوجل بترجم. الفرق إنك بتلزق عقد أو تحليل طبي من غير ما ت",
+   "hash": "017fd109c8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-19e4bdfff2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "175. USE BY 2027-01-10: ترجمة مجانية من غير حساب — ومفيش لوج",
+   "anchor": "- الفيديو: (1) الصفحة من غير تسجيل دخول (2) 2,000 حرف على الشاشة (3) صورة ورقة بتترجم (4) ",
+   "hash": "83532d78ae",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cc99ce9a83",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "175. USE BY 2027-01-10: ترجمة مجانية من غير حساب — ومفيش لوج",
+   "anchor": "- التحقق: نجرّب من مصر على translate.proton.me من غير حساب، ونتأكد إن العربي بيطلع سليم عل",
+   "hash": "de33842642",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-180e17f53a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "175. USE BY 2027-01-10: ترجمة مجانية من غير حساب — ومفيش لوج",
+   "anchor": "- المصادر: https://proton.me/blog/proton-translate (21 ديسمبر 2026)؛ https://www.thurrott.",
+   "hash": "917c59cad8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bb726a7c76",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "176. USE BY 2027-01-31: جوجل بتديك 25 فيديو AI مجانًا بدل 4 ",
+   "anchor": "- الفكرة: جوجل (16 ديسمبر): من دلوقتي لحد **31 يناير 2027**، أي حساب جوجل شخصي (أو Workspa",
+   "hash": "70236347d1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ae99cfebed",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "176. USE BY 2027-01-31: جوجل بتديك 25 فيديو AI مجانًا بدل 4 ",
+   "anchor": "- الزاوية: عرض بميعاد — لو الفيديو طلع بعد 31 يناير يبقى ملهوش لازمة. الفيديو: فيديو عمودي",
+   "hash": "c4e17005fb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b1a5ba8599",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "176. USE BY 2027-01-31: جوجل بتديك 25 فيديو AI مجانًا بدل 4 ",
+   "anchor": "- الفيديو: (1) vids.new (2) اختيار عمودي (3) برومبت عربي → فيديو (4) أفاتار (5) سلايدات → ",
+   "hash": "513898175b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e39f6e5496",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "176. USE BY 2027-01-31: جوجل بتديك 25 فيديو AI مجانًا بدل 4 ",
+   "anchor": "- التحقق (اتعمل جزئيًا 22 ديسمبر): vids.new فتح على حسابنا الشخصي من مصر بواجهة عربية، وفي",
+   "hash": "33ccbd2c58",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fb138091da",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "176. USE BY 2027-01-31: جوجل بتديك 25 فيديو AI مجانًا بدل 4 ",
+   "anchor": "- المصادر: https://blog.google/products-and-platforms/products/workspace/vids-25-videos-of",
+   "hash": "9f5a7d43cf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e4c42fa372",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 72 (2026-12-22 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.4K متاب",
+   "hash": "e8b060848e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
