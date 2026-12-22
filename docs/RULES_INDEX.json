@@ -43833,6 +43833,104 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-f820a76224",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "173. USE BY 2027-01-05: موديل كلود الجديد بنفس السعر — واتني",
+   "anchor": "- الفكرة: أنثروبيك نزّلت **Claude Opus 5.6 وSonnet 5.6** (21 ديسمبر) بنفس سعر التوكنز بتاع",
+   "hash": "64d007d656",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bc24fe176f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "173. USE BY 2027-01-05: موديل كلود الجديد بنفس السعر — واتني",
+   "anchor": "- الزاوية: كل تغطية الموديلات بتقول «أذكى وأسرع»، والإعلان نفسه فيه سطرين عن حاجات اتشالت.",
+   "hash": "57272df0e7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6e7b895b7f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "173. USE BY 2027-01-05: موديل كلود الجديد بنفس السعر — واتني",
+   "anchor": "- الفيديو: (1) اسم الموديلين والتاريخ (2) نفس المهمة على 5.5 و5.6 (3) الفرق على الشاشة (4)",
+   "hash": "19b9bb0b3c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-55773d1dfd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "173. USE BY 2027-01-05: موديل كلود الجديد بنفس السعر — واتني",
+   "anchor": "- التحقق: كل الأرقام والادعاءات من إعلان أنثروبيك نفسه (21 ديسمبر) — مفيش بنشمارك مستقل؛ و",
+   "hash": "b126b37979",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f48c18cea1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "173. USE BY 2027-01-05: موديل كلود الجديد بنفس السعر — واتني",
+   "anchor": "- المصادر: https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6 (21 ديسمبر 2026)؛ h",
+   "hash": "924222dacd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3dede63625",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "173. USE BY 2027-01-05: موديل كلود الجديد بنفس السعر — واتني",
+   "anchor": "- Added: 2026-12-22.",
+   "hash": "b0cdc27734",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0d47e88cf4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 71 (2026-12-22 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.3K متاب",
+   "hash": "a76b7614df",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

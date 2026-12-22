@@ -1,19 +1,19 @@
 {
- "when": "2026-12-21 20:25:34",
+ "when": "2026-12-22 02:22:11",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "a47eaec6dc99",
+ "index_sha": "51fc11d26295",
  "relevant": 257,
- "always_on": 1586,
+ "always_on": 1590,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 18,
-  "belongs to task 'brief', this task is 'package'": 580,
+  "belongs to task 'brief', this task is 'package'": 583,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "2184049cf678",
- "declaration": "قرأت قواعد مهمة package على الفهرس بعد مسح 21 ديسمبر 20:10 (فكرتين 171 و172) والتزمت بيها."
+ "relevant_set": "49aed339183d",
+ "declaration": "قرأت قواعد مهمة package على الفهرس بعد مسح 22 ديسمبر 02:10 (فكرة 173) والتزمت بيها."
 }

@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2860 rows: gate 3, quiz 7, triage 2850; prose_allow 152
+2867 rows: gate 3, quiz 7, triage 2857; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3552,3 +3552,10 @@
 | R-cd3bfcd593 | 172. USE BY 2027-01-05: ترند تحليل النظرات — نعمله بنفسنا ون | - التحقق: الأرقام (23 مليون و5.6 مليون) من تقرير whatstrending مش من المنصة، فتتقال كـ«اتق | triage () |
 | R-41d9651c83 | 172. USE BY 2027-01-05: ترند تحليل النظرات — نعمله بنفسنا ون | - المصادر: https://whatstrending.com/no-glance-is-safe-from-this-viral-ai-eye-tracker/ (21 | triage () |
 | R-ea72f03fb3 | سجل المسحات (Run log) | - Run 70 (2026-12-21 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.2K متاب | triage () |
+| R-f820a76224 | 173. USE BY 2027-01-05: موديل كلود الجديد بنفس السعر — واتني | - الفكرة: أنثروبيك نزّلت **Claude Opus 5.6 وSonnet 5.6** (21 ديسمبر) بنفس سعر التوكنز بتاع | triage () |
+| R-bc24fe176f | 173. USE BY 2027-01-05: موديل كلود الجديد بنفس السعر — واتني | - الزاوية: كل تغطية الموديلات بتقول «أذكى وأسرع»، والإعلان نفسه فيه سطرين عن حاجات اتشالت. | triage () |
+| R-6e7b895b7f | 173. USE BY 2027-01-05: موديل كلود الجديد بنفس السعر — واتني | - الفيديو: (1) اسم الموديلين والتاريخ (2) نفس المهمة على 5.5 و5.6 (3) الفرق على الشاشة (4) | triage () |
+| R-55773d1dfd | 173. USE BY 2027-01-05: موديل كلود الجديد بنفس السعر — واتني | - التحقق: كل الأرقام والادعاءات من إعلان أنثروبيك نفسه (21 ديسمبر) — مفيش بنشمارك مستقل؛ و | triage () |
+| R-f48c18cea1 | 173. USE BY 2027-01-05: موديل كلود الجديد بنفس السعر — واتني | - المصادر: https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6 (21 ديسمبر 2026)؛ h | triage () |
+| R-3dede63625 | 173. USE BY 2027-01-05: موديل كلود الجديد بنفس السعر — واتني | - Added: 2026-12-22. | triage () |
+| R-0d47e88cf4 | سجل المسحات (Run log) | - Run 71 (2026-12-22 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.3K متاب | triage () |

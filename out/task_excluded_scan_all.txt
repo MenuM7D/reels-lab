@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (580)
+## belongs to task 'brief', this task is 'scan' (583)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -579,6 +579,9 @@ R-d019cff390 ideas/idea-bank.md: - Rank: high. Added: 2026-12-21.
 R-77db5093ac ideas/idea-bank.md: - الزاوية: مش نتفرج على الترند — نبنيه. نطلب من موديل يشوف فيديو ويعلّم اتجاه النظرة فريم 
 R-ca925d3493 ideas/idea-bank.md: - الفيديو: (1) الكليب بتاعنا (2) الطلب للموديل (3) نقاط النظرة بتترسم على الوش (4) لحظة ال
 R-41d9651c83 ideas/idea-bank.md: - المصادر: https://whatstrending.com/no-glance-is-safe-from-this-viral-ai-eye-tracker/ (21
+R-bc24fe176f ideas/idea-bank.md: - الزاوية: كل تغطية الموديلات بتقول «أذكى وأسرع»، والإعلان نفسه فيه سطرين عن حاجات اتشالت.
+R-f48c18cea1 ideas/idea-bank.md: - المصادر: https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6 (21 ديسمبر 2026)؛ h
+R-3dede63625 ideas/idea-bank.md: - Added: 2026-12-22.
 ## belongs to task 'package', this task is 'scan' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
