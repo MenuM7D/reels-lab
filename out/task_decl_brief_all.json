@@ -1,11 +1,11 @@
 {
- "when": "2026-12-22 20:25:10",
+ "when": "2026-12-23 02:14:42",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "71ec485199ec",
- "relevant": 591,
- "always_on": 1609,
+ "index_sha": "88d2f92abce6",
+ "relevant": 598,
+ "always_on": 1615,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 19,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "05fc587e6bdb",
+ "relevant_set": "e61c8aaa70de",
  "declaration": "قرأت القواعد والفهرس، والمسح ده مش بيكتب بريف"
 }

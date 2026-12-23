@@ -44324,6 +44324,188 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-a3adf45104",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "180. USE BY 2027-01-05: ديب سيك اللي كان مجاني بيبدأ ياخد فل",
+   "anchor": "- الفكرة: تقارير (LatePost، 21 ديسمبر، ومنقولة في SCMP وTechNode) إن **DeepSeek** بتحضّر أ",
+   "hash": "1e598e45e1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4bb076207e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "180. USE BY 2027-01-05: ديب سيك اللي كان مجاني بيبدأ ياخد فل",
+   "anchor": "- الزاوية: «ديب سيك مجاني» كانت جملة بنقولها للناس — لو بقت بتحدد سقف، ده تغيير في قرار يو",
+   "hash": "d84c72b4b5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c7e3141206",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "180. USE BY 2027-01-05: ديب سيك اللي كان مجاني بيبدأ ياخد فل",
+   "anchor": "- الفيديو: (1) لقطة على تقدير التكلفة جوه التطبيق (2) سطر: تقارير مش إعلان (3) المخطط: مجا",
+   "hash": "5574fd1bb5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0e4e681515",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "180. USE BY 2027-01-05: ديب سيك اللي كان مجاني بيبدأ ياخد فل",
+   "anchor": "- التحقق: نفتح الموقع/التطبيق من مصر ونسجّل اللي ظاهر فعلًا (فيه تقدير تكلفة؟ فيه وضع مدفو",
+   "hash": "d939faaa51",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6ffe92b1bd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "180. USE BY 2027-01-05: ديب سيك اللي كان مجاني بيبدأ ياخد فل",
+   "anchor": "- المصادر: https://technode.com/2026/12/22/deepseek-reportedly-plans-to-charge-consumers-f",
+   "hash": "3c61d0d904",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-de17220769",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "180. USE BY 2027-01-05: ديب سيك اللي كان مجاني بيبدأ ياخد فل",
+   "anchor": "- Added: 2026-12-23.",
+   "hash": "26deb92118",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e4683b0771",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "179. USE BY 2027-01-15: صورة واحدة تبقى مجسّم تدوّره بإيدك —",
+   "anchor": "- الفكرة: **ImageTo3D** (22 ديسمبر): أداة في المتصفح بتحوّل صورة واحدة لموديل 3D في حوالي ",
+   "hash": "ee17c41d76",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-803223172c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "179. USE BY 2027-01-15: صورة واحدة تبقى مجسّم تدوّره بإيدك —",
+   "anchor": "- الزاوية: «صورة → مجسّم» حاجة الناس شافتها في إعلانات بس. الفيديو: نصور حاجة على المكتبة ",
+   "hash": "b250199d19",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-93279d34e4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "179. USE BY 2027-01-15: صورة واحدة تبقى مجسّم تدوّره بإيدك —",
+   "anchor": "- الفيديو: (1) صورة من الموبايل (2) رفع (3) عدّاد 40 ثانية (4) تدوير المجسّم (5) تصدير STL",
+   "hash": "271db2113e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-29aa84877e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "179. USE BY 2027-01-15: صورة واحدة تبقى مجسّم تدوّره بإيدك —",
+   "anchor": "- التحقق: الصفحة **اتفتحت عندنا من مصر** (23 ديسمبر) ومكتوب عليها حرفيًا «Turn one photo i",
+   "hash": "2fd911dd56",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ac52f20e15",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "179. USE BY 2027-01-15: صورة واحدة تبقى مجسّم تدوّره بإيدك —",
+   "anchor": "- المصادر: https://imageto3d.com (الصفحة الرسمية، 23 ديسمبر 2026)؛ https://forpressrelease",
+   "hash": "9bc67c42b3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d0870f71b5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "161. كلود هيقولك «لأ» لو سألته عن تدريب الموديلات — وأنثروبي",
+   "anchor": "- تحديث 2026-12-23: الحمايات **بقت شغالة فعلًا في 5.6**، مش «هيرفض» بس: كلاسيفاير بيحوّل «",
+   "hash": "a81f1ee3e0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-49a44dc548",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 74 (2026-12-23 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.6K متاب",
+   "hash": "d4a1f991bc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

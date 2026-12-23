@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (591)
+## belongs to task 'brief', this task is 'package' (598)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -590,6 +590,13 @@ R-bb726a7c76 ideas/idea-bank.md: - الفكرة: جوجل (16 ديسمبر): م�
 R-fb138091da ideas/idea-bank.md: - المصادر: https://blog.google/products-and-platforms/products/workspace/vids-25-videos-of
 R-5071b45783 ideas/idea-bank.md: - الفيديو: (1) الرسمة والأبعاد (2) التصميم بيتولد (3) تفكيك الأجزاء (4) محاكاة الضغط (5) ت
 R-a2a3ba5359 ideas/idea-bank.md: - تحديث 2026-12-22: التطبيق نزل على أندرويد وiOS (21 ديسمبر) — تبدأ وتتابع وتوافق من الموب
+R-6ffe92b1bd ideas/idea-bank.md: - المصادر: https://technode.com/2026/12/22/deepseek-reportedly-plans-to-charge-consumers-f
+R-de17220769 ideas/idea-bank.md: - Added: 2026-12-23.
+R-803223172c ideas/idea-bank.md: - الزاوية: «صورة → مجسّم» حاجة الناس شافتها في إعلانات بس. الفيديو: نصور حاجة على المكتبة 
+R-93279d34e4 ideas/idea-bank.md: - الفيديو: (1) صورة من الموبايل (2) رفع (3) عدّاد 40 ثانية (4) تدوير المجسّم (5) تصدير STL
+R-29aa84877e ideas/idea-bank.md: - التحقق: الصفحة **اتفتحت عندنا من مصر** (23 ديسمبر) ومكتوب عليها حرفيًا «Turn one photo i
+R-ac52f20e15 ideas/idea-bank.md: - المصادر: https://imageto3d.com (الصفحة الرسمية، 23 ديسمبر 2026)؛ https://forpressrelease
+R-d0870f71b5 ideas/idea-bank.md: - تحديث 2026-12-23: الحمايات **بقت شغالة فعلًا في 5.6**، مش «هيرفض» بس: كلاسيفاير بيحوّل «
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
