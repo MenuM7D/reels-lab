@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (604)
+## belongs to task 'brief', this task is 'post_publish' (608)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -603,6 +603,10 @@ R-7cc5470e91 ideas/idea-bank.md: - المصادر: https://teslanorth.com/2026/1
 R-b8e352d995 ideas/idea-bank.md: - الفكرة: METR (22 ديسمبر) نشرت تقييم مستقل اتعمل جوه أنثروبيك من 8 أكتوبر لـ11 ديسمبر: با
 R-ab187fe3b1 ideas/idea-bank.md: - التحقق: كل رقم من صفحة METR نفسها (22 ديسمبر) — نقراها كلها قبل السكريبت وننقل الأرقام ب
 R-32f6ed20b5 ideas/idea-bank.md: - المصادر: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ (22 ديسمبر 2026)
+R-837213c10a ideas/idea-bank.md: - الفيديو: (1) الترند نفسه بلقطة قصيرة (2) صورة الطريق بتاعتنا (3) البرومبت على الشاشة (4)
+R-728944632d ideas/idea-bank.md: - المصادر: https://trendtemplate.com/tiktok-ai-trends (23 ديسمبر 2026، الترند #4)؛ https:/
+R-633ce4a2ac ideas/idea-bank.md: - الفيديو: (1) لصق السكريبت (2) تقسيم الـ6 مشاهد (3) تعديل مشهد (4) تصدير 720p (5) النتيجة
+R-7b3884819d ideas/idea-bank.md: - المصادر: https://animcut.com (23 ديسمبر 2026، الصفحة الرسمية)؛ https://thefreshbake.com/
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
@@ -1095,7 +1099,7 @@ R-c543a2fa5c docs/trend-study-2026-11-30.md: 2. المقارنات تتكتب ب
 R-38e7ecd34e docs/trend-study-2026-11-30.md: 3. عمود الـ AI ياخد فورمات ترند جاهز (5 مراحل / expectation vs reality) بدل شرح.
 R-5481cb1037 docs/trend-study-2026-11-30.md: 4. الطول تحت 30 ثانية.
 R-82530b4a13 docs/trend-study-2026-11-30.md: 5. أي معلومة تتحول لسكتش أو مقارنة، مش درس.
-## history / superseded text with no rule left in it (19)
+## history / superseded text with no rule left in it (20)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -1115,3 +1119,4 @@ R-2f1b3cea8b ideas/idea-bank.md: - الفيديو: نفس المهمة متعد�
 R-85601b20bf ideas/idea-bank.md: - الفيديو: (1) اسم الشريحة والتوثيق (2) الخط الزمني 28 ساعة (3) الرقم 97% على مقياس (4) +1
 R-e822c3bda7 ideas/idea-bank.md: - الفكرة: الترند اللي عمل 23 مليون مشاهدة: كليب قديم لسيدني سويني وجيمي فالون، وواحد مهندس
 R-cfc05f0c21 ideas/idea-bank.md: - الفكرة: مع إطلاق 5.6 (21 ديسمبر) أنثروبيك فتحت **Claude 3D Builds** نسخة تجريبية: توصف ا
+R-b4f580f2f2 ideas/idea-bank.md: - الفكرة: الترند اللي بيقفل السنة على تيك توك: شخص ماشي على طريق فاضي بالليل، ورا منه أرقا
