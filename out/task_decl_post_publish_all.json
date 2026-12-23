@@ -1,19 +1,19 @@
 {
- "when": "2026-12-23 02:14:42",
+ "when": "2026-12-23 08:30:33",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "88d2f92abce6",
+ "index_sha": "b97eebc089bc",
  "relevant": 35,
- "always_on": 1615,
+ "always_on": 1620,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 19,
-  "belongs to task 'brief', this task is 'post_publish'": 598,
+  "belongs to task 'brief', this task is 'post_publish'": 604,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "f28c9c5eaf1d",
+ "relevant_set": "3a325c7c0cc6",
  "declaration": "قرأت القواعد والفهرس، ومفيش فيديو اتنشر في المسح ده"
 }

@@ -44506,6 +44506,160 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-c339175c55",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "181. USE BY 2027-01-04: Grok ضاعف حدود الاستخدام لحد 4 يناير",
+   "anchor": "- الفكرة: xAI أعلنت على X (22 ديسمبر): «ضاعفنا الحدود الأسبوعية لكل مستخدمي Grok Bot لحد 4",
+   "hash": "0504ccc470",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6525737a04",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "181. USE BY 2027-01-04: Grok ضاعف حدود الاستخدام لحد 4 يناير",
+   "anchor": "- الزاوية: عرض بميعاد، ومش محتاج شرح — محتاج **إثبات على الشاشة**: نفتح شاشة الحدود عندنا ",
+   "hash": "a67e0f64a0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b6049a203e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "181. USE BY 2027-01-04: Grok ضاعف حدود الاستخدام لحد 4 يناير",
+   "anchor": "- الفيديو: (1) تغريدة xAI بتاريخها (2) شاشة الحدود في التطبيق (3) سطر: فردي، لحد 4 يناير (",
+   "hash": "35abba4bc4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ff6a99bdd5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "181. USE BY 2027-01-04: Grok ضاعف حدود الاستخدام لحد 4 يناير",
+   "anchor": "- التحقق: الإعلان نفسه من xAI على X (22 ديسمبر)، ومنقول في TeslaNorth وBlockBeats وKuCoin.",
+   "hash": "021e148200",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7cc5470e91",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "181. USE BY 2027-01-04: Grok ضاعف حدود الاستخدام لحد 4 يناير",
+   "anchor": "- المصادر: https://teslanorth.com/2026/12/22/grok-bot-double-weekly-usage-holidays/ (22 دي",
+   "hash": "76de0c8e0b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b8e352d995",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "182. USE BY 2027-01-10: 861 هجوم على وكلاء أنثروبيك — 15% بس",
+   "anchor": "- الفكرة: METR (22 ديسمبر) نشرت تقييم مستقل اتعمل جوه أنثروبيك من 8 أكتوبر لـ11 ديسمبر: با",
+   "hash": "f27a93f30b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d5d2a8ef0e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "182. USE BY 2027-01-10: 861 هجوم على وكلاء أنثروبيك — 15% بس",
+   "anchor": "- الزاوية: ده تفسير ليه «الحمايات» في الفيديوهات القديمة مش كفاية: مش لأن الموديل وحش، لأن",
+   "hash": "293e93221c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cfee02936a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "182. USE BY 2027-01-10: 861 هجوم على وكلاء أنثروبيك — 15% بس",
+   "anchor": "- الفيديو: (1) 861 هجوم (2) 15% اتوقفوا / 2% وصلوا لبني آدم (3) 781 «مسهّل» → 45% و5 (4) 8",
+   "hash": "268c378695",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ab187fe3b1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "182. USE BY 2027-01-10: 861 هجوم على وكلاء أنثروبيك — 15% بس",
+   "anchor": "- التحقق: كل رقم من صفحة METR نفسها (22 ديسمبر) — نقراها كلها قبل السكريبت وننقل الأرقام ب",
+   "hash": "4c90018126",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-32f6ed20b5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "182. USE BY 2027-01-10: 861 هجوم على وكلاء أنثروبيك — 15% بس",
+   "anchor": "- المصادر: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ (22 ديسمبر 2026)",
+   "hash": "939f1ebb46",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bdfb0e367d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 75 (2026-12-23 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.7K متاب",
+   "hash": "7a6e70ec14",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
