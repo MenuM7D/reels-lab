@@ -45094,6 +45094,90 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-d9b958b0ad",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "188. USE BY 2027-01-20 (اقتراحي): مساعد AI مفتوح المصدر من ف",
+   "anchor": "- الفكرة: مهمة واحدة حقيقية على الشاشة، مش جولة في المميزات. نوصّل حاجة واحدة بس (الإيميل)",
+   "hash": "065ff5e5db",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-65fabdb2ac",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "188. USE BY 2027-01-20 (اقتراحي): مساعد AI مفتوح المصدر من ف",
+   "anchor": "- القيد (يتكتب على الشاشة، مش في الوصف): الإعداد محتاج مفتاح API أو موديل محلي، يعني مش نق",
+   "hash": "07a841b082",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-80f5c5bf28",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "188. USE BY 2027-01-20 (اقتراحي): مساعد AI مفتوح المصدر من ف",
+   "anchor": "- شرط تاني وقت البناء: مش بنقدّمه كبديل عن اللي بيتبني في المشروع. هو أداة من نفس العائلة ",
+   "hash": "6bcc799f9f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ae0df140ac",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "188. USE BY 2027-01-20 (اقتراحي): مساعد AI مفتوح المصدر من ف",
+   "anchor": "- Fit: فريق n8n معروف عند الناس اللي بتعمل أتمتة، والأداة مفتوحة المصدر ومجانية دلوقتي (لس",
+   "hash": "9d8b9129a0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-de85bf54de",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "188. USE BY 2027-01-20 (اقتراحي): مساعد AI مفتوح المصدر من ف",
+   "anchor": "- Evidence: Nod من فريق n8n: مساعد شخصي مفتوح المصدر، ليه كمبيوتر ومتصفح خاصين، بيفتكر الس",
+   "hash": "562436a4aa",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-92879164d9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "188. USE BY 2027-01-20 (اقتراحي): مساعد AI مفتوح المصدر من ف",
+   "anchor": "- Added: 2026-12-25 (مسح 00:00).",
+   "hash": "52ead3c55e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

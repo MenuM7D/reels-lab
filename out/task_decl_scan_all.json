@@ -1,19 +1,19 @@
 {
- "when": "2026-12-24 20:28:35",
+ "when": "2026-12-25 00:13:40",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "cc2ea390b7fb",
+ "index_sha": "39decb7d3c4d",
  "relevant": 61,
- "always_on": 1636,
+ "always_on": 1639,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 20,
-  "belongs to task 'brief', this task is 'scan'": 618,
+  "belongs to task 'brief', this task is 'scan'": 621,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "f83d7b34b54b",
- "declaration": "قرأت القواعد والفهرس، والمسح ده بيضيف أفكار موثقة للبنك من غير سكريبتات ومن غير نشر"
+ "relevant_set": "d6bd3827baaf",
+ "declaration": "قرأت القواعد والفهرس، وأنا بضيف فكرة 188 اللي المنسق باعتها للمراجعة من غير ما ألمس أي فكرة تانية"
 }

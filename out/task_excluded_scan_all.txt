@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (618)
+## belongs to task 'brief', this task is 'scan' (621)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -617,6 +617,9 @@ R-ee0b5d5370 ideas/idea-bank.md: - الزاوية: القناة بتعمل في�
 R-f12efb4b39 ideas/idea-bank.md: - الفيديو: (1) الوصف على الشاشة (2) النتيجة بتتسمع (3) طلب تعديل (تأخير الرعد) (4) طبقات ف
 R-7066492618 ideas/idea-bank.md: - المصادر: https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-co
 R-63411d5b83 ideas/idea-bank.md: - تحديث 2026-12-24 (مسح 79): الترند طلع **#1** في ترندات الأسبوع بدل #4 — 35 حساب مختلف نز
+R-d9b958b0ad ideas/idea-bank.md: - الفكرة: مهمة واحدة حقيقية على الشاشة، مش جولة في المميزات. نوصّل حاجة واحدة بس (الإيميل)
+R-80f5c5bf28 ideas/idea-bank.md: - شرط تاني وقت البناء: مش بنقدّمه كبديل عن اللي بيتبني في المشروع. هو أداة من نفس العائلة 
+R-92879164d9 ideas/idea-bank.md: - Added: 2026-12-25 (مسح 00:00).
 ## belongs to task 'package', this task is 'scan' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

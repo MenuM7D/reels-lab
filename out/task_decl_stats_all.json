@@ -1,19 +1,19 @@
 {
- "when": "2026-12-24 20:28:36",
+ "when": "2026-12-25 00:13:40",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "cc2ea390b7fb",
+ "index_sha": "39decb7d3c4d",
  "relevant": 83,
- "always_on": 1636,
+ "always_on": 1639,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 20,
-  "belongs to task 'brief', this task is 'stats'": 618,
+  "belongs to task 'brief', this task is 'stats'": 621,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "019e7a2e6967",
+ "relevant_set": "b61d156526f7",
  "declaration": "قرأت القواعد والفهرس، والمسح ده مش بيلمس مسار الإحصائيات"
 }
