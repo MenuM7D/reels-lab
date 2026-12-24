@@ -44814,6 +44814,104 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-1df5f105df",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "185. USE BY 2027-01-15: 100 ألف مرجع مش موجود في أوراق 2025 ",
+   "anchor": "- الفكرة: ورقة في **Nature** (23 ديسمبر) من فريق فيه Paul Ginsparg (مؤسس arXiv) وToby Stua",
+   "hash": "5cab798f98",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a0e7546924",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "185. USE BY 2027-01-15: 100 ألف مرجع مش موجود في أوراق 2025 ",
+   "anchor": "- الزاوية: الفيديو مش «الـAI بيكدب» — ده اتقال كتير. الفيديو يوري **الغلطة بعينها**: نطلب ",
+   "hash": "137d23cf84",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4a1a7d235f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "185. USE BY 2027-01-15: 100 ألف مرجع مش موجود في أوراق 2025 ",
+   "anchor": "- الفيديو: (1) الرقم 100 ألف و2025 (2) الـ5.5 مليون ورقة والقواعد الأربع (3) طلب مراجع من ",
+   "hash": "48d8de9392",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-357d70e5b3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "185. USE BY 2027-01-15: 100 ألف مرجع مش موجود في أوراق 2025 ",
+   "anchor": "- التحقق: الأرقام من ورقة Nature نفسها (23 ديسمبر) — نقرا الملخص الكامل قبل السكريبت، ومش ",
+   "hash": "9d123021d7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a958973b48",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "185. USE BY 2027-01-15: 100 ألف مرجع مش موجود في أوراق 2025 ",
+   "anchor": "- المصادر: https://www.nature.com/articles/s41586-026-11457-9 (23 ديسمبر 2026)؛ https://ne",
+   "hash": "8e7bea9d83",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d9a8889807",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "185. USE BY 2027-01-15: 100 ألف مرجع مش موجود في أوراق 2025 ",
+   "anchor": "- Added: 2026-12-24.",
+   "hash": "d7bffc2a8f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ad15b77946",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 77 (2026-12-24 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.9K متاب",
+   "hash": "354b62879d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (608)
+## belongs to task 'brief', this task is 'post_publish' (612)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -607,6 +607,10 @@ R-837213c10a ideas/idea-bank.md: - الفيديو: (1) الترند نفسه ب�
 R-728944632d ideas/idea-bank.md: - المصادر: https://trendtemplate.com/tiktok-ai-trends (23 ديسمبر 2026، الترند #4)؛ https:/
 R-633ce4a2ac ideas/idea-bank.md: - الفيديو: (1) لصق السكريبت (2) تقسيم الـ6 مشاهد (3) تعديل مشهد (4) تصدير 720p (5) النتيجة
 R-7b3884819d ideas/idea-bank.md: - المصادر: https://animcut.com (23 ديسمبر 2026، الصفحة الرسمية)؛ https://thefreshbake.com/
+R-1df5f105df ideas/idea-bank.md: - الفكرة: ورقة في **Nature** (23 ديسمبر) من فريق فيه Paul Ginsparg (مؤسس arXiv) وToby Stua
+R-4a1a7d235f ideas/idea-bank.md: - الفيديو: (1) الرقم 100 ألف و2025 (2) الـ5.5 مليون ورقة والقواعد الأربع (3) طلب مراجع من 
+R-a958973b48 ideas/idea-bank.md: - المصادر: https://www.nature.com/articles/s41586-026-11457-9 (23 ديسمبر 2026)؛ https://ne
+R-d9a8889807 ideas/idea-bank.md: - Added: 2026-12-24.
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

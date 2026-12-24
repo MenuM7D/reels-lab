@@ -1,19 +1,19 @@
 {
- "when": "2026-12-23 20:21:27",
+ "when": "2026-12-24 02:31:17",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "5e154ec68414",
+ "index_sha": "0cf2e8b7e0bc",
  "relevant": 257,
- "always_on": 1626,
+ "always_on": 1629,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 20,
-  "belongs to task 'brief', this task is 'package'": 608,
+  "belongs to task 'brief', this task is 'package'": 612,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "2e3172a10f66",
+ "relevant_set": "f7f33d1aed14",
  "declaration": "قرأت القواعد والفهرس، والمسح ده مش بيعمل حزمة نشر"
 }
