@@ -44996,6 +44996,104 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-9a2a3cf00f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "187. USE BY 2027-01-10: ChatGPT بقى يعملك صوت — مؤثرات وموسي",
+   "anchor": "- الفكرة: OpenAI (24 ديسمبر): تحسين توليد الصوت في **ChatGPT وCodex** — تقدر تولّد وتعمل ط",
+   "hash": "5223e61ced",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ee0b5d5370",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "187. USE BY 2027-01-10: ChatGPT بقى يعملك صوت — مؤثرات وموسي",
+   "anchor": "- الزاوية: القناة بتعمل فيديو كل يوم، والصوت نص الشغل — والفيديو يوري الطبقات: مطر، رعد، م",
+   "hash": "d84aa3fe7e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f12efb4b39",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "187. USE BY 2027-01-10: ChatGPT بقى يعملك صوت — مؤثرات وموسي",
+   "anchor": "- الفيديو: (1) الوصف على الشاشة (2) النتيجة بتتسمع (3) طلب تعديل (تأخير الرعد) (4) طبقات ف",
+   "hash": "885d2e1121",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6d1df0b45a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "187. USE BY 2027-01-10: ChatGPT بقى يعملك صوت — مؤثرات وموسي",
+   "anchor": "- التحقق: **مدفوع بس** (كل خطط ChatGPT المدفوعة، مش المجاني) — الفيديو يقولها في أول 3 ثوا",
+   "hash": "7db2c5d714",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7066492618",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "187. USE BY 2027-01-10: ChatGPT بقى يعملك صوت — مؤثرات وموسي",
+   "anchor": "- المصادر: https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-co",
+   "hash": "ebcbcea94e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-63411d5b83",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "183. USE BY 2026-12-31: ترند وداع 2026 — صورة واحدة، ورقم ال",
+   "anchor": "- تحديث 2026-12-24 (مسح 79): الترند طلع **#1** في ترندات الأسبوع بدل #4 — 35 حساب مختلف نز",
+   "hash": "33aad55e9a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9330dfe515",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 79 (2026-12-24 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **95.1K متاب",
+   "hash": "781ea03776",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

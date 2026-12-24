@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2943 rows: gate 3, quiz 7, triage 2933; prose_allow 152
+2950 rows: gate 3, quiz 7, triage 2940; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3635,3 +3635,10 @@
 | R-262b956d0e | 186. USE BY 2027-01-10: مشاريع كلود بقت بتبعت لبعض — و«Alway | - التحقق: التفاصيل من صفحة التغيير الرسمية (22 ديسمبر). **البيتا على Pro/Max/Ultra بس** —  | triage () |
 | R-1d9d82335f | 186. USE BY 2027-01-10: مشاريع كلود بقت بتبعت لبعض — و«Alway | - المصادر: https://claude.com/changelog/projects-can-message-each-other (22 ديسمبر 2026) | triage () |
 | R-643da3ceaa | سجل المسحات (Run log) | - Run 78 (2026-12-24 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.9K متاب | triage () |
+| R-9a2a3cf00f | 187. USE BY 2027-01-10: ChatGPT بقى يعملك صوت — مؤثرات وموسي | - الفكرة: OpenAI (24 ديسمبر): تحسين توليد الصوت في **ChatGPT وCodex** — تقدر تولّد وتعمل ط | triage () |
+| R-ee0b5d5370 | 187. USE BY 2027-01-10: ChatGPT بقى يعملك صوت — مؤثرات وموسي | - الزاوية: القناة بتعمل فيديو كل يوم، والصوت نص الشغل — والفيديو يوري الطبقات: مطر، رعد، م | triage () |
+| R-f12efb4b39 | 187. USE BY 2027-01-10: ChatGPT بقى يعملك صوت — مؤثرات وموسي | - الفيديو: (1) الوصف على الشاشة (2) النتيجة بتتسمع (3) طلب تعديل (تأخير الرعد) (4) طبقات ف | triage () |
+| R-6d1df0b45a | 187. USE BY 2027-01-10: ChatGPT بقى يعملك صوت — مؤثرات وموسي | - التحقق: **مدفوع بس** (كل خطط ChatGPT المدفوعة، مش المجاني) — الفيديو يقولها في أول 3 ثوا | triage () |
+| R-7066492618 | 187. USE BY 2027-01-10: ChatGPT بقى يعملك صوت — مؤثرات وموسي | - المصادر: https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-co | triage () |
+| R-63411d5b83 | 183. USE BY 2026-12-31: ترند وداع 2026 — صورة واحدة، ورقم ال | - تحديث 2026-12-24 (مسح 79): الترند طلع **#1** في ترندات الأسبوع بدل #4 — 35 حساب مختلف نز | triage () |
+| R-9330dfe515 | سجل المسحات (Run log) | - Run 79 (2026-12-24 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **95.1K متاب | triage () |
