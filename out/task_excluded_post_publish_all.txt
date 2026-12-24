@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (612)
+## belongs to task 'brief', this task is 'post_publish' (614)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -611,6 +611,8 @@ R-1df5f105df ideas/idea-bank.md: - الفكرة: ورقة في **Nature** (23 د
 R-4a1a7d235f ideas/idea-bank.md: - الفيديو: (1) الرقم 100 ألف و2025 (2) الـ5.5 مليون ورقة والقواعد الأربع (3) طلب مراجع من 
 R-a958973b48 ideas/idea-bank.md: - المصادر: https://www.nature.com/articles/s41586-026-11457-9 (23 ديسمبر 2026)؛ https://ne
 R-d9a8889807 ideas/idea-bank.md: - Added: 2026-12-24.
+R-7daa02c325 ideas/idea-bank.md: - الزاوية: الفيديو يوري الشغل الحقيقي — مشروع «موقع» بيسأل مشروع «نشرة» ويرجع بالجواب — وب
+R-1d9d82335f ideas/idea-bank.md: - المصادر: https://claude.com/changelog/projects-can-message-each-other (22 ديسمبر 2026)
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2937 rows: gate 3, quiz 7, triage 2927; prose_allow 152
+2943 rows: gate 3, quiz 7, triage 2933; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3629,3 +3629,9 @@
 | R-a958973b48 | 185. USE BY 2027-01-15: 100 ألف مرجع مش موجود في أوراق 2025  | - المصادر: https://www.nature.com/articles/s41586-026-11457-9 (23 ديسمبر 2026)؛ https://ne | triage () |
 | R-d9a8889807 | 185. USE BY 2027-01-15: 100 ألف مرجع مش موجود في أوراق 2025  | - Added: 2026-12-24. | triage () |
 | R-ad15b77946 | سجل المسحات (Run log) | - Run 77 (2026-12-24 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.9K متاب | triage () |
+| R-c460170ce9 | 186. USE BY 2027-01-10: مشاريع كلود بقت بتبعت لبعض — و«Alway | - الفكرة: أنثروبيك فتحت **رسايل بين المشاريع** في كلود (بيتا، 22 ديسمبر): مشروع يقدر يبعت  | triage () |
+| R-7daa02c325 | 186. USE BY 2027-01-10: مشاريع كلود بقت بتبعت لبعض — و«Alway | - الزاوية: الفيديو يوري الشغل الحقيقي — مشروع «موقع» بيسأل مشروع «نشرة» ويرجع بالجواب — وب | triage () |
+| R-0f5e049061 | 186. USE BY 2027-01-10: مشاريع كلود بقت بتبعت لبعض — و«Alway | - الفيديو: (1) مشروعين على الشاشة (2) طلب من مشروع لمشروع (3) صندوق الإذن باختياراته التلا | triage () |
+| R-262b956d0e | 186. USE BY 2027-01-10: مشاريع كلود بقت بتبعت لبعض — و«Alway | - التحقق: التفاصيل من صفحة التغيير الرسمية (22 ديسمبر). **البيتا على Pro/Max/Ultra بس** —  | triage () |
+| R-1d9d82335f | 186. USE BY 2027-01-10: مشاريع كلود بقت بتبعت لبعض — و«Alway | - المصادر: https://claude.com/changelog/projects-can-message-each-other (22 ديسمبر 2026) | triage () |
+| R-643da3ceaa | سجل المسحات (Run log) | - Run 78 (2026-12-24 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.9K متاب | triage () |

@@ -44912,6 +44912,90 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-c460170ce9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "186. USE BY 2027-01-10: مشاريع كلود بقت بتبعت لبعض — و«Alway",
+   "anchor": "- الفكرة: أنثروبيك فتحت **رسايل بين المشاريع** في كلود (بيتا، 22 ديسمبر): مشروع يقدر يبعت ",
+   "hash": "84eee0549b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7daa02c325",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "186. USE BY 2027-01-10: مشاريع كلود بقت بتبعت لبعض — و«Alway",
+   "anchor": "- الزاوية: الفيديو يوري الشغل الحقيقي — مشروع «موقع» بيسأل مشروع «نشرة» ويرجع بالجواب — وب",
+   "hash": "28f138fadd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0f5e049061",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "186. USE BY 2027-01-10: مشاريع كلود بقت بتبعت لبعض — و«Alway",
+   "anchor": "- الفيديو: (1) مشروعين على الشاشة (2) طلب من مشروع لمشروع (3) صندوق الإذن باختياراته التلا",
+   "hash": "12e0273129",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-262b956d0e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "186. USE BY 2027-01-10: مشاريع كلود بقت بتبعت لبعض — و«Alway",
+   "anchor": "- التحقق: التفاصيل من صفحة التغيير الرسمية (22 ديسمبر). **البيتا على Pro/Max/Ultra بس** — ",
+   "hash": "9a73902503",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1d9d82335f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "186. USE BY 2027-01-10: مشاريع كلود بقت بتبعت لبعض — و«Alway",
+   "anchor": "- المصادر: https://claude.com/changelog/projects-can-message-each-other (22 ديسمبر 2026)",
+   "hash": "109cc874dd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-643da3ceaa",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 78 (2026-12-24 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **94.9K متاب",
+   "hash": "c4089a9e7f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
