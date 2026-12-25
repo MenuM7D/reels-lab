@@ -45472,6 +45472,132 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-a1e6688360",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "قيد المراجعة (Pending, ranked)",
+   "anchor": "**«الفكرة اللي راكبة ترند عمرها أيام مش أسابيع»** (٢٦ ديسمبر): ترند 183 نزل من **#1** لـ**",
+   "hash": "b989aed2db",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4a5f6d9c5a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "192. (بلا USE BY — فكرة دايمة) كلود بيتكلم مصري: جرّبناه على",
+   "anchor": "- الفكرة: مهمة واحدة حقيقية على الشاشة، مش جولة في المميزات. نفتح الوضع الصوتي على **حساب ",
+   "hash": "0c88eaae74",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-148c2ee8f9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "192. (بلا USE BY — فكرة دايمة) كلود بيتكلم مصري: جرّبناه على",
+   "anchor": "- شرط أساسي: يتصوّر على حساب مجاني. «مجانًا» هو الخطّاف، ولو التجربة على حساب مدفوع تبقى ف",
+   "hash": "019ced1915",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1dd22172d8",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "192. (بلا USE BY — فكرة دايمة) كلود بيتكلم مصري: جرّبناه على",
+   "anchor": "- جملتان على الشاشة (من صفحة الدعم، مش من عندنا): اللغات غير الإنجليزية لسه **beta**، والم",
+   "hash": "ebc0f55a6f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4d365337e4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "192. (بلا USE BY — فكرة دايمة) كلود بيتكلم مصري: جرّبناه على",
+   "anchor": "- Fit: جمهوره عربي، لهجته مصرية، والباقة المجانية معناها إن أي حد يقدر يجرب وراه. ودي أول ",
+   "hash": "e6a80ecd2f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-534215fb61",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "192. (بلا USE BY — فكرة دايمة) كلود بيتكلم مصري: جرّبناه على",
+   "anchor": "- ممنوع: أي كلام إنه «أول» أو «الوحيد» اللي بيعمل كده. الزاوية إنه بيتكلم لهجته، مش إنه أح",
+   "hash": "90580cbd2f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6a2a7f1755",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "192. (بلا USE BY — فكرة دايمة) كلود بيتكلم مصري: جرّبناه على",
+   "anchor": "- ليه بلا USE BY: الأفكار اللي مرتبطة بترند بتموت في يومين (زي 183)، لكن أداة بتتكلم مصري ",
+   "hash": "b2e726eafc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e032304faf",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "192. (بلا USE BY — فكرة دايمة) كلود بيتكلم مصري: جرّبناه على",
+   "anchor": "- Evidence: صفحة دعم Anthropic الرسمية: الوضع الصوتي بيدعم Egyptian Arabic على كل الباقات ",
+   "hash": "56e9900ab8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a09ba5b868",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "192. (بلا USE BY — فكرة دايمة) كلود بيتكلم مصري: جرّبناه على",
+   "anchor": "- Added: 2026-12-26 (مسح 00:00).",
+   "hash": "c266934a72",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

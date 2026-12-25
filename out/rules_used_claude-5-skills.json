@@ -1,17 +1,17 @@
 {
- "when": "2026-12-25 20:17:28",
+ "when": "2026-12-26 00:32:03",
  "unit": "published/claude-5-skills.md",
  "unit_type_measured": "package",
  "task": "post_publish",
  "stage": "post_publish",
- "index_sha": "05eb8a73df81",
- "relevant_set": "44a401ff8563",
- "always_on": 1650,
+ "index_sha": "005fb89cb148",
+ "relevant_set": "6c2c6c6bf494",
+ "always_on": 1656,
  "relevant": 35,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 20,
-  "belongs to task 'brief', this task is 'post_publish'": 631,
+  "belongs to task 'brief', this task is 'post_publish'": 634,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
