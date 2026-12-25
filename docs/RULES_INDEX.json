@@ -45178,6 +45178,118 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-69a07aad79",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "189. USE BY 2027-01-10: محكمة أوقفت بيع نضارة ميتا اللي بتصو",
+   "anchor": "- الفكرة: محكمة أمستردام (24 ديسمبر، حكم مستعجل) أمرت **ميتا توقف فورًا بيع نضارتها الذكية",
+   "hash": "bd0535548c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-93a4bf8cf1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "189. USE BY 2027-01-10: محكمة أوقفت بيع نضارة ميتا اللي بتصو",
+   "anchor": "- الزاوية: الجمهور مش هيلاقي نضارة ميتا في مصر، بس السؤال اللي بيهمّه: **مين بيصوّرك وإنت ",
+   "hash": "0c3427432f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5456acacec",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "189. USE BY 2027-01-10: محكمة أوقفت بيع نضارة ميتا اللي بتصو",
+   "anchor": "- الفيديو: (1) الخبر والحكم (2) الجملة اللي في الحكم عن «ضمانات غير فعّالة» (3) رد ميتا وا",
+   "hash": "e073c85fa0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ff769c80ac",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "189. USE BY 2027-01-10: محكمة أوقفت بيع نضارة ميتا اللي بتصو",
+   "anchor": "- التحقق: الحكم نفسه منشور (ECLI:NL:RBAMS:2026:12602) — نقراه قبل السكريبت ومش ننقل جملة م",
+   "hash": "1dc10c3932",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c5a8def3dc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "189. USE BY 2027-01-10: محكمة أوقفت بيع نضارة ميتا اللي بتصو",
+   "anchor": "- المصادر: https://www.bbc.com/news/articles/cqdrrd642v36o (24 ديسمبر 2026)؛ https://www.t",
+   "hash": "61e10fca05",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e72124a1e1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "189. USE BY 2027-01-10: محكمة أوقفت بيع نضارة ميتا اللي بتصو",
+   "anchor": "- Added: 2026-12-25.",
+   "hash": "f8afbe6057",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3d88355d46",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو",
+   "anchor": "- تحديث 2026-12-25: **التقرير الكامل نزل** — OpenAI نشرت «A Sonnet for Another Machine» (2",
+   "hash": "4354630288",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-51b84041f1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 80 (2026-12-25 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **95.1K متاب",
+   "hash": "858de14f61",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
