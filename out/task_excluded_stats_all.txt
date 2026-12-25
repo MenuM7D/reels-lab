@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'stats' (628)
+## belongs to task 'brief', this task is 'stats' (631)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -627,6 +627,9 @@ R-c5a8def3dc ideas/idea-bank.md: - المصادر: https://www.bbc.com/news/arti
 R-e72124a1e1 ideas/idea-bank.md: - Added: 2026-12-25.
 R-37b658d774 ideas/idea-bank.md: - الزاوية: «مهارة واحدة تعمل لعبة» حاجة الناس بتحب تشوفها، والفيديو يوري اللعبة بتتلعب مش 
 R-14816c255c ideas/idea-bank.md: - المصادر: https://github.com/0x0funky/agent-sprite-forge (24 ديسمبر 2026، نسخة 1.0)؛ http
+R-f0aa998eb9 ideas/idea-bank.md: - الفكرة: الترند اللي بقى **#1** في ترندات الأسبوع (25 ديسمبر): فورمات **صورتين** — الأولى
+R-8e4a840af2 ideas/idea-bank.md: - المصادر: https://trendtemplate.com/tiktok-ai-trends (25 ديسمبر 2026، الترند #1)؛ https:/
+R-27e1c00300 ideas/idea-bank.md: - تحديث 2026-12-25 (مسح 82): **الترند نزل من #1 لـ#11 في نفس اليوم**، و#1 بقى ترند تاني (ا
 ## belongs to task 'package', this task is 'stats' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

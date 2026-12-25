@@ -45374,6 +45374,104 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-f0aa998eb9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "191. USE BY 2027-01-02: ترند الصورتين — صورة جدّية، وصورة تا",
+   "anchor": "- الفكرة: الترند اللي بقى **#1** في ترندات الأسبوع (25 ديسمبر): فورمات **صورتين** — الأولى",
+   "hash": "9d3ba1ee68",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6aeeef1e7e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "191. USE BY 2027-01-02: ترند الصورتين — صورة جدّية، وصورة تا",
+   "anchor": "- الزاوية: الترند ده أرخص من أي فيديو تاني — **صورتين وتعديل**. الفيديو: نختار صورة جدّية،",
+   "hash": "0240852e16",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-45ac418457",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "191. USE BY 2027-01-02: ترند الصورتين — صورة جدّية، وصورة تا",
+   "anchor": "- الفيديو: (1) الصورة الأولى (2) الصورة التانية بعد التعديل (3) الصوت الأصلي (4) نفس الفكر",
+   "hash": "2767fdbbf7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7087bb8a3f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "191. USE BY 2027-01-02: ترند الصورتين — صورة جدّية، وصورة تا",
+   "anchor": "- التحقق: **خطر جاهزية**: الفورمات إنجليزي والنكتة في كلمات الأغنية — فلو الهوك العربي مش ",
+   "hash": "7bce6954ef",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8e4a840af2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "191. USE BY 2027-01-02: ترند الصورتين — صورة جدّية، وصورة تا",
+   "anchor": "- المصادر: https://trendtemplate.com/tiktok-ai-trends (25 ديسمبر 2026، الترند #1)؛ https:/",
+   "hash": "b1e48987bd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-27e1c00300",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "183. USE BY 2026-12-31: ترند وداع 2026 — صورة واحدة، ورقم ال",
+   "anchor": "- تحديث 2026-12-25 (مسح 82): **الترند نزل من #1 لـ#11 في نفس اليوم**، و#1 بقى ترند تاني (ا",
+   "hash": "9ecf760a0d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-353a28cca0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 82 (2026-12-25 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **95.3K متاب",
+   "hash": "24dbbb6b1f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
