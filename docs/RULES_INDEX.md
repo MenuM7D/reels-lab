@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-2964 rows: gate 3, quiz 7, triage 2954; prose_allow 152
+2970 rows: gate 3, quiz 7, triage 2960; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3656,3 +3656,9 @@
 | R-e72124a1e1 | 189. USE BY 2027-01-10: محكمة أوقفت بيع نضارة ميتا اللي بتصو | - Added: 2026-12-25. | triage () |
 | R-3d88355d46 | 166. USE BY 2026-12-30: وكلاء OpenAI درّبوا موديل صغير وسمّو | - تحديث 2026-12-25: **التقرير الكامل نزل** — OpenAI نشرت «A Sonnet for Another Machine» (2 | triage () |
 | R-51b84041f1 | سجل المسحات (Run log) | - Run 80 (2026-12-25 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **95.1K متاب | triage () |
+| R-71c2f3bad0 | 190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة | - الفكرة: **Agent Sprite Forge** وصل نسخة **1.0** (24 ديسمبر): مجموعة **skills مجانية (MIT | triage () |
+| R-37b658d774 | 190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة | - الزاوية: «مهارة واحدة تعمل لعبة» حاجة الناس بتحب تشوفها، والفيديو يوري اللعبة بتتلعب مش  | triage () |
+| R-79789a0a0e | 190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة | - الفيديو: (1) نجمة الريبو والترخيص MIT (2) صورة الشخصية الأساسية (3) الحركات بتتولد (4) ا | triage () |
+| R-06aa56512e | 190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة | - التحقق: الريبو مفتوح وواضح (MIT، وبيشتغل مع Claude Code وCodex وGrok وAntigravity) — **م | triage () |
+| R-14816c255c | 190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة | - المصادر: https://github.com/0x0funky/agent-sprite-forge (24 ديسمبر 2026، نسخة 1.0)؛ http | triage () |
+| R-298a94ed8b | سجل المسحات (Run log) | - Run 81 (2026-12-25 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **95.2K متاب | triage () |
