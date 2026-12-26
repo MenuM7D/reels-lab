@@ -46478,6 +46478,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-07f3205d27",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف",
+   "anchor": "- الفكرة: ترند **#1** في ترندات الأسبوع (26 ديسمبر، بيانات trendtemplate): **Fashion Show ",
+   "hash": "1dd942c50e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-954d0a2069",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف",
+   "anchor": "- علاقتها بالبنك: **نفس عيلة 191** (صورة → فيديو)، بس الهوك مختلف: شكل نجم/نجمة في عرض أزي",
+   "hash": "78a271c770",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d545ee6ff0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف",
+   "anchor": "- الزاوية: أرخص شكل في الأسبوع — صورة واحدة وقالب. والسؤال بتاعنا: صورة من موبايل عادي بنو",
+   "hash": "1201bb4a6f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-410ad56d0a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف",
+   "anchor": "- الفيديو: (1) الصورة الأصلية (2) النتيجة (3) الكاميرا بتقرّب (4) نفس الصورة نسخة أنضف (5)",
+   "hash": "8f6ddcbf4b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-dada94240b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف",
+   "anchor": "- التحقق: الأرقام من trendtemplate (26 ديسمبر). اللي لسه: نجرّب القالب بنفسنا ونشوف مجاني ",
+   "hash": "e559c24014",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-93d2a93e53",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف",
+   "anchor": "- المصادر: https://trendtemplate.com/tiktok-ai-trends (26 ديسمبر 2026 — #1، 31 حساب في 24 ",
+   "hash": "c26471f0d0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-38b56c9f68",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف",
+   "anchor": "- Added: 2026-12-26 (مسح 20:10).",
+   "hash": "5b8f0a8fb3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d5135ce9e2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 85 (2026-12-26 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **95.6K متاب",
+   "hash": "f31ab42cc2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4389ff77da",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "فكرة واحدة: **201** ترند **Fashion Show Filter** بقى **#1** في ترندات الأسبوع (26 ديسمبر، ",
+   "hash": "23107b38c4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8989195f87",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: فيديو Hallmark عند abdallah (سكيل بتبني مواقع — للمبرمجين، مش لجمهورنا)؛ Clau",
+   "hash": "3c0ff4ce11",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

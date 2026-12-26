@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (657)
+## belongs to task 'brief', this task is 'package' (661)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -656,6 +656,10 @@ R-9bbaf0a676 ideas/idea-bank.md: - تحذير: مش منافس للي بنبني
 R-7f205c7ca3 ideas/idea-bank.md: - التحقق: قرأت الريبو (MIT، والمثال «Twelve Seconds» من 7 صور ملك عام). مجربتهاش. وجزء من 
 R-cba4460dbc ideas/idea-bank.md: - المصادر: https://github.com/Moh4696/cinematic-skill ؛ https://www.qabash.com/bash-tv/115
 R-68ec90c3e4 ideas/idea-bank.md: - Added: 2026-12-26 — **مش لقاء جديد**: المادة من **بداية ديسمبر** (والتغطية 25 ديسمبر)، و
+R-954d0a2069 ideas/idea-bank.md: - علاقتها بالبنك: **نفس عيلة 191** (صورة → فيديو)، بس الهوك مختلف: شكل نجم/نجمة في عرض أزي
+R-d545ee6ff0 ideas/idea-bank.md: - الزاوية: أرخص شكل في الأسبوع — صورة واحدة وقالب. والسؤال بتاعنا: صورة من موبايل عادي بنو
+R-38b56c9f68 ideas/idea-bank.md: - Added: 2026-12-26 (مسح 20:10).
+R-8989195f87 ideas/idea-bank.md: اتشيك وسايب: فيديو Hallmark عند abdallah (سكيل بتبني مواقع — للمبرمجين، مش لجمهورنا)؛ Clau
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
