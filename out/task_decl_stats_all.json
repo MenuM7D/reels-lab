@@ -1,19 +1,19 @@
 {
- "when": "2026-12-26 09:01:18",
+ "when": "2026-12-26 10:11:06",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "91a25df03731",
+ "index_sha": "716343acdc3b",
  "relevant": 83,
- "always_on": 1675,
+ "always_on": 1685,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 20,
-  "belongs to task 'brief', this task is 'stats'": 642,
+  "belongs to task 'brief', this task is 'stats'": 657,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "c30e31c5c928",
- "declaration": "قرأت القواعد والفهرس، وأنا بدمج تكرار 195 في 149 وبشيل 195 وأسيب رقمها فاضي"
+ "relevant_set": "1933ad0877ed",
+ "declaration": "قرأت القواعد والفهرس، وأنا بضيف أفكار 197-200 من الباحث بعد 196 زي ما المنسق طلب"
 }

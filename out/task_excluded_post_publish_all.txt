@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (642)
+## belongs to task 'brief', this task is 'post_publish' (657)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -641,6 +641,21 @@ R-b132abad0c ideas/idea-bank.md: - الفيديو: (1) الدليل ومين ن�
 R-21cff5c58b ideas/idea-bank.md: - المصادر: https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/ (صفحة 
 R-969bb975ee ideas/idea-bank.md: - Added: 2026-12-26 (مسح 08:10).
 R-502bf61c1e ideas/idea-bank.md: - جملتان على الشاشة (من دمج 195): **الكارت بيفضل محفوظ والخطة بتتجدد بالسعر العادي بعد الس
+R-a7655628d2 ideas/idea-bank.md: - الفيديو: (1) موقع تجريبي (2) الجدة بتحاول مهمة واحدة (3) الدرجة (4) إصلاحين على الشاشة (
+R-626801b5d2 ideas/idea-bank.md: - المصادر: https://github.com/stefanoalcocer0-eng/Grandma-Skill ؛ https://chen.media/guide
+R-99c24f1c30 ideas/idea-bank.md: - Added: 2026-12-26.
+R-461554974b ideas/idea-bank.md: - الفكرة: skill مفتوحة (MIT، 6 ديسمبر) بتعيد بناء الشكل البصري لأكتر من 100 قناة يوتيوب مش
+R-d09e5fd4d0 ideas/idea-bank.md: - الزاوية: بتخص شغلنا إحنا كمان — القناة بتعمل موشن بالكود، فالأداة دي «بنستخدمها قدامك»: 
+R-1d24345e43 ideas/idea-bank.md: - التحقق: مش جربناها. «100+ قناة» كلام الريبو، ومحتاجين نتأكد إن الستايلات مش مجرد ألوان و
+R-df7c3326bb ideas/idea-bank.md: - المصادر: https://github.com/doorlessai/explainer-video ؛ https://ramishaheen.cloud/knowl
+R-c7227f89c4 ideas/idea-bank.md: - الزاوية: لو 105 اتعملت، دي تبقى نصفها التاني: «شفت الفيلم؟ دي الأداة اللي بتعمله».
+R-1c98eae5cf ideas/idea-bank.md: - المصادر: https://github.com/JamesDimachkie/make-the-film ؛ https://reveneau.com/ainews/m
+R-1ca3585e00 ideas/idea-bank.md: - Added: 2026-12-26 — **مش لقاء جديد**: الأداة والريبو من **29 نوفمبر** (والتغطية من 5 ديس
+R-0666236078 ideas/idea-bank.md: - الفكرة: skill مفتوحة (MIT) بتعمل فيلم وثائقي 90 ثانية من موضوع: تبحث وتكتب السكريبت، تجي
+R-9bbaf0a676 ideas/idea-bank.md: - تحذير: مش منافس للي بنبنيه ومش بديله. دي مرجع.
+R-7f205c7ca3 ideas/idea-bank.md: - التحقق: قرأت الريبو (MIT، والمثال «Twelve Seconds» من 7 صور ملك عام). مجربتهاش. وجزء من 
+R-cba4460dbc ideas/idea-bank.md: - المصادر: https://github.com/Moh4696/cinematic-skill ؛ https://www.qabash.com/bash-tv/115
+R-68ec90c3e4 ideas/idea-bank.md: - Added: 2026-12-26 — **مش لقاء جديد**: المادة من **بداية ديسمبر** (والتغطية 25 ديسمبر)، و
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

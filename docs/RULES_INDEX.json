@@ -46067,6 +46067,356 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-da3e2107d5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "197. USE BY 2027-01-15: جرب موقعك على «جدة» عندها 78 سنة — ه",
+   "anchor": "- الفكرة: skill مجانية مفتوحة المصدر (22 ديسمبر) بتخلي Claude يفتح موقعك في متصفح حقيقي وي",
+   "hash": "12ccd364af",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ff61f5212d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "197. USE BY 2027-01-15: جرب موقعك على «جدة» عندها 78 سنة — ه",
+   "anchor": "- الزاوية: مضحكة ومرئية من أول ثانية، والماسكوت يقدر يبقى هو «الجدة». والسؤال اللي يخليها ",
+   "hash": "6de9c86548",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a7655628d2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "197. USE BY 2027-01-15: جرب موقعك على «جدة» عندها 78 سنة — ه",
+   "anchor": "- الفيديو: (1) موقع تجريبي (2) الجدة بتحاول مهمة واحدة (3) الدرجة (4) إصلاحين على الشاشة (",
+   "hash": "11a1d4c95d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6a6617d732",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "197. USE BY 2027-01-15: جرب موقعك على «جدة» عندها 78 سنة — ه",
+   "anchor": "- التحقق: **مش جربناها**. الديموهات بتاعة صاحب الأداة (موقع صور خد B وبعد الإصلاح A، وموقع",
+   "hash": "bdb4dc76a1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-626801b5d2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "197. USE BY 2027-01-15: جرب موقعك على «جدة» عندها 78 سنة — ه",
+   "anchor": "- المصادر: https://github.com/stefanoalcocer0-eng/Grandma-Skill ؛ https://chen.media/guide",
+   "hash": "9b1ab91f2b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-99c24f1c30",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "197. USE BY 2027-01-15: جرب موقعك على «جدة» عندها 78 سنة — ه",
+   "anchor": "- Added: 2026-12-26.",
+   "hash": "9edcfd205f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-461554974b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "198. USE BY 2027-01-20: ستايل القنوات الكبيرة (Vox وKurzgesa",
+   "anchor": "- الفكرة: skill مفتوحة (MIT، 6 ديسمبر) بتعيد بناء الشكل البصري لأكتر من 100 قناة يوتيوب مش",
+   "hash": "e641561dfa",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d09e5fd4d0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "198. USE BY 2027-01-20: ستايل القنوات الكبيرة (Vox وKurzgesa",
+   "anchor": "- الزاوية: بتخص شغلنا إحنا كمان — القناة بتعمل موشن بالكود، فالأداة دي «بنستخدمها قدامك»: ",
+   "hash": "5b1f94d7e7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6d7422c7a8",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "198. USE BY 2027-01-20: ستايل القنوات الكبيرة (Vox وKurzgesa",
+   "anchor": "- تحذير لازم يتقال في الفيديو: الأداة بتعيد بناء شكل قنوات تانية، وقاعدتنا «نتعلم مش نقلّد",
+   "hash": "b55ae9784e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1d24345e43",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "198. USE BY 2027-01-20: ستايل القنوات الكبيرة (Vox وKurzgesa",
+   "anchor": "- التحقق: مش جربناها. «100+ قناة» كلام الريبو، ومحتاجين نتأكد إن الستايلات مش مجرد ألوان و",
+   "hash": "b43ee9f014",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-df7c3326bb",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "198. USE BY 2027-01-20: ستايل القنوات الكبيرة (Vox وKurzgesa",
+   "anchor": "- المصادر: https://github.com/doorlessai/explainer-video ؛ https://ramishaheen.cloud/knowl",
+   "hash": "8249ca28c6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-415386c1a3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "199. USE BY 2027-01-20: 57 سطر بيعملوا فيلم — والوكيل بيكتب ",
+   "anchor": "- الفكرة: skill مفتوحة (Apache-2.0، الريبو من 29 نوفمبر) بتخلي أي coding agent ياخد بريف ب",
+   "hash": "2b96c3f714",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f8941e3445",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "199. USE BY 2027-01-20: 57 سطر بيعملوا فيلم — والوكيل بيكتب ",
+   "anchor": "- علاقتها بالبنك: **دي النسخة القابلة للاستخدام من خيط 105**، مش فكرة جديدة. اللي بتضيفه: ",
+   "hash": "a378841729",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c7227f89c4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "199. USE BY 2027-01-20: 57 سطر بيعملوا فيلم — والوكيل بيكتب ",
+   "anchor": "- الزاوية: لو 105 اتعملت، دي تبقى نصفها التاني: «شفت الفيلم؟ دي الأداة اللي بتعمله».",
+   "hash": "13720f873c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fa4244a416",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "199. USE BY 2027-01-20: 57 سطر بيعملوا فيلم — والوكيل بيكتب ",
+   "anchor": "- التحقق: مش جربناها. 509 نجمة في 6 أيام، والديمو (32 ثانية) بتاع صاحبه، ومفيش benchmark. ",
+   "hash": "6fbbcac211",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1c98eae5cf",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "199. USE BY 2027-01-20: 57 سطر بيعملوا فيلم — والوكيل بيكتب ",
+   "anchor": "- المصادر: https://github.com/JamesDimachkie/make-the-film ؛ https://reveneau.com/ainews/m",
+   "hash": "0afb6c5842",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1ca3585e00",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "199. USE BY 2027-01-20: 57 سطر بيعملوا فيلم — والوكيل بيكتب ",
+   "anchor": "- Added: 2026-12-26 — **مش لقاء جديد**: الأداة والريبو من **29 نوفمبر** (والتغطية من 5 ديس",
+   "hash": "0ffcc3b4c1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0666236078",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "200. (مرجع — مش فكرة تتصور) Cinematic Skill: إزاي حد تاني بي",
+   "anchor": "- الفكرة: skill مفتوحة (MIT) بتعمل فيلم وثائقي 90 ثانية من موضوع: تبحث وتكتب السكريبت، تجي",
+   "hash": "ea81c20f2b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1ee5828d9c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "200. (مرجع — مش فكرة تتصور) Cinematic Skill: إزاي حد تاني بي",
+   "anchor": "- القيمة عندنا: **الشكل مش الأداة.** التسلسل اللي بنشوفه ونقيس عليه: بحث → سكريبت → صور أر",
+   "hash": "e3e872f217",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3e144d964b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "200. (مرجع — مش فكرة تتصور) Cinematic Skill: إزاي حد تاني بي",
+   "anchor": "- حاجتين بالظبط بتتقاطع مع قواعدنا: (1) الصور ملك عام وكل صورة معاها ترخيصها — ده جوّه قاع",
+   "hash": "dad4164c61",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9bbaf0a676",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "200. (مرجع — مش فكرة تتصور) Cinematic Skill: إزاي حد تاني بي",
+   "anchor": "- تحذير: مش منافس للي بنبنيه ومش بديله. دي مرجع.",
+   "hash": "492a0162d7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2d61533aca",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "200. (مرجع — مش فكرة تتصور) Cinematic Skill: إزاي حد تاني بي",
+   "anchor": "- علاقتها بالبنك: قريبة من 134 (موضوع → فيلم متكلم) و105 (فيلم بالكود). اللي بتضيفه: الصور",
+   "hash": "316bdd4688",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7f205c7ca3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "200. (مرجع — مش فكرة تتصور) Cinematic Skill: إزاي حد تاني بي",
+   "anchor": "- التحقق: قرأت الريبو (MIT، والمثال «Twelve Seconds» من 7 صور ملك عام). مجربتهاش. وجزء من ",
+   "hash": "b69bb71b61",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cba4460dbc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "200. (مرجع — مش فكرة تتصور) Cinematic Skill: إزاي حد تاني بي",
+   "anchor": "- المصادر: https://github.com/Moh4696/cinematic-skill ؛ https://www.qabash.com/bash-tv/115",
+   "hash": "5db41d4558",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-68ec90c3e4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "200. (مرجع — مش فكرة تتصور) Cinematic Skill: إزاي حد تاني بي",
+   "anchor": "- Added: 2026-12-26 — **مش لقاء جديد**: المادة من **بداية ديسمبر** (والتغطية 25 ديسمبر)، و",
+   "hash": "bed4a304b2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
