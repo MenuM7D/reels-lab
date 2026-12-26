@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-3016 rows: gate 3, quiz 7, triage 3006; prose_allow 152
+3019 rows: gate 3, quiz 7, triage 3009; prose_allow 152
 
 
 ## OWNERSHIP.md
@@ -3708,3 +3708,6 @@
 | R-fced018001 | سجل المسحات (Run log) | - Run 84 (2026-12-26 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **95.4K متاب | triage () |
 | R-64d5ab7207 | سجل المسحات (Run log) | فكرتين، وكلهم مصريين: **195** سنة **Google AI Plus** ببلاش لمليون طالب مصري (مبادرة وزارة  | triage () |
 | R-f6a454ae7d | سجل المسحات (Run log) | اتشيك وسايب: Claude Haiku 5.5 اللي ملخصات النهاردة بتقول إنه نزل — الإعلان الرسمي بتاريخ * | triage () |
+| R-a379171a1a | قيد المراجعة (Pending, ranked) | **«قبل ما تحط خبر في البنك، دوّر على العرض نفسه»** (٢٦ ديسمبر): فكرة 195 اتضافت من تغطية ص | triage () |
+| R-502bf61c1e | 149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu | - جملتان على الشاشة (من دمج 195): **الكارت بيفضل محفوظ والخطة بتتجدد بالسعر العادي بعد الس | triage () |
+| R-36f03fd6c8 | 149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu | - دمج 195 في 149 (26 ديسمبر 2026): 149 هي الأصل — مصدرها مدونة جوجل الشرق الأوسط الرسمية ( | triage () |

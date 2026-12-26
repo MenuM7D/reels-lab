@@ -41379,11 +41379,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu",
    "anchor": "- الفكرة: وزارة الاتصالات مع جوجل، مبادرة «مليون طالب مصري يبدع مع Gemini»: اشتراك Google ",
-   "hash": "fd41b4fc75",
+   "hash": "d3fec73e08",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -45821,7 +45822,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-5803271b23",
@@ -45835,7 +45837,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-9b81e0b7ce",
@@ -45849,7 +45852,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-ce3ad54d41",
@@ -45863,7 +45867,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-e23d1bca1e",
@@ -45877,7 +45882,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-88eeca0569",
@@ -45891,7 +45897,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-969bb975ee",
@@ -46012,6 +46019,48 @@
    "heading": "سجل المسحات (Run log)",
    "anchor": "اتشيك وسايب: Claude Haiku 5.5 اللي ملخصات النهاردة بتقول إنه نزل — الإعلان الرسمي بتاريخ *",
    "hash": "a211da5684",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a379171a1a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "قيد المراجعة (Pending, ranked)",
+   "anchor": "**«قبل ما تحط خبر في البنك، دوّر على العرض نفسه»** (٢٦ ديسمبر): فكرة 195 اتضافت من تغطية ص",
+   "hash": "d6959d899f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-502bf61c1e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu",
+   "anchor": "- جملتان على الشاشة (من دمج 195): **الكارت بيفضل محفوظ والخطة بتتجدد بالسعر العادي بعد الس",
+   "hash": "687a664bbb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-36f03fd6c8",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "149. USE BY 2026-12-31: طالب جامعة في مصر: سنة Google AI Plu",
+   "anchor": "- دمج 195 في 149 (26 ديسمبر 2026): 149 هي الأصل — مصدرها مدونة جوجل الشرق الأوسط الرسمية (",
+   "hash": "6e6351e3b4",
    "coverage": {
     "kind": "triage",
     "candidates": [],
