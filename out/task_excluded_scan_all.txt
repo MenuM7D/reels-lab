@@ -626,7 +626,7 @@ R-5456acacec ideas/idea-bank.md: - الفيديو: (1) الخبر والحكم (
 R-c5a8def3dc ideas/idea-bank.md: - المصادر: https://www.bbc.com/news/articles/cqdrrd642v36o (24 ديسمبر 2026)؛ https://www.t
 R-e72124a1e1 ideas/idea-bank.md: - Added: 2026-12-25.
 R-37b658d774 ideas/idea-bank.md: - الزاوية: «مهارة واحدة تعمل لعبة» حاجة الناس بتحب تشوفها، والفيديو يوري اللعبة بتتلعب مش 
-R-14816c255c ideas/idea-bank.md: - المصادر: https://github.com/0x0funky/agent-sprite-forge (24 ديسمبر 2026، نسخة 1.0)؛ http
+R-14816c255c ideas/idea-bank.md: - المصادر: https://github.com/stefanoalcocer0-eng/Grandma-Skill ؛ https://chen.media/guide
 R-f0aa998eb9 ideas/idea-bank.md: - الفكرة: الترند اللي بقى **#1** في ترندات الأسبوع (25 ديسمبر): فورمات **صورتين** — الأولى
 R-8e4a840af2 ideas/idea-bank.md: - المصادر: https://trendtemplate.com/tiktok-ai-trends (25 ديسمبر 2026، الترند #1)؛ https:/
 R-27e1c00300 ideas/idea-bank.md: - تحديث 2026-12-25 (مسح 82): **الترند نزل من #1 لـ#11 في نفس اليوم**، و#1 بقى ترند تاني (ا

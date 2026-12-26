@@ -45298,11 +45298,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة",
    "anchor": "- الفكرة: **Agent Sprite Forge** وصل نسخة **1.0** (24 ديسمبر): مجموعة **skills مجانية (MIT",
-   "hash": "628936d8ce",
+   "hash": "76551dea3f",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -45312,11 +45313,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة",
    "anchor": "- الزاوية: «مهارة واحدة تعمل لعبة» حاجة الناس بتحب تشوفها، والفيديو يوري اللعبة بتتلعب مش ",
-   "hash": "46d688a374",
+   "hash": "315288d03a",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -45326,11 +45328,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة",
    "anchor": "- الفيديو: (1) نجمة الريبو والترخيص MIT (2) صورة الشخصية الأساسية (3) الحركات بتتولد (4) ا",
-   "hash": "f90f77d2dc",
+   "hash": "f336fdd6c5",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -45340,11 +45343,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة",
    "anchor": "- التحقق: الريبو مفتوح وواضح (MIT، وبيشتغل مع Claude Code وCodex وGrok وAntigravity) — **م",
-   "hash": "07936022db",
+   "hash": "26d140de20",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -45352,13 +45356,14 @@
    "id": "R-14816c255c",
    "kind": "rule",
    "file": "ideas/idea-bank.md",
-   "heading": "190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة",
-   "anchor": "- المصادر: https://github.com/0x0funky/agent-sprite-forge (24 ديسمبر 2026، نسخة 1.0)؛ http",
-   "hash": "c844fc8d80",
+   "heading": "197. USE BY 2027-01-15: جرب موقعك على «جدة» عندها 78 سنة — ه",
+   "anchor": "- المصادر: https://github.com/stefanoalcocer0-eng/Grandma-Skill ؛ https://chen.media/guide",
+   "hash": "9b1ab91f2b",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -46411,6 +46416,62 @@
    "heading": "200. (مرجع — مش فكرة تتصور) Cinematic Skill: إزاي حد تاني بي",
    "anchor": "- Added: 2026-12-26 — **مش لقاء جديد**: المادة من **بداية ديسمبر** (والتغطية 25 ديسمبر)، و",
    "hash": "bed4a304b2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-43c1288f07",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة",
+   "anchor": "- **طريق الدخول (من مسح 26 ديسمبر):** Antigravity مجاني والمهارات بتشتغل عليه، فالسلسلة كل",
+   "hash": "f1ea5d829a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-88ba067a10",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة",
+   "anchor": "- **فكرة الفيلم (من مسح 26 ديسمبر):** لعبة بفكرة مصرية، مش عرض أداة: بائع كشري بيجمع مكونا",
+   "hash": "b93230b04b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-30dff884ff",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة",
+   "anchor": "- المصادر: https://github.com/0x0funky/agent-sprite-forge (24 ديسمبر 2026، نسخة 1.0، MIT)؛",
+   "hash": "07cf6609ac",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b603c90639",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "190. USE BY 2027-01-15: مهارات مجانية بتخلي الوكيل يعمل لعبة",
+   "anchor": "- Added: 2026-12-25. اتحدّثت 26 ديسمبر (مسح 12:00) بتلات إضافات: طريق Antigravity المجاني،",
+   "hash": "8b839dcc6d",
    "coverage": {
     "kind": "triage",
     "candidates": [],

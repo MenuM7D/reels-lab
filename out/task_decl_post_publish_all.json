@@ -1,11 +1,11 @@
 {
- "when": "2026-12-26 10:11:06",
+ "when": "2026-12-26 12:17:39",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "716343acdc3b",
+ "index_sha": "ebec798dca2a",
  "relevant": 35,
- "always_on": 1685,
+ "always_on": 1689,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 20,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "775655bf34f6",
- "declaration": "قرأت القواعد والفهرس، وأنا بضيف أفكار 197-200 من الباحث بعد 196 زي ما المنسق طلب"
+ "relevant_set": "1ead0ac0735b",
+ "declaration": "قرأت القواعد والفهرس، وأنا بستبدل فكرة 190 بنسختها المعدّلة بنفس الرقم والعنوان والتاريخ"
 }
