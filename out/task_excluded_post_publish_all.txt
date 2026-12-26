@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (640)
+## belongs to task 'brief', this task is 'post_publish' (644)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -639,6 +639,10 @@ R-c3de90fc12 ideas/idea-bank.md: - المصادر: https://www.science.org/doi/f
 R-20e2b97e91 ideas/idea-bank.md: - Added: 2026-12-26 (مسح 02:10).
 R-b132abad0c ideas/idea-bank.md: - الفيديو: (1) الدليل ومين نشره (2) البرومبت على الشاشة (3) نفس الطلب قبل وبعد (4) الفرق: 
 R-21cff5c58b ideas/idea-bank.md: - المصادر: https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/ (صفحة 
+R-5803271b23 ideas/idea-bank.md: - الزاوية: مش خبر، ده **خطوات على الشاشة قبل ما الوقت يخلص**. الفيديو: نفتح صفحة التسجيل، 
+R-ce3ad54d41 ideas/idea-bank.md: - الفيديو: (1) «31 ديسمبر» (2) مين مؤهل (3) خطوات التسجيل (4) إثبات القيد (5) الخطة اتفعلت
+R-88eeca0569 ideas/idea-bank.md: - المصادر: https://enterpriseam.com/egypt/blackboards/google-gives-1-mn-students-a-free-ye
+R-969bb975ee ideas/idea-bank.md: - Added: 2026-12-26 (مسح 08:10).
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

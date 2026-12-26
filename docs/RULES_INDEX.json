@@ -45808,6 +45808,216 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-e72bec6fae",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "195. USE BY 2026-12-31: سنة Google AI Plus ببلاش لمليون طالب",
+   "anchor": "- الفكرة: مبادرة «مليون طالب مصري يتعلم بالـGemini» من وزارة الاتصالات مع جوجل: الطالب الج",
+   "hash": "1992562b43",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5803271b23",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "195. USE BY 2026-12-31: سنة Google AI Plus ببلاش لمليون طالب",
+   "anchor": "- الزاوية: مش خبر، ده **خطوات على الشاشة قبل ما الوقت يخلص**. الفيديو: نفتح صفحة التسجيل، ",
+   "hash": "58d3a7f358",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9b81e0b7ce",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "195. USE BY 2026-12-31: سنة Google AI Plus ببلاش لمليون طالب",
+   "anchor": "- جملتان لازم يتقالوا على الشاشة: **الكارت بيفضل محفوظ والخطة بتتجدد بالسعر العادي بعد الس",
+   "hash": "d3e00de35d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ce3ad54d41",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "195. USE BY 2026-12-31: سنة Google AI Plus ببلاش لمليون طالب",
+   "anchor": "- الفيديو: (1) «31 ديسمبر» (2) مين مؤهل (3) خطوات التسجيل (4) إثبات القيد (5) الخطة اتفعلت",
+   "hash": "c7da1c1713",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e23d1bca1e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "195. USE BY 2026-12-31: سنة Google AI Plus ببلاش لمليون طالب",
+   "anchor": "- التحقق: لازم نتأكد من الصفحة الرسمية للتسجيل (مش بس التغطية الصحفية) إن العرض شغال من مص",
+   "hash": "080f36abdc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-88eeca0569",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "195. USE BY 2026-12-31: سنة Google AI Plus ببلاش لمليون طالب",
+   "anchor": "- المصادر: https://enterpriseam.com/egypt/blackboards/google-gives-1-mn-students-a-free-ye",
+   "hash": "22fd48a511",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-969bb975ee",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "195. USE BY 2026-12-31: سنة Google AI Plus ببلاش لمليون طالب",
+   "anchor": "- Added: 2026-12-26 (مسح 08:10).",
+   "hash": "897287df6a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5f70b04b22",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "196. USE BY 2027-01-31: منصة حكومية مصرية مجانية بتحوّل صوتك",
+   "anchor": "- الفكرة: **«بالمصري» (BelMasry)** من مركز الابتكار التطبيقي في وزارة الاتصالات (إطلاق تجر",
+   "hash": "99ca70b2f6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f94c3a40b5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "196. USE BY 2027-01-31: منصة حكومية مصرية مجانية بتحوّل صوتك",
+   "anchor": "- الزاوية: أول مرة نجرّب أداة **مصرية** على صوت مصري حقيقي: فويس نوت طويل فيه كلام سريع وع",
+   "hash": "c35e249285",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8174acba61",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "196. USE BY 2027-01-31: منصة حكومية مصرية مجانية بتحوّل صوتك",
+   "anchor": "- الفيديو: (1) فويس نوت حقيقي على الشاشة (2) النص بيطلع (3) الأماكن اللي غلط فيها (4) التر",
+   "hash": "74630ac082",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-efd2bb9316",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "196. USE BY 2027-01-31: منصة حكومية مصرية مجانية بتحوّل صوتك",
+   "anchor": "- التحقق: المنصة ورا **تسجيل دخول** (belmasry.aic.gov.eg/login) — نتأكد إن التسجيل متاح من",
+   "hash": "2c3c8fcb2c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-da50134dad",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "196. USE BY 2027-01-31: منصة حكومية مصرية مجانية بتحوّل صوتك",
+   "anchor": "- المصادر: https://www.aic.gov.eg/news/44/ (19 أغسطس 2026، الإطلاق والمحركات التلاتة)؛ htt",
+   "hash": "baade8c07e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fced018001",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 84 (2026-12-26 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **95.4K متاب",
+   "hash": "ef530abab6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-64d5ab7207",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "فكرتين، وكلهم مصريين: **195** سنة **Google AI Plus** ببلاش لمليون طالب مصري (مبادرة وزارة ",
+   "hash": "93fefa4389",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f6a454ae7d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: Claude Haiku 5.5 اللي ملخصات النهاردة بتقول إنه نزل — الإعلان الرسمي بتاريخ *",
+   "hash": "a211da5684",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

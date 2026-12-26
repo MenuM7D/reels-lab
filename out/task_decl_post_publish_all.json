@@ -1,19 +1,19 @@
 {
- "when": "2026-12-26 02:32:55",
+ "when": "2026-12-26 08:31:32",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "257464f938e7",
+ "index_sha": "8dee4dab1efb",
  "relevant": 35,
- "always_on": 1665,
+ "always_on": 1676,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 20,
-  "belongs to task 'brief', this task is 'post_publish'": 640,
+  "belongs to task 'brief', this task is 'post_publish'": 644,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "234c6a815934",
- "declaration": "قرأت القواعد والفهرس، وأنا بضيف فكرتين جداد (193 و194) وسجل مسح 83 لبنك الأفكار"
+ "relevant_set": "0ae6c3b5e689",
+ "declaration": "قرأت القواعد والفهرس، وأنا بضيف فكرتين جداد (195 و196) وسجل مسح 84 لبنك الأفكار"
 }
