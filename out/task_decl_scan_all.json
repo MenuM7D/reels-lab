@@ -1,19 +1,19 @@
 {
- "when": "2026-12-26 00:32:02",
+ "when": "2026-12-26 02:32:54",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "005fb89cb148",
+ "index_sha": "257464f938e7",
  "relevant": 61,
- "always_on": 1656,
+ "always_on": 1665,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 20,
-  "belongs to task 'brief', this task is 'scan'": 634,
+  "belongs to task 'brief', this task is 'scan'": 640,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "7cb3c22659e5",
- "declaration": "قرأت القواعد والفهرس، وأنا بضيف فكرة 192 اللي المنسق باعتها، وبضيف سطر قاعدة عن عمر أفكار الترند"
+ "relevant_set": "a8e27ee75c64",
+ "declaration": "قرأت القواعد والفهرس، وأنا بضيف فكرتين جداد (193 و194) وسجل مسح 83 لبنك الأفكار"
 }

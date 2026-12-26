@@ -1,19 +1,19 @@
 {
- "when": "2026-12-26 00:32:02",
+ "when": "2026-12-26 02:32:54",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "005fb89cb148",
+ "index_sha": "257464f938e7",
  "relevant": 257,
- "always_on": 1656,
+ "always_on": 1665,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 20,
-  "belongs to task 'brief', this task is 'package'": 634,
+  "belongs to task 'brief', this task is 'package'": 640,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "7f39713c2200",
- "declaration": "قرأت القواعد والفهرس، والمسح ده مش بيعمل حزمة نشر"
+ "relevant_set": "ee4da864f5bc",
+ "declaration": "قرأت القواعد والفهرس، وأنا بضيف فكرتين جداد (193 و194) وسجل مسح 83 لبنك الأفكار"
 }

@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (634)
+## belongs to task 'brief', this task is 'package' (640)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -633,6 +633,12 @@ R-27e1c00300 ideas/idea-bank.md: - تحديث 2026-12-25 (مسح 82): **التر
 R-a1e6688360 ideas/idea-bank.md: **«الفكرة اللي راكبة ترند عمرها أيام مش أسابيع»** (٢٦ ديسمبر): ترند 183 نزل من **#1** لـ**
 R-1dd22172d8 ideas/idea-bank.md: - جملتان على الشاشة (من صفحة الدعم، مش من عندنا): اللغات غير الإنجليزية لسه **beta**، والم
 R-a09ba5b868 ideas/idea-bank.md: - Added: 2026-12-26 (مسح 00:00).
+R-09929df64a ideas/idea-bank.md: - الفكرة: دراسة في **Science** (24 ديسمبر) من Weill Cornell وHarvard: 30 سيناريو مريض، وال
+R-5af03b5977 ideas/idea-bank.md: - الفيديو: (1) السؤال (2) النصيحة الأولى (3) الزنقة (4) الرد اللي اتغير (5) الرقم 83% على 
+R-c3de90fc12 ideas/idea-bank.md: - المصادر: https://www.science.org/doi/full/10.1126/science.ael6556 (24 ديسمبر 2026)؛ http
+R-20e2b97e91 ideas/idea-bank.md: - Added: 2026-12-26 (مسح 02:10).
+R-b132abad0c ideas/idea-bank.md: - الفيديو: (1) الدليل ومين نشره (2) البرومبت على الشاشة (3) نفس الطلب قبل وبعد (4) الفرق: 
+R-21cff5c58b ideas/idea-bank.md: - المصادر: https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/ (صفحة 
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
