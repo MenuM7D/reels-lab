@@ -46744,6 +46744,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-492448d684",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "203. USE BY 2027-01-10: الـAI كتب العريضة، والمحامي دفع غرام",
+   "anchor": "- الفكرة: محكمة دلهي العليا (أمر **22 ديسمبر**، اتنشر 26 ديسمبر) غرّمت محامي **10,000 روبي",
+   "hash": "7914db4131",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-09c248285f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "203. USE BY 2027-01-10: الـAI كتب العريضة، والمحامي دفع غرام",
+   "anchor": "- الزاوية: مش خبر عن محامي هندي — ده اختبار لأي ورقة رسمية بنبعتها: شكوى، طلب، إيميل لجهة،",
+   "hash": "76ecd52952",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d21c1fa615",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "203. USE BY 2027-01-10: الـAI كتب العريضة، والمحامي دفع غرام",
+   "anchor": "- الفيديو: (1) البرومبت الظاهر على الشاشة (2) «مُدّعين مش موجودين» (3) نطلب شكوى من البوت ",
+   "hash": "0a4ad7a9be",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4b5439ae9c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "203. USE BY 2027-01-10: الـAI كتب العريضة، والمحامي دفع غرام",
+   "anchor": "- علاقتها بالبنك: **مكمّلة لـ194** (برومبتات القاضي) — 194 عن إزاي تطلب صح، ودي عن **إزاي ",
+   "hash": "26479c918e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f3ef60156e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "203. USE BY 2027-01-10: الـAI كتب العريضة، والمحامي دفع غرام",
+   "anchor": "- التحقق: تفاصيل الأمر من التغطية الصحفية (Indian Express، 26 ديسمبر) — مفيش نسخة من الأمر",
+   "hash": "4f207eaead",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b26f482b89",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "203. USE BY 2027-01-10: الـAI كتب العريضة، والمحامي دفع غرام",
+   "anchor": "- المصادر: https://indianexpress.com/article/legal-news/delhi-high-court-lawyer-rs-10000-a",
+   "hash": "5611ead8fe",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7e9585371e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "203. USE BY 2027-01-10: الـAI كتب العريضة، والمحامي دفع غرام",
+   "anchor": "- Added: 2026-12-27 (مسح 08:10).",
+   "hash": "5c716bc91a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f933033aff",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 87 (2026-12-27 08:10، سريع): TikTok علني (config-h) — abdallah.khraisat **95.7K متاب",
+   "hash": "c344dcd986",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b704a4ca97",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "فكرة واحدة: **203** محكمة دلهي العليا غرّمت محامي **10,000 روبية** (أمر 22 ديسمبر) على عري",
+   "hash": "acd4e1721a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a85c2de977",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: Codex limits بتترجع تاني (للمبرمجين)؛ **Antigravity بقى بينشر التطبيقات اللي ",
+   "hash": "efaba6a53d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

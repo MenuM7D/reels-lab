@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (665)
+## belongs to task 'brief', this task is 'package' (671)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -664,6 +664,12 @@ R-6e15928bb2 ideas/idea-bank.md: - الفكرة: تقرير Wired (26 ديسمب
 R-fe6d702c89 ideas/idea-bank.md: - الزاوية: سؤال كل واحد بيسأله: «ليه موبايلك بقى بيزن كل شوية على تحديث؟» — الفيديو يجاوب 
 R-96808bdf07 ideas/idea-bank.md: - Added: 2026-12-27 (مسح 02:10).
 R-6595c70f9b ideas/idea-bank.md: فكرة واحدة: **202** «موبايلك بيطلب تحديث كل شوية — والسبب الـAI» (Wired 26 ديسمبر): آبل صل
+R-09c248285f ideas/idea-bank.md: - الزاوية: مش خبر عن محامي هندي — ده اختبار لأي ورقة رسمية بنبعتها: شكوى، طلب، إيميل لجهة،
+R-d21c1fa615 ideas/idea-bank.md: - الفيديو: (1) البرومبت الظاهر على الشاشة (2) «مُدّعين مش موجودين» (3) نطلب شكوى من البوت 
+R-4b5439ae9c ideas/idea-bank.md: - علاقتها بالبنك: **مكمّلة لـ194** (برومبتات القاضي) — 194 عن إزاي تطلب صح، ودي عن **إزاي 
+R-b26f482b89 ideas/idea-bank.md: - المصادر: https://indianexpress.com/article/legal-news/delhi-high-court-lawyer-rs-10000-a
+R-7e9585371e ideas/idea-bank.md: - Added: 2026-12-27 (مسح 08:10).
+R-b704a4ca97 ideas/idea-bank.md: فكرة واحدة: **203** محكمة دلهي العليا غرّمت محامي **10,000 روبية** (أمر 22 ديسمبر) على عري
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة

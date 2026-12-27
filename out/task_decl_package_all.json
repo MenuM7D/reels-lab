@@ -1,19 +1,19 @@
 {
- "when": "2026-12-27 02:29:24",
+ "when": "2026-12-27 08:30:07",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "67c313c0a0cb",
+ "index_sha": "60ffbf1f6d80",
  "relevant": 257,
- "always_on": 1699,
+ "always_on": 1703,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 21,
-  "belongs to task 'brief', this task is 'package'": 665,
+  "belongs to task 'brief', this task is 'package'": 671,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "7ad7b79372f6",
- "declaration": "قرأت القواعد والفهرس، وأنا بضيف فكرة 202 (تحديثات الموبايل والـAI) وسجل مسح 86"
+ "relevant_set": "4a3b58364f4c",
+ "declaration": "قرأت القواعد والفهرس، وأنا بضيف فكرة 203 (غرامة عريضة AI) وسجل مسح 87"
 }
