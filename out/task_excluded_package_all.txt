@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (677)
+## belongs to task 'brief', this task is 'package' (684)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -676,6 +676,13 @@ R-5cadfc2c73 ideas/idea-bank.md: - **التحديث (2026-12-27) — الدلي�
 R-af533f66ed ideas/idea-bank.md: - الفيديو اللي جاب الفكرة (meftah.ai، ٢١ ديسمبر) عمل **١٦٤ مشاهدة** في ٦ أيام. نفس الحساب 
 R-4652e5d057 ideas/idea-bank.md: - **سبب إن الدليل كان ضعيف من الأول:** الفكرة كانت واقفة على كلام صاحب القناة إن الترند «م
 R-035038426e ideas/idea-bank.md: - **شرط التنفيذ (بقى جزء من الفكرة):** تتنفذ بس لو التجربة نفسها — مين حافظ على الوش — طلع
+R-1b1d52d44f ideas/idea-bank.md: - تحديث 2026-12-27 (مسح 20:10): الترند لسه **#1** وقوّى — **39 حساب** في 24 ساعة (كان 31)،
+R-9573c5a9c4 ideas/idea-bank.md: - **التجربة اللي بتخليها فكرة عندنا:** مطوّر كوري (Tadadak) جرّبها **23 ديسمبر** بمقطع 6 ث
+R-2275158ff9 ideas/idea-bank.md: - الزاوية: نجربها بإيدينا على أوضة حقيقية: نقيس بلاطة، نمشي بالكاميرا، ونطلع المجسم — وبعد
+R-dd8cff5151 ideas/idea-bank.md: - الفيديو: (1) المشي بالكاميرا (2) المقاس الواحد (3) المجسم بيتبنى (4) القياس الصح (5) نفس
+R-d1e5b6f2b3 ideas/idea-bank.md: - المصادر: https://cyberttak.com/ar/news/turn-a-phone-video-of-a-room-into-3d-a-free-ai-to
+R-5c16c60c2c ideas/idea-bank.md: - Added: 2026-12-27 (مسح 20:10).
+R-2d878c3600 ideas/idea-bank.md: تحديث **201**: الترند لسه #1 وقوّى (39 حساب في 24 ساعة، 575.4K مشاهدة، أعلى نسخة 479.7K، ا
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة

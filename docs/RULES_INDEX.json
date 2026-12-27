@@ -47309,6 +47309,160 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-1b1d52d44f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف",
+   "anchor": "- تحديث 2026-12-27 (مسح 20:10): الترند لسه **#1** وقوّى — **39 حساب** في 24 ساعة (كان 31)،",
+   "hash": "c297c0c3c7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a94655c2fc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "204. USE BY 2027-01-31: صوّر أوضتك فيديو وطلّع منها مجسم 3D ",
+   "anchor": "- الفكرة: **blender-anything** أداة مجانية نزّلها طالب (Yashvardan Rai / TiElixir) في **16",
+   "hash": "9e2fc10830",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9573c5a9c4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "204. USE BY 2027-01-31: صوّر أوضتك فيديو وطلّع منها مجسم 3D ",
+   "anchor": "- **التجربة اللي بتخليها فكرة عندنا:** مطوّر كوري (Tadadak) جرّبها **23 ديسمبر** بمقطع 6 ث",
+   "hash": "2806505583",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2275158ff9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "204. USE BY 2027-01-31: صوّر أوضتك فيديو وطلّع منها مجسم 3D ",
+   "anchor": "- الزاوية: نجربها بإيدينا على أوضة حقيقية: نقيس بلاطة، نمشي بالكاميرا، ونطلع المجسم — وبعد",
+   "hash": "ea8912e76f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-dd8cff5151",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "204. USE BY 2027-01-31: صوّر أوضتك فيديو وطلّع منها مجسم 3D ",
+   "anchor": "- الفيديو: (1) المشي بالكاميرا (2) المقاس الواحد (3) المجسم بيتبنى (4) القياس الصح (5) نفس",
+   "hash": "3ab3169c70",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a7c45b0029",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "204. USE BY 2027-01-31: صوّر أوضتك فيديو وطلّع منها مجسم 3D ",
+   "anchor": "- **التحقق (مهم):** الأداة **مجانية بس الذكاء الاصطناعي بفلوس** — الاختبار المستقل كلّف حو",
+   "hash": "1be249eb5f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d1e5b6f2b3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "204. USE BY 2027-01-31: صوّر أوضتك فيديو وطلّع منها مجسم 3D ",
+   "anchor": "- المصادر: https://cyberttak.com/ar/news/turn-a-phone-video-of-a-room-into-3d-a-free-ai-to",
+   "hash": "7b958d80c7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5c16c60c2c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "204. USE BY 2027-01-31: صوّر أوضتك فيديو وطلّع منها مجسم 3D ",
+   "anchor": "- Added: 2026-12-27 (مسح 20:10).",
+   "hash": "dac58702c9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-aa878d93f4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 88 (2026-12-27 20:10، سريع): TikTok علني (config-h) — abdallah.khraisat **95.9K متاب",
+   "hash": "0e9e64f556",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-40a8d93098",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "فكرة واحدة: **204** «صوّر أوضتك فيديو وطلّع مجسم 3D — بس مترحش تقيس بيه»: أداة blender-any",
+   "hash": "339e7b9551",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2d878c3600",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "تحديث **201**: الترند لسه #1 وقوّى (39 حساب في 24 ساعة، 575.4K مشاهدة، أعلى نسخة 479.7K، ا",
+   "hash": "4a233adef8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
