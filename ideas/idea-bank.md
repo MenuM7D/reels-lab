@@ -601,8 +601,12 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
    Evidence: Aira released Nov 29 2026 as a free open-source Android AI agent. https://dev.to/dhrubojyoti/aira-is-live-a-free-open-source-ai-agent-for-your-android-phone-om6
 
 26. [2026-12-01 run6 (02:20 Dec 2)] "Gemini Gems بقت Skills: اعمل مساعد شخصي لمذاكرتك أو شغلك في 5 خطوات"
-   Concept: build one useful Gem/skill live (e.g. a study-quiz maker) and show it working. Test before claiming anything; check it is available on free accounts.
-   Evidence: since Nov 17 2026 Google turns personal Gems into skills; tested walkthrough: https://thenextgenai.com/gemini-gems/
+   - الفتحة (من مسح 27 ديسمبر): السؤال اللي الناس بتسأله دلوقتي هو «فين الـGem بتاعي؟». جوجل شالت الـGems خلاص من تطبيق Gemini وحلّت مكانها Skills، فالمشاهد بيفتح التطبيق وملاقيش حاجته. الفيديو يبدأ من الفراغ ده، مش من تعريف يعني إيه Skills.
+   - Concept: نفتح المكان اللي كان فيه الـGems، نورّي اللي حلّ مكانه، ونعيد بناء Gem واحد (مثلاً مولّد أسئلة مذاكرة) كـSkill على الشاشة في 5 خطوات، ونشغّله قدام المشاهد — يعني اللي كان عنده Gem يشوف حاجته راجعة، مش جولة في المميزات.
+   - مجاني — ومبقاش فيه تحفّظ: Skills متاحة للمستخدمين المجانيين على الحسابات الشخصية للبالغين، من غير اشتراك. (التحفّظ القديم «نتأكد إنها متاحة على الحسابات المجانية» اتشال لأنه بقى غلط.)
+   - خطوات الفيديو: (1) «فين الـGem بتاعي؟» والمكان فاضي (2) إيه اللي حلّ مكانه (3) نعيد بناء Gem واحد كـSkill خطوة بخطوة (4) نشغّله ونسأله سؤال حقيقي (5) سطر: الـGem القديم بيتحوّل لوحده ولا لازم يتبني من الأول؟ (6) الحساب المجاني بياخد إيه بالظبط.
+   - Evidence: جوجل استبدلت Gems بـSkills نهائيًا ومجانية للمستخدمين المجانيين: WIRED https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/ ؛ Android Police (الـGems اختفت والـskills شغالة) https://www.androidpolice.com/gemini-gems-disappear-tomorrow-skills-made-me-forget-them/ ؛ MLQ (مجانية للحسابات الشخصية للبالغين) https://mlq.ai/news/google-swaps-gemini-gems-for-skills-free-for-adult-personal-accounts/ ؛ عربي https://www.elbalad.news/7233075 . الخلفية الأصلية: https://thenextgenai.com/gemini-gems/
+   - Added: 2026-12-01 (run 6). اتحدّثت 27 ديسمبر (مسح 12:00): الفتحة بقت «فين الـGems»، والتأكيد إنها مجانية على الحسابات الشخصية بدل التحفّظ القديم، وخطوة إعادة بناء Gem واحد. الرقم والعنوان والتاريخ زي ما هما.
 27. [2026-12-01 run6] "حوّل مذكرتك لفيديو شرح سينمائي بالـ AI (Video Overview)"
    Concept: upload notes, get a narrated animated video overview. Related to accepted idea 8 (could be its second episode or merged). Check Arabic support and free-plan access first.
    Evidence: Cinematic Video Overviews, more than 80 languages claimed: https://pulsetech.news/article.php?id=1500 , https://diarioiaeducativa.github.io/en/2026-11-30/gemini-notebook-resumenes-video.html

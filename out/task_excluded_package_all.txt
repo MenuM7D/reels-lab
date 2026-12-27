@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (671)
+## belongs to task 'brief', this task is 'package' (672)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -166,7 +166,6 @@ R-9a2eb37764 ideas/idea-bank.md: Evidence: Android Police test found AI price an
 R-6bc1c9db10 ideas/idea-bank.md: Concept: what a phone-controlling AI agent is, a short test of Aira (free, open-source), a
 R-1fc65adc62 ideas/idea-bank.md: Evidence: Aira released Nov 29 2026 as a free open-source Android AI agent. https://dev.to
 R-a24fb6bafc ideas/idea-bank.md: 26. [2026-12-01 run6 (02:20 Dec 2)] "Gemini Gems بقت Skills: اعمل مساعد شخصي لمذاكرتك أو ش
-R-2cb7251184 ideas/idea-bank.md: Concept: build one useful Gem/skill live (e.g. a study-quiz maker) and show it working. Te
 R-72a47fa582 ideas/idea-bank.md: 27. [2026-12-01 run6] "حوّل مذكرتك لفيديو شرح سينمائي بالـ AI (Video Overview)"
 R-c64d8bdfc6 ideas/idea-bank.md: Concept: upload notes, get a narrated animated video overview. Related to accepted idea 8 
 R-851b60bbd9 ideas/idea-bank.md: Evidence: https://www.scriptbyai.com/omnivoice-studio-elevenlabs-alternative/ , https://fo
@@ -670,6 +669,8 @@ R-4b5439ae9c ideas/idea-bank.md: - علاقتها بالبنك: **مكمّلة �
 R-b26f482b89 ideas/idea-bank.md: - المصادر: https://indianexpress.com/article/legal-news/delhi-high-court-lawyer-rs-10000-a
 R-7e9585371e ideas/idea-bank.md: - Added: 2026-12-27 (مسح 08:10).
 R-b704a4ca97 ideas/idea-bank.md: فكرة واحدة: **203** محكمة دلهي العليا غرّمت محامي **10,000 روبية** (أمر 22 ديسمبر) على عري
+R-8e418cac77 ideas/idea-bank.md: - الفتحة (من مسح 27 ديسمبر): السؤال اللي الناس بتسأله دلوقتي هو «فين الـGem بتاعي؟». جوجل 
+R-3638c953ee ideas/idea-bank.md: - Concept: نفتح المكان اللي كان فيه الـGems، نورّي اللي حلّ مكانه، ونعيد بناء Gem واحد (مث
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة

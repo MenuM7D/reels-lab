@@ -23335,7 +23335,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-72a47fa582",
@@ -46884,6 +46885,90 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-8e418cac77",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل",
+   "anchor": "- الفتحة (من مسح 27 ديسمبر): السؤال اللي الناس بتسأله دلوقتي هو «فين الـGem بتاعي؟». جوجل ",
+   "hash": "522cd424e2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3638c953ee",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل",
+   "anchor": "- Concept: نفتح المكان اللي كان فيه الـGems، نورّي اللي حلّ مكانه، ونعيد بناء Gem واحد (مث",
+   "hash": "8f226205a4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4f83ea8cec",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل",
+   "anchor": "- مجاني — ومبقاش فيه تحفّظ: Skills متاحة للمستخدمين المجانيين على الحسابات الشخصية للبالغي",
+   "hash": "10da889540",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6a1dd862bf",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل",
+   "anchor": "- خطوات الفيديو: (1) «فين الـGem بتاعي؟» والمكان فاضي (2) إيه اللي حلّ مكانه (3) نعيد بناء",
+   "hash": "48c8804ffd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e75b58ee8f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل",
+   "anchor": "- Evidence: جوجل استبدلت Gems بـSkills نهائيًا ومجانية للمستخدمين المجانيين: WIRED https:/",
+   "hash": "881bcb8290",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9fdc57f11b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل",
+   "anchor": "- Added: 2026-12-01 (run 6). اتحدّثت 27 ديسمبر (مسح 12:00): الفتحة بقت «فين الـGems»، والت",
+   "hash": "1fd464215f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
@@ -47527,12 +47612,6 @@
    "file": "ideas/idea-bank.md",
    "hash": "3eda250ead",
    "text": "Fit: comparison content line, demo/proof format, high search interest.",
-   "reason": "added 5 Dec 2026: no rule marker on the line"
-  },
-  {
-   "file": "ideas/idea-bank.md",
-   "hash": "82dbea649a",
-   "text": "Evidence: since Nov 17 2026 Google turns personal Gems into skills; te",
    "reason": "added 5 Dec 2026: no rule marker on the line"
   },
   {

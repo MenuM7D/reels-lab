@@ -1,11 +1,11 @@
 {
- "when": "2026-12-27 08:30:07",
+ "when": "2026-12-27 12:18:19",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "60ffbf1f6d80",
- "relevant": 671,
- "always_on": 1703,
+ "index_sha": "80d0401fe767",
+ "relevant": 672,
+ "always_on": 1707,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 21,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "1cf8b71db7e3",
- "declaration": "قرأت القواعد والفهرس، وأنا بضيف فكرة 203 (غرامة عريضة AI) وسجل مسح 87"
+ "relevant_set": "13df3390c2ec",
+ "declaration": "قرأت القواعد والفهرس، وأنا بستبدل فكرة 26 بنسختها المعدّلة (Gems بقت Skills) بنفس الرقم والعنوان والتاريخ"
 }
