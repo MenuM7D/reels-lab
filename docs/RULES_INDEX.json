@@ -43673,13 +43673,14 @@
    "id": "R-d019cff390",
    "kind": "rule",
    "file": "ideas/idea-bank.md",
-   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
-   "anchor": "- Rank: high. Added: 2026-12-21.",
-   "hash": "5389e0f295",
+   "heading": "87. قول للـAI إنه غلط وهو صح: هيغيّرك ولا هيتمسك برأيه؟",
+   "anchor": "- Rank: high.",
+   "hash": "3348ed471a",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -46963,6 +46964,345 @@
    "heading": "124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل",
    "anchor": "- Added: 2026-12-01 (run 6). اتحدّثت 27 ديسمبر (مسح 12:00): الفتحة بقت «فين الـGems»، والت",
    "hash": "1fd464215f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-069e704e26",
+   "kind": "rule",
+   "file": "README.md",
+   "heading": "الهيكل",
+   "anchor": "- `ideas/format-findings.md` — اكتشافات الفورمات والهوك المتأكدة من أرقام القنوات المرجعية",
+   "hash": "2f673205e8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "UNIT-TYPE",
+     "MOVED-TO-PUBLISHED"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-89212cf9c8",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "Findings عن الفورمات (من دراسة القنوات المرجعية)",
+   "anchor": "ملف واحد لكل اكتشاف في الشكل أو الهوك اتأكد من أرقام أكتر من مرة على القنوات المرجعية. ده ",
+   "hash": "8df2e8a9c0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-451a2472ac",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "Findings عن الفورمات (من دراسة القنوات المرجعية)",
+   "anchor": "كل الأرقام من صفحات عامة من غير تسجيل دخول (بروفايلات وريلز TikTok وInstagram). على إنستجر",
+   "hash": "c42dc57399",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-76873df7e1",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "**الأرقام على نفس الحساب، نفس الفورمات، نفس الـCTA («اكتب مسار»):**",
+   "hash": "02428305e3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7788d45ffc",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "- خط الأساس، ٦ إلى ١٥ ديسمبر: ١٧ لايك / ٥ كومنت، ٨٦ / ٣٨، ١٠٣ / ١٠، ٤٤ / ٢٨، ١٨ / ٢٢، ٢٥ /",
+   "hash": "2ce6d4080c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3de8a8e7ff",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "- ١٨ ديسمبر: «فيديوهاتك بالذكاء الاصطناعي شكلها رخيص؟» — **٩٧٠ لايك / ١,٠٤٥ كومنت**.",
+   "hash": "859c63b1fd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-454d6712f3",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "- ١٩ ديسمبر: «ليش فيديوهاتك مع Claude بدون روح؟» — **٣٠٦ / ٤٥١**.",
+   "hash": "ce0157838e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-75e4d55a57",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "- ٢٦ ديسمبر: «من مستطيل رمادي لين لقطة سينما» — **٥٩٤ / ٨٩٧**.",
+   "hash": "572450be72",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fff2990df2",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "- الحساب نفسه كبر في نفس الفترة من ١٦.٧ ألف لـ20.1 ألف متابع.",
+   "hash": "54e1b500c6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f0d5005a36",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "**الفرق اللي عمل الفرق:**",
+   "hash": "0e2b333ebd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9f283bccef",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "- أول سطر بيسمّي **العيب في شغل المشاهد نفسه** (رخيص / بدون روح)، مش بيسأل سؤال عام ولا بي",
+   "hash": "9e9ef04949",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1a396794dd",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "- بعده حل واحد مرئي (إضاءة، خامة، عمق، حركة، صوت)، والنتيجة تتشاف قبل/بعد.",
+   "hash": "2fc11f6d9f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d310209b92",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "- اللي قبله كان سؤال عام («تبي فيديوك سينمائي؟») أو حيلة ضيقة (أسماء الإضاءة، سحب الخط) — ",
+   "hash": "76d8a685ca",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a04cd8a866",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "**اللي يتطبق عندنا:**",
+   "hash": "47591b7f4f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ad1599dfd3",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "- الفيديو يبدأ بالعيب اللي المشاهد حاسس بيه في حاجته (CV شكله قديم، صورة المنتج وحشة، الإع",
+   "hash": "98068d884e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-60d56e9b20",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "- موضوع واسع (أي فيديو/أي صورة/أي CV) بيكسب موضوع ضيق (حيلة واحدة).",
+   "hash": "73a92ab5f2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2fef473c53",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "- لازم قبل/بعد مرئي في نفس الفيديو، وإلا الادعاء يبقى كلام.",
+   "hash": "9dbc6dc106",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-97f90f4e1c",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "**الحدود:** ده حساب واحد، فالتأكيد جاي من ثلاث ريلز ورا بعض على نفس الحساب مش من عينة كبير",
+   "hash": "6cab74420e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6b89e98866",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- Rank: **متوسطة** (كانت high — اتنزلت 2026-12-27).",
+   "hash": "06b83c1568",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5cadfc2c73",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- **التحديث (2026-12-27) — الدليل اللي كانت الفكرة واقفة عليه اتهز:**",
+   "hash": "ba61aeeaed",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-af533f66ed",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- الفيديو اللي جاب الفكرة (meftah.ai، ٢١ ديسمبر) عمل **١٦٤ مشاهدة** في ٦ أيام. نفس الحساب ",
+   "hash": "42683cd1f1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4652e5d057",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- **سبب إن الدليل كان ضعيف من الأول:** الفكرة كانت واقفة على كلام صاحب القناة إن الترند «م",
+   "hash": "095712e07c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-035038426e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- **شرط التنفيذ (بقى جزء من الفكرة):** تتنفذ بس لو التجربة نفسها — مين حافظ على الوش — طلع",
+   "hash": "9601659ba6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0830349ec5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "170. سيلفي واحد، أداتين: مين حافظ على وشك؟ (ترند غلاف المجلة",
+   "anchor": "- **البديل اللي بيكسب فعلًا في نفس الفترة:** khaam.hq، ثلاث ريلز ورا بعض فوق خطه القديم بن",
+   "hash": "69dc932a88",
    "coverage": {
     "kind": "triage",
     "candidates": [],

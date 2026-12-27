@@ -1,19 +1,19 @@
 {
- "when": "2026-12-27 12:18:19",
+ "when": "2026-12-27 14:58:05",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "80d0401fe767",
- "relevant": 672,
- "always_on": 1707,
+ "index_sha": "ae170cdec346",
+ "relevant": 677,
+ "always_on": 1725,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
-  "history / superseded text with no rule left in it": 21,
+  "history / superseded text with no rule left in it": 22,
   "belongs to task 'post_publish', this task is 'brief'": 35,
   "belongs to task 'package', this task is 'brief'": 257,
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "13df3390c2ec",
- "declaration": "قرأت القواعد والفهرس، وأنا بستبدل فكرة 26 بنسختها المعدّلة (Gems بقت Skills) بنفس الرقم والعنوان والتاريخ"
+ "relevant_set": "fef9bb95daf0",
+ "declaration": "قرأت القواعد والفهرس، وأنا بنزّل رتبة 170 وبضيف ملف اكتشافات الفورمات في ideas/"
 }

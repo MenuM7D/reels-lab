@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (672)
+## belongs to task 'brief', this task is 'package' (677)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -573,7 +573,7 @@ R-47a749426b ideas/idea-bank.md: - Added: 2026-12-21 (مسح 12:00).
 R-713ad6c64a ideas/idea-bank.md: - الفكرة: الترند اللي مالي فيسبوك: سيلفي عادي يتحوّل غلاف مجلة أبيض وأسود واسمك مكتوب جنبه
 R-358bdc726f ideas/idea-bank.md: - الزاوية: كل واحد في الجمهور شاف الترند ده أو جرّبه، وأكبر خوف عنده إن الصورة تطلع حد تان
 R-6bfbe4794f ideas/idea-bank.md: - Evidence: meftah.ai نزّل الفكرة ٢١ ديسمبر ٢٠٢٦ بنفس الاختبار، وبيكتب إن الترند مالي فيسب
-R-d019cff390 ideas/idea-bank.md: - Rank: high. Added: 2026-12-21.
+R-d019cff390 ideas/idea-bank.md: - Rank: high.
 R-77db5093ac ideas/idea-bank.md: - الزاوية: مش نتفرج على الترند — نبنيه. نطلب من موديل يشوف فيديو ويعلّم اتجاه النظرة فريم 
 R-ca925d3493 ideas/idea-bank.md: - الفيديو: (1) الكليب بتاعنا (2) الطلب للموديل (3) نقاط النظرة بتترسم على الوش (4) لحظة ال
 R-41d9651c83 ideas/idea-bank.md: - المصادر: https://whatstrending.com/no-glance-is-safe-from-this-viral-ai-eye-tracker/ (21
@@ -671,6 +671,11 @@ R-7e9585371e ideas/idea-bank.md: - Added: 2026-12-27 (مسح 08:10).
 R-b704a4ca97 ideas/idea-bank.md: فكرة واحدة: **203** محكمة دلهي العليا غرّمت محامي **10,000 روبية** (أمر 22 ديسمبر) على عري
 R-8e418cac77 ideas/idea-bank.md: - الفتحة (من مسح 27 ديسمبر): السؤال اللي الناس بتسأله دلوقتي هو «فين الـGem بتاعي؟». جوجل 
 R-3638c953ee ideas/idea-bank.md: - Concept: نفتح المكان اللي كان فيه الـGems، نورّي اللي حلّ مكانه، ونعيد بناء Gem واحد (مث
+R-6b89e98866 ideas/idea-bank.md: - Rank: **متوسطة** (كانت high — اتنزلت 2026-12-27).
+R-5cadfc2c73 ideas/idea-bank.md: - **التحديث (2026-12-27) — الدليل اللي كانت الفكرة واقفة عليه اتهز:**
+R-af533f66ed ideas/idea-bank.md: - الفيديو اللي جاب الفكرة (meftah.ai، ٢١ ديسمبر) عمل **١٦٤ مشاهدة** في ٦ أيام. نفس الحساب 
+R-4652e5d057 ideas/idea-bank.md: - **سبب إن الدليل كان ضعيف من الأول:** الفكرة كانت واقفة على كلام صاحب القناة إن الترند «م
+R-035038426e ideas/idea-bank.md: - **شرط التنفيذ (بقى جزء من الفكرة):** تتنفذ بس لو التجربة نفسها — مين حافظ على الوش — طلع
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
@@ -941,7 +946,7 @@ R-652024f65a docs/export-and-post-publish-checks.md: | الغلاف | نفس م�
 R-72dc64248f docs/export-and-post-publish-checks.md: **اللي بيفضل FAIL في البوابة** هو نقص التسجيل مش حكم على الجودة: السطر مش موجود، أو منصة م
 R-320de07346 docs/export-and-post-publish-checks.md: **والتحذير مش كلام لوحده (أمره، 5 ديسمبر 2026): «ولو مثلا حاجه مبتتبعش المتطلبات وتبعتلي ا
 R-ee4cee93f5 docs/export-and-post-publish-checks.md: 1. **فريم العيب** — صورة من البوست الحيّ على الشاشة الكاملة في اللحظة اللي فيها العيب (`pu
-## history / superseded text with no rule left in it (21)
+## history / superseded text with no rule left in it (22)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -963,3 +968,4 @@ R-e822c3bda7 ideas/idea-bank.md: - الفكرة: الترند اللي عمل 23
 R-cfc05f0c21 ideas/idea-bank.md: - الفكرة: مع إطلاق 5.6 (21 ديسمبر) أنثروبيك فتحت **Claude 3D Builds** نسخة تجريبية: توصف ا
 R-b4f580f2f2 ideas/idea-bank.md: - الفكرة: الترند اللي بيقفل السنة على تيك توك: شخص ماشي على طريق فاضي بالليل، ورا منه أرقا
 R-2387553bf1 ideas/idea-bank.md: - الفيديو: (1) شاشة التحديث بتظهر (2) الأرقام: 798 مقابل 356 (3) السبب في سطر (4) إعدادات 
+R-0830349ec5 ideas/idea-bank.md: - **البديل اللي بيكسب فعلًا في نفس الفترة:** khaam.hq، ثلاث ريلز ورا بعض فوق خطه القديم بن
