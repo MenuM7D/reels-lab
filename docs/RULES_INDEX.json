@@ -43746,11 +43746,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف",
    "anchor": "- المصادر: https://claude.com/changelog/more-voice-and-dictation-languages (17 ديسمبر 2026",
-   "hash": "d2a3d22a05",
+   "hash": "7d671dc74a",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -45499,13 +45500,14 @@
    "id": "R-4a5f6d9c5a",
    "kind": "rule",
    "file": "ideas/idea-bank.md",
-   "heading": "192. (بلا USE BY — فكرة دايمة) كلود بيتكلم مصري: جرّبناه على",
-   "anchor": "- الفكرة: مهمة واحدة حقيقية على الشاشة، مش جولة في المميزات. نفتح الوضع الصوتي على **حساب ",
-   "hash": "0c88eaae74",
+   "heading": "188. USE BY 2027-01-20 (اقتراحي): مساعد AI مفتوح المصدر من ف",
+   "anchor": "- الفكرة: مهمة واحدة حقيقية على الشاشة، مش جولة في المميزات. نوصّل حاجة واحدة بس (الإيميل)",
+   "hash": "065ff5e5db",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -45513,13 +45515,14 @@
    "id": "R-148c2ee8f9",
    "kind": "rule",
    "file": "ideas/idea-bank.md",
-   "heading": "192. (بلا USE BY — فكرة دايمة) كلود بيتكلم مصري: جرّبناه على",
-   "anchor": "- شرط أساسي: يتصوّر على حساب مجاني. «مجانًا» هو الخطّاف، ولو التجربة على حساب مدفوع تبقى ف",
-   "hash": "019ced1915",
+   "heading": "171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف",
+   "anchor": "- شرط أساسي: يتصوّر على **حساب مجاني**. «مجانًا» هو الخطّاف، ولو التجربة على حساب مدفوع تب",
+   "hash": "a33c2c407c",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -45541,13 +45544,14 @@
    "id": "R-4d365337e4",
    "kind": "rule",
    "file": "ideas/idea-bank.md",
-   "heading": "192. (بلا USE BY — فكرة دايمة) كلود بيتكلم مصري: جرّبناه على",
-   "anchor": "- Fit: جمهوره عربي، لهجته مصرية، والباقة المجانية معناها إن أي حد يقدر يجرب وراه. ودي أول ",
-   "hash": "e6a80ecd2f",
+   "heading": "171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف",
+   "anchor": "- Fit: جمهوره عربي، لهجته مصرية، والباقة المجانية معناها إن أي حد يقدر يجرب وراه.",
+   "hash": "d8e3594f88",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -45577,7 +45581,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-e032304faf",
@@ -45591,19 +45596,21 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-a09ba5b868",
    "kind": "rule",
    "file": "ideas/idea-bank.md",
-   "heading": "192. (بلا USE BY — فكرة دايمة) كلود بيتكلم مصري: جرّبناه على",
-   "anchor": "- Added: 2026-12-26 (مسح 00:00).",
-   "hash": "c266934a72",
+   "heading": "188. USE BY 2027-01-20 (اقتراحي): مساعد AI مفتوح المصدر من ف",
+   "anchor": "- Added: 2026-12-25 (مسح 00:00).",
+   "hash": "52ead3c55e",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -47457,6 +47464,76 @@
    "heading": "سجل المسحات (Run log)",
    "anchor": "تحديث **201**: الترند لسه #1 وقوّى (39 حساب في 24 ساعة، 575.4K مشاهدة، أعلى نسخة 479.7K، ا",
    "hash": "4a233adef8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-14a574c5b8",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "قيد المراجعة (Pending, ranked)",
+   "anchor": "**«البنك بيتدوّر فيه بالجملة اللي بتقول إيه اللي اتغيّر، مش بالعنوان»** (٢٨ ديسمبر): ١٧١ و",
+   "hash": "e6e5f05bb7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6b508ec012",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف",
+   "anchor": "- مهمة واحدة حقيقية على الشاشة، مش جولة في المميزات: يكتب رسالة لصاحب محل، أو يشرح ورقة/فا",
+   "hash": "acd280a39d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-34b6b91e1a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف",
+   "anchor": "- ليه USE BY على الخبر بس: تاريخ 10 يناير بيخص **قيمة الخبر** (تحديث 17 ديسمبر)، لكن **الد",
+   "hash": "f434779105",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-db2e2b8481",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف",
+   "anchor": "- دمج إدخال ٢٦ ديسمبر (كان مكتوب برقم 192 ومتاخدش رقم) — نفس الخبر. اللي اتاخد منه: شرط ال",
+   "hash": "59e053a939",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-25ad9bb4e7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل",
+   "anchor": "- ملاحظة: الشرح المكتوب بالعربي للتحويل من Gems لـSkills منشور خلاص (الجمهورية، 27 ديسمبر:",
+   "hash": "30d5e12066",
    "coverage": {
     "kind": "triage",
     "candidates": [],
