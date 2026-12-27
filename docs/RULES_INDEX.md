@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-3123 rows: gate 3, quiz 7, triage 3113; prose_allow 151
+3124 rows: gate 3, quiz 7, triage 3114; prose_allow 151
 
 
 ## OWNERSHIP.md
@@ -1696,7 +1696,7 @@
 
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
-| R-8c7554283a | بنك الأفكار | **الأفكار المؤجلة والمقفولة** (اللي قال عليها «مش دلوقت» أو «لأ») في `ideas/deferred.md` — | triage () |
+| R-8c7554283a | بنك الأفكار | **الأفكار المؤجلة والمقفولة:** قبل ما تقترح فكرة، دوّر على عنوانها في `ideas/deferred.md`؛ | triage () |
 | R-c88454f4e8 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | Rules (user 2026-12-03 00:38): public viewing only, no sign-in, no account creation, no co | triage () |
 | R-fcd9680c8f | قنوات مرجعية (Reference channels — user-provided; scan EVERY | TikTok profile pages load publicly in the browser (profile grid, view counts, captions). O | triage () |
 | R-a98c00c761 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | Schedule (user approved 2026-12-03 01:43): the 14:10 Cairo run each day is the DEEP pass o | triage () |
@@ -3415,7 +3415,7 @@
 | R-b4a0a17481 | 155. USE BY 2026-12-21: شات جي بي تي بقى شايف الكاميرا وله ص | - التحقق: الصوت المصري في قائمة الـ15 صوت (TechRadar وthe-decoder)، والنسخة المجانية مختلف | triage () |
 | R-50dc9e5716 | 155. USE BY 2026-12-21: شات جي بي تي بقى شايف الكاميرا وله ص | - المصادر: https://openai.com/index/introducing-gpt-live-1-2/ (18 ديسمبر 2026)؛ https://te | triage () |
 | R-9846829063 | سجل المسحات (Run log) | - Run 60 (2026-12-18 20:10، سريع): TikTok علني — abdallah.khraisat 91.1K متابع / 704.1K لا | triage () |
-| R-ff859eb59f | بنك الأفكار | **الماسكوت اتشال من المشروع في ٧ ديسمبر ٢٠٢٦ ومش بيرجع** (تأكيد المنسّق ١٨ ديسمبر): أي عنص | triage () |
+| R-ff859eb59f | بنك الأفكار | **الماسكوت اتشال من المشروع في ٧ ديسمبر ٢٠٢٦ ومش بيرجع** (تأكيد المنسّق ١٨ ديسمبر): الفحص  | triage () |
 | R-d4c90ee08b | 156. USE BY 2026-12-23: الموديل اللي بيرد عليك في جيميناي ات | - الفكرة: جوجل نزّلت 18 ديسمبر **Gemini Helium** بدل Hydrogen (اللي عاش شهر واحد بس)، وقال | triage () |
 | R-f672dd25d8 | 156. USE BY 2026-12-23: الموديل اللي بيرد عليك في جيميناي ات | - الزاوية: «الموديل اللي بيرد عليك اتغير وانت مش واخد بالك» — وده فرق حقيقي في السرعة، مش  | triage () |
 | R-09d90d5a5a | 156. USE BY 2026-12-23: الموديل اللي بيرد عليك في جيميناي ات | - الفيديو: نفس ٣ طلبات (سؤال قصير، سؤال حسابي، طلب طويل) على التطبيق من موبايلنا، نقيس الو | triage () |
@@ -3830,3 +3830,4 @@
 | R-34b6b91e1a | 171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف | - ليه USE BY على الخبر بس: تاريخ 10 يناير بيخص **قيمة الخبر** (تحديث 17 ديسمبر)، لكن **الد | triage () |
 | R-db2e2b8481 | 171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف | - دمج إدخال ٢٦ ديسمبر (كان مكتوب برقم 192 ومتاخدش رقم) — نفس الخبر. اللي اتاخد منه: شرط ال | triage () |
 | R-25ad9bb4e7 | 124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل | - ملاحظة: الشرح المكتوب بالعربي للتحويل من Gems لـSkills منشور خلاص (الجمهورية، 27 ديسمبر: | triage () |
+| R-274b20bc64 | بنك الأفكار | **الحالة:** الحالة بتتغيّر بالحدث مش بالتقدير: فكرة → سكريبت لما السكريبت يتكتب ويتراجع؛ → | triage () |

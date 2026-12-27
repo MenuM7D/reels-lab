@@ -1,11 +1,11 @@
 {
- "when": "2026-12-28 00:31:32",
+ "when": "2026-12-28 00:32:35",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "bc889ab65788",
- "relevant": 685,
- "always_on": 1731,
+ "index_sha": "d402d23b2050",
+ "relevant": 683,
+ "always_on": 1733,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 22,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "0be0b647cf1c",
- "declaration": "قرأت القواعد والفهرس، وأنا بدمج 192 في 171 وبضيف قاعدة البحث بالجملة وملاحظة على 26"
+ "relevant_set": "ae2f2343f273",
+ "declaration": "قرأت القواعد والفهرس، وأنا بحوّل قواعد البنك الأربعة لإجراءات وزوّدت شرط على قاعدة الترند"
 }

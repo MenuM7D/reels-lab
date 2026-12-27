@@ -17974,7 +17974,8 @@
     "candidates": [],
     "basis": "seeded, not assigned"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-bb2b687603",
@@ -22810,12 +22811,13 @@
    "kind": "rule",
    "file": "ideas/idea-bank.md",
    "heading": "بنك الأفكار",
-   "anchor": "**الأفكار المؤجلة والمقفولة** (اللي قال عليها «مش دلوقت» أو «لأ») في `ideas/deferred.md` —",
-   "hash": "2621eb9d10",
+   "anchor": "**الأفكار المؤجلة والمقفولة:** قبل ما تقترح فكرة، دوّر على عنوانها في `ideas/deferred.md`؛",
+   "hash": "46911e00b3",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -27187,7 +27189,7 @@
    "file": "ideas/idea-bank.md",
    "heading": "بنك الأفكار",
    "anchor": "**الأرقام:** البنك ده هو المكان الوحيد اللي بيتحدد فيه رقم الفكرة. أي ملف تاني (زي المسودة",
-   "hash": "2e12e13336",
+   "hash": "fbbb3e1180",
    "coverage": {
     "kind": "triage",
     "candidates": [],
@@ -42056,12 +42058,13 @@
    "kind": "rule",
    "file": "ideas/idea-bank.md",
    "heading": "بنك الأفكار",
-   "anchor": "**الماسكوت اتشال من المشروع في ٧ ديسمبر ٢٠٢٦ ومش بيرجع** (تأكيد المنسّق ١٨ ديسمبر): أي عنص",
-   "hash": "30d7a0176f",
+   "anchor": "**الماسكوت اتشال من المشروع في ٧ ديسمبر ٢٠٢٦ ومش بيرجع** (تأكيد المنسّق ١٨ ديسمبر): الفحص ",
+   "hash": "78456e280f",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -45488,11 +45491,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "قيد المراجعة (Pending, ranked)",
    "anchor": "**«الفكرة اللي راكبة ترند عمرها أيام مش أسابيع»** (٢٦ ديسمبر): ترند 183 نزل من **#1** لـ**",
-   "hash": "b989aed2db",
+   "hash": "fe30396236",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -47534,6 +47538,20 @@
    "heading": "124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل",
    "anchor": "- ملاحظة: الشرح المكتوب بالعربي للتحويل من Gems لـSkills منشور خلاص (الجمهورية، 27 ديسمبر:",
    "hash": "30d5e12066",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-274b20bc64",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "بنك الأفكار",
+   "anchor": "**الحالة:** الحالة بتتغيّر بالحدث مش بالتقدير: فكرة → سكريبت لما السكريبت يتكتب ويتراجع؛ →",
+   "hash": "e3845ae3cb",
    "coverage": {
     "kind": "triage",
     "candidates": [],

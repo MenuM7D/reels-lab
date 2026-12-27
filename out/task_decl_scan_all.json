@@ -1,19 +1,19 @@
 {
- "when": "2026-12-28 00:31:31",
+ "when": "2026-12-28 00:32:35",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "bc889ab65788",
+ "index_sha": "d402d23b2050",
  "relevant": 61,
- "always_on": 1731,
+ "always_on": 1733,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 22,
-  "belongs to task 'brief', this task is 'scan'": 685,
+  "belongs to task 'brief', this task is 'scan'": 683,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "fd395c679e38",
- "declaration": "قرأت القواعد والفهرس، وأنا بدمج 192 في 171 وبضيف قاعدة البحث بالجملة وملاحظة على 26"
+ "relevant_set": "14e4f4acc0e1",
+ "declaration": "قرأت القواعد والفهرس، وأنا بحوّل قواعد البنك الأربعة لإجراءات وزوّدت شرط على قاعدة الترند"
 }

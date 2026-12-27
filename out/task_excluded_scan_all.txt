@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (685)
+## belongs to task 'brief', this task is 'scan' (683)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -68,7 +68,6 @@ R-16fef64c7e docs/video-brief-template.md: - أي قيود خاصة بالموض
 R-3f1a576ffa docs/video-brief-template.md: - mp4 نهائي + ملف بيانات بأبعاده وبت ريته (ffprobe).
 R-737c80c59d docs/video-brief-template.md: - بعد الرجوع: حزمة النشر هنا (`docs/video-queue-system.md` قسم 2).
 R-e98f7cb9e9 ideas/idea-bank.md: كل فكرة هنا جاهزة تتحول لسكريبت. الترتيب مش أولوية — الأولوية بتتحدد من مسح الترندات ورد ف
-R-79fb2139d7 ideas/idea-bank.md: **الحالة:** فكرة / سكريبت / متنفذ / منشور / مقفول.
 R-bb2b687603 ideas/idea-bank.md: | # | الفكرة | الهوك المقترح | الحالة |
 R-d35d56c97a ideas/idea-bank.md: | 1 | ليه البطارية بتخلص في الشتا؟ | "موبايلك بيفصل بسرعة في الشتا؟ مش البطارية بايظة." | 
 R-7cd2688ba0 ideas/idea-bank.md: | 2 | ليه النت بيبطّأ بالليل؟ | "النت عندك بيبقى بطيء بعد العشا؟ مش الراوتر." | فكرة |
@@ -133,7 +132,7 @@ R-5a2431c44a ideas/idea-bank.md: - Run 3 (2026-12-01 16:12): signed-in read-only
 R-fb2082603e ideas/idea-bank.md: - Run 4 (2026-12-01 17:12): public web only (HN/AI briefings, Samsung/WhatsApp/Maps news, 
 R-f5f0a7fb07 ideas/idea-bank.md: - 2026-12-01 17:55: user review applied: 19 accepted, 1 rejected (18), 2 pending (7, 10).
 R-ba4aed67bd ideas/idea-bank.md: - 2026-12-01 17:58: idea 7 rejected, idea 10 accepted. Pending list is now empty.
-R-8c7554283a ideas/idea-bank.md: **الأفكار المؤجلة والمقفولة** (اللي قال عليها «مش دلوقت» أو «لأ») في `ideas/deferred.md` —
+R-8c7554283a ideas/idea-bank.md: **الأفكار المؤجلة والمقفولة:** قبل ما تقترح فكرة، دوّر على عنوانها في `ideas/deferred.md`؛
 R-fcd9680c8f ideas/idea-bank.md: TikTok profile pages load publicly in the browser (profile grid, view counts, captions). O
 R-a98c00c761 ideas/idea-bank.md: Schedule (user approved 2026-12-03 01:43): the 14:10 Cairo run each day is the DEEP pass o
 R-034101971c ideas/idea-bank.md: 1. https://www.tiktok.com/@abdallah.khraisat (Abdallah Khraisat, Jordan, AI agents and aut
@@ -514,7 +513,6 @@ R-11484a8714 ideas/idea-bank.md: - التحقق: الرقم من ملخص The AI
 R-5deb5a1e3d ideas/idea-bank.md: - المصادر: https://theairrankings.com/daily/2026-12-18/ (18 ديسمبر 2026).
 R-44aae08bef ideas/idea-bank.md: - الشكل المسموح (لو اتنفذت أصلًا): «خلّي الكيبورد وإيدك اللي بتكتب بره الكادر» — نصيحة دفا
 R-50dc9e5716 ideas/idea-bank.md: - المصادر: https://openai.com/index/introducing-gpt-live-1-2/ (18 ديسمبر 2026)؛ https://te
-R-ff859eb59f ideas/idea-bank.md: **الماسكوت اتشال من المشروع في ٧ ديسمبر ٢٠٢٦ ومش بيرجع** (تأكيد المنسّق ١٨ ديسمبر): أي عنص
 R-f672dd25d8 ideas/idea-bank.md: - الزاوية: «الموديل اللي بيرد عليك اتغير وانت مش واخد بالك» — وده فرق حقيقي في السرعة، مش 
 R-09d90d5a5a ideas/idea-bank.md: - الفيديو: نفس ٣ طلبات (سؤال قصير، سؤال حسابي، طلب طويل) على التطبيق من موبايلنا، نقيس الو
 R-515a95880d ideas/idea-bank.md: - المصادر: https://9to5google.com/2026/12/18/gemini-helium/ (18 ديسمبر 2026)؛ https://www.
