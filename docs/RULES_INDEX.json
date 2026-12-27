@@ -46618,6 +46618,132 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-6e15928bb2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "202. USE BY 2027-01-20: موبايلك بيطلب تحديث كل شوية — والسبب",
+   "anchor": "- الفكرة: تقرير Wired (26 ديسمبر): شركات الموبايلات بتقصّر المسافة بين اكتشاف الثغرة ونزول",
+   "hash": "a1afad5c4b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fe6d702c89",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "202. USE BY 2027-01-20: موبايلك بيطلب تحديث كل شوية — والسبب",
+   "anchor": "- الزاوية: سؤال كل واحد بيسأله: «ليه موبايلك بقى بيزن كل شوية على تحديث؟» — الفيديو يجاوب ",
+   "hash": "5ea0f5704f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2387553bf1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "202. USE BY 2027-01-20: موبايلك بيطلب تحديث كل شوية — والسبب",
+   "anchor": "- الفيديو: (1) شاشة التحديث بتظهر (2) الأرقام: 798 مقابل 356 (3) السبب في سطر (4) إعدادات ",
+   "hash": "9fda7ee0b2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-55b7dd6e5e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "202. USE BY 2027-01-20: موبايلك بيطلب تحديث كل شوية — والسبب",
+   "anchor": "- التحقق: الأرقام من Wired (26 ديسمبر) ومصدرها تقارير آبل وجوجل، وبتتقال كأرقامهم. واللي ه",
+   "hash": "b7109100f8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bbb77fb1ef",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "202. USE BY 2027-01-20: موبايلك بيطلب تحديث كل شوية — والسبب",
+   "anchor": "- المصادر: https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/ (26",
+   "hash": "502dc2447a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-96808bdf07",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "202. USE BY 2027-01-20: موبايلك بيطلب تحديث كل شوية — والسبب",
+   "anchor": "- Added: 2026-12-27 (مسح 02:10).",
+   "hash": "c9e2059f37",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3b2dd0441a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 86 (2026-12-27 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **95.7K متاب",
+   "hash": "d83c037a66",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6595c70f9b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "فكرة واحدة: **202** «موبايلك بيطلب تحديث كل شوية — والسبب الـAI» (Wired 26 ديسمبر): آبل صل",
+   "hash": "62ad50cf28",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ebb68c1767",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: دراسة النصيحة الطبية (193 موجودة بالفعل، وملخصات 27 ديسمبر بتعيد نفس الدراسة)",
+   "hash": "56cd582ef1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (661)
+## belongs to task 'brief', this task is 'scan' (665)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -660,6 +660,10 @@ R-954d0a2069 ideas/idea-bank.md: - علاقتها بالبنك: **نفس عيل�
 R-d545ee6ff0 ideas/idea-bank.md: - الزاوية: أرخص شكل في الأسبوع — صورة واحدة وقالب. والسؤال بتاعنا: صورة من موبايل عادي بنو
 R-38b56c9f68 ideas/idea-bank.md: - Added: 2026-12-26 (مسح 20:10).
 R-8989195f87 ideas/idea-bank.md: اتشيك وسايب: فيديو Hallmark عند abdallah (سكيل بتبني مواقع — للمبرمجين، مش لجمهورنا)؛ Clau
+R-6e15928bb2 ideas/idea-bank.md: - الفكرة: تقرير Wired (26 ديسمبر): شركات الموبايلات بتقصّر المسافة بين اكتشاف الثغرة ونزول
+R-fe6d702c89 ideas/idea-bank.md: - الزاوية: سؤال كل واحد بيسأله: «ليه موبايلك بقى بيزن كل شوية على تحديث؟» — الفيديو يجاوب 
+R-96808bdf07 ideas/idea-bank.md: - Added: 2026-12-27 (مسح 02:10).
+R-6595c70f9b ideas/idea-bank.md: فكرة واحدة: **202** «موبايلك بيطلب تحديث كل شوية — والسبب الـAI» (Wired 26 ديسمبر): آبل صل
 ## belongs to task 'package', this task is 'scan' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
@@ -1126,7 +1130,7 @@ R-652024f65a docs/export-and-post-publish-checks.md: | الغلاف | نفس م�
 R-72dc64248f docs/export-and-post-publish-checks.md: **اللي بيفضل FAIL في البوابة** هو نقص التسجيل مش حكم على الجودة: السطر مش موجود، أو منصة م
 R-320de07346 docs/export-and-post-publish-checks.md: **والتحذير مش كلام لوحده (أمره، 5 ديسمبر 2026): «ولو مثلا حاجه مبتتبعش المتطلبات وتبعتلي ا
 R-ee4cee93f5 docs/export-and-post-publish-checks.md: 1. **فريم العيب** — صورة من البوست الحيّ على الشاشة الكاملة في اللحظة اللي فيها العيب (`pu
-## history / superseded text with no rule left in it (20)
+## history / superseded text with no rule left in it (21)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -1147,3 +1151,4 @@ R-85601b20bf ideas/idea-bank.md: - الفيديو: (1) اسم الشريحة و�
 R-e822c3bda7 ideas/idea-bank.md: - الفكرة: الترند اللي عمل 23 مليون مشاهدة: كليب قديم لسيدني سويني وجيمي فالون، وواحد مهندس
 R-cfc05f0c21 ideas/idea-bank.md: - الفكرة: مع إطلاق 5.6 (21 ديسمبر) أنثروبيك فتحت **Claude 3D Builds** نسخة تجريبية: توصف ا
 R-b4f580f2f2 ideas/idea-bank.md: - الفكرة: الترند اللي بيقفل السنة على تيك توك: شخص ماشي على طريق فاضي بالليل، ورا منه أرقا
+R-2387553bf1 ideas/idea-bank.md: - الفيديو: (1) شاشة التحديث بتظهر (2) الأرقام: 798 مقابل 356 (3) السبب في سطر (4) إعدادات 
