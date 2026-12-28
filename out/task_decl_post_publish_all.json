@@ -1,11 +1,11 @@
 {
- "when": "2026-12-28 03:04:00",
+ "when": "2026-12-28 03:06:05",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "dc48ad6b530c",
+ "index_sha": "e840f3c7cd10",
  "relevant": 35,
- "always_on": 1737,
+ "always_on": 1739,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 22,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "c6eb427d49bf",
- "declaration": "قرأت ROUTINES.md بعد تعديل 28 ديسمبر: تعليمة ليلة 1-2 ديسمبر اتعلّمت إنها انتهت، وسطر الزاوية بتاعتنا، وقراءة آخر ٣ صفوف قبل أي فيلم، وسطر اللي اتعلمناه في كل قراءة إحصائيات"
+ "relevant_set": "386fd88a5e12",
+ "declaration": "قرأت ROUTINES.md بعد تعديل 28 ديسمبر التاني: عرض الفكرة بقى في أقرب مساحة مش مستني طلب، وقاعدة 5 الحيّة بدل القديمة، وحاجات الخوارزمية تحت عنوان المنصة والمشترك في قسم مشترك، وتعريف الضرر"
 }

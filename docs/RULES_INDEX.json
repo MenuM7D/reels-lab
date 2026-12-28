@@ -1803,7 +1803,8 @@
     ],
     "basis": "seeded, not assigned"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-9da4b09e49",
@@ -2007,7 +2008,7 @@
    "file": "docs/ROUTINES.md",
    "heading": "6. حرية التعلم الذاتي والاقتراح (قرار 1 ديسمبر 2026، 01:44 و",
    "anchor": "- **كل معرفة ليها بيت:** أي حاجة جديدة نتعلمها نحدد المشروع المناسب ليها من الاتنين (reels",
-   "hash": "32cde54787",
+   "hash": "7cbef6c7a8",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -2015,7 +2016,8 @@
      "SCAN-DATE",
      "SCAN-ANGLES"
     ],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -47616,6 +47618,52 @@
     "kind": "triage",
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3c8a24ffa7",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "3. دراسة خوارزمية وهوك كل منصة على حدة",
+   "anchor": "- **كل حاجة عن الخوارزمية أو الهوك بتتكتب تحت عنوان المنصة في `docs/platform-algorithms.md",
+   "hash": "348dcf241d",
+   "coverage": {
+    "kind": "quiz",
+    "id": "S14",
+    "basis": "quiz quote matches this line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3ef0ba2341",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "4. تطوير مستمر وأفكار من المشاهدة",
+   "anchor": "- **فكرة واحدة في المرة، وبتتعرض في أقرب مساحة عنده — رد على رسالة أو لما يسأل — مش في نفس",
+   "hash": "ccec8621b3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [
+     "RULES-READ",
+     "SCAN-DATE",
+     "SCAN-ANGLES"
+    ],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-df860a50cc",
+   "kind": "rule",
+   "file": "docs/ROUTINES.md",
+   "heading": "5. قاعدة الرفع للمشروع: أي تعديل هو طالبه بيترفع من غير سؤال",
+   "anchor": "- **ضرر = فلوس، أو اشتراك، أو تغيير في إعدادات أو مفاتيح أو أمان الحسابات، أو مسح حاجة من ",
+   "hash": "2ec0d7d595",
+   "coverage": {
+    "kind": "quiz",
+    "id": "S13",
+    "basis": "quiz quote matches this line"
    },
    "measurable": null
   }

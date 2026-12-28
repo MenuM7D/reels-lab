@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-3128 rows: gate 3, quiz 7, triage 3118; prose_allow 151
+3131 rows: gate 3, quiz 9, triage 3119; prose_allow 151
 
 
 ## OWNERSHIP.md
@@ -3835,3 +3835,11 @@
 | R-933732464a | سجل المسحات (Run log) | - Run 89 (2026-12-28 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **96K متابع  | triage () |
 | R-a71ac6ecd1 | سجل المسحات (Run log) | مفيش فكرة جديدة النهاردة: اليوم كله موديلات (Opus 5.6 بياخد الصدارة، Muse Glimmer 1.5، Sky | triage () |
 | R-a69eb4b25a | سجل المسحات (Run log) | اتشيك وسايب: Opus 5.6 على قمة Artificial Analysis (173)؛ Muse Glimmer 1.5 (موديل محلي 30B  | triage () |
+
+## docs/ROUTINES.md
+
+| id | heading | rule (anchor) | coverage |
+|---|---|---|---|
+| R-3c8a24ffa7 | 3. دراسة خوارزمية وهوك كل منصة على حدة | - **كل حاجة عن الخوارزمية أو الهوك بتتكتب تحت عنوان المنصة في `docs/platform-algorithms.md | quiz:S14 |
+| R-3ef0ba2341 | 4. تطوير مستمر وأفكار من المشاهدة | - **فكرة واحدة في المرة، وبتتعرض في أقرب مساحة عنده — رد على رسالة أو لما يسأل — مش في نفس | triage (RULES-READ, SCAN-DATE, SCAN-ANGLES) |
+| R-df860a50cc | 5. قاعدة الرفع للمشروع: أي تعديل هو طالبه بيترفع من غير سؤال | - **ضرر = فلوس، أو اشتراك، أو تغيير في إعدادات أو مفاتيح أو أمان الحسابات، أو مسح حاجة من  | quiz:S13 |

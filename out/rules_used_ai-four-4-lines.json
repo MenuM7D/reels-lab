@@ -1,12 +1,12 @@
 {
- "when": "2026-12-28 03:04:03",
+ "when": "2026-12-28 03:06:06",
  "unit": "published/ai-four-4-lines.md",
  "unit_type_measured": "package",
  "task": "post_publish",
  "stage": "post_publish",
- "index_sha": "dc48ad6b530c",
- "relevant_set": "c6eb427d49bf",
- "always_on": 1737,
+ "index_sha": "e840f3c7cd10",
+ "relevant_set": "386fd88a5e12",
+ "always_on": 1739,
  "relevant": 35,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
