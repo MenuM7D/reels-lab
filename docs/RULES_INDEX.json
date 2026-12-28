@@ -48065,11 +48065,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "208. USE BY 2027-01-31: 216 صوت إقليمي في جوجل فيدز — فيه صو",
    "anchor": "- التحقق **الأهم**: الأصوات دي **مش على الحساب المجاني** — جوجل بتقول متاحة لـBusiness وEn",
-   "hash": "d2d93db2f7",
+   "hash": "1c44f5c628",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -48178,6 +48179,48 @@
    "heading": "سجل المسحات (Run log)",
    "anchor": "اتشيك وسايب: ترند «Lil Tony Boogers Money» #1 الجديد (34 حساب، 52.4K، عمره يوم) — صغير ومش",
    "hash": "4db16664ae",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-df9cc8aa5c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "207. USE BY 2027-01-02: مصافحة 2026 — تسلّم إيد نفسك وتدخل 2",
+   "anchor": "- **سؤال الشكل (اعتراض المنسّق 28 ديسمبر، والجواب جوه الإدخال):** 78% من فيديوهات الترند د",
+   "hash": "6aab2e851f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-928625ccee",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "207. USE BY 2027-01-02: مصافحة 2026 — تسلّم إيد نفسك وتدخل 2",
+   "anchor": "- **الجواب: بيعيش، بشكل واحد بس — إيدين مرسومين، مش شخص.** إيد وإيد: مسطّحة (flat vector)،",
+   "hash": "8cf459d8c4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8ac3e940f4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "208. USE BY 2027-01-31: 216 صوت إقليمي في جوجل فيدز — فيه صو",
+   "anchor": "- **أي فيلم ده بالظبط (سؤال المنسّق 28 ديسمبر):** لو مفيش حساب **Pro/Ultra** عند المشروع، ",
+   "hash": "00235d6c98",
    "coverage": {
     "kind": "triage",
     "candidates": [],

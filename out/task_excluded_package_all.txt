@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (697)
+## belongs to task 'brief', this task is 'package' (699)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -696,6 +696,8 @@ R-f1cd43dc06 ideas/idea-bank.md: - الفيديو: (1) النسخة الأصلي
 R-73c65a24fc ideas/idea-bank.md: - Added: 2026-12-28 (مسح 91، 20:10).
 R-4cf3f934b0 ideas/idea-bank.md: - الفكرة: جوجل ضافت **186 صوت إقليمي** جديد في **Google Vids** (18 ديسمبر)، وبقى عندها **2
 R-d49df741c5 ideas/idea-bank.md: - الفيديو: (1) شاشة Vids وفلتر المنطقة (2) نفس الجملة بتلات أصوات (3) تصويت (4) سطر الاشتر
+R-df9cc8aa5c ideas/idea-bank.md: - **سؤال الشكل (اعتراض المنسّق 28 ديسمبر، والجواب جوه الإدخال):** 78% من فيديوهات الترند د
+R-928625ccee ideas/idea-bank.md: - **الجواب: بيعيش، بشكل واحد بس — إيدين مرسومين، مش شخص.** إيد وإيد: مسطّحة (flat vector)،
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
