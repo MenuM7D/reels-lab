@@ -1,11 +1,11 @@
 {
- "when": "2026-12-28 20:40:49",
+ "when": "2026-12-28 22:46:22",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "b05d2e8ece2a",
+ "index_sha": "4b4d4df74f73",
  "relevant": 35,
- "always_on": 1764,
+ "always_on": 1765,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 22,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "2ab466e131ad",
- "declaration": "208 بقت موقوفة ومش في الترتيب لأن المشروع على المجاني، وزدت بوابة بتفشل على أي رقم فكرة متكرر"
+ "relevant_set": "85cba764a57c",
+ "declaration": "قواعد القنوات المرجعية: نص TikTok بقى عليه تاريخ تأكيد وشرط مراجعة، وأرقام المتابعين اتشالت من جمل القواعد وسبناها في سجل المسحات"
 }

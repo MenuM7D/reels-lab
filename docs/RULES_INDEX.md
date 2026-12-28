@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-3172 rows: gate 3, quiz 9, triage 3160; prose_allow 153
+3173 rows: gate 3, quiz 9, triage 3161; prose_allow 153
 
 
 ## OWNERSHIP.md
@@ -3894,3 +3894,4 @@
 | R-928625ccee | 207. USE BY 2027-01-02: مصافحة 2026 — تسلّم إيد نفسك وتدخل 2 | - **الجواب: بيعيش، بشكل واحد بس — إيدين مرسومين، مش شخص.** إيد وإيد: مسطّحة (flat vector)، | triage () |
 | R-8ac3e940f4 | 208. (موقوفة 28 ديسمبر — مفيش وصول) أصوات Google Vids الإقلي | - **أي فيلم ده بالظبط (سؤال المنسّق 28 ديسمبر):** لو مفيش حساب **Pro/Ultra** عند المشروع،  | triage () |
 | R-c965ad75bf | 208. (موقوفة 28 ديسمبر — مفيش وصول) أصوات Google Vids الإقلي | - **الحالة: موقوفة، مش مستنية سؤال.** المشروع على الباقات المجانية بقرار صاحب الحساب، ومفي | triage () |
+| R-5d50cc64f0 | قنوات مرجعية (Reference channels — user-provided; scan EVERY | **ده وصف لسلوك المنصة مش قاعدة قايمة لوحدها — اتأكدت في 3 ديسمبر 2026؛ راجعها لو ظهر بوب-أ | triage () |

@@ -22875,11 +22875,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "قنوات مرجعية (Reference channels — user-provided; scan EVERY",
    "anchor": "1. https://www.tiktok.com/@abdallah.khraisat (Abdallah Khraisat, Jordan, AI agents and aut",
-   "hash": "58d9fe6c33",
+   "hash": "ac941753a6",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -22987,11 +22988,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "قنوات مرجعية (Reference channels — user-provided; scan EVERY",
    "anchor": "2. https://www.tiktok.com/@meftah.ai (Meftah AI, Egyptian-Arabic, Arabic AI platform \"meft",
-   "hash": "c74b06ce13",
+   "hash": "bf9074f91c",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -23099,11 +23101,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "قنوات مرجعية (Reference channels — user-provided; scan EVERY",
    "anchor": "3. https://www.instagram.com/khaam.hq/ (خام | مونتاج بالذكاء الاصطناعي, Gulf/Saudi dialect",
-   "hash": "2a160479c5",
+   "hash": "bd79beb4fb",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -48236,6 +48239,20 @@
    "heading": "208. (موقوفة 28 ديسمبر — مفيش وصول) أصوات Google Vids الإقلي",
    "anchor": "- **الحالة: موقوفة، مش مستنية سؤال.** المشروع على الباقات المجانية بقرار صاحب الحساب، ومفي",
    "hash": "a86369170f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5d50cc64f0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "قنوات مرجعية (Reference channels — user-provided; scan EVERY",
+   "anchor": "**ده وصف لسلوك المنصة مش قاعدة قايمة لوحدها — اتأكدت في 3 ديسمبر 2026؛ راجعها لو ظهر بوب-أ",
+   "hash": "2676ba7003",
    "coverage": {
     "kind": "triage",
     "candidates": [],
