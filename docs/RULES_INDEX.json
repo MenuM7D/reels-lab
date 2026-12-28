@@ -47680,6 +47680,244 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-a74b2e7d31",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "206. USE BY 2027-01-15: الـAI مش بيفهم نكتة — جرّبناه في مسا",
+   "anchor": "- الفكرة: **Mercor** (بحث منشور 22 ديسمبر) حطّ **GPT-6.2 Astra** قصاد فايزين حقيقيين في مس",
+   "hash": "bb5dc1c6ec",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-23d410de3a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "206. USE BY 2027-01-15: الـAI مش بيفهم نكتة — جرّبناه في مسا",
+   "anchor": "- الزاوية بتاعتنا: مش فيديو «الـAI أغبى منك» — فيديو **تجربة**: كارتون واحد، نفس الطلب لـ3",
+   "hash": "90039a600f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a7412770f6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "206. USE BY 2027-01-15: الـAI مش بيفهم نكتة — جرّبناه في مسا",
+   "anchor": "- الفيديو: (1) الكارتون على الشاشة من غير كابشن (2) نكتب نفس الطلب لـ3 موديلات على الشاشة ",
+   "hash": "759f93035b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c3e212a123",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "206. USE BY 2027-01-15: الـAI مش بيفهم نكتة — جرّبناه في مسا",
+   "anchor": "- التحقق: الكارتون المستخدم لازم يكون من مكتبة مفتوحة أو مرسوم عندنا — مش كارتون من المساب",
+   "hash": "fb230bb6d0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2c2311cd8e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "206. USE BY 2027-01-15: الـAI مش بيفهم نكتة — جرّبناه في مسا",
+   "anchor": "- علاقتها بالبنك: 44 (تلات AIs بيختاروا رقم) و154 (خمّن PIN من فيديو) تجارب على «ذكاء» الم",
+   "hash": "180af6205f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e3fce37d06",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "206. USE BY 2027-01-15: الـAI مش بيفهم نكتة — جرّبناه في مسا",
+   "anchor": "- المصادر: https://www.mercor.com/blog/ai-still-cant-win-a-caption-contest/ (22 ديسمبر 202",
+   "hash": "281552593b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8bf7f50f92",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "206. USE BY 2027-01-15: الـAI مش بيفهم نكتة — جرّبناه في مسا",
+   "anchor": "- Added: 2026-12-28 (مسح 90، 08:10).",
+   "hash": "3dd135786f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-34d40eb976",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "205. USE BY 2027-01-20: كاشف نصوص الـAI بيقلب الحكم بعلامة ت",
+   "anchor": "- الفكرة: محرر **XDA** آدم كونواي قضى أسابيع بيختبر **Pangram** (كاشف نصوص AI مدفوع بيستخد",
+   "hash": "dacc329866",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5a25656ae0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "205. USE BY 2027-01-20: كاشف نصوص الـAI بيقلب الحكم بعلامة ت",
+   "anchor": "- الزاوية بتاعتنا: مش هنقول «الأداة وحشة» — هنعمل **الاختبار قدام الكاميرا** بنص عربي واحد",
+   "hash": "f994e10173",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2f0ae57945",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "205. USE BY 2027-01-20: كاشف نصوص الـAI بيقلب الحكم بعلامة ت",
+   "anchor": "- الفيديو: (1) نفس النص 3 مرات على الشاشة (2) النتيجة مختلفة (3) الرقم: نص بشري متكلَّم ات",
+   "hash": "56439c0d93",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-eb13dcd214",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "205. USE BY 2027-01-20: كاشف نصوص الـAI بيقلب الحكم بعلامة ت",
+   "anchor": "- التحقق: **مهم** — لازم نتأكد إن Pangram بياخد نص **عربي**؛ لو مش بيدعمه، الفيديو يقول ده",
+   "hash": "5e37694ae8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6799a9ca3f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "205. USE BY 2027-01-20: كاشف نصوص الـAI بيقلب الحكم بعلامة ت",
+   "anchor": "- علاقتها بالبنك: 167 عن **Anagram** (كاشف محلي في المتصفح) وزاويته **الخصوصية** مش الدقة،",
+   "hash": "c5fa826016",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-72cd3ac19e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "205. USE BY 2027-01-20: كاشف نصوص الـAI بيقلب الحكم بعلامة ت",
+   "anchor": "- المصادر: https://www.xda-developers.com/spent-three-months-investigating-pangram-buildin",
+   "hash": "adbab9a6cc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-64898b25be",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "158. الوكلاء الجدد: مين فيهم بيشتغل من مصر النهاردة، وبكام، ",
+   "anchor": "- تحديث **28 ديسمبر**: سؤال الإدخال ده («لو مش عايز تدفع، البديل المتاح إيه؟») بقى ليه إجا",
+   "hash": "f5f49a4ed3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0bdbb511a3",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 90 (2026-12-28 08:10، سريع): قنوات علنية بس — TikTok (config-h) abdallah.khraisat **",
+   "hash": "c59b9a56f6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b9f694835e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "فكرتين: **205** كاشف نصوص AI بيقلب الحكم بعلامة تنصيص (Pangram — XDA 21 ديسمبر + The Decod",
+   "hash": "0ce96f9775",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1adfb5777e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: trendtemplate لسه على بيانات 27 ديسمبر ومفيش تغيير عن مسح 89 (Fashion Show #1",
+   "hash": "03eebacccd",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
@@ -48587,6 +48825,12 @@
    "file": "docs/script-standard.md",
    "hash": "45ea35e535",
    "text": "زي `VOICE-SCRIPT` بالظبط. اللي بيتنشر من النهاردة ورايح هو اللي بيتحاك",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "ea5a410b28",
+   "text": "تحديث **158**: بقى فيه بديل مجاني مفتوح المصدر لسكاي ديف (Freefall، 27",
    "reason": "added 5 Dec 2026: no rule marker on the line"
   }
  ]

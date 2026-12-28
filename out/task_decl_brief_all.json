@@ -1,11 +1,11 @@
 {
- "when": "2026-12-28 03:14:51",
+ "when": "2026-12-28 08:14:44",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "e39a5f29ff7d",
- "relevant": 683,
- "always_on": 1740,
+ "index_sha": "9a1ad60395ff",
+ "relevant": 692,
+ "always_on": 1748,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 22,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "b6b517eb8cc5",
- "declaration": "قرأت platform-algorithms.md بعد إضافة قسم «مشترك» اللي بيحدد إن المشترك هو اللي صح على كل المنصة، ومخالفة لو اتكتب تحت منصة أو العكس"
+ "relevant_set": "7899e26fd655",
+ "declaration": "مسح 90: قريت البنك والمسودة الأول، الفكرتين 205 و206 اتسجلوا بالزاوية بتاعتهم ومصادرهم، ومفيش فكرة اتكررت"
 }
