@@ -47558,6 +47558,62 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-da7fa05920",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "193. USE BY 2027-01-10: دكتور AI بيرجع في كلامه أول ما تزنق ",
+   "anchor": "- تحديث 2026-12-28 (مسح 02:10): **meftah.ai نزّل نفس الدراسة** (٢٨ ديسمبر، «الـ AI قاله رو",
+   "hash": "8613b32728",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-933732464a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 89 (2026-12-28 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **96K متابع ",
+   "hash": "9faa4396c3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a71ac6ecd1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "مفيش فكرة جديدة النهاردة: اليوم كله موديلات (Opus 5.6 بياخد الصدارة، Muse Glimmer 1.5، Sky",
+   "hash": "75223230be",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a69eb4b25a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: Opus 5.6 على قمة Artificial Analysis (173)؛ Muse Glimmer 1.5 (موديل محلي 30B ",
+   "hash": "b8691d986b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

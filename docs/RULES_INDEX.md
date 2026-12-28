@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-3124 rows: gate 3, quiz 7, triage 3114; prose_allow 151
+3128 rows: gate 3, quiz 7, triage 3118; prose_allow 151
 
 
 ## OWNERSHIP.md
@@ -3831,3 +3831,7 @@
 | R-db2e2b8481 | 171. USE BY 2027-01-10: كلود بقى بيتكلم مصري — وخيار لوحده ف | - دمج إدخال ٢٦ ديسمبر (كان مكتوب برقم 192 ومتاخدش رقم) — نفس الخبر. اللي اتاخد منه: شرط ال | triage () |
 | R-25ad9bb4e7 | 124. USE BY 2026-12-20: كبّر صورة قديمة: الـAI رجّع التفاصيل | - ملاحظة: الشرح المكتوب بالعربي للتحويل من Gems لـSkills منشور خلاص (الجمهورية، 27 ديسمبر: | triage () |
 | R-274b20bc64 | بنك الأفكار | **الحالة:** الحالة بتتغيّر بالحدث مش بالتقدير: فكرة → سكريبت لما السكريبت يتكتب ويتراجع؛ → | triage () |
+| R-da7fa05920 | 193. USE BY 2027-01-10: دكتور AI بيرجع في كلامه أول ما تزنق  | - تحديث 2026-12-28 (مسح 02:10): **meftah.ai نزّل نفس الدراسة** (٢٨ ديسمبر، «الـ AI قاله رو | triage () |
+| R-933732464a | سجل المسحات (Run log) | - Run 89 (2026-12-28 02:10، سريع): TikTok علني (config-h) — abdallah.khraisat **96K متابع  | triage () |
+| R-a71ac6ecd1 | سجل المسحات (Run log) | مفيش فكرة جديدة النهاردة: اليوم كله موديلات (Opus 5.6 بياخد الصدارة، Muse Glimmer 1.5، Sky | triage () |
+| R-a69eb4b25a | سجل المسحات (Run log) | اتشيك وسايب: Opus 5.6 على قمة Artificial Analysis (173)؛ Muse Glimmer 1.5 (موديل محلي 30B  | triage () |
