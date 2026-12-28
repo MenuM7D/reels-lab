@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (692)
+## belongs to task 'brief', this task is 'scan' (697)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -691,6 +691,11 @@ R-34d40eb976 ideas/idea-bank.md: - الفكرة: محرر **XDA** آدم كون�
 R-6799a9ca3f ideas/idea-bank.md: - علاقتها بالبنك: 167 عن **Anagram** (كاشف محلي في المتصفح) وزاويته **الخصوصية** مش الدقة،
 R-72cd3ac19e ideas/idea-bank.md: - المصادر: https://www.xda-developers.com/spent-three-months-investigating-pangram-buildin
 R-b9f694835e ideas/idea-bank.md: فكرتين: **205** كاشف نصوص AI بيقلب الحكم بعلامة تنصيص (Pangram — XDA 21 ديسمبر + The Decod
+R-5589a622f9 ideas/idea-bank.md: - الفكرة: ترند **#2** في ترندات الأسبوع (28 ديسمبر، trendtemplate): **«2026 vs 2027 Handsh
+R-f1cd43dc06 ideas/idea-bank.md: - الفيديو: (1) النسخة الأصلية ثانيتين على الشاشة (2) القالب بتاعنا بصورة من موبايل (3) جمل
+R-73c65a24fc ideas/idea-bank.md: - Added: 2026-12-28 (مسح 91، 20:10).
+R-4cf3f934b0 ideas/idea-bank.md: - الفكرة: جوجل ضافت **186 صوت إقليمي** جديد في **Google Vids** (18 ديسمبر)، وبقى عندها **2
+R-d49df741c5 ideas/idea-bank.md: - الفيديو: (1) شاشة Vids وفلتر المنطقة (2) نفس الجملة بتلات أصوات (3) تصويت (4) سطر الاشتر
 ## belongs to task 'package', this task is 'scan' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
