@@ -48218,9 +48218,24 @@
    "id": "R-8ac3e940f4",
    "kind": "rule",
    "file": "ideas/idea-bank.md",
-   "heading": "208. USE BY 2027-01-31: 216 صوت إقليمي في جوجل فيدز — فيه صو",
+   "heading": "208. (موقوفة 28 ديسمبر — مفيش وصول) أصوات Google Vids الإقلي",
    "anchor": "- **أي فيلم ده بالظبط (سؤال المنسّق 28 ديسمبر):** لو مفيش حساب **Pro/Ultra** عند المشروع، ",
-   "hash": "00235d6c98",
+   "hash": "2dbd18e81b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c965ad75bf",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "208. (موقوفة 28 ديسمبر — مفيش وصول) أصوات Google Vids الإقلي",
+   "anchor": "- **الحالة: موقوفة، مش مستنية سؤال.** المشروع على الباقات المجانية بقرار صاحب الحساب، ومفي",
+   "hash": "a86369170f",
    "coverage": {
     "kind": "triage",
     "candidates": [],

@@ -206,6 +206,27 @@ def check_units():
     NOTES.append(f'units: {len(units)} وحدة اتفحصت')
 
 
+def check_idea_numbers():
+    """رقم الفكرة هو مفتاحها: لو اتكرر، كل إشارة ليه بقت غامضة."""
+    dups = {}
+    total = 0
+    for f in sorted((ROOT / 'ideas').glob('*.md')):
+        rel = str(f.relative_to(ROOT))
+        seen = {}
+        for i, line in enumerate(f.read_text(encoding='utf-8').split('\n'), 1):
+            m = re.match(r'^#{2,4}\s+(\d+)\.', line)
+            if m:
+                seen.setdefault(m.group(1), []).append(i)
+        total += len(seen)
+        for n, lines in seen.items():
+            if len(lines) > 1:
+                dups[f'{rel}#{n}'] = lines
+    for key, lines in sorted(dups.items()):
+        fail('IDEA-DUP', f'{key}: نفس رقم الفكرة في {len(lines)} إدخال (سطور ' + '، '.join(map(str, lines)) + ')')
+    if not dups:
+        NOTES.append(f'أرقام الأفكار: {total} رقم، مفيش تكرار')
+
+
 def report():
     tr = [p for p in sorted((ROOT / 'trends').glob('*.md')) if p.name != 'README.md']
     if tr:
@@ -227,6 +248,7 @@ def main():
     check_media()
     check_register()
     check_dead_paths()
+    check_idea_numbers()
     check_rules_index()
     if '--units' in sys.argv:
         check_units()

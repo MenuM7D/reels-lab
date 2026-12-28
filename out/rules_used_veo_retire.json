@@ -1,12 +1,12 @@
 {
- "when": "2026-12-28 20:35:20",
+ "when": "2026-12-28 20:40:50",
  "unit": "published/veo_retire.md",
  "unit_type_measured": "package",
  "task": "post_publish",
  "stage": "post_publish",
- "index_sha": "c8bcb091ec5e",
- "relevant_set": "f23c159080fb",
- "always_on": 1763,
+ "index_sha": "b05d2e8ece2a",
+ "relevant_set": "2ab466e131ad",
+ "always_on": 1764,
  "relevant": 35,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'post_publish'": 87,

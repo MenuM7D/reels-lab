@@ -1,11 +1,11 @@
 {
- "when": "2026-12-28 20:35:04",
+ "when": "2026-12-28 20:40:49",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "c8bcb091ec5e",
+ "index_sha": "b05d2e8ece2a",
  "relevant": 83,
- "always_on": 1763,
+ "always_on": 1764,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 22,
@@ -14,6 +14,6 @@
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "a4143432b0a6",
- "declaration": "تعديل 207 و208 بعد اعتراض المنسّق: 207 بقت تالتة في عيلة رأس السنة وبقى فيها جواب سؤال الشكل (إيدين مرسومين مش شخص)، و208 باينة إنها فيلم عن حاجز فلوس لو مفيش حساب Pro/Ultra"
+ "relevant_set": "d88e2af764c8",
+ "declaration": "208 بقت موقوفة ومش في الترتيب لأن المشروع على المجاني، وزدت بوابة بتفشل على أي رقم فكرة متكرر"
 }
