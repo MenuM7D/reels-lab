@@ -1,10 +1,10 @@
 {
- "when": "2026-12-28 02:29:22",
+ "when": "2026-12-28 03:04:05",
  "unit": "trends/2026-12-05.md",
  "unit_type_measured": "scan",
  "task": "scan",
  "stage": "pre_publish",
- "index_sha": "b77d39cd988e",
+ "index_sha": "dc48ad6b530c",
  "relevant_set": "bc237add2dba",
  "always_on": 1737,
  "relevant": 61,

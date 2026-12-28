@@ -1321,8 +1321,8 @@
    "kind": "rule",
    "file": "docs/ROUTINES.md",
    "heading": "1. متابعة إحصائيات كل فيديو منشور",
-   "anchor": "- الخبرة بتتراكم مع كل نشر: كل فيديو جديد يتبني على اللي اتعلمناه من اللي قبله.",
-   "hash": "c7964c28d5",
+   "anchor": "- الخبرة بتتراكم مع كل نشر: كل فيديو جديد يتبني على اللي اتعلمناه من اللي قبله. **قبل أي ف",
+   "hash": "34e75fddd2",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -1330,7 +1330,8 @@
      "SCAN-DATE",
      "SCAN-ANGLES"
     ],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -1537,8 +1538,8 @@
    "kind": "rule",
    "file": "docs/ROUTINES.md",
    "heading": "1. متابعة إحصائيات كل فيديو منشور",
-   "anchor": "- **استنتاجات صريحة من الأرقام:** حتى لو النتيجة مش حلوة.",
-   "hash": "e5e750f7ba",
+   "anchor": "- **استنتاجات صريحة من الأرقام:** حتى لو النتيجة مش حلوة. **كل قراءة إحصائيات تنتهي بسطر «",
+   "hash": "7505bf565d",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -1546,7 +1547,8 @@
      "SCAN-DATE",
      "SCAN-ANGLES"
     ],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -1680,9 +1682,9 @@
    "id": "R-188c664aec",
    "kind": "rule",
    "file": "docs/ROUTINES.md",
-   "heading": "2. ذاكرة الترندات مرتين يوميًا",
-   "anchor": "- الترند = إشارة موضوع بس، مش تقليد: لكل ترند زاوية أصلية من عندنا.",
-   "hash": "9b66569244",
+   "heading": "2. مسح الترندات كل 6 ساعات (أفكار بس، مفيش سكريبتات)",
+   "anchor": "- الترند = إشارة موضوع بس، مش تقليد: لكل ترند زاوية أصلية من عندنا. **كل إدخال جاي من ترند",
+   "hash": "eec35b4411",
    "coverage": {
     "kind": "triage",
     "candidates": [
@@ -1690,7 +1692,8 @@
      "SCAN-DATE",
      "SCAN-ANGLES"
     ],
-    "basis": "seeded, not assigned"
+    "basis": "seeded, not assigned",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -18560,11 +18563,12 @@
    "file": "docs/ROUTINES.md",
    "heading": "2. مسح الترندات كل 6 ساعات (أفكار بس، مفيش سكريبتات)",
    "anchor": "- **الليلة دي بس (1-2 ديسمبر): كل ساعة طول ما هو نايم** — «دلوقتي بس كل ساعه عشان نايم»، و",
-   "hash": "64ecc6009a",
+   "hash": "4fac803246",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added with trend-idea routine (Dec 1 13:28)"
+    "basis": "added with trend-idea routine (Dec 1 13:28)",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },

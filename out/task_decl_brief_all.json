@@ -1,9 +1,9 @@
 {
- "when": "2026-12-28 02:29:15",
+ "when": "2026-12-28 03:04:00",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "b77d39cd988e",
+ "index_sha": "dc48ad6b530c",
  "relevant": 683,
  "always_on": 1737,
  "not_relevant": {
@@ -15,5 +15,5 @@
   "belongs to task 'scan', this task is 'brief'": 61
  },
  "relevant_set": "13c9c97d2f2d",
- "declaration": "قرأت القواعد والفهرس، وأنا بحدّث 193 بإن meftah نزّل نفس الدراسة وبسجّل مسح 89"
+ "declaration": "قرأت ROUTINES.md بعد تعديل 28 ديسمبر: تعليمة ليلة 1-2 ديسمبر اتعلّمت إنها انتهت، وسطر الزاوية بتاعتنا، وقراءة آخر ٣ صفوف قبل أي فيلم، وسطر اللي اتعلمناه في كل قراءة إحصائيات"
 }
