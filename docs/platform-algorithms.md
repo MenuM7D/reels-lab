@@ -36,6 +36,9 @@
 - الريلز بتتنشر على **صفحة (Page)**، مش بروفايل شخصي، لو عايزين جدولة من Business Suite.
 - المصادر: <https://transparency.meta.com/features/explaining-ranking/fb-reels/> — <https://developers.facebook.com/docs/video-api/guides/reels-publishing/> — <https://automatepage.com/guides/facebook-video-sizes>
 
+## مشترك
+- اللي بيتكتب هنا هو اللي صح على كل المنصات بنفس الشكل ومش مربوط بمنصة واحدة؛ وأي حاجة مربوطة بمنصة اتكتبت هنا، أو حاجة مشتركة اتكتبت تحت منصة واحدة، دي مخالفة.
+
 ## إيه اللي معناه لينا
 1. الهوك في أول ثانية مش نصيحة — هو المقياس اللي المنصات بتقيسه فعلاً.
 2. الشير هو أقوى إشارة للوصول لجمهور جديد على إنستجرام وفيسبوك؛ اللايكات لوحدها مش كفاية.

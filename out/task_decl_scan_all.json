@@ -1,11 +1,11 @@
 {
- "when": "2026-12-28 03:06:04",
+ "when": "2026-12-28 03:14:50",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "e840f3c7cd10",
+ "index_sha": "e39a5f29ff7d",
  "relevant": 61,
- "always_on": 1739,
+ "always_on": 1740,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 22,
@@ -14,6 +14,6 @@
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "fd5c7f5c44e9",
- "declaration": "قرأت ROUTINES.md بعد تعديل 28 ديسمبر التاني: عرض الفكرة بقى في أقرب مساحة مش مستني طلب، وقاعدة 5 الحيّة بدل القديمة، وحاجات الخوارزمية تحت عنوان المنصة والمشترك في قسم مشترك، وتعريف الضرر"
+ "relevant_set": "c58bdc9f8319",
+ "declaration": "قرأت platform-algorithms.md بعد إضافة قسم «مشترك» اللي بيحدد إن المشترك هو اللي صح على كل المنصة، ومخالفة لو اتكتب تحت منصة أو العكس"
 }

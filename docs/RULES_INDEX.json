@@ -47666,6 +47666,20 @@
     "basis": "quiz quote matches this line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-c4c4fc43f8",
+   "kind": "rule",
+   "file": "docs/platform-algorithms.md",
+   "heading": "مشترك",
+   "anchor": "- اللي بيتكتب هنا هو اللي صح على كل المنصات بنفس الشكل ومش مربوط بمنصة واحدة؛ وأي حاجة مرب",
+   "hash": "f43a511bde",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
