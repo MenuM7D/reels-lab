@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-3202 rows: gate 3, quiz 9, triage 3190; prose_allow 154
+3207 rows: gate 3, quiz 9, triage 3195; prose_allow 155
 
 
 ## OWNERSHIP.md
@@ -3934,3 +3934,8 @@
 | id | heading | rule (anchor) | coverage |
 |---|---|---|---|
 | R-565a1bd855 | سجل المسحات (Run log) | - ملاحظة 29 ديسمبر (بلّغها المنسّق، مش من مسح 92/93): **TikTok كان مش متاح على كونفيجين**  | triage () |
+| R-42e950622b | 201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف | - **تصحيح 29 ديسمبر 20:10 — الترند رجع #1:** بيانات نفس اليوم المسا (trendtemplate، 29 ديس | triage () |
+| R-3af4e4f5cc | سجل المسحات (Run log) | - Run 94 (2026-12-29 20:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول — بالقاع | triage () |
+| R-31c42c3070 | سجل المسحات (Run log) | مفيش فكرة جديدة النهاردة. | triage () |
+| R-0b497bbd32 | سجل المسحات (Run log) | **تصحيح 201**: الترند رجع من #11 لـ**#1** والمرحلة **Rising** (30 حساب، 488.9K في 24 ساعة، | triage () |
+| R-3ba78888a2 | سجل المسحات (Run log) | اتشيك وسايب: «Dance With A Gorilla» (جديد، 67K، 23 حساب) و«Lil Tony Boogers Money» (#4، 10 | triage () |

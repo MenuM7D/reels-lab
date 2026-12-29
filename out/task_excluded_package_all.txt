@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (709)
+## belongs to task 'brief', this task is 'package' (710)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -708,6 +708,7 @@ R-8691c074a8 ideas/idea-bank.md: - المصادر الإضافية للتحقق:
 R-216978816b ideas/idea-bank.md: - الزاوية بتاعتنا: مش فيديو «أنثروبيك جواسيس» — فيديو **فحص**: ننزّل التطبيق النهاردة على 
 R-aab7bcbf98 ideas/idea-bank.md: - Added: 2026-12-29 (مسح 93، 08:10).
 R-1783beaa16 ideas/idea-bank.md: اتشيك وسايب: trendtemplate لسه على بيانات 28 ديسمبر (Handshake #2، Fashion Show #11 Coolin
+R-3ba78888a2 ideas/idea-bank.md: اتشيك وسايب: «Dance With A Gorilla» (جديد، 67K، 23 حساب) و«Lil Tony Boogers Money» (#4، 10
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة

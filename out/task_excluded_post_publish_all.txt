@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (709)
+## belongs to task 'brief', this task is 'post_publish' (710)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -708,6 +708,7 @@ R-8691c074a8 ideas/idea-bank.md: - المصادر الإضافية للتحقق:
 R-216978816b ideas/idea-bank.md: - الزاوية بتاعتنا: مش فيديو «أنثروبيك جواسيس» — فيديو **فحص**: ننزّل التطبيق النهاردة على 
 R-aab7bcbf98 ideas/idea-bank.md: - Added: 2026-12-29 (مسح 93، 08:10).
 R-1783beaa16 ideas/idea-bank.md: اتشيك وسايب: trendtemplate لسه على بيانات 28 ديسمبر (Handshake #2، Fashion Show #11 Coolin
+R-3ba78888a2 ideas/idea-bank.md: اتشيك وسايب: «Dance With A Gorilla» (جديد، 67K، 23 حساب) و«Lil Tony Boogers Money» (#4، 10
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

@@ -47928,11 +47928,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "207. USE BY 2027-01-02: مصافحة 2026 — تسلّم إيد نفسك وتدخل 2",
    "anchor": "- الفكرة: ترند **#2** في ترندات الأسبوع (28 ديسمبر، trendtemplate): **«2026 vs 2027 Handsh",
-   "hash": "1c3f0b1b93",
+   "hash": "3ee09adc81",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -48664,6 +48665,76 @@
    "heading": "سجل المسحات (Run log)",
    "anchor": "- ملاحظة 29 ديسمبر (بلّغها المنسّق، مش من مسح 92/93): **TikTok كان مش متاح على كونفيجين** ",
    "hash": "7a7636173a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-42e950622b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف",
+   "anchor": "- **تصحيح 29 ديسمبر 20:10 — الترند رجع #1:** بيانات نفس اليوم المسا (trendtemplate، 29 ديس",
+   "hash": "b0bc4287e9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3af4e4f5cc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 94 (2026-12-29 20:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول — بالقاع",
+   "hash": "0a82f23c05",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-31c42c3070",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "مفيش فكرة جديدة النهاردة.",
+   "hash": "018cd32321",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0b497bbd32",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**تصحيح 201**: الترند رجع من #11 لـ**#1** والمرحلة **Rising** (30 حساب، 488.9K في 24 ساعة،",
+   "hash": "29e599f373",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3ba78888a2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: «Dance With A Gorilla» (جديد، 67K، 23 حساب) و«Lil Tony Boogers Money» (#4، 10",
+   "hash": "d3998dc80e",
    "coverage": {
     "kind": "triage",
     "candidates": [],
@@ -49595,6 +49666,12 @@
    "file": "ideas/idea-bank.md",
    "hash": "61d16f5df9",
    "text": "فكرة واحدة: **210** إيتيدا فتحت دورة تانية مجانية من ITIDA Gigs (3 شهو",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "5a8636eb2e",
+   "text": "تحديث **207**: أرقام 29 ديسمبر (21.8M أعلى نسخة، 26 حساب، 242.9K، Peak",
    "reason": "added 5 Dec 2026: no rule marker on the line"
   }
  ]
