@@ -1,19 +1,19 @@
 {
- "when": "2026-12-29 02:36:04",
+ "when": "2026-12-29 08:21:05",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "67b8b77f4895",
+ "index_sha": "7a3f201259a3",
  "relevant": 83,
- "always_on": 1769,
+ "always_on": 1774,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
-  "history / superseded text with no rule left in it": 22,
-  "belongs to task 'brief', this task is 'stats'": 706,
+  "history / superseded text with no rule left in it": 23,
+  "belongs to task 'brief', this task is 'stats'": 709,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "7c4b5932a2df",
- "declaration": "209: التحقق اتظبط من مصادر — الإزالة في 20.3155.2 متحققة من الباحث، وفي آثار فاضلة، والبديل مش معروف"
+ "relevant_set": "8f9c65bed17f",
+ "declaration": "مسح 93: قريت البنك والمسودة، سجلت 210 (ITIDA Gigs) بشرط B1 وبفحص الاستمارة، ومفيش تكرار"
 }

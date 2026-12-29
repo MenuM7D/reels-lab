@@ -1,17 +1,17 @@
 {
- "when": "2026-12-29 02:36:05",
+ "when": "2026-12-29 08:21:06",
  "unit": "published/ai-day1.md",
  "unit_type_measured": "package",
  "task": "post_publish",
  "stage": "post_publish",
- "index_sha": "67b8b77f4895",
- "relevant_set": "8082500f473e",
- "always_on": 1769,
+ "index_sha": "7a3f201259a3",
+ "relevant_set": "7e90d51f6e90",
+ "always_on": 1774,
  "relevant": 35,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
-  "history / superseded text with no rule left in it": 22,
-  "belongs to task 'brief', this task is 'post_publish'": 706,
+  "history / superseded text with no rule left in it": 23,
+  "belongs to task 'brief', this task is 'post_publish'": 709,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61

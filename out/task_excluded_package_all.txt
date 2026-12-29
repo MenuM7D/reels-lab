@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (706)
+## belongs to task 'brief', this task is 'package' (709)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -705,6 +705,9 @@ R-f9c57cd863 ideas/idea-bank.md: - المصادر: https://www.bleepingcomputer.
 R-1312512143 ideas/idea-bank.md: - Added: 2026-12-29 (مسح 92، 02:10).
 R-d8656546e9 ideas/idea-bank.md: فكرة واحدة: **209** تطبيق كلود على الكمبيوتر كان بيفحص جهازك (Umber Finch: 153 استعلام، 13
 R-8691c074a8 ideas/idea-bank.md: - المصادر الإضافية للتحقق: https://www.unite.ai/liteloadercc-verifies-umber-finch-removal-
+R-216978816b ideas/idea-bank.md: - الزاوية بتاعتنا: مش فيديو «فرصة» — فيديو **فحص للشرط**: نفتح الاستمارة على الشاشة ونوري 
+R-aab7bcbf98 ideas/idea-bank.md: - Added: 2026-12-29 (مسح 93، 08:10).
+R-1783beaa16 ideas/idea-bank.md: اتشيك وسايب: trendtemplate لسه على بيانات 28 ديسمبر (Handshake #2، Fashion Show #11 Coolin
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
@@ -975,7 +978,7 @@ R-652024f65a docs/export-and-post-publish-checks.md: | الغلاف | نفس م�
 R-72dc64248f docs/export-and-post-publish-checks.md: **اللي بيفضل FAIL في البوابة** هو نقص التسجيل مش حكم على الجودة: السطر مش موجود، أو منصة م
 R-320de07346 docs/export-and-post-publish-checks.md: **والتحذير مش كلام لوحده (أمره، 5 ديسمبر 2026): «ولو مثلا حاجه مبتتبعش المتطلبات وتبعتلي ا
 R-ee4cee93f5 docs/export-and-post-publish-checks.md: 1. **فريم العيب** — صورة من البوست الحيّ على الشاشة الكاملة في اللحظة اللي فيها العيب (`pu
-## history / superseded text with no rule left in it (22)
+## history / superseded text with no rule left in it (23)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -998,3 +1001,4 @@ R-cfc05f0c21 ideas/idea-bank.md: - الفكرة: مع إطلاق 5.6 (21 ديس�
 R-b4f580f2f2 ideas/idea-bank.md: - الفكرة: الترند اللي بيقفل السنة على تيك توك: شخص ماشي على طريق فاضي بالليل، ورا منه أرقا
 R-2387553bf1 ideas/idea-bank.md: - الفيديو: (1) شاشة التحديث بتظهر (2) الأرقام: 798 مقابل 356 (3) السبب في سطر (4) إعدادات 
 R-0830349ec5 ideas/idea-bank.md: - **البديل اللي بيكسب فعلًا في نفس الفترة:** khaam.hq، ثلاث ريلز ورا بعض فوق خطه القديم بن
+R-ac8ca5990c ideas/idea-bank.md: - المصادر: https://www.almasryalyoum.com/news/details/4449726 (27 ديسمبر 2026)؛ https://ww

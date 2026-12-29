@@ -48429,6 +48429,132 @@
     "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
+  },
+  {
+   "id": "R-51b99e06b2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
+   "anchor": "- الفكرة: **إيتيدا** (هيئة تنمية صناعة تكنولوجيا المعلومات) فتحت التقديم في **الدورة التان",
+   "hash": "6e28de683f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-216978816b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
+   "anchor": "- الزاوية بتاعتنا: مش فيديو «فرصة» — فيديو **فحص للشرط**: نفتح الاستمارة على الشاشة ونوري ",
+   "hash": "06307bca27",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e2dffc041f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
+   "anchor": "- الفيديو: (1) الشعار والجهة والمدة والتكلفة (2) الـ5 مراحل (3) الشروط الأربعة (4) نموذج ن",
+   "hash": "fa38c3ca08",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-113efb4e2e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
+   "anchor": "- التحقق **قبل التصوير**: **تاريخ غلق باب التقديم مش معلن في التغطية** — لازم يتقرا من صفح",
+   "hash": "96af43ef74",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a5c93552c5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
+   "anchor": "- علاقتها بالبنك: 149 (سنة Google AI Plus للطلبة) هي الفرصة التانية اللي وقّتها قصير للطلب",
+   "hash": "4d988d0a4e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ac8ca5990c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
+   "anchor": "- المصادر: https://www.almasryalyoum.com/news/details/4449726 (27 ديسمبر 2026)؛ https://ww",
+   "hash": "a807872d1c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-aab7bcbf98",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
+   "anchor": "- Added: 2026-12-29 (مسح 93، 08:10).",
+   "hash": "cb7c9edc7f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-db684c4ed2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 93 (2026-12-29 08:10، سريع): قنوات علنية بس — TikTok (config-h) abdallah.khraisat **",
+   "hash": "cb5a60da3c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1783beaa16",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: trendtemplate لسه على بيانات 28 ديسمبر (Handshake #2، Fashion Show #11 Coolin",
+   "hash": "4ced35e600",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
@@ -49348,6 +49474,12 @@
    "file": "ideas/idea-bank.md",
    "hash": "bfc37f53a3",
    "text": "تحديث **173**: Sonnet 5.6 بقى الافتراضي للمجاني في تطبيق كلود، فتجربة ",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "61d16f5df9",
+   "text": "فكرة واحدة: **210** إيتيدا فتحت دورة تانية مجانية من ITIDA Gigs (3 شهو",
    "reason": "added 5 Dec 2026: no rule marker on the line"
   }
  ]
