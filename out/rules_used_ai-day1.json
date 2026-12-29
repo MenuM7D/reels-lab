@@ -1,12 +1,12 @@
 {
- "when": "2026-12-29 20:35:49",
+ "when": "2026-12-29 20:43:52",
  "unit": "published/ai-day1.md",
  "unit_type_measured": "package",
  "task": "post_publish",
  "stage": "post_publish",
- "index_sha": "da3a2cac9872",
- "relevant_set": "2c388a9dbbce",
- "always_on": 1785,
+ "index_sha": "bd103d9f1029",
+ "relevant_set": "7b701f47c43e",
+ "always_on": 1805,
  "relevant": 35,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'post_publish'": 87,

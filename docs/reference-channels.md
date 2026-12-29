@@ -8,7 +8,7 @@ The owner gives us channels whose reels we watch and study one by one. The point
 
 ## Rules
 - Public viewing only. No sign-in, no account, no cookies, no downloads of private content. If a page needs a login, note that and move on.
-- Study one reel at a time and write one note per reel (format below). Do not skim ten and write one paragraph.
+- **الملاحظة بتتكتب للاكتشاف مش للريل** (٢٩ ديسمبر 2026): اللي بيتسجل هو اللي بيغيّر فرضية، ومكانه `ideas/format-findings.md` بالأرقام والتاريخ. الريل بياخد ملاحظة لوحده **بس لما يغيّر فرضية**؛ غير كده الأرقام بتتجمع في صف واحد جوه الملاحظة. السبب إن القراءة من الجريد والكابشن بس (من غير فتح فيديو) مابتديش «أول ثانيتين» ولا نغمة ولا إيقاع، فملاحظة لكل ريل بتطلع ملاحظة عن الكابشن مش عن الفيديو.
 - Daily scans (the scheduled idea runs) read this list first. Which run does what is in "Daily schedule" below. What they learn becomes a concrete idea for our channel in our own style.
 - Every new video's `out/review.json` carries a `REFERENCE-INSPIRATION` entry: the reference (channel @handle, `ref-NN` or link) and how our version differs, or `none:` plus a reason. Gate: REFERENCE-INSPIRATION (report mode first).
 - Media stays local and gitignored (`reference/*.mp4`). Only notes are committed, and notes hold our own words, not transcripts.
