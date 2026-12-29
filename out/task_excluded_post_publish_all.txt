@@ -1200,7 +1200,7 @@ R-c543a2fa5c docs/trend-study-2026-11-30.md: 2. المقارنات تتكتب ب
 R-38e7ecd34e docs/trend-study-2026-11-30.md: 3. عمود الـ AI ياخد فورمات ترند جاهز (5 مراحل / expectation vs reality) بدل شرح.
 R-5481cb1037 docs/trend-study-2026-11-30.md: 4. الطول تحت 30 ثانية.
 R-82530b4a13 docs/trend-study-2026-11-30.md: 5. أي معلومة تتحول لسكتش أو مقارنة، مش درس.
-## history / superseded text with no rule left in it (23)
+## history / superseded text with no rule left in it (24)
 R-63ae013180 docs/COMPREHENSION.md: أسئلة مواقف، فيها **فِخاخ** من أخطاء حقيقية في المشروع: فيديو اتشال ودرجته 7، سقف الطول ال
 R-4eab35c1ee docs/hashtag-method.md: - **إنستجرام:** افتح صفحة الهاشتاج في التطبيق وشوف عدد المنشورات وآخر البوستات (لو الصفحة 
 R-d8278e0dde docs/video-queue-system.md: - **لما الحجم يكبر فعلًا (بعد كام شهر):** الفيديوهات القديمة تتنقل لمكان تخزين تاني، واللي
@@ -1224,3 +1224,4 @@ R-b4f580f2f2 ideas/idea-bank.md: - الفكرة: الترند اللي بيقف�
 R-2387553bf1 ideas/idea-bank.md: - الفيديو: (1) شاشة التحديث بتظهر (2) الأرقام: 798 مقابل 356 (3) السبب في سطر (4) إعدادات 
 R-0830349ec5 ideas/idea-bank.md: - **البديل اللي بيكسب فعلًا في نفس الفترة:** khaam.hq، ثلاث ريلز ورا بعض فوق خطه القديم بن
 R-ac8ca5990c ideas/idea-bank.md: - المصادر: https://www.almasryalyoum.com/news/details/4449726 (27 ديسمبر 2026)؛ https://ww
+R-4abdd2b581 ideas/idea-bank.md: - **حالة الباب (اتقريت من الصفحة نفسها 29 ديسمبر 08:24، من غير أي تقديم ولا تعبئة):** صفحة

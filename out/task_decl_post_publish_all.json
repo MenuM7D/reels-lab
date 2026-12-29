@@ -1,19 +1,19 @@
 {
- "when": "2026-12-29 08:21:06",
+ "when": "2026-12-29 08:26:18",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "7a3f201259a3",
+ "index_sha": "f5e21d5c52cf",
  "relevant": 35,
- "always_on": 1774,
+ "always_on": 1776,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
-  "history / superseded text with no rule left in it": 23,
+  "history / superseded text with no rule left in it": 24,
   "belongs to task 'brief', this task is 'post_publish'": 709,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "7e90d51f6e90",
- "declaration": "مسح 93: قريت البنك والمسودة، سجلت 210 (ITIDA Gigs) بشرط B1 وبفحص الاستمارة، ومفيش تكرار"
+ "relevant_set": "fd2755d6c7ea",
+ "declaration": "210: حالة الباب اتقريت من صفحة التقديم (مفتوح للدخول، مفيش تاريخ غلق منشور) والشروط الإضافية اتسجلت"
 }

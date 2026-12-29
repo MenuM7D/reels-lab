@@ -48484,7 +48484,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-a5c93552c5",
@@ -48549,6 +48550,62 @@
    "heading": "سجل المسحات (Run log)",
    "anchor": "اتشيك وسايب: trendtemplate لسه على بيانات 28 ديسمبر (Handshake #2، Fashion Show #11 Coolin",
    "hash": "4ced35e600",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4abdd2b581",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
+   "anchor": "- **حالة الباب (اتقريت من الصفحة نفسها 29 ديسمبر 08:24، من غير أي تقديم ولا تعبئة):** صفحة",
+   "hash": "7eb8b6faa6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d1bfb476b5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
+   "anchor": "- **تاريخ الغلق مش منشور** في صفحة البرنامج ولا في شاشة الشروط ولا في تغطية الصحف (المصري ",
+   "hash": "3141e93e68",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-162e6b59fc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
+   "anchor": "- **شروط إضافية ظهرت على شاشة الشروط وبتغيّر مين الجمهور** (مهمة للسكريبت): مصري، 18+، طال",
+   "hash": "1fc2cecf1c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8326fe0d5e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
+   "anchor": "- التحقق قبل التصوير: نتأكد تاني من حالة الباب في يوم التصوير نفسه (زرار البدء ظاهر ولا لأ",
+   "hash": "bac02a7483",
    "coverage": {
     "kind": "triage",
     "candidates": [],
