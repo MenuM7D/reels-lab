@@ -1,11 +1,11 @@
 {
- "when": "2026-12-29 20:31:27",
+ "when": "2026-12-29 20:35:48",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "40a29ba64972",
+ "index_sha": "da3a2cac9872",
  "relevant": 257,
- "always_on": 1784,
+ "always_on": 1785,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 24,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "af91dd6647f3",
- "declaration": "مسح 94: تصحيح 201 (رجع #1 وRising بعد ما اتسمى Cooling الصبح) وتحديث 207 بأرقام 29 ديسمبر، ومفيش فكرة جديدة"
+ "relevant_set": "9285c5f9269e",
+ "declaration": "قاعدة الترند بقت إجراء: الحكم على مسحين، يومين cooling قبل الموت، وأي «مات» معاه سطر راجع لو رجع بالأرقام"
 }

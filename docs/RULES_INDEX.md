@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-3207 rows: gate 3, quiz 9, triage 3195; prose_allow 155
+3208 rows: gate 3, quiz 9, triage 3196; prose_allow 155
 
 
 ## OWNERSHIP.md
@@ -3939,3 +3939,4 @@
 | R-31c42c3070 | سجل المسحات (Run log) | مفيش فكرة جديدة النهاردة. | triage () |
 | R-0b497bbd32 | سجل المسحات (Run log) | **تصحيح 201**: الترند رجع من #11 لـ**#1** والمرحلة **Rising** (30 حساب، 488.9K في 24 ساعة، | triage () |
 | R-3ba78888a2 | سجل المسحات (Run log) | اتشيك وسايب: «Dance With A Gorilla» (جديد، 67K، 23 حساب) و«Lil Tony Boogers Money» (#4، 10 | triage () |
+| R-ad7a2b3fff | قيد المراجعة (Pending, ranked) | **إجراء الحكم على ترند (٢٩ ديسمبر، بعد ما 201 رجع من #1 لـ#11 لـ#1 في ١٢ ساعة):** (١) الحك | triage () |

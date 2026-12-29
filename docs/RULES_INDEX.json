@@ -48692,11 +48692,12 @@
    "file": "ideas/idea-bank.md",
    "heading": "سجل المسحات (Run log)",
    "anchor": "- Run 94 (2026-12-29 20:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول — بالقاع",
-   "hash": "0a82f23c05",
+   "hash": "6f1c8c46b7",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -48735,6 +48736,20 @@
    "heading": "سجل المسحات (Run log)",
    "anchor": "اتشيك وسايب: «Dance With A Gorilla» (جديد، 67K، 23 حساب) و«Lil Tony Boogers Money» (#4، 10",
    "hash": "d3998dc80e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ad7a2b3fff",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "قيد المراجعة (Pending, ranked)",
+   "anchor": "**إجراء الحكم على ترند (٢٩ ديسمبر، بعد ما 201 رجع من #1 لـ#11 لـ#1 في ١٢ ساعة):** (١) الحك",
+   "hash": "b3f16c60e5",
    "coverage": {
     "kind": "triage",
     "candidates": [],
