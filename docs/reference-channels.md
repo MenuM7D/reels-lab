@@ -13,6 +13,8 @@ The owner gives us channels whose reels we watch and study one by one. The point
 - Every new video's `out/review.json` carries a `REFERENCE-INSPIRATION` entry: the reference (channel @handle, `ref-NN` or link) and how our version differs, or `none:` plus a reason. Gate: REFERENCE-INSPIRATION (report mode first).
 - Media stays local and gitignored (`reference/*.mp4`). Only notes are committed, and notes hold our own words, not transcripts.
 - The owner keeps adding channels. Add each one to the list below the day he sends it, with the date.
+- **الكونفيج بيشيل لوجين، مش مجرد متصفح** (29 ديسمبر 2026، بعد غلطة الوكيل اللي بيمسح القنوات): قبل أي منصة على أي كونفيج، **اتأكد مين مسجّل دخول عليه**. ومفيش **قراءة عامة لمنصة على كونفيج مسجّل دخول عليها**. والجلسة اللي اتفتحت لموقع **مش بتتنقل لموقع تاني** من غير التشييك ده.
+- **أي قاعدة شغل حول بتسمّي الحاجة اللي ممنوع تلمسها في نفس الجملة اللي بتقول المطلوب** — وإلا الحل هيعمل مشكلة تانية. (قاعدة «جرّب كونفيج تاني» اتكتبت لصفحة بيضا وماقالتش إيه تاني ممكن يكون على الكونفيج، فالحل خلق فشل جديد.)
 
 ## Daily schedule (owner, Dec 3 01:44, Cairo time)
 - 14:10 run: the dedicated deep pass over ALL reference channels. Study each video one by one (a note per video), take our own ideas, never copies.

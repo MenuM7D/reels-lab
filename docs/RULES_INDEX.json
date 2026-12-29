@@ -48628,6 +48628,48 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-05ea66aef9",
+   "kind": "rule",
+   "file": "docs/reference-channels.md",
+   "heading": "Rules",
+   "anchor": "- **الكونفيج بيشيل لوجين، مش مجرد متصفح** (29 ديسمبر 2026، بعد غلطة الوكيل اللي بيمسح القن",
+   "hash": "05e8ec1d43",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-77ddf3cba7",
+   "kind": "rule",
+   "file": "docs/reference-channels.md",
+   "heading": "Rules",
+   "anchor": "- **أي قاعدة شغل حول بتسمّي الحاجة اللي ممنوع تلمسها في نفس الجملة اللي بتقول المطلوب** — ",
+   "hash": "5de3c9ac8b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-565a1bd855",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- ملاحظة 29 ديسمبر (بلّغها المنسّق، مش من مسح 92/93): **TikTok كان مش متاح على كونفيجين** ",
+   "hash": "7a7636173a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

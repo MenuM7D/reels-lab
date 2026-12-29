@@ -1,11 +1,11 @@
 {
- "when": "2026-12-29 08:29:06",
+ "when": "2026-12-29 15:16:36",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "5e847ea3d60b",
+ "index_sha": "0dd51bcb8414",
  "relevant": 83,
- "always_on": 1777,
+ "always_on": 1780,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 24,
@@ -14,6 +14,6 @@
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "0839e25b719c",
- "declaration": "210: سطر الاستبعاد (أقل من 1200 دولار) بقى الهوك، وB1 تفصيلة مساندة، وسنوات التخرج 1985-2031 ليها سطر"
+ "relevant_set": "b4ec547ad4ae",
+ "declaration": "قاعدتين جداد في reference-channels: الكونفيج بيشيل لوجين فاتأكد مين داخل قبل أي منصة، وأي قاعدة شغل بتسمّي الممنوع في نفس جملة المطلوب"
 }

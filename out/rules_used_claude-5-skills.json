@@ -1,12 +1,12 @@
 {
- "when": "2026-12-29 08:29:13",
+ "when": "2026-12-29 15:16:37",
  "unit": "published/claude-5-skills.md",
  "unit_type_measured": "package",
  "task": "post_publish",
  "stage": "post_publish",
- "index_sha": "5e847ea3d60b",
- "relevant_set": "b695b59555a5",
- "always_on": 1777,
+ "index_sha": "0dd51bcb8414",
+ "relevant_set": "88774a2f1084",
+ "always_on": 1780,
  "relevant": 35,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
