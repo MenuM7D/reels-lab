@@ -1,11 +1,11 @@
 {
- "when": "2026-12-29 02:31:52",
+ "when": "2026-12-29 02:36:05",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "eadb9f84f0a7",
+ "index_sha": "67b8b77f4895",
  "relevant": 35,
- "always_on": 1768,
+ "always_on": 1769,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 22,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "d84f6c91690e",
- "declaration": "مسح 92: قريت البنك والمسودة، سجلت 209 بدليلها وزاويتها، ومفيش تكرار"
+ "relevant_set": "8082500f473e",
+ "declaration": "209: التحقق اتظبط من مصادر — الإزالة في 20.3155.2 متحققة من الباحث، وفي آثار فاضلة، والبديل مش معروف"
 }

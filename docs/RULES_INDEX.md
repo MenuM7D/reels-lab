@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-3183 rows: gate 3, quiz 9, triage 3171; prose_allow 153
+3185 rows: gate 3, quiz 9, triage 3173; prose_allow 153
 
 
 ## OWNERSHIP.md
@@ -3905,3 +3905,5 @@
 | R-28d335054c | سجل المسحات (Run log) | - Run 92 (2026-12-29 02:10، سريع): قنوات علنية بس — TikTok (config-h) abdallah.khraisat ** | triage () |
 | R-d8656546e9 | سجل المسحات (Run log) | فكرة واحدة: **209** تطبيق كلود على الكمبيوتر كان بيفحص جهازك (Umber Finch: 153 استعلام، 13 | triage () |
 | R-8e91074a60 | سجل المسحات (Run log) | اتشيك وسايب: trendtemplate لسه على بيانات 28 ديسمبر (Handshake #2، Fashion Show #11 Coolin | triage () |
+| R-453f2f6e03 | 209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج | - **التحقق (اتظبط 29 ديسمبر من مصادر، من غير ما ننزّل التطبيق):** الإزالة **متحققة مش مجرد | triage () |
+| R-8691c074a8 | 209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج | - المصادر الإضافية للتحقق: https://www.unite.ai/liteloadercc-verifies-umber-finch-removal- | triage () |

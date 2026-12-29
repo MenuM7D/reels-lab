@@ -48328,7 +48328,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-f9c57cd863",
@@ -48397,6 +48398,35 @@
     "kind": "triage",
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-453f2f6e03",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- **التحقق (اتظبط 29 ديسمبر من مصادر، من غير ما ننزّل التطبيق):** الإزالة **متحققة مش مجرد",
+   "hash": "41ad62aa34",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8691c074a8",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- المصادر الإضافية للتحقق: https://www.unite.ai/liteloadercc-verifies-umber-finch-removal-",
+   "hash": "23f62b2260",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   }
