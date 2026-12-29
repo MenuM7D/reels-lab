@@ -48448,13 +48448,14 @@
    "id": "R-216978816b",
    "kind": "rule",
    "file": "ideas/idea-bank.md",
-   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
-   "anchor": "- الزاوية بتاعتنا: مش فيديو «فرصة» — فيديو **فحص للشرط**: نفتح الاستمارة على الشاشة ونوري ",
-   "hash": "06307bca27",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- الزاوية بتاعتنا: مش فيديو «أنثروبيك جواسيس» — فيديو **فحص**: ننزّل التطبيق النهاردة على ",
+   "hash": "077cc21304",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -48463,12 +48464,13 @@
    "kind": "rule",
    "file": "ideas/idea-bank.md",
    "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
-   "anchor": "- الفيديو: (1) الشعار والجهة والمدة والتكلفة (2) الـ5 مراحل (3) الشروط الأربعة (4) نموذج ن",
-   "hash": "fa38c3ca08",
+   "anchor": "- الفيديو: (1) الشعار والجهة والمدة والتكلفة (2) **سطر الاستبعاد: أقل من 1,200 دولار** (3)",
+   "hash": "0db381a490",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -48606,6 +48608,20 @@
    "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
    "anchor": "- التحقق قبل التصوير: نتأكد تاني من حالة الباب في يوم التصوير نفسه (زرار البدء ظاهر ولا لأ",
    "hash": "bac02a7483",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6a3bc09f0f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "210. USE BY 2027-01-05: إيتيدا فتحت دورة تانية مجانية — 3 شه",
+   "anchor": "- الزاوية بتاعتنا (قرار المنسّق 29 ديسمبر): الفيلم يبدأ بـ**الاستبعاد مش بالعرض**: «البرنا",
+   "hash": "8430920f13",
    "coverage": {
     "kind": "triage",
     "candidates": [],

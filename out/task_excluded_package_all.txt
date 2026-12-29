@@ -705,7 +705,7 @@ R-f9c57cd863 ideas/idea-bank.md: - المصادر: https://www.bleepingcomputer.
 R-1312512143 ideas/idea-bank.md: - Added: 2026-12-29 (مسح 92، 02:10).
 R-d8656546e9 ideas/idea-bank.md: فكرة واحدة: **209** تطبيق كلود على الكمبيوتر كان بيفحص جهازك (Umber Finch: 153 استعلام، 13
 R-8691c074a8 ideas/idea-bank.md: - المصادر الإضافية للتحقق: https://www.unite.ai/liteloadercc-verifies-umber-finch-removal-
-R-216978816b ideas/idea-bank.md: - الزاوية بتاعتنا: مش فيديو «فرصة» — فيديو **فحص للشرط**: نفتح الاستمارة على الشاشة ونوري 
+R-216978816b ideas/idea-bank.md: - الزاوية بتاعتنا: مش فيديو «أنثروبيك جواسيس» — فيديو **فحص**: ننزّل التطبيق النهاردة على 
 R-aab7bcbf98 ideas/idea-bank.md: - Added: 2026-12-29 (مسح 93، 08:10).
 R-1783beaa16 ideas/idea-bank.md: اتشيك وسايب: trendtemplate لسه على بيانات 28 ديسمبر (Handshake #2، Fashion Show #11 Coolin
 ## belongs to task 'docs', this task is 'package' (87)

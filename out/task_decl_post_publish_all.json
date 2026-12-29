@@ -1,11 +1,11 @@
 {
- "when": "2026-12-29 08:26:18",
+ "when": "2026-12-29 08:29:06",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "f5e21d5c52cf",
+ "index_sha": "5e847ea3d60b",
  "relevant": 35,
- "always_on": 1776,
+ "always_on": 1777,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 24,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "fd2755d6c7ea",
- "declaration": "210: حالة الباب اتقريت من صفحة التقديم (مفتوح للدخول، مفيش تاريخ غلق منشور) والشروط الإضافية اتسجلت"
+ "relevant_set": "b695b59555a5",
+ "declaration": "210: سطر الاستبعاد (أقل من 1200 دولار) بقى الهوك، وB1 تفصيلة مساندة، وسنوات التخرج 1985-2031 ليها سطر"
 }
