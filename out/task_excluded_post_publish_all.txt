@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (699)
+## belongs to task 'brief', this task is 'post_publish' (706)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -698,6 +698,13 @@ R-4cf3f934b0 ideas/idea-bank.md: - الفكرة: جوجل ضافت **186 صوت 
 R-d49df741c5 ideas/idea-bank.md: - الفيديو: (1) شاشة Vids وفلتر المنطقة (2) نفس الجملة بتلات أصوات (3) تصويت (4) سطر الاشتر
 R-df9cc8aa5c ideas/idea-bank.md: - **سؤال الشكل (اعتراض المنسّق 28 ديسمبر، والجواب جوه الإدخال):** 78% من فيديوهات الترند د
 R-928625ccee ideas/idea-bank.md: - **الجواب: بيعيش، بشكل واحد بس — إيدين مرسومين، مش شخص.** إيد وإيد: مسطّحة (flat vector)،
+R-6388acfcea ideas/idea-bank.md: - الزاوية بتاعتنا: مش فيديو «أنثروبيك جواسيس» — فيديو **فحص**: ننزّل التطبيق النهاردة على 
+R-3a41d60d71 ideas/idea-bank.md: - علاقتها بالبنك: 167 (كاشف نصوص محلي) و174 (مهارات مزيفة بتسرق كلامك) عن الخصوصية برضه، ب
+R-6cc60fcf87 ideas/idea-bank.md: - الفيديو: (1) اسم الملف على الشاشة (2) الرقمين 153/136 (3) قايمة الحقول على الشاشة مقسّمة
+R-3a4a8dc7e0 ideas/idea-bank.md: - التحقق: نتأكد بنفسنا إن الوحدة اتشالت من النسخة الحالية قبل ما نقول «اتشالت»؛ ولو لسه مو
+R-f9c57cd863 ideas/idea-bank.md: - المصادر: https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-sys
+R-1312512143 ideas/idea-bank.md: - Added: 2026-12-29 (مسح 92، 02:10).
+R-d8656546e9 ideas/idea-bank.md: فكرة واحدة: **209** تطبيق كلود على الكمبيوتر كان بيفحص جهازك (Umber Finch: 153 استعلام، 13
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

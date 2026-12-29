@@ -48259,6 +48259,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-f6f146b8a8",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- الفكرة: باحث (مطوّر صيني، LiteLoaderCC) فكّ **Claude Desktop 20.3155.1** على ويندوز ولقى",
+   "hash": "f6d09ecbe5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6388acfcea",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- الزاوية بتاعتنا: مش فيديو «أنثروبيك جواسيس» — فيديو **فحص**: ننزّل التطبيق النهاردة على ",
+   "hash": "077cc21304",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3a41d60d71",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- علاقتها بالبنك: 167 (كاشف نصوص محلي) و174 (مهارات مزيفة بتسرق كلامك) عن الخصوصية برضه، ب",
+   "hash": "59843fe863",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6cc60fcf87",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- الفيديو: (1) اسم الملف على الشاشة (2) الرقمين 153/136 (3) قايمة الحقول على الشاشة مقسّمة",
+   "hash": "6dc1f20559",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3a4a8dc7e0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- التحقق: نتأكد بنفسنا إن الوحدة اتشالت من النسخة الحالية قبل ما نقول «اتشالت»؛ ولو لسه مو",
+   "hash": "abf7af3035",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f9c57cd863",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- المصادر: https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-sys",
+   "hash": "894e0a1158",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1312512143",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- Added: 2026-12-29 (مسح 92، 02:10).",
+   "hash": "ebe7324264",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-28d335054c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 92 (2026-12-29 02:10، سريع): قنوات علنية بس — TikTok (config-h) abdallah.khraisat **",
+   "hash": "7b66f19729",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d8656546e9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "فكرة واحدة: **209** تطبيق كلود على الكمبيوتر كان بيفحص جهازك (Umber Finch: 153 استعلام، 13",
+   "hash": "a3af9f20ee",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-8e91074a60",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: trendtemplate لسه على بيانات 28 ديسمبر (Handshake #2، Fashion Show #11 Coolin",
+   "hash": "085f261cef",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
