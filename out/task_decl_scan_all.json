@@ -1,19 +1,19 @@
 {
- "when": "2026-12-29 20:43:51",
+ "when": "2026-12-30 02:29:37",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "bd103d9f1029",
+ "index_sha": "f628901f930d",
  "relevant": 61,
- "always_on": 1805,
+ "always_on": 1811,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 24,
-  "belongs to task 'brief', this task is 'scan'": 710,
+  "belongs to task 'brief', this task is 'scan'": 716,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "9047ea233b51",
- "declaration": "قسم 2 في format-findings اتضاف زي ما هو، والقاعدة اتظبطت: ملاحظة للاكتشاف مش للريل، والريل لوحده لما يغيّر فرضية"
+ "relevant_set": "06ce1ee04cc5",
+ "declaration": "مسح 95: 211 البلايستيشن (فحص للزرار) و209 اتحدّث بالاعتذار والنطاق، وقسم 1 في format-findings بقى مؤشر على قسم 2 مع الاحتفاظ بالـCTA والنمو"
 }

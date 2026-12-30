@@ -47049,7 +47049,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-7788d45ffc",
@@ -47063,19 +47064,21 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-3de8a8e7ff",
    "kind": "rule",
    "file": "ideas/format-findings.md",
-   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
-   "anchor": "- ١٨ ديسمبر: «فيديوهاتك بالذكاء الاصطناعي شكلها رخيص؟» — **٩٧٠ لايك / ١,٠٤٥ كومنت**.",
-   "hash": "859c63b1fd",
+   "heading": "2. قناتين بيقولوا عكس بعض عن الهوك (٢٩ ديسمبر)",
+   "anchor": "- ١٨ ديسمبر «فيديوهاتك بالذكاء الاصطناعي شكلها رخيص؟» — ٩٧٠ / ١٬٠٤٥.",
+   "hash": "72adf2aad7",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -47083,13 +47086,14 @@
    "id": "R-454d6712f3",
    "kind": "rule",
    "file": "ideas/format-findings.md",
-   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
-   "anchor": "- ١٩ ديسمبر: «ليش فيديوهاتك مع Claude بدون روح؟» — **٣٠٦ / ٤٥١**.",
-   "hash": "ce0157838e",
+   "heading": "2. قناتين بيقولوا عكس بعض عن الهوك (٢٩ ديسمبر)",
+   "anchor": "- ١٩ ديسمبر «ليش فيديوهاتك مع Claude بدون روح؟» — ٣٠٦ / ٤٥١.",
+   "hash": "a3da2d10ae",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -47097,13 +47101,14 @@
    "id": "R-75e4d55a57",
    "kind": "rule",
    "file": "ideas/format-findings.md",
-   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
-   "anchor": "- ٢٦ ديسمبر: «من مستطيل رمادي لين لقطة سينما» — **٥٩٤ / ٨٩٧**.",
-   "hash": "572450be72",
+   "heading": "2. قناتين بيقولوا عكس بعض عن الهوك (٢٩ ديسمبر)",
+   "anchor": "- ٢٦ ديسمبر «من مستطيل رمادي لين لقطة سينما» — ٥٩٤ / ٨٩٧.",
+   "hash": "58d526ba81",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -47119,7 +47124,8 @@
     "candidates": [],
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
-   "measurable": null
+   "measurable": null,
+   "orphaned": "5 Dec 2026: the anchored line is gone from the file; kept, nothing deleted"
   },
   {
    "id": "R-f0d5005a36",
@@ -47239,11 +47245,12 @@
    "file": "ideas/format-findings.md",
    "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
    "anchor": "**الحدود:** ده حساب واحد، فالتأكيد جاي من ثلاث ريلز ورا بعض على نفس الحساب مش من عينة كبير",
-   "hash": "6cab74420e",
+   "hash": "b365ad30d3",
    "coverage": {
     "kind": "triage",
     "candidates": [],
-    "basis": "added 5 Dec 2026 from an unregistered line"
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
    },
    "measurable": null
   },
@@ -49045,6 +49052,216 @@
    "heading": "2. قناتين بيقولوا عكس بعض عن الهوك (٢٩ ديسمبر)",
    "anchor": "**حدود المنهج (مسجّلة، مش مخفية):** القراءة من الجريد والكابشن بس، من غير فتح أي فيديو (بو",
    "hash": "6ba4d93c3c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f70ffd65f7",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "**الأرقام مش هنا.** نفس الأرقام — خط الأساس ٦–١٥ ديسمبر، وريلز ١٨ و١٩ و٢٦ ديسمبر، ونمو الم",
+   "hash": "4575887582",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-697d9ad541",
+   "kind": "rule",
+   "file": "ideas/format-findings.md",
+   "heading": "1. «شغلك شكله رخيص، وده الحل» — khaam.hq (اتأكد 2026-12-27)",
+   "anchor": "**الـCTA في التجربة كلها: «اكتب مسار»** — نفس الحساب ونفس الفورمات ونفس الـCTA، فاللي اتقا",
+   "hash": "3e638fe11d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-73ac8e48d6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "211. USE BY 2027-01-15: البلايستيشن بيدرّب AI على بياناتك من",
+   "anchor": "- الفكرة: **سوني** عدّلت سياسة الخصوصية بتاعة **PlayStation** بحيث بيانات الحساب اللي بتتج",
+   "hash": "2a7623a5f7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-030bb30f9d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "211. USE BY 2027-01-15: البلايستيشن بيدرّب AI على بياناتك من",
+   "anchor": "- الزاوية بتاعتنا: مش خبر «سوني بتجمع بيانات» — فيديو **فحص للزرار**: نفتح إعدادات الخصوصي",
+   "hash": "4621a32bb7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bb12265570",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "211. USE BY 2027-01-15: البلايستيشن بيدرّب AI على بياناتك من",
+   "anchor": "- علاقتها بالبنك: 209 عن تطبيق كلود على الكمبيوتر، وده عن **منصة ألعاب** — نفس السؤال (مين",
+   "hash": "ae4c56af23",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0fc0301d4b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "211. USE BY 2027-01-15: البلايستيشن بيدرّب AI على بياناتك من",
+   "anchor": "- الفيديو: (1) شعار PlayStation وتاريخ سبتمبر على الشاشة (2) سطر السياسة اللي بيتكلم عن تد",
+   "hash": "88c2a93e42",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2820f71183",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "211. USE BY 2027-01-15: البلايستيشن بيدرّب AI على بياناتك من",
+   "anchor": "- التحقق قبل التصوير: **نتأكد من نص السياسة الحالي على موقع سوني نفسه** (مش من التغطية بس)",
+   "hash": "a7aef15270",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f6b6719da9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "211. USE BY 2027-01-15: البلايستيشن بيدرّب AI على بياناتك من",
+   "anchor": "- المصادر: https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-traini",
+   "hash": "167bc07136",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-36eb5af146",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "211. USE BY 2027-01-15: البلايستيشن بيدرّب AI على بياناتك من",
+   "anchor": "- Added: 2026-12-30 (مسح 95، 02:10).",
+   "hash": "c0a486e9a9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a505967f3f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- **تحديث 30 ديسمبر — اعتذار ونطاق محدد:** أنثروبيك **اعتذرت علنًا** (Addy Osmani على X) و",
+   "hash": "29d7c80502",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-782ef17655",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- **اللي بيتغير في الفيلم بسبب التحديث:** النص بقى فيه **تواريخ (15-27 ديسمبر)** و**أقل من",
+   "hash": "b9a4ed15b3",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-afa521ea36",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 95 (2026-12-30 02:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTok",
+   "hash": "5ba0c0c710",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a5ab036608",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "فكرة واحدة: **211** البلايستيشن بيدرّب AI على بياناتك من سبتمبر ومفيش opt out واضح (The Ve",
+   "hash": "3602d8f622",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-edc2a71d6f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "تحديث **209**: أنثروبيك اعتذرت، والنطاق الرسمي: 15-27 ديسمبر، أقل من 10% من Free/Pro/Max/U",
+   "hash": "fffe0f53df",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a71d2d04ac",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: trendtemplate لسه على بيانات 29 ديسمبر (Fashion Show #1، Handshake #2) فمفيش ",
+   "hash": "c4d3f96a87",
    "coverage": {
     "kind": "triage",
     "candidates": [],
