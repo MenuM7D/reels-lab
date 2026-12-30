@@ -49268,6 +49268,147 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-9b43b7007c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "212. USE BY 2027-01-02: خريطة 2026 — سنة كاملة في فيديو ٣٠ ث",
+   "anchor": "- الفكرة: ترند **«My 2026 Journey»** اللي مالي إنستجرام ريلز وتيك توك من **28 ديسمبر**: ال",
+   "hash": "e564243539",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0eadec42e2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "212. USE BY 2027-01-02: خريطة 2026 — سنة كاملة في فيديو ٣٠ ث",
+   "anchor": "- الزاوية بتاعتنا (واحد من جمهورنا مش محتاج يسافر عشان يشارك): الفيديو ده بيوري **كل حتة ر",
+   "hash": "83093082e9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-290094445b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "212. USE BY 2027-01-02: خريطة 2026 — سنة كاملة في فيديو ٣٠ ث",
+   "anchor": "- الفيديو: (1) لقطة من الترند نفسه (خريطة ونقطة بتجري) (2) خطوتين بس: تصدير «Timeline.json",
+   "hash": "a4b6479144",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line",
+    "reanchored": "5 Dec 2026 (rule text edited; same line, same file)"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-91dbbeedc7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "212. USE BY 2027-01-02: خريطة 2026 — سنة كاملة في فيديو ٣٠ ث",
+   "anchor": "- التحقق: صفحة الأداة الرسمية **https://ahn-lab.org/google-timeline-visualizer/** اتفتحت م",
+   "hash": "b08b906daf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1b6a542593",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "212. USE BY 2027-01-02: خريطة 2026 — سنة كاملة في فيديو ٣٠ ث",
+   "anchor": "- علاقتها بالبنك: **مش** من عيلة 191/201/207 (صورة → فيديو بقالب)؛ هنا المادة هي **بياناتك",
+   "hash": "80176312a4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-395bb472f9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "212. USE BY 2027-01-02: خريطة 2026 — سنة كاملة في فيديو ٣٠ ث",
+   "anchor": "- ليه USE BY على الترند: الترند مربوط بآخر السنة وبيموت بعد رأس السنة؛ **الطريقة نفسها** م",
+   "hash": "a815dc4e21",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-30c4678362",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "212. USE BY 2027-01-02: خريطة 2026 — سنة كاملة في فيديو ٣٠ ث",
+   "anchor": "- المصادر: NDTV 28 ديسمبر https://www.ndtv.com/travel/google-maps-timeline-2026-trend-how-",
+   "hash": "2f21872f14",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b7314ee57f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "212. USE BY 2027-01-02: خريطة 2026 — سنة كاملة في فيديو ٣٠ ث",
+   "anchor": "- Added: 2026-12-30 (مسح 96، 08:10).",
+   "hash": "372df74bbb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2b360dca28",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 96 (2026-12-30 08:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTok",
+   "hash": "1aedd8e066",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-55ac0cab66",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: trendtemplate لسه على **بيانات 29 ديسمبر** (Fashion Show #1 Rising، Handshake",
+   "hash": "843bf98843",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
@@ -50199,6 +50340,12 @@
    "file": "ideas/idea-bank.md",
    "hash": "5a8636eb2e",
    "text": "تحديث **207**: أرقام 29 ديسمبر (21.8M أعلى نسخة، 26 حساب، 242.9K، Peak",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "65ab5b8c2c",
+   "text": "فكرة واحدة: **212** خريطة 2026 (ترند «My 2026 Journey»: تصدير Google M",
    "reason": "added 5 Dec 2026: no rule marker on the line"
   }
  ]

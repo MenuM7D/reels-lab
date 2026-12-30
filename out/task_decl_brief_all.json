@@ -1,19 +1,19 @@
 {
- "when": "2026-12-30 02:29:37",
+ "when": "2026-12-30 08:19:05",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "f628901f930d",
- "relevant": 716,
- "always_on": 1811,
+ "index_sha": "d9c4871cf29a",
+ "relevant": 720,
+ "always_on": 1816,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
-  "history / superseded text with no rule left in it": 24,
+  "history / superseded text with no rule left in it": 25,
   "belongs to task 'post_publish', this task is 'brief'": 35,
   "belongs to task 'package', this task is 'brief'": 257,
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "084036b035b3",
- "declaration": "مسح 95: 211 البلايستيشن (فحص للزرار) و209 اتحدّث بالاعتذار والنطاق، وقسم 1 في format-findings بقى مؤشر على قسم 2 مع الاحتفاظ بالـCTA والنمو"
+ "relevant_set": "002059cb1d4f",
+ "declaration": "مسح 96: 212 خريطة 2026 (تصدير Google Maps Timeline وتحويله فيديو 9:16) والأداة اتفحصت من غير حساب، ومسح القنوات علني على config-h"
 }
