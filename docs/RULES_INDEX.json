@@ -49409,6 +49409,216 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-152d30bab6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "191. USE BY 2027-01-02: ترند الصورتين — صورة جدّية، وصورة تا",
+   "anchor": "- **تحديث 30 ديسمبر 20:10 — الترند رجع #1:** بيانات 30 ديسمبر (trendtemplate) بتقول «Sitti",
+   "hash": "666e7670bf",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2c98161b10",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف",
+   "anchor": "- **تحديث 30 ديسمبر 20:10:** نزل من **#1 لـ#2** والمرحلة بقت **Peaking** (28 حساب، 409K في",
+   "hash": "448c16b22a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ff9610310c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "207. USE BY 2027-01-02: مصافحة 2026 — تسلّم إيد نفسك وتدخل 2",
+   "anchor": "- **تحديث 30 ديسمبر 20:10:** نزل من **#2 لـ#4**، بس المرحلة بقت **Rising** مش Cooling (26 ",
+   "hash": "212745d165",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a7f3a98c4e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "213. USE BY 2027-01-10: شقتك 3D من شات جي بي تي — من غير برن",
+   "anchor": "- الفكرة: **Arcadium 3D** أداة مجانية في المتصفح (من غير تنزيل) بتحوّل محادثة مع ChatGPT أ",
+   "hash": "c39c06e1c8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-40444cb4c6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "213. USE BY 2027-01-10: شقتك 3D من شات جي بي تي — من غير برن",
+   "anchor": "- الزاوية بتاعتنا: **«شقة 80 متر في 3D من محادثة»** — من غير AutoCAD ولا كورس ولا تنزيل. و",
+   "hash": "177d8a01d1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d574bcbdab",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "213. USE BY 2027-01-10: شقتك 3D من شات جي بي تي — من غير برن",
+   "anchor": "- الفيديو: (1) رسم كروكي بإيدنا لشقة 80 متر (غرفتين وصالة) (2) نسخ تعليمات Arcadium في شات",
+   "hash": "01069b9c53",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6ad1795fd7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "213. USE BY 2027-01-10: شقتك 3D من شات جي بي تي — من غير برن",
+   "anchor": "- التحقق (اتقري 30 ديسمبر 20:30 من الموقع نفسه): صفحة الأسعار بتقول Free **$0**: مشروعين و",
+   "hash": "386dbe5f63",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c85b70a655",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "213. USE BY 2027-01-10: شقتك 3D من شات جي بي تي — من غير برن",
+   "anchor": "- **اللي لسه متجربش:** الرحلة كاملة على حساب مجاني من مصر — الـAI بيرجّع ملف صالح من أول م",
+   "hash": "da3bffa168",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-facbe1f127",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "213. USE BY 2027-01-10: شقتك 3D من شات جي بي تي — من غير برن",
+   "anchor": "- علاقتها بالبنك: **مفيش إدخال في البنك عن تصميم بيت/3D** — أول واحد. وأقرب جار ليها في ال",
+   "hash": "0947703348",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-4e9c8d1072",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "213. USE BY 2027-01-10: شقتك 3D من شات جي بي تي — من غير برن",
+   "anchor": "- المصادر: البيان الرسمي 30 ديسمبر https://www.globenewswire.com/news-release/2026/12/30/3",
+   "hash": "fe9e93cefe",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-2b358aab1e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "213. USE BY 2027-01-10: شقتك 3D من شات جي بي تي — من غير برن",
+   "anchor": "- Added: 2026-12-30 (مسح 97، 20:10).",
+   "hash": "e3fad7ec02",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9fdfcebc47",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 97 (2026-12-30 20:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTok",
+   "hash": "b92e6f4abb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a27fe917b0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "فكرة واحدة: **213** شقتك 3D من شات جي بي تي (Arcadium 3D — بيان 30 ديسمبر، والأسعار والتعل",
+   "hash": "37891f0485",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-46fce1562a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**تحديثات ترند (بيانات 30 ديسمبر لأول مرة):** **191** رجع **#1** (Sitting In The Corner Pl",
+   "hash": "688fcbc322",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-451f7e29e7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: **2026 Stone Statue 2027** (جديد #5، 23 حساب، 439.6K في 24 ساعة) — نفس ميكاني",
+   "hash": "f6303e38cc",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

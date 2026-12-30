@@ -1,19 +1,19 @@
 {
- "when": "2026-12-30 08:19:06",
+ "when": "2026-12-30 20:30:40",
  "task": "scan",
  "stage": null,
  "project": null,
- "index_sha": "d9c4871cf29a",
+ "index_sha": "1da68ce971b2",
  "relevant": 61,
- "always_on": 1816,
+ "always_on": 1824,
  "not_relevant": {
   "belongs to task 'docs', this task is 'scan'": 87,
   "history / superseded text with no rule left in it": 25,
-  "belongs to task 'brief', this task is 'scan'": 720,
+  "belongs to task 'brief', this task is 'scan'": 727,
   "belongs to task 'post_publish', this task is 'scan'": 35,
   "belongs to task 'package', this task is 'scan'": 257,
   "belongs to task 'stats', this task is 'scan'": 83
  },
- "relevant_set": "5fb28a38b624",
- "declaration": "مسح 96: 212 خريطة 2026 (تصدير Google Maps Timeline وتحويله فيديو 9:16) والأداة اتفحصت من غير حساب، ومسح القنوات علني على config-h"
+ "relevant_set": "80d2865da5cf",
+ "declaration": "مسح 97: 213 شقة 3D من محادثة (Arcadium) بعد فحص الأسعار والتعليمات، وتحديث 191/201/207 ببيانات 30 ديسمبر، والقنوات علني على config-h"
 }

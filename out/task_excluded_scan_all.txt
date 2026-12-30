@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (720)
+## belongs to task 'brief', this task is 'scan' (727)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -719,6 +719,13 @@ R-9b43b7007c ideas/idea-bank.md: - الفكرة: ترند **«My 2026 Journey»*
 R-1b6a542593 ideas/idea-bank.md: - علاقتها بالبنك: **مش** من عيلة 191/201/207 (صورة → فيديو بقالب)؛ هنا المادة هي **بياناتك
 R-395bb472f9 ideas/idea-bank.md: - ليه USE BY على الترند: الترند مربوط بآخر السنة وبيموت بعد رأس السنة؛ **الطريقة نفسها** م
 R-b7314ee57f ideas/idea-bank.md: - Added: 2026-12-30 (مسح 96، 08:10).
+R-152d30bab6 ideas/idea-bank.md: - **تحديث 30 ديسمبر 20:10 — الترند رجع #1:** بيانات 30 ديسمبر (trendtemplate) بتقول «Sitti
+R-ff9610310c ideas/idea-bank.md: - **تحديث 30 ديسمبر 20:10:** نزل من **#2 لـ#4**، بس المرحلة بقت **Rising** مش Cooling (26 
+R-6ad1795fd7 ideas/idea-bank.md: - التحقق (اتقري 30 ديسمبر 20:30 من الموقع نفسه): صفحة الأسعار بتقول Free **$0**: مشروعين و
+R-4e9c8d1072 ideas/idea-bank.md: - المصادر: البيان الرسمي 30 ديسمبر https://www.globenewswire.com/news-release/2026/12/30/3
+R-2b358aab1e ideas/idea-bank.md: - Added: 2026-12-30 (مسح 97، 20:10).
+R-a27fe917b0 ideas/idea-bank.md: فكرة واحدة: **213** شقتك 3D من شات جي بي تي (Arcadium 3D — بيان 30 ديسمبر، والأسعار والتعل
+R-46fce1562a ideas/idea-bank.md: **تحديثات ترند (بيانات 30 ديسمبر لأول مرة):** **191** رجع **#1** (Sitting In The Corner Pl
 ## belongs to task 'package', this task is 'scan' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
