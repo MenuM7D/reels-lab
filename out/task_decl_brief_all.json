@@ -1,11 +1,11 @@
 {
- "when": "2026-12-31 08:13:08",
+ "when": "2026-12-31 20:23:55",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "c0dadc31d486",
- "relevant": 729,
- "always_on": 1836,
+ "index_sha": "34d7330e4b57",
+ "relevant": 731,
+ "always_on": 1840,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 25,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "f9f17f5df77a",
- "declaration": "مسح 99: مفيش فكرة جديدة، Videoo اتسجل تحديث جوه إدخال CapCut المقبول كأداة تصوير، والقنوات علني على config-h، ولوحة الترندات لسه على بيانات 30 ديسمبر"
+ "relevant_set": "a536f6d52770",
+ "declaration": "مسح 100: تحديث 191/201/207 ببيانات 31 ديسمبر (عرض الأزياء رجع #1)، ومفيش فكرة جديدة لأن الجديد كله نفس عيلة الصورة→فيديو أو مدفوع"
 }

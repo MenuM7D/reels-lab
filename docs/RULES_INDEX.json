@@ -49815,6 +49815,90 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-53f4544027",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "191. USE BY 2027-01-02: ترند الصورتين — صورة جدّية، وصورة تا",
+   "anchor": "- **تحديث 31 ديسمبر 20:10:** نزل من **#1 لـ#2** والمرحلة **Peaking** (27 حساب، **25.7K** ف",
+   "hash": "0606411cca",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-196cc488f0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف",
+   "anchor": "- **تحديث 31 ديسمبر 20:10:** رجع **#1** من #2 (30 حساب، **2M** مشاهدة في 24 ساعة، 100% من ",
+   "hash": "e83773338b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-964173f3e0",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "207. USE BY 2027-01-02: مصافحة 2026 — تسلّم إيد نفسك وتدخل 2",
+   "anchor": "- **تحديث 31 ديسمبر 20:10:** نزل من **#4 لـ#6**، والمرحلة **Peaking** (21 حساب، **785.5K**",
+   "hash": "e0c9150672",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5ea93db20f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 100 (2026-12-31 20:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTo",
+   "hash": "c806a77fc4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-9cbf8c1093",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**تحديثات ترند (بيانات 31 ديسمبر):** **201** رجع **#1** من #2 (30 حساب، **2M** في 24 ساعة،",
+   "hash": "13b1abf086",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bc1bb02043",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**مفيش فكرة جديدة النهاردة** — والسبب: الجديد في القايمة كله من نفس عيلة الصورة→فيديو (202",
+   "hash": "4983bf07f2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
@@ -50758,6 +50842,12 @@
    "file": "ideas/idea-bank.md",
    "hash": "87f8f4c37e",
    "text": "فكرة واحدة: **214** هدهد — نموذج مصري بيفهم العامية والفرانكو (إتعلم A",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "e757c8e33f",
+   "text": "اتشيك وسايب: Adios 2026 وDance With A Gorilla وObsession Google دخلوا ",
    "reason": "added 5 Dec 2026: no rule marker on the line"
   }
  ]
