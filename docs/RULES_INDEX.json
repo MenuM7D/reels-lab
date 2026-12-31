@@ -49619,6 +49619,146 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-867cd096cb",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "214. USE BY 2027-01-12: نموذج مصري بيفهم «فرانكو» — سألناه ب",
+   "anchor": "- الفكرة: منصة **«إتعلم AI»** المصرية أطلقت **28 ديسمبر** نموذج محادثة اسمه **«هدهد»**، بي",
+   "hash": "ac8dd2aee8",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-91dd532064",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "214. USE BY 2027-01-12: نموذج مصري بيفهم «فرانكو» — سألناه ب",
+   "anchor": "- **التجربة اللي عملناها فعلًا (31 ديسمبر 02:31):** بعتنا رسالة فرانكو واحدة: «3ayez a3raf",
+   "hash": "7cb89f7b9e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-49f8c722fd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "214. USE BY 2027-01-12: نموذج مصري بيفهم «فرانكو» — سألناه ب",
+   "anchor": "- الزاوية بتاعتنا: الفيديو يبدأ بالجملة اللي بيكتبها المصري فعلًا — **بالفرانكو** — ويسيب ",
+   "hash": "07bab82706",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c8677fc79a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "214. USE BY 2027-01-12: نموذج مصري بيفهم «فرانكو» — سألناه ب",
+   "anchor": "- الحدود اللي تتقال على الشاشة: **4 رسائل بس من غير حساب**، وبعدها تسجيل؛ والمنصة نفسها بت",
+   "hash": "0969794e9e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1b1d67b9d9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "214. USE BY 2027-01-12: نموذج مصري بيفهم «فرانكو» — سألناه ب",
+   "anchor": "- التحقق: الصفحة اتفتحت من غير حساب (31 ديسمبر 02:31) وعدّاد «فاضلك 4 رسايل مجانية» ظاهر، ",
+   "hash": "a31b428e6d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-d0995edf10",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "214. USE BY 2027-01-12: نموذج مصري بيفهم «فرانكو» — سألناه ب",
+   "anchor": "- علاقتها بالبنك: **مش تكرار** — 218 (بالمصري من وزارة الاتصالات) عن **الكلام والترجمة وال",
+   "hash": "f69217e343",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-371ca9d8c1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "214. USE BY 2027-01-12: نموذج مصري بيفهم «فرانكو» — سألناه ب",
+   "anchor": "- المصادر: تك نوتس عربي 28 ديسمبر https://technotesarabic.com/2026/12/hudhud-egyptian-ai-m",
+   "hash": "c37731c24d",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-ff6bf52c3c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "214. USE BY 2027-01-12: نموذج مصري بيفهم «فرانكو» — سألناه ب",
+   "anchor": "- Added: 2026-12-31 (مسح 98، 02:10).",
+   "hash": "1fccb42d39",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-79b70b13f6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 98 (2026-12-31 02:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTok",
+   "hash": "0a4ff5da7a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1129c6dbfc",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: **لوحة الترندات لسه على بيانات 30 ديسمبر** (Sitting In The Corner #1 Peaking،",
+   "hash": "2c02ddae29",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
@@ -50556,6 +50696,12 @@
    "file": "ideas/idea-bank.md",
    "hash": "65ab5b8c2c",
    "text": "فكرة واحدة: **212** خريطة 2026 (ترند «My 2026 Journey»: تصدير Google M",
+   "reason": "added 5 Dec 2026: no rule marker on the line"
+  },
+  {
+   "file": "ideas/idea-bank.md",
+   "hash": "87f8f4c37e",
+   "text": "فكرة واحدة: **214** هدهد — نموذج مصري بيفهم العامية والفرانكو (إتعلم A",
    "reason": "added 5 Dec 2026: no rule marker on the line"
   }
  ]

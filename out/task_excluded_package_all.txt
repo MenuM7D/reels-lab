@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (727)
+## belongs to task 'brief', this task is 'package' (729)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -726,6 +726,8 @@ R-4e9c8d1072 ideas/idea-bank.md: - المصادر: البيان الرسمي 30 
 R-2b358aab1e ideas/idea-bank.md: - Added: 2026-12-30 (مسح 97، 20:10).
 R-a27fe917b0 ideas/idea-bank.md: فكرة واحدة: **213** شقتك 3D من شات جي بي تي (Arcadium 3D — بيان 30 ديسمبر، والأسعار والتعل
 R-46fce1562a ideas/idea-bank.md: **تحديثات ترند (بيانات 30 ديسمبر لأول مرة):** **191** رجع **#1** (Sitting In The Corner Pl
+R-c8677fc79a ideas/idea-bank.md: - الحدود اللي تتقال على الشاشة: **4 رسائل بس من غير حساب**، وبعدها تسجيل؛ والمنصة نفسها بت
+R-ff6bf52c3c ideas/idea-bank.md: - Added: 2026-12-31 (مسح 98، 02:10).
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة
