@@ -49759,6 +49759,62 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-fec67b34d7",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "مقبول (Accepted)",
+   "anchor": "Update 2026-12-31 (مسح 99): لو CapCut جوه ChatGPT ما كانش متاح على حساب مصري وقت التصوير، ",
+   "hash": "13ee5ce683",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a899c46251",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 99 (2026-12-31 08:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTok",
+   "hash": "4fbc085aa5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b842ebd56d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**مفيش فكرة جديدة النهاردة.** اللي اتشاف: **Videoo** (محرر فيديو وكيل، بدأ يتفتح 31 ديسمبر",
+   "hash": "e531e4a08b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7dc5550c06",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: **لوحة الترندات لسه على بيانات 30 ديسمبر** (Sitting In The Corner #1 Peaking،",
+   "hash": "ce85df27e9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

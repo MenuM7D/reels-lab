@@ -1,12 +1,12 @@
 {
- "when": "2026-12-31 02:32:37",
+ "when": "2026-12-31 08:13:12",
  "unit": "docs/video-stats.md",
  "unit_type_measured": "stats",
  "task": "stats",
  "stage": "pre_publish",
- "index_sha": "7c0094a1643c",
- "relevant_set": "d47d2bba9fee",
- "always_on": 1832,
+ "index_sha": "c0dadc31d486",
+ "relevant_set": "86a12eec62fe",
+ "always_on": 1836,
  "relevant": 83,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'stats'": 87,

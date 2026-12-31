@@ -996,6 +996,7 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
    Fit: new app plus what it does, matches channel content line; widely used editor in Egypt.
    Evidence: SCMP, Dec 1 2026. https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video
    Status: ACCEPTED by user 2026-12-01 17:55 (not yet scheduled/built).
+   Update 2026-12-31 (مسح 99): لو CapCut جوه ChatGPT ما كانش متاح على حساب مصري وقت التصوير، فيه بديل يتجرّب على الشاشة: **Videoo** (محرر فيديو وكيل، Mac وWindows وويب) اللي بدأ يتفتح للجميع **31 ديسمبر**. خطة **Free $0**: 500 كريديت شهريًا للمحرر، 2 جيجا تخزين، تصدير من غير ووترمارك، والقص باليد مجاني والكريديت للـAI بس؛ Pro بـ20 دولار. بياخد بريف مكتوب وبيخطّط القص ويزنط الصوت ويظبط الكابشن. **مش فكرة جديدة** — نفس أرضية الإدخال ده، وبيتسجل هنا كأداة للتصوير مش كفكرة برقم. المصادر: بيان 30-31 ديسمبر https://www.newswire.com/newsroom/en/computers-technology-and-internet/videoo-an-agentic-ai-video-editor-begins-public-rollout-december-31-1567121 والأسعار https://videoo.ai/pricing (اتقروا 31 ديسمبر 08:12). ولسه **محتاج حساب**، فالتجربة نفسها لسه.
 
 4. [2026-12-01] "سؤال الكل بيسأله: Sora اتقفل؟ إيه البديل المجاني دلوقتي؟"
    Concept: comparison of what is left (Omni/Veo, Kling, others) and what is free vs paid. Must verify free tiers before scripting.
@@ -1614,6 +1615,9 @@ Egypt search trends noted (not yet used): World Cup round of 16 and Ahmed Saad t
 - Rank: high. Added: 2026-12-12 (طلب من صاحب المشروع).
 
 ## سجل المسحات (Run log)
+- Run 99 (2026-12-31 08:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTok: abdallah.khraisat **96.7K متابع / 765.7K لايك** (96.7K/765.3K في مسح 98)، مفيش رفع جديد. meftah.ai **7975 متابع / 50.8K لايك** (7971/50.8K). Instagram **khaam.hq علني بس**: **52K** — من 51.9K. لسه مفيش ريل جديد ظاهر. Instagram اتقري **علني بس**، مفيش دخول.
+**مفيش فكرة جديدة النهاردة.** اللي اتشاف: **Videoo** (محرر فيديو وكيل، بدأ يتفتح 31 ديسمبر، Free $0 بـ500 كريديت و2 جيجا وتصدير من غير ووترمارك) — **نفس أرضية «CapCut جوّه ChatGPT» المقبولة ومش متنفذة**، فاتسجل **تحديث جوه الإدخال المقبول** كأداة بديلة للتصوير، مش كفكرة برقم.
+اتشيك وسايب: **لوحة الترندات لسه على بيانات 30 ديسمبر** (Sitting In The Corner #1 Peaking، Fashion Show #2، Handshake #4 Rising)؛ **DeepSeek-V4.1-Flash وGLM-5.3-Flash مجانًا أسبوعين على WorkBuddy** (تطبيق صيني، الوصول من مصر مش متأكد)؛ Qwen-Image-3.5 (المجاني 10 صور/90 يوم)؛ SpaceX درّبت Grok على Claude (شركات)؛ تقرير RBI عن تشفير البنوك (بعيد عن جمهورنا).
 - Run 98 (2026-12-31 02:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTok: abdallah.khraisat **96.7K متابع / 765.3K لايك** (96.6K/764.7K في مسح 97)، مفيش رفع جديد. meftah.ai **7971 متابع / 50.8K لايك** (7963/50.7K). Instagram **khaam.hq علني بس**: **51.9K** — من 51.5K (+0.4K في 6 ساعات). لسه مفيش ريل جديد ظاهر. Instagram اتقري **علني بس**، مفيش دخول.
 فكرة واحدة: **214** هدهد — نموذج مصري بيفهم العامية والفرانكو (إتعلم AI، إطلاق 28 ديسمبر). **اتجرب فعلًا في المسح**: رسالة فرانكو واحدة، والرد جه بالمصري وقفل بالجملة المطلوبة، والعدّاد نزل من 4 لـ3.
 اتشيك وسايب: **لوحة الترندات لسه على بيانات 30 ديسمبر** (Sitting In The Corner #1 Peaking، Fashion Show #2، Handshake #4 Rising) — مفيش تحديث فمفيش حكم جديد؛ **Qwen-Image-3.5** (30 ديسمبر، تعديل 100 مرة، أرينا #4 — بس المجاني 10 صور في 90 يوم على Model Studio، فمش مسار جمهورنا)؛ SpaceX درّبت Grok على Claude (شركات)؛ مدير AI في ميتا قال كلام واعتذر (كلام، مفيش حاجة على الشاشة)؛ فرنسا بتحظر خدمات بعد هجمات AI (خبر سياسة بعيد عن جمهورنا).

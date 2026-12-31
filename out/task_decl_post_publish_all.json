@@ -1,11 +1,11 @@
 {
- "when": "2026-12-31 02:32:34",
+ "when": "2026-12-31 08:13:09",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "7c0094a1643c",
+ "index_sha": "c0dadc31d486",
  "relevant": 35,
- "always_on": 1832,
+ "always_on": 1836,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 25,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "3c3b1ebb851f",
- "declaration": "مسح 98: 214 هدهد (نموذج مصري بيفهم فرانكو) اتجرب في المسح برسالة واحدة، والقنوات علني على config-h، ولوحة الترندات لسه على بيانات 30 ديسمبر"
+ "relevant_set": "a3dc3a5e7f76",
+ "declaration": "مسح 99: مفيش فكرة جديدة، Videoo اتسجل تحديث جوه إدخال CapCut المقبول كأداة تصوير، والقنوات علني على config-h، ولوحة الترندات لسه على بيانات 30 ديسمبر"
 }

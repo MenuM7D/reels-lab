@@ -1,6 +1,6 @@
 # Rules index (GENERATED from docs/RULES_INDEX.json by tools/rules_index.py --render; do not edit)
 
-3279 rows: gate 3, quiz 9, triage 3267; prose_allow 157
+3283 rows: gate 3, quiz 9, triage 3271; prose_allow 157
 
 
 ## OWNERSHIP.md
@@ -4026,3 +4026,7 @@
 | R-ff6bf52c3c | 214. USE BY 2027-01-12: نموذج مصري بيفهم «فرانكو» — سألناه ب | - Added: 2026-12-31 (مسح 98، 02:10). | triage () |
 | R-79b70b13f6 | سجل المسحات (Run log) | - Run 98 (2026-12-31 02:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTok | triage () |
 | R-1129c6dbfc | سجل المسحات (Run log) | اتشيك وسايب: **لوحة الترندات لسه على بيانات 30 ديسمبر** (Sitting In The Corner #1 Peaking، | triage () |
+| R-fec67b34d7 | مقبول (Accepted) | Update 2026-12-31 (مسح 99): لو CapCut جوه ChatGPT ما كانش متاح على حساب مصري وقت التصوير،  | triage () |
+| R-a899c46251 | سجل المسحات (Run log) | - Run 99 (2026-12-31 08:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTok | triage () |
+| R-b842ebd56d | سجل المسحات (Run log) | **مفيش فكرة جديدة النهاردة.** اللي اتشاف: **Videoo** (محرر فيديو وكيل، بدأ يتفتح 31 ديسمبر | triage () |
+| R-7dc5550c06 | سجل المسحات (Run log) | اتشيك وسايب: **لوحة الترندات لسه على بيانات 30 ديسمبر** (Sitting In The Corner #1 Peaking، | triage () |

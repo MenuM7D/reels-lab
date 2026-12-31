@@ -1,12 +1,12 @@
 {
- "when": "2026-12-31 02:32:35",
+ "when": "2026-12-31 08:13:10",
  "unit": "trends/2026-12-05.md",
  "unit_type_measured": "scan",
  "task": "scan",
  "stage": "pre_publish",
- "index_sha": "7c0094a1643c",
- "relevant_set": "36b4ba941da1",
- "always_on": 1832,
+ "index_sha": "c0dadc31d486",
+ "relevant_set": "146119af2899",
+ "always_on": 1836,
  "relevant": 61,
  "not_needed_because_of_unit_type": {
   "belongs to task 'docs', this task is 'scan'": 87,
