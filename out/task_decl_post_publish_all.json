@@ -1,19 +1,19 @@
 {
- "when": "2027-01-01 02:32:39",
+ "when": "2027-01-01 08:20:12",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "1f3e9499d3c0",
+ "index_sha": "cd131e03b06a",
  "relevant": 35,
- "always_on": 1846,
+ "always_on": 1849,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 25,
-  "belongs to task 'brief', this task is 'post_publish'": 741,
+  "belongs to task 'brief', this task is 'post_publish'": 743,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "1bd5c27b0fb9",
- "declaration": "مسح 101: 215 كلود بيحمّل Sift قبل الدخول واتجرب في المسح بالكوكيز، والقنوات علني على config-h، ولوحة الترندات لسه على بيانات 31 ديسمبر"
+ "relevant_set": "8f7c4753f8e3",
+ "declaration": "مسح 102: تحديث 209 بالدعوى الجماعية (Boswell v. Anthropic) والأداتين الجداد Glistening Summit وSift، ومفيش فكرة جديدة"
 }

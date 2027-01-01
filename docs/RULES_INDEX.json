@@ -50123,6 +50123,76 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-040b043dc2",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- **تحديث 1 يناير 2027 (مسح 102) — الحكاية بقت قضية:** بعد الاعتذار والإزالة، اتعملت **دعو",
+   "hash": "7ec3074bda",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1eab075551",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- **اللي بيتغيّر في الفيلم:** مش «أداة مخفية اتشالت»، ده **خط زمني**: فحص مخفي ← اعتذار ← ",
+   "hash": "df09ce1ae1",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f82ad06a09",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 102 (2027-01-01 08:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTo",
+   "hash": "905978e9e7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-00ae5e223d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**مفيش فكرة جديدة النهاردة** — الشغل كله راح على **تحديث 209**: الحكاية بقت **دعوى جماعية*",
+   "hash": "7ee90353d9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e981679b88",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: **جوجل سدّدت تسوية COPPA بمليار دولار** عن Gemini شغال افتراضيًا للأطفال (أمر",
+   "hash": "b21322537a",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
