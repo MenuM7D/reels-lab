@@ -49899,6 +49899,230 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-559044fdff",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- الفكرة: كلود (ويب وسطح مكتب) بيحمّل **Sift** — خدمة كشف احتيال وبصمة أجهزة — **قبل تسجيل",
+   "hash": "a735a21da6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-5c0136bf4b",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- **التجربة اللي عملناها (1 يناير 02:31، مش مسجّلين دخول):** فتحنا `claude.ai/login` في مت",
+   "hash": "02f50fdda2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3f20f72f0c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- السكربت اللي اتحمّل: `assets-proxy.anthropic.com/.../sift-dL0qXzp1.js`",
+   "hash": "89a7f1b461",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-66a96426fe",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- في الصفحة: `window.Sift` و`window._sift` موجودين",
+   "hash": "563b5c2570",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-061e2bf165",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- الكوكيز اللي اتكتبت: **`__ssid`** و**`_dd_s_v2`** — التانية دي كوكي بصمة الجهاز عند Sift",
+   "hash": "137d6b7593",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f5d54065ae",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "يعني من غير حساب ومن غير إذن، الصفحة عرفت جهازنا وعملتله ID.",
+   "hash": "290535c453",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-587102b32e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- الزاوية بتاعتنا (فحص مش اتهام): Sift مش أداة تجسس إعلاني — دي حماية من الاحتيال، والبنوك",
+   "hash": "45791912f7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a949b7bad9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- الفيديو: (1) صفحة دخول كلود على الشاشة (2) نفتح DevTools → Application → Cookies (3) `__",
+   "hash": "8f63015551",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-36adb126e5",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- التحقق: تجربتنا فوق من عندنا. **اللي مش من عندنا ومتكتبش كأنها تجربتنا:** رقم الـ80 بصمة",
+   "hash": "3245d73abb",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6ae8f3dcb9",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- علاقتها بالبنك: **209** (وحدة فحص مخفية في تطبيق كلود على الكمبيوتر) — نفس العيلة (بيانا",
+   "hash": "31949741e2",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-0f5911c686",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- المصادر: https://tin.computer/blog/claude-s-cdn-anthropic-sift-tracker (31 ديسمبر 2026)؛",
+   "hash": "bc4866ce7f",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-97d5b151ce",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- Added: 2027-01-01 (مسح 101، 02:10).",
+   "hash": "83653af87e",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1e777966b1",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- **إشارة 1 يناير 2027:** الحكاية كمّلت في مكان تاني — **Sift** (بصمة أجهزة) بيتحمّل على ص",
+   "hash": "5940365763",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-c8a1a2faff",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 101 (2027-01-01 02:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTo",
+   "hash": "7552b67e17",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a950839a34",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "فكرة واحدة: **215** كلود بيحمّل Sift (بصمة أجهزة) قبل تسجيل الدخول — **اتجربت في المسح**: ",
+   "hash": "9fd5a4cc4b",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-7de2d074fd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: **لوحة الترندات لسه على بيانات 31 ديسمبر** (عرض الأزياء #1 Peaking، المسجّل #",
+   "hash": "1fa66f6a62",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

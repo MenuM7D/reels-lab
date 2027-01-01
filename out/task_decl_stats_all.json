@@ -1,19 +1,19 @@
 {
- "when": "2026-12-31 20:23:56",
+ "when": "2027-01-01 02:32:40",
  "task": "stats",
  "stage": null,
  "project": null,
- "index_sha": "34d7330e4b57",
+ "index_sha": "1f3e9499d3c0",
  "relevant": 83,
- "always_on": 1840,
+ "always_on": 1846,
  "not_relevant": {
   "belongs to task 'docs', this task is 'stats'": 87,
   "history / superseded text with no rule left in it": 25,
-  "belongs to task 'brief', this task is 'stats'": 731,
+  "belongs to task 'brief', this task is 'stats'": 741,
   "belongs to task 'post_publish', this task is 'stats'": 35,
   "belongs to task 'package', this task is 'stats'": 257,
   "belongs to task 'scan', this task is 'stats'": 61
  },
- "relevant_set": "3c94f1a5a1e8",
- "declaration": "مسح 100: تحديث 191/201/207 ببيانات 31 ديسمبر (عرض الأزياء رجع #1)، ومفيش فكرة جديدة لأن الجديد كله نفس عيلة الصورة→فيديو أو مدفوع"
+ "relevant_set": "b2c7d4b07965",
+ "declaration": "مسح 101: 215 كلود بيحمّل Sift قبل الدخول واتجرب في المسح بالكوكيز، والقنوات علني على config-h، ولوحة الترندات لسه على بيانات 31 ديسمبر"
 }

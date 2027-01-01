@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'scan' (731)
+## belongs to task 'brief', this task is 'scan' (741)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -730,6 +730,16 @@ R-c8677fc79a ideas/idea-bank.md: - الحدود اللي تتقال على ال�
 R-ff6bf52c3c ideas/idea-bank.md: - Added: 2026-12-31 (مسح 98، 02:10).
 R-53f4544027 ideas/idea-bank.md: - **تحديث 31 ديسمبر 20:10:** نزل من **#1 لـ#2** والمرحلة **Peaking** (27 حساب، **25.7K** ف
 R-9cbf8c1093 ideas/idea-bank.md: **تحديثات ترند (بيانات 31 ديسمبر):** **201** رجع **#1** من #2 (30 حساب، **2M** في 24 ساعة،
+R-5c0136bf4b ideas/idea-bank.md: - **التجربة اللي عملناها (1 يناير 02:31، مش مسجّلين دخول):** فتحنا `claude.ai/login` في مت
+R-3f20f72f0c ideas/idea-bank.md: - السكربت اللي اتحمّل: `assets-proxy.anthropic.com/.../sift-dL0qXzp1.js`
+R-66a96426fe ideas/idea-bank.md: - في الصفحة: `window.Sift` و`window._sift` موجودين
+R-061e2bf165 ideas/idea-bank.md: - الكوكيز اللي اتكتبت: **`__ssid`** و**`_dd_s_v2`** — التانية دي كوكي بصمة الجهاز عند Sift
+R-a949b7bad9 ideas/idea-bank.md: - الفيديو: (1) صفحة دخول كلود على الشاشة (2) نفتح DevTools → Application → Cookies (3) `__
+R-36adb126e5 ideas/idea-bank.md: - التحقق: تجربتنا فوق من عندنا. **اللي مش من عندنا ومتكتبش كأنها تجربتنا:** رقم الـ80 بصمة
+R-0f5911c686 ideas/idea-bank.md: - المصادر: https://tin.computer/blog/claude-s-cdn-anthropic-sift-tracker (31 ديسمبر 2026)؛
+R-97d5b151ce ideas/idea-bank.md: - Added: 2027-01-01 (مسح 101، 02:10).
+R-1e777966b1 ideas/idea-bank.md: - **إشارة 1 يناير 2027:** الحكاية كمّلت في مكان تاني — **Sift** (بصمة أجهزة) بيتحمّل على ص
+R-a950839a34 ideas/idea-bank.md: فكرة واحدة: **215** كلود بيحمّل Sift (بصمة أجهزة) قبل تسجيل الدخول — **اتجربت في المسح**: 
 ## belongs to task 'package', this task is 'scan' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**
