@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'package' (743)
+## belongs to task 'brief', this task is 'package' (746)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -742,6 +742,9 @@ R-1e777966b1 ideas/idea-bank.md: - **إشارة 1 يناير 2027:** الحكا�
 R-a950839a34 ideas/idea-bank.md: فكرة واحدة: **215** كلود بيحمّل Sift (بصمة أجهزة) قبل تسجيل الدخول — **اتجربت في المسح**: 
 R-040b043dc2 ideas/idea-bank.md: - **تحديث 1 يناير 2027 (مسح 102) — الحكاية بقت قضية:** بعد الاعتذار والإزالة، اتعملت **دعو
 R-1eab075551 ideas/idea-bank.md: - **اللي بيتغيّر في الفيلم:** مش «أداة مخفية اتشالت»، ده **خط زمني**: فحص مخفي ← اعتذار ← 
+R-504b958530 ideas/idea-bank.md: - **تحديث 1 يناير 2027 (مسح 103):** نزل من **#1 لـ#5** (27 حساب، **128K** في 24 ساعة بعد *
+R-b17405945f ideas/idea-bank.md: - **تحديث 1 يناير 2027 (مسح 103):** نزل من **#6 لـ#7** بس الأرقام كبرت: **3M** مشاهدة في 2
+R-438f2cceeb ideas/idea-bank.md: **تحديثات ترند (بيانات 1 يناير):** **201** نزل **#1 → #5** (27 حساب، **128K** بعد 2M، Peak
 ## belongs to task 'docs', this task is 'package' (87)
 R-d303c3f0e0 docs/COMPREHENSION.md: **الحل ثلاث طبقات، وكلهم في `tools/`:**
 R-ac75003ff7 docs/COMPREHENSION.md: python3 tools/rules_quiz.py --take # الأسئلة

@@ -50193,6 +50193,118 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-b23d57c082",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "191. USE BY 2027-01-02: ترند الصورتين — صورة جدّية، وصورة تا",
+   "anchor": "- **تحديث 1 يناير 2027 (مسح 103):** نزل من **#2 لـ#10** (18 حساب، **34.3K** في 24 ساعة، أع",
+   "hash": "144fd38da9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-504b958530",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "201. USE BY 2027-01-02: ترند عرض الأزياء — صورة واحدة وإنت ف",
+   "anchor": "- **تحديث 1 يناير 2027 (مسح 103):** نزل من **#1 لـ#5** (27 حساب، **128K** في 24 ساعة بعد *",
+   "hash": "40861727e4",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-b17405945f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "207. USE BY 2027-01-02: مصافحة 2026 — تسلّم إيد نفسك وتدخل 2",
+   "anchor": "- **تحديث 1 يناير 2027 (مسح 103):** نزل من **#6 لـ#7** بس الأرقام كبرت: **3M** مشاهدة في 2",
+   "hash": "4d8d0bb846",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-14ef5d0bd6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 103 (2027-01-01 20:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTo",
+   "hash": "1bb3a46655",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-59660726e4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**CI (بالقاعدة الجديدة، قراءة من غير دخول):** **#132 على `6a916a8` — completed successfull",
+   "hash": "90d05677c5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-438f2cceeb",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**تحديثات ترند (بيانات 1 يناير):** **201** نزل **#1 → #5** (27 حساب، **128K** بعد 2M، Peak",
+   "hash": "8b7ce9a548",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-f3ea894356",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**مفيش فكرة جديدة:** الجديد **2026 Stone Statue 2027** طلع **#3** بـ**2.3M في 24 ساعة** و2",
+   "hash": "e24af83e49",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-fec57087ad",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: Fresita Calle 24 وEnter 2027 In Style (قوالب أجنبية)؛ Don Moretti وPhotogenic",
+   "hash": "031260beb0",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [

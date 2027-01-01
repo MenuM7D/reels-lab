@@ -1,11 +1,11 @@
 {
- "when": "2027-01-01 08:20:12",
+ "when": "2027-01-01 20:31:08",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "cd131e03b06a",
- "relevant": 743,
- "always_on": 1849,
+ "index_sha": "2e56cd6f6115",
+ "relevant": 746,
+ "always_on": 1854,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 25,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "9efbe7417e52",
- "declaration": "مسح 102: تحديث 209 بالدعوى الجماعية (Boswell v. Anthropic) والأداتين الجداد Glistening Summit وSift، ومفيش فكرة جديدة"
+ "relevant_set": "7fea5795c596",
+ "declaration": "مسح 103: تحديث 191/201/207 ببيانات 1 يناير (يوم cooling أول للاتنين)، وStone Statue اتسجل ومش هيتعمل لسؤال الشكل، وCI #132 أخضر"
 }
