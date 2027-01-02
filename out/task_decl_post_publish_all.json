@@ -1,19 +1,19 @@
 {
- "when": "2027-01-02 02:31:51",
+ "when": "2027-01-02 08:16:11",
  "task": "post_publish",
  "stage": null,
  "project": null,
- "index_sha": "04b099dc9c57",
+ "index_sha": "c2ead5a5b4b0",
  "relevant": 35,
- "always_on": 1857,
+ "always_on": 1861,
  "not_relevant": {
   "belongs to task 'docs', this task is 'post_publish'": 87,
   "history / superseded text with no rule left in it": 25,
-  "belongs to task 'brief', this task is 'post_publish'": 756,
+  "belongs to task 'brief', this task is 'post_publish'": 757,
   "belongs to task 'package', this task is 'post_publish'": 257,
   "belongs to task 'stats', this task is 'post_publish'": 83,
   "belongs to task 'scan', this task is 'post_publish'": 61
  },
- "relevant_set": "c5f92c2a46df",
- "declaration": "مسح 104: اعتراف أنثروبيك الرسمي بإن عناوين المحادثات والموقع راحوا لSift (تحديث 215 و209)، ومفيش فكرة جديدة، وخبر الذاكرة المجانية خبر مارس معاد تدويره"
+ "relevant_set": "02dd055bf9d1",
+ "declaration": "مسح 105: جرد USE BY — 183 اتعلم إن الزاوية عدّت ونزل unranked بدليل إن الترند رجع #6، ومفيش فكرة جديدة"
 }

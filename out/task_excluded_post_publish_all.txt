@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'post_publish' (756)
+## belongs to task 'brief', this task is 'post_publish' (757)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -755,6 +755,7 @@ R-765d70b1e6 ideas/idea-bank.md: - **الخطوة العملية:** موبايل
 R-6599e9114c ideas/idea-bank.md: - **اللي بيتغيّر في الفيلم تاني:** قبل كده كان «لقينا كوكيز قبل الدخول». دلوقتي بقى «الشرك
 R-e4d811d58d ideas/idea-bank.md: - **إشارة 2 يناير 2027:** أنثروبيك **اعترفت رسميًا** بإن عناوين المحادثات (وأحيانًا موقع ا
 R-6368318524 ideas/idea-bank.md: **CI:** مسح 103 قريته على قايمة الـActions من غير دخول — **#133 على `bb540d3` Success 36s*
+R-bc7c089746 ideas/idea-bank.md: **CI:** مسح 104 — **#134 على `d3846f9` Success 38s**، و#133 green (قراءة من غير دخول).
 ## belongs to task 'package', this task is 'post_publish' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

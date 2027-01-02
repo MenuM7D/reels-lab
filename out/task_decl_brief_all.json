@@ -1,11 +1,11 @@
 {
- "when": "2027-01-02 02:31:50",
+ "when": "2027-01-02 08:16:11",
  "task": "brief",
  "stage": null,
  "project": null,
- "index_sha": "04b099dc9c57",
- "relevant": 756,
- "always_on": 1857,
+ "index_sha": "c2ead5a5b4b0",
+ "relevant": 757,
+ "always_on": 1861,
  "not_relevant": {
   "belongs to task 'docs', this task is 'brief'": 87,
   "history / superseded text with no rule left in it": 25,
@@ -14,6 +14,6 @@
   "belongs to task 'stats', this task is 'brief'": 83,
   "belongs to task 'scan', this task is 'brief'": 61
  },
- "relevant_set": "5c7147b72484",
- "declaration": "مسح 104: اعتراف أنثروبيك الرسمي بإن عناوين المحادثات والموقع راحوا لSift (تحديث 215 و209)، ومفيش فكرة جديدة، وخبر الذاكرة المجانية خبر مارس معاد تدويره"
+ "relevant_set": "1a2ffa6285b1",
+ "declaration": "مسح 105: جرد USE BY — 183 اتعلم إن الزاوية عدّت ونزل unranked بدليل إن الترند رجع #6، ومفيش فكرة جديدة"
 }

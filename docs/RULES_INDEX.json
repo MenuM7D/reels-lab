@@ -50487,6 +50487,76 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-952cdbddba",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "183. USE BY 2026-12-31: ترند وداع 2026 — صورة واحدة، ورقم ال",
+   "anchor": "- **الزاوية الزمنية عدّت (2 يناير 2027، مسح 105):** تاريخ **31 ديسمبر** فات، فالإدخال بينز",
+   "hash": "bfb03e9eee",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3d3c36dc4e",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 105 (2027-01-02 08:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTo",
+   "hash": "37b2689eaa",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-bc7c089746",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**CI:** مسح 104 — **#134 على `d3846f9` Success 38s**، و#133 green (قراءة من غير دخول).",
+   "hash": "ea503212ef",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-1527cc32c4",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**مفيش فكرة جديدة.** الشغل النهاردة **جرد للـUSE BY اللي عدّى** في قيد المراجعة: لقيت إدخا",
+   "hash": "2ba4461b59",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-dc0aa88a13",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: **Plaud** (مسجل صوت AI) عمل تسريب بيانات — تسجيلات وتفريغات وملخصات، بس الجها",
+   "hash": "2796000d3c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
