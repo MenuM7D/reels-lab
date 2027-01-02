@@ -1,19 +1,19 @@
 {
- "when": "2027-01-01 20:31:08",
+ "when": "2027-01-02 02:31:50",
  "task": "package",
  "stage": null,
  "project": null,
- "index_sha": "2e56cd6f6115",
+ "index_sha": "04b099dc9c57",
  "relevant": 257,
- "always_on": 1854,
+ "always_on": 1857,
  "not_relevant": {
   "belongs to task 'docs', this task is 'package'": 87,
   "history / superseded text with no rule left in it": 25,
-  "belongs to task 'brief', this task is 'package'": 746,
+  "belongs to task 'brief', this task is 'package'": 756,
   "belongs to task 'post_publish', this task is 'package'": 35,
   "belongs to task 'stats', this task is 'package'": 83,
   "belongs to task 'scan', this task is 'package'": 61
  },
- "relevant_set": "8839046bb6fb",
- "declaration": "مسح 103: تحديث 191/201/207 ببيانات 1 يناير (يوم cooling أول للاتنين)، وStone Statue اتسجل ومش هيتعمل لسؤال الشكل، وCI #132 أخضر"
+ "relevant_set": "c74a629a203f",
+ "declaration": "مسح 104: اعتراف أنثروبيك الرسمي بإن عناوين المحادثات والموقع راحوا لSift (تحديث 215 و209)، ومفيش فكرة جديدة، وخبر الذاكرة المجانية خبر مارس معاد تدويره"
 }

@@ -1,4 +1,4 @@
-## belongs to task 'brief', this task is 'stats' (746)
+## belongs to task 'brief', this task is 'stats' (756)
 R-f9aadb71ac docs/ai-skills-mcp-lane.md: **الحالة:** مسار إضافي جوه مسح الترندات (`docs/trend-scan-method.md`)، مش بديل للخط. يتفعّ
 R-091e300613 docs/ai-skills-mcp-lane.md: - **سكيلز الـAI الجديدة عمومًا.**
 R-eb8bc1c9cc docs/ai-skills-mcp-lane.md: **قواعد التركيز:**
@@ -745,6 +745,16 @@ R-1eab075551 ideas/idea-bank.md: - **اللي بيتغيّر في الفيلم:*
 R-504b958530 ideas/idea-bank.md: - **تحديث 1 يناير 2027 (مسح 103):** نزل من **#1 لـ#5** (27 حساب، **128K** في 24 ساعة بعد *
 R-b17405945f ideas/idea-bank.md: - **تحديث 1 يناير 2027 (مسح 103):** نزل من **#6 لـ#7** بس الأرقام كبرت: **3M** مشاهدة في 2
 R-438f2cceeb ideas/idea-bank.md: **تحديثات ترند (بيانات 1 يناير):** **201** نزل **#1 → #5** (27 حساب، **128K** بعد 2M، Peak
+R-833f839339 ideas/idea-bank.md: - **تحديث 2 يناير 2027 — الشركة اعترفت رسميًا (ده اللي بيخلي الفيلم فيلم):** أنثروبيك نشرت
+R-90497b9a2f ideas/idea-bank.md: - العناوين مش دايمًا ملخصات قصيرة: **ممكن تكون نقل حرفي للبرومبت**، والمستخدمين بيعدّلوها 
+R-77cf04fe0a ideas/idea-bank.md: - **النطاق:** Claude على الويب وDesktop على **كل الخطط** من **يونيو 2024 لحد ديسمبر 2026**
+R-cf36d3ba83 ideas/idea-bank.md: - **المكان:** لو المستخدم كان مدّي تطبيق الموبايل صلاحية الموقع، Sift ممكن يكون جمع الموقع
+R-eca466ea22 ideas/idea-bank.md: - **عناوين الصفحات (URLs):** لو فتحت كلود من لينك فيه برومبت جاهز، العنوان ممكن يكون فيه ا
+R-a9a29129bd ideas/idea-bank.md: - **مش متأثر:** API وBedrock وVertex وFoundry وClaude Code في التيرمنال وDesktop في وضع ال
+R-765d70b1e6 ideas/idea-bank.md: - **الخطوة العملية:** موبايل بنسخة **1.260709** أو أحدث، وتحديث التابات وإعادة تشغيل Deskt
+R-6599e9114c ideas/idea-bank.md: - **اللي بيتغيّر في الفيلم تاني:** قبل كده كان «لقينا كوكيز قبل الدخول». دلوقتي بقى «الشرك
+R-e4d811d58d ideas/idea-bank.md: - **إشارة 2 يناير 2027:** أنثروبيك **اعترفت رسميًا** بإن عناوين المحادثات (وأحيانًا موقع ا
+R-6368318524 ideas/idea-bank.md: **CI:** مسح 103 قريته على قايمة الـActions من غير دخول — **#133 على `bb540d3` Success 36s*
 ## belongs to task 'package', this task is 'stats' (257)
 R-7457e777e4 docs/hashtag-method.md: | **يوتيوب** | **أقصى 3 هاشتاجات بتظهر فوق العنوان**، وأكتر من **60 هاشتاج** في الوصف → يو
 R-89f6f2d8e1 docs/hashtag-method.md: **أرقام مهمة من دراسات 2026:**

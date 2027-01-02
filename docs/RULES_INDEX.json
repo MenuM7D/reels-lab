@@ -50305,6 +50305,188 @@
     "basis": "added 5 Dec 2026 from an unregistered line"
    },
    "measurable": null
+  },
+  {
+   "id": "R-833f839339",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- **تحديث 2 يناير 2027 — الشركة اعترفت رسميًا (ده اللي بيخلي الفيلم فيلم):** أنثروبيك نشرت",
+   "hash": "e3acab8a37",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-90497b9a2f",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- العناوين مش دايمًا ملخصات قصيرة: **ممكن تكون نقل حرفي للبرومبت**، والمستخدمين بيعدّلوها ",
+   "hash": "dddd4733d7",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-77cf04fe0a",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- **النطاق:** Claude على الويب وDesktop على **كل الخطط** من **يونيو 2024 لحد ديسمبر 2026**",
+   "hash": "e222224fd6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-cf36d3ba83",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- **المكان:** لو المستخدم كان مدّي تطبيق الموبايل صلاحية الموقع، Sift ممكن يكون جمع الموقع",
+   "hash": "e54538db81",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-eca466ea22",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- **عناوين الصفحات (URLs):** لو فتحت كلود من لينك فيه برومبت جاهز، العنوان ممكن يكون فيه ا",
+   "hash": "6dca3c36d6",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-a9a29129bd",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- **مش متأثر:** API وBedrock وVertex وFoundry وClaude Code في التيرمنال وDesktop في وضع ال",
+   "hash": "f79dc0b50c",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-765d70b1e6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- **الخطوة العملية:** موبايل بنسخة **1.260709** أو أحدث، وتحديث التابات وإعادة تشغيل Deskt",
+   "hash": "caccce60d9",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6599e9114c",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "215. USE BY 2027-01-20: قبل ما تعمل حساب، الموقع عرف جهازك —",
+   "anchor": "- **اللي بيتغيّر في الفيلم تاني:** قبل كده كان «لقينا كوكيز قبل الدخول». دلوقتي بقى «الشرك",
+   "hash": "7c930b0824",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-e4d811d58d",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "209. USE BY 2027-01-10: تطبيق كلود على الكمبيوتر كان بيفحص ج",
+   "anchor": "- **إشارة 2 يناير 2027:** أنثروبيك **اعترفت رسميًا** بإن عناوين المحادثات (وأحيانًا موقع ا",
+   "hash": "e06ea86e57",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-132d9b9087",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "- Run 104 (2027-01-02 02:10، سريع): قنوات علنية بس على **config-h** (مش مسجّل دخول). TikTo",
+   "hash": "249edafec5",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-6368318524",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**CI:** مسح 103 قريته على قايمة الـActions من غير دخول — **#133 على `bb540d3` Success 36s*",
+   "hash": "1f8b158488",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-495fc72eca",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "**مفيش فكرة جديدة، بس فيه تحديث كبير على 215:** **أنثروبيك اعترفت رسميًا** (إشعار صفحة الد",
+   "hash": "18b803f510",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
+  },
+  {
+   "id": "R-3b4b7a37b6",
+   "kind": "rule",
+   "file": "ideas/idea-bank.md",
+   "heading": "سجل المسحات (Run log)",
+   "anchor": "اتشيك وسايب: **«كلود بيفتكرك مجانًا وبياخد ذاكرة من ChatGPT»** اللي اتنشر النهاردة — **خبر",
+   "hash": "787058d2fa",
+   "coverage": {
+    "kind": "triage",
+    "candidates": [],
+    "basis": "added 5 Dec 2026 from an unregistered line"
+   },
+   "measurable": null
   }
  ],
  "prose_allow": [
